@@ -9,20 +9,25 @@ from .core import ROOT, encode, entries, read_json
 def summarize(data):
     groups = defaultdict(list)
     hits = {}
-    for term in read_json(ROOT / 'translation/glossary.json'):
+    glossary = ROOT / 'translation/glossary.json'
+    for term in read_json(glossary) if glossary.exists() else {}:
         hits[term] = re.compile(r'\b' + re.escape(term) + r's?\b', re.I)
     counts = Counter()
     for file in sorted((data / 'catalog').glob('*.json')):
         for trail, key, item in entries(read_json(file)):
             source = item['source'].strip()
-            text = item['translation']
+            text = item.get('translation') or ''
             context = ' / '.join(n or tag for tag, n in trail)
-            groups[source].append([text, file.stem, context, key, item.get('reviewed', False)])
+            reviewed = item.get('reviewed') is True
+            pending = item.get('previous', []) if not reviewed else []
+            groups[source].append([text, file.stem, context, key, reviewed, pending])
             counts.update(term for term, rx in hits.items() if rx.search(source))
     rows = []
     for source, occurrences in groups.items():
         variants = Counter(row[0] for row in occurrences)
         flags = []
+        if any(row[5] for row in occurrences):
+            flags.append('待复核')
         if len(variants) > 1:
             flags.append('同文异译')
         if source in variants:

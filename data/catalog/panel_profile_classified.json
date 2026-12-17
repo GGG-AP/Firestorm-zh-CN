@@ -144,7 +144,10 @@
                                   "source": "Price for listing.",
                                   "translation": "刊登价格。"
                                 }
-                              }
+                              },
+                              "body": [
+                                "\n                     [PRICE]\n                    "
+                              ]
                             }
                           ]
                         },

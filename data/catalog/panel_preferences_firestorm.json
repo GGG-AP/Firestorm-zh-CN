@@ -1246,7 +1246,10 @@
                   "source": "Drop an inventory item here.",
                   "translation": "将物品栏中的物品拖放到此处。"
                 }
-              }
+              },
+              "body": [
+                "\n         Drop an inventory item here.\n        "
+              ]
             },
             {
               "tag": "text",
@@ -1276,7 +1279,10 @@
                   "source": "Drop a script from your inventory here.",
                   "translation": "将物品栏中的脚本拖放到此处。"
                 }
-              }
+              },
+              "body": [
+                "\n         Drop a script here.\n        "
+              ]
             },
             {
               "tag": "text",

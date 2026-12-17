@@ -1823,6 +1823,15 @@
     {
       "tag": "panel",
       "name": "panel_face_params",
+      "body": [
+        "\n\n",
+        "\n\n",
+        "\n\n",
+        "\n/>\n\n",
+        "\n\n",
+        "\n\n",
+        "\n\n"
+      ],
       "children": [
         {
           "tag": "spinner",

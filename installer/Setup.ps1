@@ -1,11 +1,18 @@
-# Windows PowerShell 5.1. Build step encodes this file as UTF-8 with BOM.
+# Windows PowerShell 5.1. The release builder supplies a UTF-8 BOM.
 [CmdletBinding()]
 param(
     [string]$Root,
-    [ValidateSet('Menu','Status','Install','Restore')][string]$Action = 'Menu'
+    [ValidateSet('Menu','Status','Install','Restore')][string]$Action = 'Menu',
+    [switch]$Adopt
 )
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
+if (!('Registration' -as [type])) {
+    $code = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'Xui.cs') -Raw -Encoding UTF8
+    if ($PSVersionTable.PSVersion.Major -eq 5) {
+        Add-Type -TypeDefinition $code -ReferencedAssemblies System.Xml.Linq,System.Xml,System.Core
+    } else { Add-Type -TypeDefinition $code }
+}
 
 function Get-Digest([byte[]]$Bytes) {
     $sha = [Security.Cryptography.SHA256]::Create()
@@ -17,25 +24,6 @@ function Assert-Ordinary([string]$Path) {
     if ([IO.File]::GetAttributes($Path) -band [IO.FileAttributes]::ReparsePoint) {
         throw "不处理链接或重定向路径 $Path"
     }
-}
-
-function Get-PackHash([string]$Folder) {
-    Assert-Ordinary $Folder
-    [string[]]$names = [IO.Directory]::GetFileSystemEntries($Folder) |
-        ForEach-Object { [IO.Path]::GetFileName($_) }
-    if (!$names) { throw "空目录 $Folder" }
-    [Array]::Sort($names,[StringComparer]::Ordinal)
-    $list = [Text.StringBuilder]::new()
-    foreach ($name in $names) {
-        $file = Join-Path $Folder $name
-        Assert-Ordinary $file
-        if ($name -cnotmatch '^[a-zA-Z0-9_. -]+\.xml$' -or ![IO.File]::Exists($file)) {
-            throw "发现非预期文件 $name"
-        }
-        $hash = Get-Digest ([IO.File]::ReadAllBytes($file))
-        [void]$list.Append($name).Append(':').Append($hash).Append([char]10)
-    }
-    return Get-Digest ([Text.Encoding]::UTF8.GetBytes($list.ToString()))
 }
 
 function Find-Viewer {
@@ -50,64 +38,151 @@ function Find-Viewer {
     if ($dirs.Count -eq 1) { return $dirs[0] }
 }
 
-function Get-ConfigBytes([byte[]]$Current, $Patch, [bool]$Undo) {
-    $offset = [int]$Patch.offset
-    $insert = [Text.Encoding]::UTF8.GetBytes($Patch.insert)
-    $stream = [IO.MemoryStream]::new()
-    try {
-        $stream.Write($Current,0,$offset)
-        if ($Undo) { $offset += $insert.Length }
-        else { $stream.Write($insert,0,$insert.Length) }
-        $stream.Write($Current,$offset,$Current.Length-$offset)
-        $result = $stream.ToArray()
-    } finally { $stream.Dispose() }
-    $expected = if ($Undo) { $Patch.original } else { $Patch.patched }
-    if ((Get-Digest $result) -ne $expected) { throw "无法核对修改结果 $($Patch.file)" }
-    $doc = [xml]::new()
-    $doc.XmlResolver = $null
-    $doc.LoadXml([Text.Encoding]::UTF8.GetString($result).TrimStart([char]0xFEFF))
-    return ,$result
+function Get-FileBytes($Path) {
+    if ([IO.File]::Exists($Path)) {
+        Assert-Ordinary $Path
+        return ,([IO.File]::ReadAllBytes($Path))
+    }
 }
 
-function Get-Plan($Base, $Manifest, $Source) {
-    # Only three fixed resources are writable. Do not follow paths from a manifest.
-    $paths = @('skins/default/xui/en/panel_preferences_general.xml',
-               'skins/default/default_languages.xml','app_settings/settings.xml')
-    if ($Manifest.format -ne 1 -or $Manifest.patches.Count -ne 3) { throw '清单格式不匹配' }
-    foreach ($dir in '.', 'skins', 'skins/default', 'skins/default/xui', 'skins/default/xui/en','app_settings') {
-        Assert-Ordinary (Join-Path $Base $dir)
+function Get-TreeHash($Dir) {
+    if (![IO.Directory]::Exists($Dir)) { return '' }
+    Assert-Ordinary $Dir
+    $list = [Text.StringBuilder]::new()
+    [string[]]$files = [IO.Directory]::GetFiles($Dir)
+    [Array]::Sort($files,[StringComparer]::Ordinal)
+    foreach ($file in $files) {
+        $hash = Get-Digest (Get-FileBytes $file)
+        [void]$list.Append([IO.Path]::GetFileName($file)).Append(':').Append($hash).Append([char]10)
     }
-    if ((Get-PackHash $Source) -ne $Manifest.fingerprint) { throw '语言包不完整或已改动，请重新解压' }
-    $dest = Join-Path $Base 'skins/default/xui/zh-CN'
+    return Get-Digest ([Text.Encoding]::UTF8.GetBytes($list.ToString()))
+}
+
+function Get-Plan($Base) {
+    foreach ($part in '.', 'skins', 'skins/default', 'skins/default/xui', 'skins/default/xui/en','app_settings') {
+        Assert-Ordinary (Join-Path $Base $part)
+    }
+    $xui = Join-Path $Base 'skins/default/xui'
+    $dest = Join-Path $xui 'zh-CN'
     $backup = Join-Path $Base '.fszh-backups'
     if (Test-Path -LiteralPath $backup) { Assert-Ordinary $backup }
+    $stamp = Get-TreeHash $dest
+    $prior = Join-Path $dest '.fszh-base'
     $state = 'clean'
-    $currentHash = $null
-    if (Test-Path -LiteralPath $dest) {
-        $currentHash = Get-PackHash $dest
-        if ($currentHash -eq $Manifest.fingerprint) { $state='current' }
-        elseif ($Manifest.viewer -eq '7.2.5.81788' -and
-                $currentHash -eq '62379dc1f0d5c1fb928cdcb97780a2dcb6be682e1edab6d724fc756c53fc0ea5') {
-            $state='pilot'
-        } else { throw '现有 zh-CN 内容与本包不同。请先用原版本还原，或核对本地修改。' }
-    }
-    $configs = for ($i=0; $i -lt $paths.Count; $i++) {
-        $patch = $Manifest.patches[$i]
-        if ($patch.file -cne $paths[$i]) { throw '清单包含非预期路径' }
-        $path = Join-Path $Base $paths[$i]
-        Assert-Ordinary $path
-        $bytes = [IO.File]::ReadAllBytes($path)
-        $installed = $state -ne 'clean'
-        $expected = if ($installed) { $patch.patched } else { $patch.original }
-        if ((Get-Digest $bytes) -ne $expected) {
-            throw "配置校验不符，已停止。请检查版本、其他补丁或 .fszh-backups 备份。文件 $path"
-        }
-        $next = Get-ConfigBytes $bytes $patch $installed
-        [pscustomobject]@{ Path=$path; Original=$bytes; Next=$next; Index=$i }
+    $legacy = $false
+    if ($stamp) {
+        if ([IO.Directory]::Exists($prior)) {
+            Assert-Ordinary $prior
+            $state = 'managed'
+            $legacy = [IO.File]::Exists((Join-Path $prior 'legacy'))
+        } elseif ($stamp -in @(
+            '62379dc1f0d5c1fb928cdcb97780a2dcb6be682e1edab6d724fc756c53fc0ea5',
+            '2538f0490ba721e287a3f3fa98c7a85b742a4db8619cd7285818984db7cd0a91'
+        )) {
+            # Fingerprints only identify two early installers without ownership records.
+            $legacy = $true
+            $state = 'legacy'
+        } else { $state = 'unknown' }
     }
     return [pscustomobject]@{
-        Base=$Base; Source=$Source; Dest=$dest; State=$state; Backup=$backup
-        Configs=$configs; Current=$currentHash; Expected=$Manifest.fingerprint
+        Base=$Base; Dest=$dest; English=(Join-Path $xui 'en'); Backup=$backup
+        State=$state; Legacy=$legacy; Stamp=$stamp; Prior=$prior
+    }
+}
+
+function Get-ConfigChanges($Plan, [bool]$Restore) {
+    $paths = [ordered]@{
+        menu='skins/default/xui/en/panel_preferences_general.xml'
+        settings='app_settings/settings.xml'
+    }
+    if ($Restore -and $Plan.Legacy) { $paths.labels='skins/default/default_languages.xml' }
+    foreach ($key in $paths.Keys) {
+        $path = Join-Path $Plan.Base $paths[$key]
+        $original = Get-FileBytes $path
+        if (!$original -and $Restore) { continue }
+        if (!$original) { throw "缺少客户端配置 $path" }
+        $next = [Registration]::Edit($key,$original,$Restore,$Plan.Legacy)
+        if ($null -eq $next) {
+            Write-Warning '未找到 FSEnabledLanguages。保留原配置，若无法保存语言选择，请检查客户端是否仍限制语言。'
+            continue
+        }
+        if ((Get-Digest $original) -ne (Get-Digest $next)) {
+            [pscustomobject]@{ Path=$path; Original=$original; Next=$next }
+        }
+    }
+}
+
+function Read-Layer($Path, $Warnings) {
+    $bytes = Get-FileBytes $Path
+    if ($null -eq $bytes) { return }
+    try { [void][Registration]::Read($bytes) }
+    catch {
+        $Warnings.Add("XML 损坏，跳过 $Path")
+        return
+    }
+    return ,$bytes
+}
+
+function New-Overlay($Plan, $Package, $Stage) {
+    $manifest = Get-Content -LiteralPath (Join-Path $Package 'manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($manifest.format -ne 2) { throw '请使用完整的安装包。' }
+    $source = Join-Path $Package 'zh-CN'
+    Assert-Ordinary $source
+    $engine = [Overlay]::new((Get-FileBytes (Join-Path $Package 'sources.xml')))
+    $snapshot = Join-Path $Stage '.fszh-base'
+    [void][IO.Directory]::CreateDirectory($snapshot)
+    if ($Plan.Legacy) { [IO.File]::WriteAllText((Join-Path $snapshot 'legacy'),'1') }
+    $files = @{}
+    foreach ($property in $manifest.hashes.PSObject.Properties) {
+        if ($property.Name -notmatch '^[a-z0-9_. -]+\.xml$') { throw '清单含非法文件名' }
+        $files[$property.Name] = $property.Value
+    }
+    $count = 0
+    $preserve = $Plan.State -in 'managed','unknown'
+    if ($preserve) {
+        foreach ($path in [IO.Directory]::GetFiles($Plan.Dest)) {
+            $name = [IO.Path]::GetFileName($path)
+            if ($name -notmatch '\.xml$') {
+                [IO.File]::Copy($path,(Join-Path $Stage $name))
+            } elseif (!$files.ContainsKey($name)) { $files[$name] = '' }
+        }
+    }
+    foreach ($name in $files.Keys) {
+        $pack = $local = $old = $null
+        if ($files[$name]) {
+            $pack = Read-Layer (Join-Path $source $name) $engine.Warnings
+            if (!$pack -or (Get-Digest $pack) -ne $files[$name]) {
+                $engine.Warnings.Add("$name 包内文件缺失或改动，按实际内容检查")
+            }
+        }
+        if ($preserve) {
+            $old = Read-Layer (Join-Path $Plan.Prior $name) $engine.Warnings
+            $local = Read-Layer (Join-Path $Plan.Dest $name) $engine.Warnings
+            if ($local -and $old -and (Get-Digest $local) -eq (Get-Digest $old) -and $pack) {
+                $local = $null
+            }
+        }
+        $en = Read-Layer (Join-Path $Plan.English $name) $engine.Warnings
+        if (!$en) { $engine.Warnings.Add("$name 未找到可用英文资源"); continue }
+        # A damaged distribution file need not discard a known usable translation.
+        if (!$pack -and $old -and $files[$name]) { $pack = $old }
+        $base = $engine.Build($name,$en,$pack,$null,$null)
+        $result = $base
+        if ($local) {
+            $result = $engine.Build($name,$en,$pack,$local,$old)
+        }
+        if ($base) { [IO.File]::WriteAllBytes((Join-Path $snapshot $name),$base) }
+        if ($result) {
+            [IO.File]::WriteAllBytes((Join-Path $Stage $name),$result)
+            $count++
+        }
+    }
+    if ($count -eq 0 -or ($count -eq 1 -and [IO.File]::Exists((Join-Path $Stage 'language_settings.xml')))) { throw '没有匹配的简中资源，未修改客户端。' }
+    Write-Host "可用资源 $count 个，保留本地改译 $($engine.Custom) 处。"
+    if ($engine.Warnings.Count) {
+        $log = Join-Path (Split-Path -Parent $Stage) 'warnings.txt'
+        [IO.File]::WriteAllLines($log,$engine.Warnings.ToArray(),[Text.Encoding]::UTF8)
+        Write-Warning "有 $($engine.Warnings.Count) 项兼容性提示，详见 $log"
     }
 }
 
@@ -126,38 +201,32 @@ function Assert-Closed {
     }
 }
 
-function Invoke-Change($Plan, [bool]$Restore) {
+function Invoke-Change($Plan, [bool]$Restore, $Package, [switch]$TakeOver) {
     Assert-Closed
-    if (($Restore -and $Plan.State -eq 'clean') -or (!$Restore -and $Plan.State -eq 'current')) {
-        Write-Host '已经是目标状态，未修改文件。'
-        return
+    if ($Plan.State -eq 'unknown' -and !$TakeOver) {
+        throw '检测到来源未知的 zh-CN，不会自动接管。请确认其归属。'
     }
+    $configs = @(Get-ConfigChanges $Plan $Restore)
+    if ($Restore -and !$Plan.Stamp -and !$configs.Count) { Write-Host '无需还原。'; return }
     $tx = Join-Path $Plan.Backup ((Get-Date -Format 'yyyyMMdd-HHmmss')+'-'+[guid]::NewGuid().ToString('N'))
     [void][IO.Directory]::CreateDirectory($tx)
     $stage = Join-Path $tx 'staging'
     $saved = Join-Path $tx 'previous-zh-CN'
-    Write-Host "本次备份   $tx"
-    foreach ($cfg in $Plan.Configs) {
+    foreach ($cfg in $configs) {
         $copy = Join-Path $tx ([IO.Path]::GetFileName($cfg.Path))
         [IO.File]::WriteAllBytes($copy,$cfg.Original)
         if ((Get-Digest ([IO.File]::ReadAllBytes($copy))) -ne (Get-Digest $cfg.Original)) {
             throw '备份校验失败'
         }
     }
-    if (!$Restore) {
-        [void][IO.Directory]::CreateDirectory($stage)
-        foreach ($file in [IO.Directory]::GetFiles($Plan.Source)) {
-            [IO.File]::Copy($file,(Join-Path $stage ([IO.Path]::GetFileName($file))))
-        }
-        if ((Get-PackHash $stage) -ne $Plan.Expected) { throw '暂存校验失败' }
-    }
+    if (!$Restore) { New-Overlay $Plan $Package $stage }
     $changed = @()
     $moved = $false
     $added = $false
     Assert-Closed
     try {
-        if ($Plan.Current) {
-            if ((Get-PackHash $Plan.Dest) -ne $Plan.Current) { throw '操作中语言目录发生变化' }
+        if ((Get-TreeHash $Plan.Dest) -ne $Plan.Stamp) { throw '操作中语言目录发生变化' }
+        if ($Plan.Stamp) {
             [IO.Directory]::Move($Plan.Dest,$saved)
             $moved=$true
         }
@@ -165,25 +234,22 @@ function Invoke-Change($Plan, [bool]$Restore) {
             [IO.Directory]::Move($stage,$Plan.Dest)
             $added=$true
         }
-        if ($Restore -or $Plan.State -eq 'clean') {
-            foreach ($cfg in $Plan.Configs) {
-                Assert-Ordinary $cfg.Path
-                if ((Get-Digest ([IO.File]::ReadAllBytes($cfg.Path))) -ne (Get-Digest $cfg.Original)) {
-                    throw "操作中配置发生变化 $($cfg.Path)"
-                }
-                $changed += $cfg
-                Set-ConfigFile $cfg.Path $cfg.Next
+        foreach ($cfg in $configs) {
+            Assert-Ordinary $cfg.Path
+            if ((Get-Digest ([IO.File]::ReadAllBytes($cfg.Path))) -ne (Get-Digest $cfg.Original)) {
+                throw "操作中配置发生变化 $($cfg.Path)"
             }
+            $changed += $cfg
+            Set-ConfigFile $cfg.Path $cfg.Next
         }
-        if ($added -and (Get-PackHash $Plan.Dest) -ne $Plan.Expected) { throw '最终校验失败' }
     } catch {
         $failure = $_.Exception.Message
         $errors = @()
         foreach ($cfg in $changed) {
             try {
-                if ((Get-Digest ([IO.File]::ReadAllBytes($cfg.Path))) -ne (Get-Digest $cfg.Original)) {
-                    Set-ConfigFile $cfg.Path $cfg.Original
-                }
+                $hash = Get-Digest (Get-FileBytes $cfg.Path)
+                if ($hash -eq (Get-Digest $cfg.Next)) { Set-ConfigFile $cfg.Path $cfg.Original }
+                elseif ($hash -ne (Get-Digest $cfg.Original)) { throw '配置已被其他程序修改' }
             } catch { $errors += $_.Exception.Message }
         }
         try {
@@ -193,12 +259,12 @@ function Invoke-Change($Plan, [bool]$Restore) {
         if ($errors.Count) { throw "还原未完成，请保留备份 $tx 。 $failure $errors" }
         throw "操作失败，已回退。$failure"
     }
-    if ($Restore) { Write-Host '已恢复原始配置，旧语言包移入备份。' }
-    else { Write-Host '已安装。请在首选项 > 常规 > 语言中选择简体中文并重启。' }
+    Write-Host "本次备份   $tx"
+    if ($Restore) { Write-Host '已移出语言包并撤回本工具的注册项，原文件在备份目录。' }
+    else { Write-Host '安装完成。请在首选项 > 常规 > 语言中选择简体中文并重启。' }
 }
 
 function Start-Setup([string]$Base, [string]$Mode) {
-    $manifest = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     if (!$Base) { $Base = Find-Viewer }
     if (!$Base -and $Mode -eq 'Menu') {
         $Base = (Read-Host '输入 Firestorm 安装目录，直接回车退出').Trim().Trim('"')
@@ -209,29 +275,45 @@ function Start-Setup([string]$Base, [string]$Mode) {
     $exe = Get-Item -LiteralPath (Join-Path $Base 'Firestorm-Releasex64.exe')
     $version = $exe.VersionInfo.FileVersion
     Write-Host ""
-    Write-Host "  Firestorm   /   简体中文     $($manifest.viewer)   $($manifest.revision)"
+    Write-Host "  Firestorm   /   简体中文     客户端 $version"
     Write-Host "  $Base"
-    Write-Host ""
-    if ($version -ne $manifest.viewer) { throw "客户端版本为 $version，无法使用本包。" }
     $mutex = [Threading.Mutex]::new($false,'Local\FirestormZhCNSetup')
     try {
         if (!$mutex.WaitOne(0)) { throw '另一个安装程序正在运行。' }
         try {
-            $plan = Get-Plan $Base $manifest (Join-Path $PSScriptRoot 'zh-CN')
-            $label = @{ clean='未安装'; current='当前版本已安装'; pilot='检测到早期试用版，可更新' }
-            Write-Host "  校验通过   $($manifest.files) 个资源   $($label[$plan.State])"
+            $plan = Get-Plan $Base
+            $label = @{ clean='未发现语言包'; managed='已安装，可更新或修复'; legacy='旧试用版'; unknown='未识别的语言目录' }
+            Write-Host "  $($label[$plan.State])"
+            if ($plan.Stamp) {
+                try {
+                    if (@(Get-ConfigChanges $plan $false).Count) { Write-Warning '语言注册项缺失，选择 1 可尝试修复。' }
+                } catch { Write-Warning $_.Exception.Message }
+            }
+            $manifestPath = Join-Path $PSScriptRoot 'manifest.json'
+            if (Test-Path -LiteralPath $manifestPath) {
+                try {
+                    $info = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
+                    Write-Host "  语言包 $($info.revision)   参考版本 $($info.viewer)"
+                    if ($version -ne $info.viewer) { Write-Warning '版本不同，将按实际英文资源匹配。' }
+                } catch { Write-Warning '清单损坏，仍可尝试还原。' }
+            }
             if ($Mode -eq 'Menu') {
                 Write-Host ""
-                Write-Host '  1   安装或更新简体中文'
-                Write-Host '  2   恢复原版（请先在客户端切回英文或系统默认）'
+                Write-Host '  1   安装、更新或修复（保留兼容的本地改译）'
+                Write-Host '  2   卸载（建议先在客户端切回英文或系统默认）'
                 Write-Host '  0   退出'
                 Write-Host ""
                 $choice = Read-Host '选择操作，回车退出'
                 if ($choice -eq '1') { $Mode='Install' }
                 elseif ($choice -eq '2') { $Mode='Restore' }
                 else { return }
+                if ($plan.State -eq 'unknown' -and !$Adopt) {
+                    Write-Warning '此目录可能属于其他语言包。接管会备份并移走原目录。请勿接管官方语言包。'
+                    if ((Read-Host '确认接管请输入 ADOPT，回车退出') -cne 'ADOPT') { return }
+                    $Adopt = $true
+                }
             }
-            if ($Mode -ne 'Status') { Invoke-Change $plan ($Mode -eq 'Restore') }
+            if ($Mode -ne 'Status') { Invoke-Change $plan ($Mode -eq 'Restore') $PSScriptRoot -TakeOver:$Adopt }
         } finally { $mutex.ReleaseMutex() }
     } finally { $mutex.Dispose() }
 }

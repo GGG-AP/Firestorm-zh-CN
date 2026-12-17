@@ -150,6 +150,7 @@
               "children": [
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_all",
                   "attributes": {
                     "label": {
                       "source": "All Types",
@@ -159,6 +160,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_animations",
                   "attributes": {
                     "label": {
                       "source": "Animations",
@@ -168,6 +170,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_calling_cards",
                   "attributes": {
                     "label": {
                       "source": "Calling Cards",
@@ -177,6 +180,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_clothing",
                   "attributes": {
                     "label": {
                       "source": "Clothing / Body Parts",
@@ -186,6 +190,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_gestures",
                   "attributes": {
                     "label": {
                       "source": "Gestures",
@@ -195,6 +200,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_landmarks",
                   "attributes": {
                     "label": {
                       "source": "Landmarks",
@@ -204,6 +210,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_notecards",
                   "attributes": {
                     "label": {
                       "source": "Notecards",
@@ -213,6 +220,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_objects",
                   "attributes": {
                     "label": {
                       "source": "Objects",
@@ -222,6 +230,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_scripts",
                   "attributes": {
                     "label": {
                       "source": "Scripts",
@@ -231,6 +240,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_sounds",
                   "attributes": {
                     "label": {
                       "source": "Sounds",
@@ -240,6 +250,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_textures",
                   "attributes": {
                     "label": {
                       "source": "Textures",
@@ -249,6 +260,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_snapshots",
                   "attributes": {
                     "label": {
                       "source": "Snapshots",
@@ -258,6 +270,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_materials",
                   "attributes": {
                     "label": {
                       "source": "Materials",
@@ -267,6 +280,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_settings",
                   "attributes": {
                     "label": {
                       "source": "Settings",
@@ -276,6 +290,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_folders",
                   "attributes": {
                     "label": {
                       "source": "Folders",
@@ -285,6 +300,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_coalesced",
                   "attributes": {
                     "label": {
                       "source": "Only Coalesced",
@@ -294,6 +310,7 @@
                 },
                 {
                   "tag": "combo_box.item",
+                  "value": "filter_type_custom",
                   "attributes": {
                     "label": {
                       "source": "Custom...",

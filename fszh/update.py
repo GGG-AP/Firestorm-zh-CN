@@ -1,48 +1,25 @@
-"""Extract a reviewable version candidate from a clean Windows release."""
+"""Extract a reviewable version candidate from installed XUI resources."""
 from collections import Counter, defaultdict
 from pathlib import Path
+import os
 import re
+import subprocess
 
-from .core import (FIELDS, TEXT_TAGS, TOKEN, digest, encode, entries, read_json,
-                   structure_hash, xml)
-
-MENU = 'skins/default/xui/en/panel_preferences_general.xml'
-LABELS = 'skins/default/default_languages.xml'
-SETTINGS = 'app_settings/settings.xml'
-PATCHES = {
-    MENU: (
-        rb'<combo_box\.item\b[^>]*\bname="Traditional Chinese"[^>]*\bvalue="zh"\s*/>',
-        '\n        <combo_box.item enabled="true" label="简体中文 (Simplified Chinese)" '
-        'name="Simplified Chinese" value="zh-CN" />',
-        './/combo_box[@name="language_combobox"]/combo_box.item[@value="zh-CN"]',
-    ),
-    LABELS: (
-        rb'(?=</labels>)',
-        '\t<label name="zh-CN" value="系统默认" />\n',
-        "./label[@name='zh-CN']",
-    ),
-    SETTINGS: (
-        rb'<key>FSEnabledLanguages</key>\s*<map>(?:(?!</map>).)*?<array>'
-        rb'(?:(?!</array>).)*?<string>zh</string>',
-        '\n        <string>zh-CN</string>',
-        ".//key[text()='FSEnabledLanguages']/following-sibling::map[1]/array/string[text()='zh-CN']",
-    ),
-}
+from .core import (FIELDS, TEXT_TAGS, TOKEN, encode, entries, load_catalog,
+                   read_json, structure_hash, xml)
 
 
-def registration(name, data):
-    pattern, extra, check = PATCHES[name]
-    hits = list(re.finditer(pattern, data, re.S))
-    if len(hits) != 1 or xml(data).xpath(check):
-        raise ValueError(f'{name} 不是匹配的干净基线，或已安装简中')
-    at = hits[0].end()
-    if b'\r\n' in data:
-        extra = extra.replace('\n', '\r\n')
-    modified = data[:at] + extra.encode() + data[at:]
-    if len(xml(modified).xpath(check)) != 1:
-        raise ValueError(f'无法验证 {name}')
-    return {'file': name, 'original': digest(data), 'offset': at,
-            'insert': extra, 'patched': digest(modified)}
+def detect_version(viewer):
+    if os.name == 'nt':
+        exe = viewer / 'Firestorm-Releasex64.exe'
+        if exe.is_file():
+            proc = subprocess.run(
+                ['powershell.exe', '-NoProfile', '-NonInteractive', '-Command',
+                 '(Get-Item -LiteralPath $env:FSZH_VIEWER).VersionInfo.FileVersion'],
+                env=dict(os.environ, FSZH_VIEWER=str(exe)), text=True, capture_output=True)
+            if re.fullmatch(r'\d+(?:\.\d+){3}', proc.stdout.strip()):
+                return proc.stdout.strip()
+    return 'local'
 
 
 def eligible(raw):
@@ -64,8 +41,10 @@ def extract(node):
     if node.get('name') == 'language_combobox':
         return None
     result = {'tag': node.tag}
-    if 'name' in node.attrib:
+    if node.get('name'):
         result['name'] = node.get('name')
+    elif node.get('value'):
+        result['value'] = node.get('value')
 
     if (node.getroottree().getroot().get('name') == 'floater_about'
             and node.get('name') in ABOUT_PASSTHROUGH):
@@ -80,21 +59,21 @@ def extract(node):
         result['attributes'] = attrs
     children = []
     body = []
-    if node.tag in TEXT_TAGS and node.text:
+    if node.text:
         raw = node.text
-        body.append(slot(raw) if eligible(raw) else raw)
+        body.append(slot(raw) if node.tag in TEXT_TAGS and eligible(raw) else raw)
     for child in node:
         if isinstance(child.tag, str):
             sub = extract(child)
             if sub:
                 children.append(sub)
-        if node.tag in TEXT_TAGS and child.tail:
+        if child.tail:
             raw = child.tail
-            body.append(slot(raw) if eligible(raw) else raw)
+            body.append(slot(raw) if node.tag in TEXT_TAGS and eligible(raw) else raw)
     translated_body = any(isinstance(x, dict) for x in body)
     if not (children or attrs or translated_body):
         return None
-    if translated_body or node.tag == 'notification':
+    if translated_body or any(x.strip() for x in body):
         result['body'] = body
     if children:
         result['children'] = children
@@ -105,83 +84,113 @@ def group(root):
     by_key = defaultdict(list)
     if root:
         for path, field, row in entries(root):
-            by_key[path, field].append(row)
+            # Ignore incidental changes in the number of whitespace-only tails.
+            by_key[path, '#' if field.startswith('#') else field].append(row)
     return by_key
 
 
+def protected(row):
+    return bool(row.get('previous')) or row.get('reviewed', False) is not False
+
+
+def history(rows):
+    saved = []
+    for row in rows:
+        if row.get('reviewed', False) is not False:
+            saved.append({'source': row['source'].strip(), 'translation': row['translation']})
+        else:
+            for prior in row.get('previous', []):
+                if prior not in saved:
+                    saved.append(prior)
+    return saved
+
+
 def migrate(old, new):
-    """Fail closed on ambiguous siblings. Never match on English alone."""
+    """Reuse by file, full control identity, field and English. Never borrow by English alone."""
     previous, current = group(old), group(new)
     for key, rows in current.items():
         before = previous.get(key, [])
         for index, row in enumerate(rows):
             source = row['source'].strip()
-            cause = 'new'
-            if len(before) == len(rows) == 1:
-                prior = before[0]
-                if prior['source'].strip() == source:
-                    row['translation'] = prior['translation']
-                    if prior.get('reviewed'):
-                        row['reviewed'] = True
-                    continue
+            matches = [r for r in before if r['source'].strip() == source]
+            unique = sum(r['source'].strip() == source for r in rows) == 1
+            if len(matches) == 1 and unique:
+                row.update({k: v for k, v in matches[0].items() if k != 'source'})
+                continue
+            if not before:
+                cause = 'new'
+            elif len(before) == len(rows) == 1:
                 cause = 'changed'
-            elif before:
+            else:
                 cause = 'ambiguous'
+            manual = history(before)
+            if manual:
+                row['previous'] = manual
             yield {'reason': cause, 'path': key[0], 'field': key[1], 'index': index,
                    'source': source, 'previous': before}
     for key, rows in previous.items():
-        if key not in current:
-            yield {'reason': 'removed', 'path': key[0], 'field': key[1], 'previous': rows}
+        now = current.get(key, [])
+        # Keep disappearing manual entries even in a group of repeated names.
+        if not now or len(rows) > 1:
+            for prior in rows:
+                if any(prior['source'].strip() == n['source'].strip() for n in now):
+                    continue
+                yield {'reason': 'removed', 'path': key[0], 'field': key[1], 'previous': [prior]}
 
 
-def upstream(en):
-    for path in sorted(en.glob('*.xml')):
-        if path.name == 'language_settings.xml':
-            continue
-        root = xml(path.read_bytes())
-        if root.tag != 'llsd':
-            yield path.name, root
-
-
-def save(out, version, docs, locale, patches):
-    if not re.fullmatch(r'\d+\.\d+\.\d+\.\d+', version):
-        raise ValueError('需要完整四段版本号')
+def save(out, version, docs, locale):
     folder = out / 'catalog'
     folder.mkdir(parents=True, exist_ok=False)
-    locale = locale.replace(b'\r\n', b'\n')
-    xml(locale)
-    (out / 'language_settings.xml').write_bytes(locale)
-    baseline = {
-        'format': 1, 'version': version, 'locale_sha256': digest(locale),
-        'entries': sum(1 for root in docs.values() for _ in entries(root)),
-        'patches': patches,
-        'structure': {name: structure_hash(root) for name, root in sorted(docs.items())},
-    }
-    for name, root in sorted(docs.items()):
-        (folder / Path(name).with_suffix('.json')).write_bytes(encode(root))
+    (out / 'language_settings.xml').write_bytes(locale.replace(b'\r\n', b'\n'))
+    baseline = {'format': 2, 'version': version,
+                'entries': sum(1 for doc in docs.values() for _ in entries(doc))}
+    for name, doc in sorted(docs.items()):
+        (folder / Path(name).with_suffix('.json')).write_bytes(encode(doc))
     (out / 'baseline.json').write_bytes(encode(baseline))
 
 
 def upgrade(data, viewer, version, out):
-    patches = [registration(name, (viewer / name).read_bytes()) for name in PATCHES]
     xui = viewer / 'skins/default/xui'
-    if (xui / 'zh-CN').exists():
-        raise ValueError('升级需要未安装简中的副本')
-    prior = {p.stem + '.xml': read_json(p) for p in (data / 'catalog').glob('*.json')}
+    # Extraction ignores the language selector and never reads the installed zh-CN layer.
+    en = xui / 'en'
+    if not en.is_dir():
+        raise ValueError('找不到 skins/default/xui/en')
+    prior = {name: read_json(path) for name, path in load_catalog(data)}
     docs, report = {}, []
-    for name, node in upstream(xui / 'en'):
-        doc = extract(node)
+    for path in sorted(en.glob('*.xml')):
+        name = path.name
+        if name == 'language_settings.xml':
+            continue
+        try:
+            root = xml(path.read_bytes())
+        except (ValueError, SyntaxError, OSError) as exc:
+            # A damaged source is not evidence that a control was removed.
+            if name in prior:
+                docs[name] = prior.pop(name)
+            report.append(dict(file=name, reason='unreadable', detail=str(exc)))
+            continue
+        if root.tag == 'llsd':
+            continue
+        doc = extract(root)
         if doc:
-            docs[name] = doc
             old = prior.pop(name, None)
             if old and structure_hash(old) == structure_hash(doc):
                 docs[name] = old
-                continue
-            report.extend(dict(file=name, **r) for r in migrate(old, doc))
+            else:
+                docs[name] = doc
+                report.extend(dict(file=name, **r) for r in migrate(old, doc))
     for name, old in prior.items():
         report.extend(dict(file=name, **r) for r in migrate(old, None))
     if not docs:
         raise ValueError('未发现 XUI 资源')
-    save(out, version, docs, (xui / 'zh/language_settings.xml').read_bytes(), patches)
+    locale = xui / 'zh/language_settings.xml'
+    if not locale.is_file():
+        locale = data / 'language_settings.xml'
+    save(out, version or detect_version(viewer), docs, locale.read_bytes())
+    archive = data / 'retired.json'
+    retired = read_json(archive) if archive.exists() else []
+    retired.extend(r for r in report if r['reason'] == 'removed' and history(r['previous']))
+    if retired:
+        (out / 'retired.json').write_bytes(encode(retired))
     (out / 'migration.json').write_bytes(encode(report))
     print('迁移结果', dict(Counter(r['reason'] for r in report)))

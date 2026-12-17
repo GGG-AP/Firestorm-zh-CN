@@ -2337,6 +2337,13 @@
             {
               "tag": "panel",
               "name": "physics_costs_panel",
+              "body": [
+                "\n        ",
+                "\n        ",
+                "\n        ",
+                "\n        ",
+                "-->\n      "
+              ],
               "children": [
                 {
                   "tag": "text",

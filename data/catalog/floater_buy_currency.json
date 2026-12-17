@@ -178,7 +178,10 @@
                   "source": "L$",
                   "translation": "L$"
                 }
-              }
+              },
+              "body": [
+                "\n          1234\n      "
+              ]
             },
             {
               "tag": "text",

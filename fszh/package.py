@@ -3,13 +3,9 @@ from io import BytesIO
 import re
 import zipfile
 
-from .core import ROOT, compile_catalog, digest, encode, read_json
-from .update import PATCHES
+from lxml import etree as ET
 
-
-def fingerprint(files):
-    lines = ''.join(f'{name}:{digest(data)}\n' for name, data in sorted(files.items()))
-    return digest(lines.encode())
+from .core import ROOT, Checks, compile_catalog, digest, encode, read_json
 
 
 def windows_text(path, bom=False):
@@ -22,19 +18,21 @@ def package(data, out, revision):
         raise ValueError('修订号只能使用小写字母、数字、短横线和点')
     baseline = read_json(data / 'baseline.json')
     version = baseline['version']
-    if not re.fullmatch(r'\d+\.\d+\.\d+\.\d+', version):
+    if not re.fullmatch(r'(?:\d+\.){2,3}\d+|local', version):
         raise ValueError('版本号错误')
-    if [p['file'] for p in baseline['patches']] != list(PATCHES):
-        raise ValueError('语言注册文件清单不匹配')
-    result, stats = compile_catalog(data)
+    checks = Checks()
+    references = ET.Element('sources')
+    result, stats = compile_catalog(data, checks, references)
+    checks.display()
     manifest = {
-        'format': 1, 'viewer': version, 'revision': revision,
-        'fingerprint': fingerprint(result), 'files': len(result),
-        'patches': baseline['patches'],
+        'format': 2, 'viewer': version, 'revision': revision,
+        'files': len(result),
+        'hashes': {name: digest(body) for name, body in sorted(result.items())},
     }
     parts = {'zh-CN/' + name: body for name, body in result.items()}
+    parts['sources.xml'] = ET.tostring(references, encoding='utf-8')
     parts['manifest.json'] = encode(manifest)
-    for name in ['Firestorm-zh-CN.cmd', 'Setup.ps1', '使用说明.txt']:
+    for name in ['Firestorm-zh-CN.cmd', 'Setup.ps1', 'Xui.cs', '使用说明.txt']:
         parts[name] = windows_text(ROOT / 'installer' / name, name.endswith('.ps1'))
     parts['NOTICE.md'] = windows_text(ROOT / 'NOTICE.md')
     # The zip does not include the repository, local state, or any viewer executables.
@@ -58,6 +56,10 @@ def package(data, out, revision):
         if not path.exists():
             with path.open('xb') as file:
                 file.write(content)
+    report = out / (stem + '.issues.json')
+    report.write_bytes(encode(checks.warnings))
     print(target, stats['entries'], '条', len(result), '个 XML')
+    if checks.warnings:
+        print(len(checks.warnings), '项提示，详见', report)
     print('SHA-256', digest(blob))
     return target

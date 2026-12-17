@@ -10,7 +10,10 @@
           "source": "enabled line editor",
           "translation": "已启用的行编辑器"
         }
-      }
+      },
+      "body": [
+        "\n    Enabled line editor\n  "
+      ]
     },
     {
       "tag": "line_editor",
@@ -20,7 +23,10 @@
           "source": "ascii line editor",
           "translation": "ASCII 行编辑器"
         }
-      }
+      },
+      "body": [
+        "\n    ASCII only line editor\n  "
+      ]
     },
     {
       "tag": "line_editor",
@@ -30,7 +36,10 @@
           "source": "disabled line editor",
           "translation": "已禁用的行编辑器"
         }
-      }
+      },
+      "body": [
+        "\n    Disabled line editor\n  "
+      ]
     },
     {
       "tag": "line_editor",
@@ -40,7 +49,10 @@
           "source": "enabled colored line editor",
           "translation": "已启用的彩色行编辑器"
         }
-      }
+      },
+      "body": [
+        "\n    Enabled red-text line editor\n  "
+      ]
     },
     {
       "tag": "line_editor",
@@ -50,7 +62,10 @@
           "source": "disabled colored line editor",
           "translation": "已禁用的彩色行编辑器"
         }
-      }
+      },
+      "body": [
+        "\n    Disabled red-text line editor\n  "
+      ]
     },
     {
       "tag": "search_editor",

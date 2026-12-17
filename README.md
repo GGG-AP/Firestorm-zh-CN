@@ -1,44 +1,31 @@
 # Firestorm 简体中文
 
-面向 Second Life 的 Firestorm Viewer 简体中文语言包。保留英文和繁体中文，在语言菜单中新增 **简体中文 (Simplified Chinese)**。
+为 Second Life 的 Firestorm Viewer 增加 **简体中文 (Simplified Chinese)**。安装一次，之后仍用原来的快捷方式启动。英文、繁体中文和其他语言仍可选。
 
-**Windows x64**　·　**Firestorm 7.2.5.81788**　·　**r1-beta.1 本地候选版**
+**Windows Release x64**　·　参考版本 **7.2.5.81788**　·　**r2-beta.1 本地候选版**
 
-[安装与还原](#安装与还原)　·　[提交改译](CONTRIBUTING.md)　·　[维护手册](docs/maintenance.md)　·　[变更记录](CHANGELOG.md)　·　[English](docs/en.md)
+[安装与排错](docs/install.md)　·　[提交改译](CONTRIBUTING.md)　·　[维护手册](docs/maintenance.md)　·　[资源加载原理](docs/native.md)　·　[English](docs/en.md)
 
-> 本项目由社区独立维护。初译使用 DeepSeek 并参考繁体资源，部分表达仍待审阅。早期版通过登录与基础操作测试。候选版修复了通知正文遗漏，尚待实机回归。其他版本、平台及 OpenSim 构建未验证。
+## 玩家
 
-## 安装与还原
+1. 完全退出 Firestorm。解压整个语言包 ZIP，双击 **Firestorm-zh-CN.cmd**。无需 Python、API 密钥或额外启动器。
+2. 确认安装目录后输入 **1**。如未识别，输入包含 `Firestorm-Releasex64.exe` 的目录。
+3. 从原快捷方式启动，在 **Preferences → General → Language** 选择简体中文，应用并重启。
 
-普通用户只需 Windows 语言包 ZIP，无需 Python、API 密钥或 Git。公开发布后请从 Releases 选择与客户端**完整版本号**相符的压缩包。GitHub 的 Source code 压缩包只供开发使用。
-
-1. 退出 Firestorm。完整解压 ZIP，双击 **Firestorm-zh-CN.cmd**。
-2. 确认安装目录和版本，输入 **1**。找不到目录时，输入或拖入包含 `Firestorm-Releasex64.exe` 的文件夹。
-3. 用原快捷方式启动。进入 **Preferences → General → Language**，选择简体中文，应用设置后重启。
-
-| 目标 | 操作 |
+| 接下来想做什么 | 怎么做 |
 | --- | --- |
-| 确认状态 | 打开工具，查看版本与检测结果。直接回车退出。 |
-| 更新早期试用版 | 工具识别出试用版时，关闭客户端并选 **1**。 |
-| 恢复原版 | 先切回英文或系统默认并退出，用对应安装包选择 **2**。 |
-| 升级客户端或更换其他汉化版本 | 先用旧包还原，再升级。保留原 ZIP 及备份。 |
+| 客户端升级了，或语言选项消失了 | 退出客户端，重跑安装器选 **1**，必要时重新选语言。旧包也可以尝试。 |
+| 更新语言包 | 直接用新包选 **1**，保留能匹配的个人改译。 |
+| 自己改一句 | 编辑安装目录中 `skins/default/xui/zh-CN/` 下的译文，退出客户端后选 **1** 检查。详见[个人改译](docs/install.md#个人改译)。 |
+| 卸载 | 先切回英文或系统默认并退出，选 **2**。原目录移到安装目录的 `.fszh-backups/`。 |
 
-工具核对三份配置的原始字节和语言目录内容，备份存放在安装目录的 `.fszh-backups`。遇到其他汉化包、不同配置或手工修改时会停止。工具不改主程序、账号和用户偏好。详见[安装范围与排错](docs/install.md)。
+版本号只供参考。安装时对照本机英文界面，尽量保留能用的简中。新增、改义、缺译或格式不匹配的项目可能显示英文。客户端若改了语言机制或安装布局，旧包可能无法继续使用。请保留 ZIP，并在重装客户端前另存个人改译和备份。
 
-## 参与改译
+## 维护者
 
-例如要修改“语言”这一行，打开 [panel_preferences_general.json](data/catalog/panel_preferences_general.json)，搜索 `language_textbox`，编辑紧邻的 `translation`。无需重新翻译或提交生成的 XML。
+译文集中在 [data/catalog](data/catalog)，文件名与上游界面对应。找到英文或控件，修改 `translation`，人工确认后标记 `"reviewed": true`。术语表只指导新译文。详见[用词约定](docs/style.md)。
 
-| 需要什么 | 去哪里 |
-| --- | --- |
-| 报告错译、截断或崩溃 | 在 Issues 中选对应模板，注明版本与界面位置 |
-| 讨论术语 | [用词约定](docs/style.md) 和 [小型术语表](translation/glossary.json) |
-| 检查译文、离线打包 | [构建与检查](docs/maintenance.md#本地构建) |
-| 适配新版本 | [迁移步骤](docs/maintenance.md#适配新版本) |
-
-## 从源码构建
-
-在仓库根目录使用 Python 3.12。首次安装依赖后，检查与打包均可离线完成，无需安装客户端。
+在仓库根目录使用 Python 3.12。安装依赖后，检查和打包均可离线完成。
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -46,10 +33,16 @@ python -m fszh check
 python -m fszh build
 ```
 
-ZIP 和 SHA-256 文件位于 `dist/`。运行 `python -m fszh audit` 后可在浏览器打开 `work/audit/index.html`，按英文、译文或控件筛选。报告只读取本地数据。
+成品在 `dist/`。适配新版只需一条命令。下面的示例不发网络请求。
 
-## 项目状态
+```powershell
+python -m fszh update --viewer "D:\Games\Firestorm"
+```
 
-当前基线包含 626 份可编辑目录文件、18,267 处文本。构建会跳过没有变化的文件，只输出所需的 XML 覆盖层与区域格式。本项目按业余时间维护，欢迎独立构建和贡献。未承诺每次跟进客户端发布。
+工具会自动提取、复用、合并缓存、检查并在 `work/update-时间/dist/` 生成候选包，原始译库保持不变。按需添加 `--send --limit 5` 付费翻译未受保护的空缺。[维护手册](docs/maintenance.md)介绍如何续跑、复核和提交。
 
-上游与使用范围见 [NOTICE.md](NOTICE.md)。首次公开发布前请完成[发布清单](docs/release.md)。
+## 验证与范围
+
+社区非官方项目。初译由 DeepSeek 辅助生成，参考随客户端提供的繁体中文。当前基线有 18,267 处文本。早期试用版通过基础操作测试。此候选版验证了 7.2.5.81788 资源副本和一组 7.1.13 资源样本，仍待游戏内回归。其他平台及 OpenSim 构建未验证。
+
+[变更记录](CHANGELOG.md)　·　[来源与发布状态](NOTICE.md)　·　[公开发布前检查](docs/release.md)

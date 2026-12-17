@@ -91,6 +91,7 @@
       "children": [
         {
           "tag": "flyout_button.item",
+          "value": "shout",
           "attributes": {
             "label": {
               "source": "Item 1",
@@ -100,6 +101,7 @@
         },
         {
           "tag": "flyout_button.item",
+          "value": "say",
           "attributes": {
             "label": {
               "source": "Item 2",
@@ -109,6 +111,7 @@
         },
         {
           "tag": "flyout_button.item",
+          "value": "whisper",
           "attributes": {
             "label": {
               "source": "Item 3",
@@ -200,7 +203,10 @@
           "source": "line editor",
           "translation": "单行输入框"
         }
-      }
+      },
+      "body": [
+        "\n    Line Editor Sample Text\n  "
+      ]
     },
     {
       "tag": "filter_editor",

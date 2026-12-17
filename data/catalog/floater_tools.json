@@ -850,7 +850,10 @@
           "source": "Link number may not be accurate.",
           "translation": "链接序号可能不准确。"
         }
-      }
+      },
+      "body": [
+        "\n        [DESC] [NUM]\n    "
+      ]
     },
     {
       "tag": "text",
