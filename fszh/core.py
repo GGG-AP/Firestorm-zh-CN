@@ -102,6 +102,16 @@ def targetable(path):
     return all(identity for tag, identity in path[1:])
 
 
+def review_state(item):
+    """Only JSON booleans are flags. Python also equates 0 and 1 with booleans."""
+    flag = item.get('reviewed', False)
+    if flag is True:
+        return '已复核'
+    if flag is not False:
+        return '标记异常'
+    return '待复核' if item.get('previous') else ''
+
+
 def structure_hash(node):
     """Protect the source and XUI shape while translations and review flags evolve."""
     def source_only(obj):
@@ -195,14 +205,17 @@ def prepare(root, name, checks):
         if not targetable(path):
             checks.stats['unreachable'] += 1
             continue
-        if item.get('reviewed') is True:
+        state = review_state(item)
+        if state == '已复核':
             checks.stats['reviewed'] += 1
-        if type(item.get('reviewed', False)) is not bool:
+        if state == '标记异常':
             checks.warn(where, 'reviewed 应为布尔值，自动翻译将跳过此项')
         if set(item) - {'source', 'translation', 'reviewed', 'previous'}:
             checks.warn(where, '未知字段')
-        if not text or (item.get('previous') and item.get('reviewed') is not True):
-            checks.warn(where, '人工译文待复核' if item.get('previous') else '缺译')
+        if item.get('previous') and state != '已复核':
+            checks.warn(where, '人工译文待复核')
+        elif not text:
+            checks.warn(where, '缺译')
         else:
             try:
                 validate(source, text)

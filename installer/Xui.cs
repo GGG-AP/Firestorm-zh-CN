@@ -39,7 +39,6 @@ public static class Registration
     {
         if (kind == "menu")
             return root.Descendants("combo_box").SingleOrDefault(e => (string)e.Attribute("name") == "language_combobox");
-        if (kind == "labels") return root;
         var key = root.Descendants("key").SingleOrDefault(e => e.Value == "FSEnabledLanguages");
         if (key == null) return null;
         var map = key.ElementsAfterSelf().FirstOrDefault();
@@ -50,10 +49,18 @@ public static class Registration
     static string Code(string kind, XElement e)
     {
         if (kind == "settings") return e.Name == "string" ? e.Value.Trim() : null;
-        return (string)e.Attribute(kind == "menu" ? "value" : "name");
+        return (string)e.Attribute("value");
     }
 
-    public static byte[] Edit(string kind, byte[] bytes, bool remove, bool legacy)
+    static bool Marked(XElement node)
+    {
+        var prior = node.PreviousNode;
+        while (prior is XText && String.IsNullOrWhiteSpace(((XText)prior).Value))
+            prior = prior.PreviousNode;
+        return prior is XComment && ((XComment)prior).Value == "Firestorm-zh-CN";
+    }
+
+    public static byte[] Edit(string kind, byte[] bytes, bool remove)
     {
         var root = Read(bytes);
         var group = Group(kind, root);
@@ -67,69 +74,39 @@ public static class Registration
         }
         string raw = Utf8.GetString(bytes);
         var existing = group.Elements().SingleOrDefault(e => Code(kind,e) == "zh-CN");
+        const string menu = "<combo_box.item enabled=\"true\" label=\"简体中文 (Simplified Chinese)\" name=\"Simplified Chinese\" value=\"zh-CN\" />";
         string output;
-        if (remove)
+        if (existing != null)
         {
-            if (existing == null) return bytes;
+            if (!Marked(existing)) return bytes;
             int start = Offset(raw, existing);
-            var own = existing.PreviousNode;
-            while (own is XText && String.IsNullOrWhiteSpace(((XText)own).Value))
-                own = own.PreviousNode;
-            bool marked = own is XComment && ((XComment)own).Value == "Firestorm-zh-CN";
-            if (!marked && !legacy) return bytes;
-            if (!marked && kind == "menu" && (string)existing.Attribute("name") != "Simplified Chinese")
-                return bytes;
-            if (!marked && kind == "labels" && (string)existing.Attribute("value") != "系统默认")
-                return bytes;
-            if (existing.HasElements) throw new InvalidDataException("语言项含未知子节点");
-            int end = raw.IndexOf('>', start) + 1;
-            if (!existing.IsEmpty) end = raw.IndexOf('>', raw.IndexOf("</", end)) + 1;
-            if (marked)
+            if (remove)
             {
+                if (existing.HasElements) throw new InvalidDataException("语言项含未知子节点");
+                int end = raw.IndexOf('>', start) + 1;
+                if (!existing.IsEmpty) end = raw.IndexOf('>', raw.IndexOf("</", end)) + 1;
                 start = raw.LastIndexOf(Marker, start, StringComparison.Ordinal);
                 if (start < 0) throw new InvalidDataException("无法识别安装标记");
+                output = raw.Remove(start, end-start);
             }
             else
             {
-                // Early releases appended one line after the Traditional Chinese item.
-                int line = raw.LastIndexOf('\n', start);
-                if (line >= 0 && raw.Substring(line, start-line).Trim() == "")
-                {
-                    if (kind == "labels") {
-                        start = line + 1;
-                        if (end < raw.Length && raw[end] == '\r') ++end;
-                        if (end < raw.Length && raw[end] == '\n') ++end;
-                    } else {
-                        start = line > 0 && raw[line-1] == '\r' ? line-1 : line;
-                    }
-                }
+                // Upgrade only the exact item written by beta.3. Keep custom labels.
+                string compact = menu.Replace(" (Simplified Chinese)", "");
+                if (kind != "menu" || String.CompareOrdinal(raw, start, compact, 0, compact.Length) != 0)
+                    return bytes;
+                output = raw.Remove(start, compact.Length).Insert(start, menu);
             }
-            output = raw.Remove(start, end-start);
-        }
-        else if (kind == "menu" && existing != null &&
-                 (string)existing.Attribute("name") == "Simplified Chinese" &&
-                 (string)existing.Attribute("label") == "简体中文 (Simplified Chinese)" &&
-                 (legacy || (existing.PreviousNode is XComment && ((XComment)existing.PreviousNode).Value == "Firestorm-zh-CN")))
-        {
-            // The former bilingual label gets clipped in the collapsed selector.
-            // Update only our literal label, leaving any customized label untouched.
-            int start = Offset(raw, existing);
-            const string label = "label=\"简体中文 (Simplified Chinese)\"";
-            int pos = raw.IndexOf(label, start, raw.IndexOf('>', start) - start, StringComparison.Ordinal);
-            if (pos < 0) return bytes;
-            output = raw.Remove(pos, label.Length).Insert(pos, "label=\"简体中文\"");
         }
         else
         {
-            if (existing != null || kind == "labels") return bytes;
+            if (remove) return bytes;
             var anchor = group.Elements().FirstOrDefault(e => Code(kind,e) == "zh")
                       ?? group.Elements().FirstOrDefault(e => Code(kind,e) == "en");
             if (anchor == null) throw new InvalidDataException("无法识别语言选项结构");
             if (kind == "menu" && anchor.Name != "combo_box.item")
                 throw new InvalidDataException("语言菜单类型不符");
-            string item = kind == "menu"
-                ? "<combo_box.item enabled=\"true\" label=\"简体中文\" name=\"Simplified Chinese\" value=\"zh-CN\" />"
-                : "<string>zh-CN</string>";
+            string item = kind == "menu" ? menu : "<string>zh-CN</string>";
             output = raw.Insert(Offset(raw, anchor), Marker + item);
         }
         byte[] result = Utf8.GetBytes(output);
@@ -200,6 +177,12 @@ public class Overlay
         return ordered.ToArray();
     }
 
+    static bool Compatible(string original, string translation)
+    {
+        return !translation.Contains("⟦") && !translation.Contains("⟧") &&
+               Signature(original.Trim()).SequenceEqual(Signature(translation.Trim()));
+    }
+
     // Three-way merge. An edit wins over the new package when safe for the live field.
     string Choose(string path, string key, XElement en, XElement pack, XElement source,
                   XElement local, XElement previous)
@@ -212,7 +195,7 @@ public class Overlay
         if (!String.IsNullOrWhiteSpace(user) && user != Field(previous,key))
         {
             if ((String.IsNullOrEmpty(was) || was.Trim() == original.Trim()) &&
-                Signature(original.Trim()).SequenceEqual(Signature(user.Trim()))) {
+                Compatible(original, user)) {
                 ++Custom;
                 return user;
             }
@@ -221,11 +204,14 @@ public class Overlay
         if (String.IsNullOrWhiteSpace(incoming)) return null;
         if ((String.IsNullOrEmpty(was) && !path.StartsWith("language_settings.xml/", StringComparison.Ordinal)) ||
             (!String.IsNullOrEmpty(was) && was.Trim() != original.Trim()) ||
-            !Signature(original.Trim()).SequenceEqual(Signature(incoming.Trim()))) {
+            !Compatible(original, incoming)) {
             Warnings.Add(path + " " + key + " 英文或标记变化，沿用英文");
             return null;
         }
-        return incoming;
+        // Only omit redundant package text. An explicit local choice of English
+        // must remain in the overlay so that the next repair can see it.
+        bool redundant = key == "#" ? incoming.Trim() == original.Trim() : incoming == original;
+        return redundant ? null : incoming;
     }
 
     // LLXMLNode::updateNode matches siblings by name, or value for nameless items.
@@ -253,13 +239,13 @@ public class Overlay
         bool used = false;
         foreach (var a in en.Attributes().Where(a => TextFields.Contains(a.Name.LocalName))) {
             string text = Choose(path,a.Name.LocalName,en,pack,source,local,previous);
-            if (text == null || text == a.Value) continue;
+            if (text == null) continue;
             result.SetAttributeValue(a.Name,text);
             used = true;
         }
         string body = Body(en);
         string translated = Choose(path,"#",en,pack,source,local,previous);
-        if (!String.IsNullOrEmpty(translated) && translated.Trim() != body.Trim()) used = true;
+        if (translated != null) used = true;
         // The viewer replaces even an omitted value when any part of this node matches.
         if (body.Length != 0) result.Add(new XText(translated ?? body));
         if (en.HasElements) {

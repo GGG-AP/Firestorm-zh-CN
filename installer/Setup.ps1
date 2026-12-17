@@ -68,11 +68,11 @@ function Get-Plan($Base) {
     if (Test-Path -LiteralPath $backup) { Assert-Ordinary $backup }
     $stamp = Get-TreeHash $dest
     $prior = Join-Path $dest '.fszh-base'
+    $priorStamp = Get-TreeHash $prior
     $state = 'clean'
     $legacy = $false
     if ($stamp) {
-        if ([IO.Directory]::Exists($prior)) {
-            Assert-Ordinary $prior
+        if ($priorStamp) {
             $state = 'managed'
             $legacy = [IO.File]::Exists((Join-Path $prior 'legacy'))
         } elseif ($stamp -in @(
@@ -86,8 +86,22 @@ function Get-Plan($Base) {
     }
     return [pscustomobject]@{
         Base=$Base; Dest=$dest; English=(Join-Path $xui 'en'); Backup=$backup
-        State=$state; Legacy=$legacy; Stamp=$stamp; Prior=$prior
+        State=$state; Legacy=$legacy; Stamp=$stamp; Prior=$prior; PriorStamp=$priorStamp
     }
+}
+
+# The two unmarked trial packs used the same three insertions. Only undo them
+# on the exact known files. All later installs rely solely on XML comments.
+function Remove-TrialPatch([byte[]]$Bytes) {
+    if ((Get-Digest $Bytes) -notin @(
+        'bd2bd407765d66e1bfca7cff804f78b3ec7ef06a391ed967f184ca9c496af9a7', # menu
+        'caeb6a952b55899586177322ed8f12d7aae7f25a5ceb8288cabc8c07df668ebd', # short menu
+        '5aad51ce3455aeb82f61c6eb318d4bde0370674200c3669fcfa05c987c155f3c', # settings
+        'd07bc76f6df4e71b3c2a078ec5c1706992a75d91f670e6d6af8c14adfdd40c66'  # default_languages
+    )) { return ,$Bytes }
+    # Each known file contains exactly one inserted line with zh-CN.
+    $text = [Text.Encoding]::UTF8.GetString($Bytes) -creplace '(?m)^.*zh-CN.*\n',''
+    return ,([Text.Encoding]::UTF8.GetBytes($text))
 }
 
 function Get-ConfigChanges($Plan, [bool]$Restore) {
@@ -95,13 +109,15 @@ function Get-ConfigChanges($Plan, [bool]$Restore) {
         menu='skins/default/xui/en/panel_preferences_general.xml'
         settings='app_settings/settings.xml'
     }
-    if ($Restore -and $Plan.Legacy) { $paths.labels='skins/default/default_languages.xml' }
+    if ($Plan.Legacy) { $paths.labels='skins/default/default_languages.xml' }
     foreach ($key in $paths.Keys) {
         $path = Join-Path $Plan.Base $paths[$key]
         $original = Get-FileBytes $path
-        if (!$original -and $Restore) { continue }
+        if (!$original -and ($Restore -or $key -eq 'labels')) { continue }
         if (!$original) { throw "缺少客户端配置 $path" }
-        $next = [Registration]::Edit($key,$original,$Restore,$Plan.Legacy)
+        $next = $original
+        if ($Plan.Legacy) { $next = Remove-TrialPatch $original }
+        if ($key -ne 'labels') { $next = [Registration]::Edit($key,$next,$Restore) }
         if ($null -eq $next) {
             Write-Warning '未找到 FSEnabledLanguages。保留原配置，若无法保存语言选择，请检查客户端是否仍限制语言。'
             continue
@@ -131,7 +147,6 @@ function New-Overlay($Plan, $Package, $Stage) {
     $engine = [Overlay]::new((Get-FileBytes (Join-Path $Package 'sources.xml')))
     $snapshot = Join-Path $Stage '.fszh-base'
     [void][IO.Directory]::CreateDirectory($snapshot)
-    if ($Plan.Legacy) { [IO.File]::WriteAllText((Join-Path $snapshot 'legacy'),'1') }
     $files = @{}
     foreach ($property in $manifest.hashes.PSObject.Properties) {
         if ($property.Name -notmatch '^[a-z0-9_. -]+\.xml$') { throw '清单含非法文件名' }
@@ -225,7 +240,8 @@ function Invoke-Change($Plan, [bool]$Restore, $Package, [switch]$TakeOver) {
     $added = $false
     Assert-Closed
     try {
-        if ((Get-TreeHash $Plan.Dest) -ne $Plan.Stamp) { throw '操作中语言目录发生变化' }
+        if ((Get-TreeHash $Plan.Dest) -ne $Plan.Stamp -or
+            (Get-TreeHash $Plan.Prior) -ne $Plan.PriorStamp) { throw '操作中语言目录或改译基准发生变化' }
         if ($Plan.Stamp) {
             [IO.Directory]::Move($Plan.Dest,$saved)
             $moved=$true
@@ -266,25 +282,29 @@ function Invoke-Change($Plan, [bool]$Restore, $Package, [switch]$TakeOver) {
 
 # In a checkout the installer code and the built translations live separately.
 # Only use data from dist. Never run another copy of the installer from there.
-function Get-PackageRoot {
+function Get-Packages {
     $repo = Split-Path -Parent $PSScriptRoot
-    if ((Test-Path -LiteralPath (Join-Path $PSScriptRoot 'manifest.json')) -or
-        !(Test-Path -LiteralPath (Join-Path $repo 'fszh/package.py')) -or
-        (Split-Path -Leaf $PSScriptRoot) -ne 'installer') { return $PSScriptRoot }
-    $dist = Join-Path $repo 'dist'
-    if (Test-Path -LiteralPath $dist) {
-        $folders = Get-ChildItem -LiteralPath $dist -Directory -Filter 'Firestorm-zh-CN-*' |
-            Sort-Object CreationTimeUtc -Descending
-        foreach ($dir in $folders) {
-            if ((Test-Path -LiteralPath (Join-Path $dir.FullName 'manifest.json')) -and
-                (Test-Path -LiteralPath (Join-Path $dir.FullName 'sources.xml')) -and
-                (Test-Path -LiteralPath (Join-Path $dir.FullName 'zh-CN') -PathType Container)) {
-                Write-Host "  使用最近解压的资源包 $($dir.FullName)"
-                return $dir.FullName
-            }
-        }
+    $dirs = @($PSScriptRoot)
+    if ((Split-Path -Leaf $PSScriptRoot) -eq 'installer' -and
+        !(Test-Path -LiteralPath (Join-Path $PSScriptRoot 'manifest.json')) -and
+        (Test-Path -LiteralPath (Join-Path $repo 'fszh/package.py'))) {
+        $dist = Join-Path $repo 'dist'
+        if (!(Test-Path -LiteralPath $dist)) { return }
+        $dirs = Get-ChildItem -LiteralPath $dist -Directory -Filter 'Firestorm-zh-CN-*' |
+            Sort-Object Name | Select-Object -ExpandProperty FullName
     }
-    return $PSScriptRoot
+    foreach ($dir in $dirs) {
+        $manifest = Join-Path $dir 'manifest.json'
+        if (!(Test-Path -LiteralPath $manifest -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $dir 'sources.xml') -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $dir 'zh-CN') -PathType Container)) { continue }
+        try {
+            $info = Get-Content -LiteralPath $manifest -Raw -Encoding UTF8 | ConvertFrom-Json
+            if ($info.format -eq 2) {
+                [pscustomobject]@{ Path=$dir; Revision=$info.revision; Viewer=$info.viewer }
+            }
+        } catch { Write-Warning "无法读取语言包清单 $manifest" }
+    }
 }
 
 function Start-Setup([string]$Base, [string]$Mode) {
@@ -307,28 +327,25 @@ function Start-Setup([string]$Base, [string]$Mode) {
             $plan = Get-Plan $Base
             $label = @{ clean='未发现语言包'; managed='已安装，可更新或修复'; legacy='旧试用版'; unknown='未识别的语言目录' }
             Write-Host "  $($label[$plan.State])"
-            if ($plan.Stamp) {
+            if ($plan.Stamp -and $Mode -in 'Status','Menu') {
                 try {
                     if (@(Get-ConfigChanges $plan $false).Count) { Write-Warning '语言注册项可更新，选择 1 可更新或修复。' }
                 } catch { Write-Warning $_.Exception.Message }
             }
-            $package = Get-PackageRoot
-            $manifestPath = Join-Path $package 'manifest.json'
-            $ready = (Test-Path -LiteralPath $manifestPath -PathType Leaf) -and
-                (Test-Path -LiteralPath (Join-Path $package 'sources.xml') -PathType Leaf) -and
-                (Test-Path -LiteralPath (Join-Path $package 'zh-CN') -PathType Container)
+            $packages = @(if ($Mode -ne 'Restore') { Get-Packages })
             $missing = '缺少语言资源。请完整解压玩家 ZIP 后运行包内的 Firestorm-zh-CN.cmd。源码用户请先构建并解压到 dist。'
-            if (Test-Path -LiteralPath $manifestPath) {
-                try {
-                    $info = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
-                    Write-Host "  语言包 $($info.revision)   参考版本 $($info.viewer)"
-                    if ($version -ne $info.viewer) { Write-Warning '版本不同，将按实际英文资源匹配。' }
-                } catch { $ready=$false; $missing='清单损坏，请重新解压完整的语言包。' }
+            for ($i=0; $i -lt $packages.Count; $i++) {
+                $info = $packages[$i]
+                $prefix = if ($packages.Count -gt 1) { "[$($i+1)] " } else { '' }
+                Write-Host "  $($prefix)语言包 $($info.Revision)   参考版本 $($info.Viewer)"
+                if ($info.Path -ne $PSScriptRoot) { Write-Host "       $($info.Path)" }
             }
-            if ($Mode -eq 'Menu') {
+            if (!$packages.Count -and $Mode -in 'Status','Menu') { Write-Warning $missing }
+            if ($Mode -eq 'Status') { return }
+            $interactive = $Mode -eq 'Menu'
+            if ($interactive) {
                 Write-Host ""
-                if ($ready) { Write-Host '  1   安装、更新或修复（保留兼容的本地改译）' }
-                else { Write-Warning $missing }
+                if ($packages.Count) { Write-Host '  1   安装、更新或修复（保留兼容的本地改译）' }
                 Write-Host '  2   卸载（建议先在客户端切回英文或系统默认）'
                 Write-Host '  0   退出'
                 Write-Host ""
@@ -336,14 +353,29 @@ function Start-Setup([string]$Base, [string]$Mode) {
                 if ($choice -eq '1') { $Mode='Install' }
                 elseif ($choice -eq '2') { $Mode='Restore' }
                 else { return }
-                if ($plan.State -eq 'unknown' -and !$Adopt -and ($ready -or $Mode -eq 'Restore')) {
-                    Write-Warning '此目录可能属于其他语言包。接管会备份并移走原目录。请勿接管官方语言包。'
-                    if ((Read-Host '确认接管请输入 ADOPT，回车退出') -cne 'ADOPT') { return }
-                    $Adopt = $true
-                }
             }
-            if ($Mode -eq 'Install' -and !$ready) { throw $missing }
-            if ($Mode -ne 'Status') { Invoke-Change $plan ($Mode -eq 'Restore') $package -TakeOver:$Adopt }
+            $package = $null
+            if ($Mode -eq 'Install') {
+                if (!$packages.Count) { throw $missing }
+                $number = 1
+                if ($packages.Count -gt 1) {
+                    if (!$interactive) { throw '找到多个资源包，请在所选解压目录中执行 Setup.ps1。' }
+                    $answer = Read-Host '选择上方资源包编号，回车退出'
+                    if (!$answer) { return }
+                    if (![int]::TryParse($answer,[ref]$number) -or $number -lt 1 -or $number -gt $packages.Count) {
+                        throw '无效的资源包编号'
+                    }
+                }
+                $info = $packages[$number-1]
+                $package = $info.Path
+                if ($version -ne $info.Viewer) { Write-Warning '版本不同，将按实际英文资源匹配。' }
+            }
+            if ($interactive -and $plan.State -eq 'unknown' -and !$Adopt) {
+                Write-Warning '此目录可能属于其他语言包。接管会备份并移走原目录。请勿接管官方语言包。'
+                if ((Read-Host '确认接管请输入 ADOPT，回车退出') -cne 'ADOPT') { return }
+                $Adopt = $true
+            }
+            Invoke-Change $plan ($Mode -eq 'Restore') $package -TakeOver:$Adopt
         } finally { $mutex.ReleaseMutex() }
     } finally { $mutex.Dispose() }
 }

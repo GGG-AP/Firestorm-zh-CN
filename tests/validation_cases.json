@@ -1,0 +1,23 @@
+{
+  "fields": [
+    "label", "label_selected", "title", "short_title", "tool_tip", "text", "yestext",
+    "notext", "canceltext", "ignoretext", "description", "longdescription",
+    "default_text", "unit_label"
+  ],
+  "cases": [
+    ["Pay [AMOUNT] to [USER]", "向[USER]支付[AMOUNT]", true],
+    ["<nolink>[HOST]</nolink> in [REALM]", "[REALM]中的<nolink>[HOST]</nolink>", true],
+    ["Open {FILE} with Ctrl+Enter", "用 Ctrl+Enter 打开 {FILE}", false],
+    ["Visit https://example.com", "访问 https://example.com", true],
+    ["Pay %1$s\nTotal %.2f", "支付 %1$s\n总计 %.2f", true],
+    ["%s %d", "%d %s", false],
+    ["[A]", "[A][A]", false],
+    ["[A]", "丢失", false],
+    ["first\nsecond", "一二", false],
+    ["first\\nsecond", "一二", false],
+    ["abc", "⟦1⟧", false],
+    ["<b>[X]</b>", "<b></b>[X]", false],
+    ["Ctrl+Enter", "Enter", false],
+    ["https://example.com", "https://example.com失效", false]
+  ]
+}

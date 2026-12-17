@@ -2,7 +2,10 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from fszh.core import ROOT, Checks, compile_catalog, entries, read_json, render, structure_hash, validate, xml
+from lxml import etree as ET
+
+from fszh.core import (ROOT, FIELDS, Checks, compile_catalog, entries, read_json, render,
+                       review_state, structure_hash, validate, xml)
 from fszh.update import extract, migrate, save, upgrade
 from fszh.suggest import collect
 from fszh.audit import summarize
@@ -15,8 +18,19 @@ def tree(text):
 class CatalogTests(unittest.TestCase):
     def test_release_checks_every_slot(self):
         data = ROOT / 'data'
-        files, stats = compile_catalog(data)
-        self.assertGreater(stats['entries'], 18000)
+        refs = ET.Element('sources')
+        files, stats = compile_catalog(data, references=refs)
+        self.assertEqual(stats['skipped_files'], 0)
+        self.assertEqual(stats['entries'], read_json(data / 'baseline.json')['entries'])
+        # Count shipped differences. Adding untranslated controls should not fail CI.
+        translated = 0
+        for ref in refs:
+            layer = xml(files[ref.get('name')])
+            for en, zh in zip(ref[0].iter(), layer.iter(), strict=True):
+                translated += sum(en.get(k) != zh.get(k) for k in FIELDS)
+                translated += (en.text or '').strip() != (zh.text or '').strip()
+        self.assertGreaterEqual(translated, 16000)  # 17,411 in the first release
+        self.assertIn('strings.xml', files)
         self.assertIn('panel_fs_login.xml', files)
         self.assertNotIn('emoji_characters.xml', files)
         self.assertNotIn('language_combobox', files['panel_preferences_general.xml'].decode())
@@ -58,16 +72,49 @@ class CatalogTests(unittest.TestCase):
         self.assertNotEqual(before, structure_hash(node))
 
     def test_protected_symbols(self):
-        validate('Pay [AMOUNT] to [USER]', '向[USER]支付[AMOUNT]')
-        validate('<nolink>[HOST]</nolink> in [REALM]', '[REALM]中的<nolink>[HOST]</nolink>')
-        for raw, bad in [
-            ('%s %d', '%d %s'), ('[A]', '[A][A]'), ('[A]', '丢失'),
-            ('first\nsecond', '一二'), ('abc', '\x01'), ('abc', '⟦1⟧'),
-            ('<b>[X]</b>', '<b></b>[X]'), ('Ctrl+Enter', 'Enter'),
-            ('https://example.com', 'https://example.com失效'),
-        ]:
-            with self.subTest(raw=raw, bad=bad), self.assertRaises(ValueError):
-                validate(raw, bad)
+        rules = read_json(ROOT / 'tests/validation_cases.json')
+        self.assertEqual(FIELDS, set(rules['fields']))
+        for raw, text, valid in rules['cases']:
+            with self.subTest(raw=raw, text=text):
+                if valid:
+                    validate(raw, text)
+                else:
+                    with self.assertRaises(ValueError):
+                        validate(raw, text)
+        with self.assertRaises(ValueError):
+            validate('abc', '\x01')
+
+    def test_review_flags_and_previous_are_independent(self):
+        self.assertEqual(review_state({}), '')
+        self.assertEqual(review_state({'reviewed': False}), '')
+        self.assertEqual(review_state({'reviewed': True}), '已复核')
+        for value in ('true', 1, 0, None):
+            self.assertEqual(review_state({'reviewed': value}), '标记异常')
+        old = tree('<panel><text name="a">A</text><text name="b">B</text>'
+                   '<text name="c">C</text></panel>')
+        a, b, c = [r for _, _, r in entries(old)]
+        prior = [{'source': 'Earlier', 'translation': '人工成果'}]
+        a.update(reviewed='true', previous=prior)
+        b.update(reviewed=1, translation='可用')
+        c.update(reviewed=False)
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            save(data, 'local', {'demo.xml': old}, b'<strings/>')
+            _, tasks = collect(data, None)
+            self.assertEqual([row['source'] for row, _ in tasks.values()], ['C'])
+            rows, _ = summarize(data)
+            self.assertEqual({r[0] for r in rows if '标记异常' in r[1]}, {'A', 'B'})
+            files, stats = compile_catalog(data)
+            self.assertEqual(stats['reviewed'], 0)
+            self.assertEqual(xml(files['demo.xml'])[0].text, '可用')
+        for source in ('Changed', 'Again'):
+            new = tree(f'<panel><text name="a">{source}</text><text name="b">New</text></panel>')
+            list(migrate(old, new))
+            a, b = [r for _, _, r in entries(new)]
+            self.assertEqual(a['previous'], prior)
+            self.assertEqual(review_state(a), '待复核')
+            self.assertNotIn('previous', b)
+            old = new
 
     def test_repeated_keys_use_exact_unique_english(self):
         old = tree('<panel><text name="t">A</text><text name="t">B</text></panel>')

@@ -2,7 +2,7 @@
 
 为 Second Life 的 Firestorm Viewer 增加 **简体中文**。安装一次，之后仍用原来的快捷方式启动。英文、繁体中文和其他语言仍可选。
 
-**Windows Release x64**　·　参考版本 **7.2.5.81788**　·　**r2-beta.3 本地候选版**
+**Windows Release x64**　·　参考版本 **7.2.5.81788**　·　**r2-beta.4 本地候选版**
 
 [安装与排错](docs/install.md)　·　[提交改译](CONTRIBUTING.md)　·　[维护手册](docs/maintenance.md)　·　[资源加载原理](docs/native.md)　·　[English](docs/en.md)
 
@@ -10,7 +10,7 @@
 
 1. 完全退出 Firestorm。解压整个语言包 ZIP，双击 **Firestorm-zh-CN.cmd**。无需 Python、API 密钥或额外启动器。
 2. 确认安装目录后输入 **1**。如未识别，输入包含 `Firestorm-Releasex64.exe` 的目录。
-3. 从原快捷方式启动，在 **Preferences → General → Language** 选择简体中文，应用并重启。
+3. 从原快捷方式启动，在 **Preferences → General → Language** 选择 **简体中文 (Simplified Chinese)**，应用并重启。
 
 | 接下来想做什么 | 怎么做 |
 | --- | --- |

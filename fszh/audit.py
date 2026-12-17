@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 import json
 import re
 
-from .core import ROOT, encode, entries, read_json
+from .core import ROOT, encode, entries, read_json, review_state
 
 
 def summarize(data):
@@ -18,14 +18,16 @@ def summarize(data):
             source = item['source'].strip()
             text = item.get('translation') or ''
             context = ' / '.join(n or tag for tag, n in trail)
-            reviewed = item.get('reviewed') is True
-            pending = item.get('previous', []) if not reviewed else []
-            groups[source].append([text, file.stem, context, key, reviewed, pending])
+            state = review_state(item)
+            previous = [] if state == '已复核' else item.get('previous', [])
+            groups[source].append([text, file.stem, context, key, state, previous])
             counts.update(term for term, rx in hits.items() if rx.search(source))
     rows = []
     for source, occurrences in groups.items():
         variants = Counter(row[0] for row in occurrences)
         flags = []
+        if any(row[4] == '标记异常' for row in occurrences):
+            flags.append('标记异常')
         if any(row[5] for row in occurrences):
             flags.append('待复核')
         if len(variants) > 1:

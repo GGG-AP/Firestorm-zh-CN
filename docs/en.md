@@ -2,7 +2,7 @@
 
 A community language pack for Firestorm Release x64 on Windows. It adds a separate zh-CN option alongside English and Traditional Chinese. The reference build is 7.2.5.81788. Other versions may work if their XUI resources and language registration are compatible.
 
-Exit the viewer, extract the entire player ZIP, open **Firestorm-zh-CN.cmd** and confirm the installation path. Choose **1**, select **简体中文** under Preferences → General → Language, then restart. Run **1** again after a viewer update, especially if the option disappears. The installer compares translations with the installed English controls. Missing or incompatible text can fall back to English.
+Exit the viewer, extract the entire player ZIP, open **Firestorm-zh-CN.cmd** and confirm the installation path. Choose **1**, select **简体中文 (Simplified Chinese)** under Preferences → General → Language, then restart. Run **1** again after a viewer update, especially if the option disappears. The installer compares translations with the installed English controls. Missing or incompatible text can fall back to English.
 
 You may edit translations in `skins/default/xui/zh-CN/`. Leave `.fszh-base` untouched. Run **1** before restarting to check compatibility and keep valid personal edits. To uninstall, switch to English or system default, exit and choose **2**. The previous directory and affected configuration files are kept under `.fszh-backups/`. Save your edits outside the viewer before reinstalling it.
 

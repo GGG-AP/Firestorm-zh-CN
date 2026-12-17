@@ -12,7 +12,7 @@ from .package import package
 from .update import upgrade
 
 
-REVISION = 'r2-beta.3'
+REVISION = 'r2-beta.4'
 
 
 def main():

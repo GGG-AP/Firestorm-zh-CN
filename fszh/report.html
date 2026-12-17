@@ -18,7 +18,7 @@ section{border-left:3px solid #d8e6df;padding:6px 12px;margin:10px 0;white-space
 <main>
 <header><small>FIRESTORM　 /　 简体中文</small><h1>译文审阅</h1>
 相同原文可以有不同含义。展开条目核对文件与控件，再决定是否改译。</header>
-<nav><input type="search" placeholder="搜索原文、译文、文件或控件" aria-label="搜索"><select aria-label="类型"><option>同文异译</option><option>保留原文</option><option>空缺</option><option>待复核</option><option value="">全部候选</option></select><button id="reset">清除</button></nav>
+<nav><input type="search" placeholder="搜索原文、译文、文件或控件" aria-label="搜索"><select aria-label="类型"><option>同文异译</option><option>保留原文</option><option>空缺</option><option>待复核</option><option>标记异常</option><option value="">全部候选</option></select><button id="reset">清除</button></nav>
 <div id="count" aria-live="polite"></div><div id="list"></div>
 <button id="more">再看 40 组</button>
 <footer>离线快照 · 仅供审阅。改译请编辑 data/catalog 下对应的 JSON 文件。<br>
@@ -42,10 +42,10 @@ function render(){
    for(const [v,n] of Object.entries(variants))add(head,'span',(v||'空缺')+' × '+n);
    d.addEventListener('toggle',()=>{
      if(!d.open||d.childElementCount>1)return;
-     for(const [v,file,context,key,checked,previous] of items){
+     for(const [v,file,context,key,state,previous] of items){
        const line=add(d,'section',v||'空缺');
        for(const old of previous)add(line,'div','原文 '+old.source+' → 人工译文 '+old.translation);
-       add(line,'code',file+'.json · '+context+' · '+key+(checked?' · 已复核':''));
+       add(line,'code',file+'.json · '+context+' · '+key+(state?' · '+state:''));
      }
    });
  }

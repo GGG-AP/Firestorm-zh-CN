@@ -6,7 +6,7 @@ import re
 import subprocess
 
 from .core import (FIELDS, TEXT_TAGS, TOKEN, encode, entries, load_catalog,
-                   read_json, structure_hash, xml)
+                   read_json, review_state, structure_hash, xml)
 
 
 def detect_version(viewer):
@@ -89,19 +89,15 @@ def group(root):
     return by_key
 
 
-def protected(row):
-    return bool(row.get('previous')) or row.get('reviewed', False) is not False
-
-
 def history(rows):
     saved = []
     for row in rows:
-        if row.get('reviewed', False) is not False:
-            saved.append({'source': row['source'].strip(), 'translation': row['translation']})
-        else:
-            for prior in row.get('previous', []):
-                if prior not in saved:
-                    saved.append(prior)
+        candidates = row.get('previous', [])
+        if review_state(row) == '已复核' and row.get('translation'):
+            candidates = [{'source': row['source'].strip(), 'translation': row['translation']}]
+        for prior in candidates:
+            if prior not in saved:
+                saved.append(prior)
     return saved
 
 

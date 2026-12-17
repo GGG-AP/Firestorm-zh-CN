@@ -3,7 +3,7 @@ Firestorm 简体中文   |   Windows x64   |   社区测试版
 安装
   退出 Firestorm。完整解压 ZIP，双击 Firestorm-zh-CN.cmd。
   确认安装目录后输入 1。若未自动识别，输入包含 Firestorm-Releasex64.exe 的目录。
-  从原快捷方式启动，在 Preferences → General → Language 选择简体中文并重启。
+  从原快捷方式启动，在 Preferences → General → Language 选择简体中文 (Simplified Chinese) 并重启。
 
 更新或修复
   版本号供参考。换了客户端或汉化包，直接退出客户端后再选 1。

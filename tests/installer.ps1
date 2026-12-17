@@ -6,6 +6,22 @@ function Assert-Closed {}
 function Require($Condition,$Message) { if (!$Condition) { throw $Message } }
 function Write-Text($Path,$Text) { [IO.File]::WriteAllText($Path,$Text,[Text.UTF8Encoding]::new($false)) }
 function Read-Text($Path) { return [IO.File]::ReadAllText($Path) }
+function Test-Overlay($Source,$Translation) {
+    $enc = [Text.Encoding]::UTF8
+    $ref = '<sources><file name="demo.xml">'+$Source+'</file></sources>'
+    $engine = [Overlay]::new($enc.GetBytes($ref))
+    return $null -ne $engine.Build('demo.xml',$enc.GetBytes($Source),$enc.GetBytes($Translation),$null,$null)
+}
+$rules=Get-Content -LiteralPath (Join-Path $PSScriptRoot 'validation_cases.json') -Encoding UTF8 -Raw | ConvertFrom-Json
+foreach ($case in $rules.cases) {
+    $src='<text>'+[Security.SecurityElement]::Escape($case[0])+'</text>'
+    $dst='<text>'+[Security.SecurityElement]::Escape($case[1])+'</text>'
+    Require ((Test-Overlay $src $dst) -eq $case[2]) "Validation mismatch for $src"
+}
+foreach ($attr in ($rules.fields + @('width','enabled','font','shortcut'))) {
+    $src = '<button '+$attr+'="Hello"/>'
+    Require ((Test-Overlay $src $src.Replace('Hello','HelloLocal')) -eq ($attr -in $rules.fields)) "Field mismatch for $attr"
+}
 
 $fixture=Join-Path $PSScriptRoot ("../work/installer-test-"+[guid]::NewGuid().ToString('N'))
 $base=Join-Path $fixture 'Viewer [test]'
@@ -21,7 +37,7 @@ $payload=Join-Path $pkg 'zh-CN/sample.xml'
 [void][IO.Directory]::CreateDirectory((Split-Path -Parent $payload))
 $original='<panel name="General"><!-- value="zh" --><combo_box name="language_combobox"><combo_box.item value="zh" label="Traditional" name="Traditional Chinese"/></combo_box></panel>'
 $settings='<llsd><map><key>Other</key><array><string>zh</string></array><key>FSEnabledLanguages</key><map><key>Value</key><array><string>zh</string></array></map></map></llsd>'
-Require ($null -eq [Registration]::Edit('settings',[Text.Encoding]::UTF8.GetBytes('<llsd><map/></llsd>'),$false,$false)) 'Unexpected new setting'
+Require ($null -eq [Registration]::Edit('settings',[Text.Encoding]::UTF8.GetBytes('<llsd><map/></llsd>'),$false)) 'Unexpected new setting'
 Write-Text $menu $original
 Write-Text $config $settings
 
@@ -54,6 +70,13 @@ Write-Text (Join-Path $built 'manifest.json') '{"format":2,"revision":"fixture-r
 Write-Text (Join-Path $built 'sources.xml') '<sources/>'
 $readyMenu='0','' | & powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File $sourceEntry -Root $base
 Require ($LASTEXITCODE -eq 0 -and ($readyMenu -match 'fixture-revision') -and ($readyMenu -match '^  1 ')) 'Source menu did not find dist'
+$other=Join-Path $checkout 'dist/Firestorm-zh-CN-older'
+Copy-Item -LiteralPath $built -Destination $other -Recurse
+Write-Text (Join-Path $other 'manifest.json') '{"format":2,"revision":"older-revision","viewer":"0.9.0.0"}'
+$multi='1','','' | & powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File $sourceEntry -Root $base
+Require ($LASTEXITCODE -eq 0 -and ($multi -match 'fixture-revision') -and ($multi -match 'older-revision')) 'Ambiguous dist did not offer a choice'
+$auto=& powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File $sourceEntry -Root $base -Action Install
+Require ($LASTEXITCODE -ne 0 -and ($auto -match 'Setup.ps1')) 'Ambiguous dist selected automatically'
 Require (!(Test-Path -LiteralPath $player)) 'Exiting menu installed files'
 
 $english='<panel name="test"><text name="a" tool_tip="About"> Hello [NAME] </text><button name="b" label="Old"/><button name="c" label="Stay"/><text name="d">[MESSAGE]</text><combo_box.item value="pick" label="Pick"/></panel>'
@@ -70,11 +93,14 @@ Require ((Read-Text $local).Contains('PickLocal')) 'Value lookup failed'
 Require (!(Read-Text $local).Contains('OldLocal')) 'Stale translation used'
 Require (!(Read-Text $local).Contains('missing')) 'Missing variable not rejected'
 Require ((Read-Text $menu).Contains('value="zh-CN"')) 'Menu not registered'
-$compactMenu=Read-Text $menu
-$oldMenu=$compactMenu.Replace('" name="Simplified Chinese"', ' (Simplified Chinese)" name="Simplified Chinese"')
-Require ($oldMenu -cne $compactMenu) 'Missing language name'
-$upgraded=[Registration]::Edit('menu',[Text.Encoding]::UTF8.GetBytes($oldMenu),$false,$false)
-Require ([Text.Encoding]::UTF8.GetString($upgraded) -ceq $compactMenu) 'Legacy label upgrade failed'
+$standard=Read-Text $menu
+$compact=$standard.Replace(' (Simplified Chinese)','')
+Require ($standard -cne $compact) 'Missing bilingual label'
+$upgraded=[Registration]::Edit('menu',[Text.Encoding]::UTF8.GetBytes($compact),$false)
+Require ([Text.Encoding]::UTF8.GetString($upgraded) -ceq $standard) 'Short label not restored'
+$custom=$standard.Replace(' (Simplified Chinese)',' (My label)')
+$kept=[Registration]::Edit('menu',[Text.Encoding]::UTF8.GetBytes($custom),$false)
+Require ([Text.Encoding]::UTF8.GetString($kept) -ceq $custom) 'Custom label overwritten'
 Require ((Read-Text $config).Contains('<string>zh-CN</string>')) 'Allowlist not registered'
 # Modify one field, change a different one in the update, and emulate upstream replacing settings.
 Write-Text $local (Read-Text $local).Replace('HelloLocal','MyLocal')
@@ -88,6 +114,14 @@ Require ((Read-Text $local).Contains('StayV2')) 'Sibling did not upgrade'
 Require ((Read-Text $config).Contains('zh-CN')) 'Repair failed'
 Require (([regex]::Matches((Read-Text $menu),'value="zh-CN"')).Count -eq 1) 'Duplicate registration'
 Require ((Read-Text (Join-Path $player 'notes.txt')) -eq 'personal') 'Unexpected file removed'
+# A player can explicitly choose English for both a body and an attribute.
+Write-Text $local (Read-Text $local).Replace('StayV2','Stay').Replace('MyLocal','Hello')
+foreach ($n in 1,2) {
+    Apply-TestPack
+    Require ((Read-Text $local).Contains('label="Stay"')) 'English label overridden'
+    Require ((Read-Text $local).Contains('> Hello [NAME] </text>')) 'English body overridden'
+}
+Write-Text $local (Read-Text $local).Replace('> Hello [NAME]', '> MyLocal [NAME]')
 # Optional package file is broken: carry safe previous layer, not the invalid file.
 Write-Text $payload '<bad'
 Apply-TestPack
@@ -99,6 +133,15 @@ Apply-TestPack
 Require ((Read-Text $local).Contains('HelloLocal')) 'Repair failed to replace broken XML'
 $backups = Get-ChildItem -LiteralPath (Join-Path $base '.fszh-backups') -Recurse -File -Filter sample.xml
 Require (@($backups | Where-Object { (Read-Text $_.FullName) -eq '<corrupt' }).Count -gt 0) 'Damaged original not backed up'
+# The base snapshot is input to the merge. A stale plan cannot replace it.
+$plan=Get-Plan $base
+$marker=Join-Path $plan.Prior 'legacy'
+Write-Text $marker '1'
+$blocked=$false
+try { Invoke-Change $plan $true $null } catch { $blocked=$true }
+Require ($blocked -and (Test-Path -LiteralPath $marker)) 'Base changed without aborting the old plan'
+Apply-TestPack
+Require (!(Test-Path -LiteralPath $marker)) 'Legacy flag propagated'
 [IO.File]::Move($payload,"$payload.saved")
 Uninstall-TestPack
 Require ((Read-Text $menu) -ceq $original.Replace('General','Custom')) 'Other menu changes lost'
@@ -106,6 +149,19 @@ Require ((Read-Text $config) -ceq $settings.Replace('Other','UserEdit')) 'Other 
 Require (!(Test-Path -LiteralPath $player)) 'Not removed'
 Uninstall-TestPack
 [IO.File]::Move("$payload.saved",$payload)
+
+# An old flag is never sufficient proof that unmarked registrations belong to us.
+$nativeMenu=$standard.Replace('<!--Firestorm-zh-CN-->','')
+$nativeSettings=$settings.Replace('<string>zh</string>','<string>zh</string><string>zh-CN</string>')
+Write-Text $menu $nativeMenu
+Write-Text $config $nativeSettings
+Apply-TestPack
+Write-Text $marker '1'
+Uninstall-TestPack
+Require ((Read-Text $menu) -ceq $nativeMenu) 'Unmarked menu removed'
+Require ((Read-Text $config) -ceq $nativeSettings) 'Unmarked language removed'
+Write-Text $menu $original.Replace('General','Custom')
+Write-Text $config $settings.Replace('Other','UserEdit')
 
 # Fault after the first successful configuration replacement.
 $realWriter=${function:Set-ConfigFile}
