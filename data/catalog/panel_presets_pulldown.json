@@ -1,0 +1,44 @@
+{
+  "tag": "panel",
+  "name": "presets_pulldown",
+  "children": [
+    {
+      "tag": "text",
+      "name": "Graphic Presets",
+      "body": [
+        {
+          "source": "\n      Graphic Presets\n  ",
+          "translation": "图形预设"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "open_prefs_btn",
+      "attributes": {
+        "label": {
+          "source": "Preferences",
+          "translation": "首选项"
+        },
+        "tool_tip": {
+          "source": "Open graphics preferences",
+          "translation": "打开图形首选项"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "open_autofps_btn",
+      "attributes": {
+        "label": {
+          "source": "Performance",
+          "translation": "性能"
+        },
+        "tool_tip": {
+          "source": "Open performance window",
+          "translation": "打开性能窗口"
+        }
+      }
+    }
+  ]
+}

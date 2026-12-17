@@ -1,0 +1,112 @@
+{
+  "tag": "panel",
+  "name": "experince_list_editor",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "loading",
+      "body": [
+        {
+          "source": "\n    loading...\n  ",
+          "translation": "正在加载..."
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "panel_allowed",
+      "body": [
+        {
+          "source": "\n      Allowed Experiences:\n   ",
+          "translation": "允许的体验："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "panel_blocked",
+      "body": [
+        {
+          "source": "\n      Blocked Experiences:\n   ",
+          "translation": "已屏蔽的体验："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "panel_trusted",
+      "body": [
+        {
+          "source": "\n      Key Experiences:\n   ",
+          "translation": "关键体验："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "no_results",
+      "body": [
+        {
+          "source": "\n    (empty)\n  ",
+          "translation": "（空）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "text_name",
+      "body": [
+        {
+          "source": "\n      Experience List\n   ",
+          "translation": "体验列表"
+        }
+      ]
+    },
+    {
+      "tag": "name_list",
+      "name": "experience_list",
+      "children": [
+        {
+          "tag": "name_list.columns",
+          "name": "experience_name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "btn_add",
+      "attributes": {
+        "label": {
+          "source": "Add...",
+          "translation": "添加…"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_remove",
+      "attributes": {
+        "label": {
+          "source": "Remove",
+          "translation": "移除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_profile",
+      "attributes": {
+        "label": {
+          "source": "Profile...",
+          "translation": "个人资料…"
+        }
+      }
+    }
+  ]
+}

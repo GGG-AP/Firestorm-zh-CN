@@ -1,0 +1,246 @@
+{
+  "tag": "panel",
+  "name": "panel_gltf_material",
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "double sided",
+      "attributes": {
+        "label": {
+          "source": "Double Sided",
+          "translation": "双面"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "base_color_texture_pnl",
+      "children": [
+        {
+          "tag": "text",
+          "name": "base_color_lbl",
+          "body": [
+            {
+              "source": "\n      Base Color:\n    ",
+              "translation": "基础颜色："
+            }
+          ]
+        },
+        {
+          "tag": "texture_picker",
+          "name": "base_color_texture",
+          "attributes": {
+            "tool_tip": {
+              "source": "Base Color map.  Alpha channel is optional and used for transparency.",
+              "translation": "基础颜色贴图。Alpha 通道为可选，用于透明度。"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "base_color_upload_fee",
+          "body": [
+            {
+              "source": "\n      No upload fee\n    ",
+              "translation": "无上传费用"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "base_color_tint_lbl",
+          "body": [
+            {
+              "source": "\n      Tint\n    ",
+              "translation": "色调"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "base_color_transparency_lbl",
+          "body": [
+            {
+              "source": "\n      Alpha\n    ",
+              "translation": "透明度"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "alpha_mode_lbl",
+          "body": [
+            {
+              "source": "\n      Alpha mode\n    ",
+              "translation": "Alpha 模式"
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "alpha mode",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "None",
+              "attributes": {
+                "label": {
+                  "source": "Opaque",
+                  "translation": "不透明"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Alpha blending",
+              "attributes": {
+                "label": {
+                  "source": "Blend",
+                  "translation": "混合"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Alpha masking",
+              "attributes": {
+                "label": {
+                  "source": "Mask",
+                  "translation": "遮罩"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "alpha_cutoff_lbl",
+          "body": [
+            {
+              "source": "\n      Alpha Cutoff\n    ",
+              "translation": "Alpha 阈值"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "metallic_texture_pnl",
+      "children": [
+        {
+          "tag": "text",
+          "name": "metallic_roughness_lbl",
+          "body": [
+            {
+              "source": "\n      Metallic-Roughness:\n    ",
+              "translation": "金属-粗糙度："
+            }
+          ]
+        },
+        {
+          "tag": "texture_picker",
+          "name": "metallic_roughness_texture",
+          "attributes": {
+            "tool_tip": {
+              "source": "GLTF metallic-roughness map with optional occlusion.  Red channel is occlusion, green channel is roughness, blue channel is metalness.",
+              "translation": "GLTF 金属-粗糙度贴图，可选环境光遮蔽。红色通道为环境光遮蔽，绿色通道为粗糙度，蓝色通道为金属度。"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "metallic_upload_fee",
+          "body": [
+            {
+              "source": "\n      No upload fee\n    ",
+              "translation": "免上传费"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "metallic_factor_lbl",
+          "body": [
+            {
+              "source": "\n      Metallic Factor\n    ",
+              "translation": "金属度"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "roughness_factor_lbl",
+          "body": [
+            {
+              "source": "\n      Roughness Factor\n    ",
+              "translation": "粗糙度"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "emissive_texture_pnl",
+      "children": [
+        {
+          "tag": "text",
+          "name": "emissive_lbl",
+          "body": [
+            {
+              "source": "\n      Emissive:\n    ",
+              "translation": "自发光："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "emissive_upload_fee",
+          "body": [
+            {
+              "source": "\n      No upload fee\n    ",
+              "translation": "免上传费"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "emissive_tint_lbl",
+          "body": [
+            {
+              "source": "\n      Tint\n    ",
+              "translation": "色调"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "normal_texture_pnl",
+      "children": [
+        {
+          "tag": "text",
+          "name": "normal_lbl",
+          "body": [
+            {
+              "source": "\n      Normal:\n    ",
+              "translation": "法线："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "normal_upload_fee",
+          "body": [
+            {
+              "source": "\n      No upload fee\n    ",
+              "translation": "免上传费"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

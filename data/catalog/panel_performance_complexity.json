@@ -1,0 +1,114 @@
+{
+  "tag": "panel",
+  "name": "panel_performance_complexity",
+  "children": [
+    {
+      "tag": "text",
+      "name": "back_lbl",
+      "body": [
+        {
+          "source": "\n    Back\n  ",
+          "translation": "返回"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "attachments_title",
+      "body": [
+        {
+          "source": "\n    Avatar attachment complexity \n  ",
+          "translation": "虚拟形象附件复杂度"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "tot_att_count",
+      "body": [
+        {
+          "source": "\n   Total: 50 (120000.10μs)\n  ",
+          "translation": "总计：50（120000.10μs）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "attachments_desc1",
+      "body": [
+        {
+          "source": "\n  Attachments make your avatar more complex and slower to render. \n  ",
+          "translation": "附件会增加虚拟形象的复杂度，并降低渲染速度。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "attachments_desc2",
+      "body": [
+        {
+          "source": "\nThis screen allows you to view the attachments of your own avatar.\n  ",
+          "translation": "此界面可查看自己的虚拟形象的附件。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "attachments_desc3",
+      "body": [
+        {
+          "source": "\nYou may remove your own attachments quickly and easily by hitting the 'X'.\n  ",
+          "translation": "单击“X”即可快速轻松地移除自己的附件。"
+        }
+      ]
+    },
+    {
+      "tag": "name_list",
+      "name": "obj_list",
+      "children": [
+        {
+          "tag": "name_list.columns",
+          "name": "art_value",
+          "attributes": {
+            "label": {
+              "source": "Time (μs)",
+              "translation": "时间（μs）"
+            },
+            "tool_tip": {
+              "source": "Time taken to render this attachment (microseconds)",
+              "translation": "渲染此附件所需时间（微秒）"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "complex_value",
+          "attributes": {
+            "label": {
+              "source": "ARC",
+              "translation": "ARC"
+            },
+            "tool_tip": {
+              "source": "Item complexity (ARC)",
+              "translation": "物品复杂度（ARC）"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Attachment name",
+              "translation": "附件名称"
+            },
+            "tool_tip": {
+              "source": "Click the 'X' to detach",
+              "translation": "单击“X”卸下"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

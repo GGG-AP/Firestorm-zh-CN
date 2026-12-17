@@ -1,0 +1,22 @@
+{
+  "tag": "floater",
+  "name": "emojipicker",
+  "attributes": {
+    "title": {
+      "source": "Choose Emoji",
+      "translation": "选择表情符号"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "Dummy",
+      "body": [
+        {
+          "source": "No emoji selected",
+          "translation": "未选择表情符号"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "tag": "panel",
+  "name": "panel_classified_info",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "type_mature",
+      "body": [
+        {
+          "source": "\n    Moderate\n ",
+          "translation": "中度"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "type_pg",
+      "body": [
+        {
+          "source": "\n    General Content\n ",
+          "translation": "普通内容"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "l$_price",
+      "body": [
+        {
+          "source": "\n    L$[PRICE]\n ",
+          "translation": "L$[PRICE]"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "click_through_text_fmt",
+      "body": [
+        {
+          "source": "\n    [TELEPORT] teleport, [MAP] map, [PROFILE] profile\n ",
+          "translation": "[TELEPORT] 传送，[MAP] 地图，[PROFILE] 个人资料"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "auto_renew_on",
+      "body": [
+        {
+          "source": "\n    Enabled\n ",
+          "translation": "已启用"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "auto_renew_off",
+      "body": [
+        {
+          "source": "\n    Disabled\n ",
+          "translation": "已禁用"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_container",
+      "name": "profile_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "scroll_content_panel",
+          "children": [
+            {
+              "tag": "text_editor",
+              "name": "creation_date",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Creation date",
+                  "translation": "创建日期"
+                }
+              }
+            },
+            {
+              "tag": "text_editor",
+              "name": "price_for_listing",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Price for listing.",
+                  "translation": "刊登价格。"
+                }
+              }
+            },
+            {
+              "tag": "layout_stack",
+              "name": "descr_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "clickthrough_layout_panel",
+                  "children": [
+                    {
+                      "tag": "text_editor",
+                      "name": "click_through_text",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Click through data",
+                          "translation": "点击数据"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "buttons",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "layout_stack1",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "layout_panel1",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "teleport_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Teleport",
+                      "translation": "传送"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "show_on_map_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "show_on_map_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Map",
+                      "translation": "地图"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

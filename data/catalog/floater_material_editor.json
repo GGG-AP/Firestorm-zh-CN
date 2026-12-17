@@ -1,0 +1,92 @@
+{
+  "tag": "floater",
+  "name": "material editor",
+  "children": [
+    {
+      "tag": "string",
+      "name": "no_upload_fee_string",
+      "body": [
+        {
+          "source": "no upload fee",
+          "translation": "无上传费用"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "upload_fee_string",
+      "body": [
+        {
+          "source": "L$[FEE] upload fee",
+          "translation": "上传费用 L$[FEE]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "material_override_title",
+      "body": [
+        {
+          "source": "Editing Material",
+          "translation": "编辑材质"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "button_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "unsaved_changes",
+          "body": [
+            {
+              "source": "\n      Unsaved changes\n    ",
+              "translation": "未保存的更改"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "save",
+          "attributes": {
+            "label": {
+              "source": "Save",
+              "translation": "保存"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "save_as",
+          "attributes": {
+            "label": {
+              "source": "Save As...",
+              "translation": "另存为…"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "total_upload_fee",
+          "body": [
+            {
+              "source": "\n      Total upload fee: L$ [FEE]\n    ",
+              "translation": "上传费用合计：L$ [FEE]"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "cancel",
+          "attributes": {
+            "label": {
+              "source": "Cancel",
+              "translation": "取消"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

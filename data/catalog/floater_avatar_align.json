@@ -1,0 +1,120 @@
+{
+  "tag": "floater",
+  "name": "avatar_align",
+  "attributes": {
+    "title": {
+      "source": "Compass",
+      "translation": "指南针"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "btn_rotate_left_10",
+      "attributes": {
+        "tool_tip": {
+          "source": "Rotate your avatar 10° to the left",
+          "translation": "将角色向左旋转 10°"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_rotate_left_1",
+      "attributes": {
+        "tool_tip": {
+          "source": "Rotate your avatar 1° to the left",
+          "translation": "将角色向左旋转 1°"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_rotate_right_1",
+      "attributes": {
+        "tool_tip": {
+          "source": "Rotate your avatar 1° to the right",
+          "translation": "将角色向右旋转 1°"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_rotate_right_10",
+      "attributes": {
+        "tool_tip": {
+          "source": "Rotate your avatar 10° to the right",
+          "translation": "将角色向右旋转 10°"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_rotate_left_90",
+      "attributes": {
+        "tool_tip": {
+          "source": "Rotate your avatar 90° to the left",
+          "translation": "将角色向左旋转 90°"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_rotate_left_45",
+      "attributes": {
+        "tool_tip": {
+          "source": "Rotate your avatar 45° to the left",
+          "translation": "将角色向左旋转 45°"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_rotate_right_45",
+      "attributes": {
+        "tool_tip": {
+          "source": "Rotate your avatar 45° to the right",
+          "translation": "将角色向右旋转 45°"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_rotate_right_90",
+      "attributes": {
+        "tool_tip": {
+          "source": "Rotate your avatar 90° to the right",
+          "translation": "将角色向右旋转 90°"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_nearest",
+      "attributes": {
+        "label": {
+          "source": "To nearest cardinal",
+          "translation": "转向最近的正方向"
+        },
+        "tool_tip": {
+          "source": "Rotate your avatar towards nearest cardinal",
+          "translation": "将角色转向最近的正方向"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_avatar",
+      "attributes": {
+        "label": {
+          "source": "Face nearest avatar",
+          "translation": "面向最近的角色"
+        },
+        "tool_tip": {
+          "source": "Face towards the nearest avatar",
+          "translation": "将角色转向最近的角色的方向"
+        }
+      }
+    }
+  ]
+}

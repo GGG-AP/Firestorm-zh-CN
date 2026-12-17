@@ -1,0 +1,290 @@
+{
+  "tag": "panel",
+  "name": "panel_login",
+  "children": [
+    {
+      "tag": "string",
+      "name": "ServerComboTooltip",
+      "body": [
+        {
+          "source": "\n    An existing grid or a grid URI\n  ",
+          "translation": "现有的网格或网格 URI"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "login_widgets",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "login",
+          "children": [
+            {
+              "tag": "text",
+              "name": "log_in_text",
+              "body": [
+                {
+                  "source": "\n        LOG IN\n      ",
+                  "translation": "登录"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "username_text",
+              "body": [
+                {
+                  "source": "\n        Username:\n      ",
+                  "translation": "用户名："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "remove_user_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Remove this username",
+                  "translation": "移除此用户名"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "username_combo",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The account name you chose when you registered, like bobsmith420 or Steller Sunshine",
+                  "translation": "您注册时选择的账户名，例如 bobsmith420 或 Steller Sunshine"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "password_text",
+              "body": [
+                {
+                  "source": "\n        Password:\n      ",
+                  "translation": "密码："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "start_location_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "start_location_text",
+              "body": [
+                {
+                  "source": "\n        Start at:\n      ",
+                  "translation": "起始位置："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "start_location_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "MyLastLocation",
+                  "attributes": {
+                    "label": {
+                      "source": "Last location",
+                      "translation": "上次位置"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "MyHome",
+                  "attributes": {
+                    "label": {
+                      "source": "Home",
+                      "translation": "家"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "grid_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "grid_builder_text",
+              "body": [
+                {
+                  "source": "\n      + Click to add more grids\n      ",
+                  "translation": "+ 点击添加更多网格"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "grid_login_text",
+              "body": [
+                {
+                  "source": "\n        Log into Grid:\n      ",
+                  "translation": "登录到网格："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "links_login_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "create_new_account_text",
+              "body": [
+                {
+                  "source": "\n        Create an account\n      ",
+                  "translation": "创建账户"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "forgot_password_text",
+              "body": [
+                {
+                  "source": "\n        Forgot your username or password?\n      ",
+                  "translation": "忘记用户名或密码？"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "connect_btn",
+              "attributes": {
+                "label": {
+                  "source": "Log In",
+                  "translation": "登录"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "remember_username_check",
+              "attributes": {
+                "label": {
+                  "source": "Remember username",
+                  "translation": "记住用户名"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "remember_check",
+              "attributes": {
+                "label": {
+                  "source": "Remember password",
+                  "translation": "记住密码"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "password_show_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show password text",
+                  "translation": "显示密码文本"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "password_hide_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Hide password text",
+                  "translation": "隐藏密码文本"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "mode_selection",
+          "children": [
+            {
+              "tag": "text",
+              "name": "mode_selection_text",
+              "body": [
+                {
+                  "source": "\n        SELECT MODE\n      ",
+                  "translation": "选择模式"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "mode_combo",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Select which style of viewer you are most familiar with to set your defaults to appropriately.",
+                  "translation": "选择你最熟悉的查看器样式，以便正确设置默认值。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Phoenix",
+                  "attributes": {
+                    "label": {
+                      "source": "Phoenix",
+                      "translation": "Phoenix"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Modern",
+                  "attributes": {
+                    "label": {
+                      "source": "Modern",
+                      "translation": "现代"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Hybrid",
+                  "attributes": {
+                    "label": {
+                      "source": "Hybrid",
+                      "translation": "混合"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Text",
+                  "attributes": {
+                    "label": {
+                      "source": "Text",
+                      "translation": "文本"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

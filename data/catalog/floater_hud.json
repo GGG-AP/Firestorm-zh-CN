@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_hud",
+  "attributes": {
+    "title": {
+      "source": "Tutorial",
+      "translation": "教程"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "tag": "floater",
+  "name": "fs_partial_inventory",
+  "attributes": {
+    "title": {
+      "source": "Inventory",
+      "translation": "物品栏"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "title",
+      "body": [
+        {
+          "source": "Inventory: [FOLDERNAME]",
+          "translation": "物品栏：[FOLDERNAME]"
+        }
+      ]
+    },
+    {
+      "tag": "filter_editor",
+      "name": "flt_search",
+      "attributes": {
+        "label": {
+          "source": "Filter inventory folder",
+          "translation": "筛选物品栏文件夹"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "tag": "panel",
+  "name": "panel_snapshot_profile",
+  "children": [
+    {
+      "tag": "text",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n        Profile\n    ",
+          "translation": "个人资料"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "profile_size_combo",
+      "attributes": {
+        "label": {
+          "source": "Resolution",
+          "translation": "分辨率"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "CurrentWindow",
+          "attributes": {
+            "label": {
+              "source": "Current Window",
+              "translation": "当前窗口"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "640x480",
+          "attributes": {
+            "label": {
+              "source": "640x480",
+              "translation": "640x480"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "800x600",
+          "attributes": {
+            "label": {
+              "source": "800x600",
+              "translation": "800x600"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1024x768",
+          "attributes": {
+            "label": {
+              "source": "1024x768",
+              "translation": "1024x768"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Custom",
+          "attributes": {
+            "label": {
+              "source": "Custom",
+              "translation": "自定义"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "profile_snapshot_width",
+      "attributes": {
+        "label": {
+          "source": "Width x Height",
+          "translation": "宽度 x 高度"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "profile_keep_aspect_check",
+      "attributes": {
+        "label": {
+          "source": "Constrain proportions",
+          "translation": "锁定比例"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "caption_label",
+      "body": [
+        {
+          "source": "\n        Caption:\n    ",
+          "translation": "说明文字："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "add_location_cb",
+      "attributes": {
+        "label": {
+          "source": "Include location",
+          "translation": "包含位置信息"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "▶ Selection",
+          "translation": "▶ 选择"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "post_btn",
+      "attributes": {
+        "label": {
+          "source": "Post",
+          "translation": "发布"
+        }
+      }
+    }
+  ]
+}

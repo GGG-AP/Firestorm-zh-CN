@@ -1,0 +1,162 @@
+{
+  "tag": "panel",
+  "name": "Media Settings General",
+  "attributes": {
+    "label": {
+      "source": "General",
+      "translation": "常规"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "home_label",
+      "body": [
+        {
+          "source": "\n    Home Page:\n  ",
+          "translation": "主页："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "home_fails_whitelist_label",
+      "body": [
+        {
+          "source": "\n    (This page does not pass the specified whitelist)\n  ",
+          "translation": "（此页面未通过指定的白名单）"
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "home_url",
+      "attributes": {
+        "tool_tip": {
+          "source": "The home page for this media source",
+          "translation": "此媒体来源的主页"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "preview_label",
+      "body": [
+        {
+          "source": "\n    Preview\n  ",
+          "translation": "预览"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "current_url_label",
+      "body": [
+        {
+          "source": "\n    Current Page:\n  ",
+          "translation": "当前页面："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "current_url",
+      "attributes": {
+        "tool_tip": {
+          "source": "The current page for this media source",
+          "translation": "此媒体来源的当前页面"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "current_url_reset_btn",
+      "attributes": {
+        "label": {
+          "source": "Reset",
+          "translation": "重置"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "auto_loop",
+      "attributes": {
+        "label": {
+          "source": "Auto Loop",
+          "translation": "自动循环"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "first_click_interact",
+      "attributes": {
+        "label": {
+          "source": "First Click Interacts",
+          "translation": "首次点击进行交互"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "auto_zoom",
+      "attributes": {
+        "label": {
+          "source": "Auto Zoom",
+          "translation": "自动缩放"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "auto_play",
+      "attributes": {
+        "label": {
+          "source": "Auto Play Media",
+          "translation": "自动播放媒体"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "media_setting_note",
+      "body": [
+        {
+          "source": "\n    Note: Residents can override this setting\n  ",
+          "translation": "注意：居民可以覆盖此设置"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "auto_scale",
+      "attributes": {
+        "label": {
+          "source": "Auto Scale Media on Face of Object",
+          "translation": "在物件表面自动缩放媒体"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "size_label",
+      "body": [
+        {
+          "source": "\n    Size:\n  ",
+          "translation": "尺寸："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "X_label",
+      "body": [
+        {
+          "source": "\n\tX\n  ",
+          "translation": "X"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "tag": "panel",
+  "name": "Experiences",
+  "attributes": {
+    "label": {
+      "source": "Experiences",
+      "translation": "体验"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "trusted_estate_text",
+      "body": [
+        {
+          "source": "\nAny Experience may be Key.\nKey Experiences have permission to run on this estate.\n\nAdditionally, if the estate does not allow public access, Residents participating in any Key Experience may enter the estate and can remain as long as they are in a Key Experience.\n   ",
+          "translation": "任何体验都可以成为关键体验。\n关键体验有权在此领地运行。\n\n此外，如果领地不允许公众访问，参与任何关键体验的居民仍可进入该领地，并可在仍有参与关键体验期间停留。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "allowed_estate_text",
+      "body": [
+        {
+          "source": "\nOnly Experiences that are Land-Scope may be Allowed.\n\nAllowed Experiences have permission to run on this estate.\n   ",
+          "translation": "只有土地范围的体验可以设为允许。\n\n允许的体验有权在此领地运行。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "blocked_estate_text",
+      "body": [
+        {
+          "source": "\nOnly Grid-Scope Experiences may be Blocked.\n      \nBlocked Experiences may not run on this estate.\n   ",
+          "translation": "只有网格范围的体验可以被阻止。\n      \n被阻止的体验不得在此领地运行。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "estate_caption",
+      "body": [
+        {
+          "source": "\n      Changes to settings on this tab will affect all regions in the estate.\n   ",
+          "translation": "更改此选项卡上的设置将影响该领地中的所有区域。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "allowed_parcel_text",
+      "body": [
+        {
+          "source": "Only Experiences that are Land-Scope may be Allowed.\n      \nAllowed Experiences have permission to run on this parcel if they are not Blocked by the estate.\n   ",
+          "translation": "只有土地范围的体验可以设为允许。\n      \n允许的体验若未被领地阻止，则有权在此地块运行。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "blocked_parcel_text",
+      "body": [
+        {
+          "source": "Any Resident Experience may be Blocked.\n      \nBlocked Experiences may not run on this parcel.\n   ",
+          "translation": "任何居民体验都可以被阻止。\n      \n被阻止的体验不得在此地块运行。"
+        }
+      ]
+    }
+  ]
+}

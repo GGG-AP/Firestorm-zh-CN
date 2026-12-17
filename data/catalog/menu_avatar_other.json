@@ -1,0 +1,298 @@
+{
+  "tag": "context_menu",
+  "name": "Avatar Pie",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Profile...",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add Friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Give Calling Card",
+      "attributes": {
+        "label": {
+          "source": "Give Calling Card",
+          "translation": "赠送名片"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set",
+          "translation": "添加到联系人分组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Send IM...",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "即时消息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Call",
+      "attributes": {
+        "label": {
+          "source": "Call",
+          "translation": "呼叫"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Invite...",
+      "attributes": {
+        "label": {
+          "source": "Invite to Group",
+          "translation": "邀请加入群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Face towards avatar",
+      "attributes": {
+        "label": {
+          "source": "Face towards avatar",
+          "translation": "面向该角色"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Reset Skeleton",
+      "attributes": {
+        "label": {
+          "source": "Reset Skeleton",
+          "translation": "重置骨架"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Reset Skeleton And Animations",
+      "attributes": {
+        "label": {
+          "source": "Reset Skeleton And Animations",
+          "translation": "重置骨架和动画"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Reset Mesh LOD",
+      "attributes": {
+        "label": {
+          "source": "Reset Mesh LOD",
+          "translation": "重置网格 LOD"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Remove",
+      "attributes": {
+        "label": {
+          "source": "Annoyance",
+          "translation": "烦扰"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Avatar Mute",
+          "attributes": {
+            "label": {
+              "source": "Block",
+              "translation": "屏蔽"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Avatar Unmute",
+          "attributes": {
+            "label": {
+              "source": "Unblock",
+              "translation": "取消屏蔽"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "abuse",
+          "attributes": {
+            "label": {
+              "source": "Report",
+              "translation": "举报"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Freeze...",
+          "attributes": {
+            "label": {
+              "source": "Freeze",
+              "translation": "冻结"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Eject...",
+          "attributes": {
+            "label": {
+              "source": "Eject",
+              "translation": "驱逐"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Dump XML",
+      "attributes": {
+        "label": {
+          "source": "Dump XML",
+          "translation": "转储 XML"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Zoom In",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pay...",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Derender",
+      "attributes": {
+        "label": {
+          "source": "Derender",
+          "translation": "隐藏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "DerenderPermanent",
+      "attributes": {
+        "label": {
+          "source": "Derender + Blacklist",
+          "translation": "隐藏并加入黑名单"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "ScriptInfo",
+      "attributes": {
+        "label": {
+          "source": "Script Info",
+          "translation": "脚本信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Debug...",
+      "attributes": {
+        "label": {
+          "source": "Show Textures",
+          "translation": "显示纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Texture Refresh",
+      "attributes": {
+        "label": {
+          "source": "Texture Refresh",
+          "translation": "刷新纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "AlwaysRenderFully",
+      "attributes": {
+        "label": {
+          "source": "Always Display Full Detail",
+          "translation": "始终显示完整细节"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "DoNotRender",
+      "attributes": {
+        "label": {
+          "source": "Never Display Full Detail",
+          "translation": "从不显示完整细节"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RenderNormally",
+      "attributes": {
+        "label": {
+          "source": "Remove From Display Exceptions",
+          "translation": "从显示例外中移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Mute Particle",
+      "attributes": {
+        "label": {
+          "source": "Block Particle Owner",
+          "translation": "屏蔽粒子所有者"
+        }
+      }
+    }
+  ]
+}

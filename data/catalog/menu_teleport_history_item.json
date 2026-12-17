@@ -1,0 +1,56 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Teleport History Item Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Teleport",
+      "attributes": {
+        "label": {
+          "source": "Teleport",
+          "translation": "传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "More Information",
+      "attributes": {
+        "label": {
+          "source": "View",
+          "translation": "查看"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_on_map",
+      "attributes": {
+        "label": {
+          "source": "Show on map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "CopyToClipboard",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl",
+          "translation": "复制 SLurl"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_from_history",
+      "attributes": {
+        "label": {
+          "source": "Remove from history",
+          "translation": "从历史记录中移除"
+        }
+      }
+    }
+  ]
+}

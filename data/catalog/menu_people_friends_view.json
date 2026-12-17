@@ -1,0 +1,66 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_group_plus",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by Name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_username",
+      "attributes": {
+        "label": {
+          "source": "Sort by Username",
+          "translation": "按用户名排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_status",
+      "attributes": {
+        "label": {
+          "source": "Sort by Status",
+          "translation": "按状态排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "view_icons",
+      "attributes": {
+        "label": {
+          "source": "View People Icons",
+          "translation": "显示角色图标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "view_permissions",
+      "attributes": {
+        "label": {
+          "source": "View Permissions Granted",
+          "translation": "查看已授予的权限"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "view_conversation",
+      "attributes": {
+        "label": {
+          "source": "View Conversation Log...",
+          "translation": "查看对话记录..."
+        }
+      }
+    }
+  ]
+}

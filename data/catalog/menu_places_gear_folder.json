@@ -1,0 +1,106 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_folder_gear",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "add_landmark",
+      "attributes": {
+        "label": {
+          "source": "Landmark current location",
+          "translation": "将当前位置设为地标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_folder",
+      "attributes": {
+        "label": {
+          "source": "Create subfolder",
+          "translation": "创建子文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "restore_item",
+      "attributes": {
+        "label": {
+          "source": "Restore Item",
+          "translation": "还原项目"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "cut",
+      "attributes": {
+        "label": {
+          "source": "Cut",
+          "translation": "剪切"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_folder",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rename",
+      "attributes": {
+        "label": {
+          "source": "Rename",
+          "translation": "重命名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "expand",
+      "attributes": {
+        "label": {
+          "source": "Expand",
+          "translation": "展开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "collapse",
+      "attributes": {
+        "label": {
+          "source": "Collapse",
+          "translation": "折叠"
+        }
+      }
+    }
+  ]
+}

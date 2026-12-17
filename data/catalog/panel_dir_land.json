@@ -1,0 +1,254 @@
+{
+  "tag": "panel",
+  "name": "panel_dir_land",
+  "attributes": {
+    "label": {
+      "source": "Land Sales",
+      "translation": "土地出售"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "searching_text",
+      "body": [
+        {
+          "source": "\n        Searching...\n    ",
+          "translation": "正在搜索..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "not_found_text",
+      "body": [
+        {
+          "source": "\n        None found.\n    ",
+          "translation": "未找到结果。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "found_text",
+      "body": [
+        {
+          "source": "\n        [COUNT] found.\n    ",
+          "translation": "找到 [COUNT] 条结果。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "find",
+      "body": [
+        {
+          "source": "\n        Enter search terms:\n    ",
+          "translation": "输入搜索词："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "type",
+      "children": [
+        {
+          "tag": "combo_item",
+          "name": "AllTypes",
+          "attributes": {
+            "label": {
+              "source": "All Types",
+              "translation": "所有类型"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Auction",
+          "attributes": {
+            "label": {
+              "source": "Auction",
+              "translation": "拍卖"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "MainlandSales",
+          "attributes": {
+            "label": {
+              "source": "For Sale - Mainland",
+              "translation": "待售 - 主大陆"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "EstateSales",
+          "attributes": {
+            "label": {
+              "source": "For Sale - Estate",
+              "translation": "待售 - 领地"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_general",
+      "attributes": {
+        "tool_tip": {
+          "source": "General",
+          "translation": "普通"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_moderate",
+      "attributes": {
+        "tool_tip": {
+          "source": "Moderate",
+          "translation": "中度"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_adult",
+      "attributes": {
+        "tool_tip": {
+          "source": "Adult",
+          "translation": "成人"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "pricecheck",
+      "attributes": {
+        "label": {
+          "source": "Price ≤ ",
+          "translation": "价格 ≤"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "pricecheck_symbol",
+      "body": [
+        {
+          "source": "\n        L$\n    ",
+          "translation": "L$"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "areacheck",
+      "attributes": {
+        "label": {
+          "source": "Area ≥ ",
+          "translation": "面积 ≥"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "areacheck_symbol",
+      "body": [
+        {
+          "source": "\n        m²\n    ",
+          "translation": "m²"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Search",
+      "attributes": {
+        "label": {
+          "source": "Search",
+          "translation": "搜索"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "results",
+      "children": [
+        {
+          "tag": "column",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "landtype",
+          "attributes": {
+            "label": {
+              "source": "Type",
+              "translation": "类型"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "price",
+          "attributes": {
+            "label": {
+              "source": "L$ Price",
+              "translation": "L$ 价格"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "area",
+          "attributes": {
+            "label": {
+              "source": "Area",
+              "translation": "面积"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "per_meter",
+          "attributes": {
+            "label": {
+              "source": "L$/m²",
+              "translation": "L$/m²"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "prev_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Previous page",
+          "translation": "上一页"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "next_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Next page",
+          "translation": "下一页"
+        }
+      }
+    }
+  ]
+}

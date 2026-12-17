@@ -1,0 +1,116 @@
+{
+  "tag": "toggleable_menu",
+  "name": "profile_overflow_menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "call",
+      "attributes": {
+        "label": {
+          "source": "Call",
+          "translation": "呼叫"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_to_contact_set",
+      "attributes": {
+        "label": {
+          "source": "Add to Contact Set",
+          "translation": "添加到联系人分组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_name_to_clipboard",
+      "attributes": {
+        "label": {
+          "source": "Copy Name",
+          "translation": "复制名称"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_uri_to_clipboard",
+      "attributes": {
+        "label": {
+          "source": "Copy URI",
+          "translation": "复制 URI"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_key_to_clipboard",
+      "attributes": {
+        "label": {
+          "source": "Copy UUID / Agent Key",
+          "translation": "复制 UUID / 角色密钥"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "kick",
+      "attributes": {
+        "label": {
+          "source": "Kick",
+          "translation": "踢出"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "freeze",
+      "attributes": {
+        "label": {
+          "source": "Freeze",
+          "translation": "冻结"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "unfreeze",
+      "attributes": {
+        "label": {
+          "source": "Unfreeze",
+          "translation": "解冻"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "csr",
+      "attributes": {
+        "label": {
+          "source": "CSR",
+          "translation": "CSR"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "report",
+      "attributes": {
+        "label": {
+          "source": "Report",
+          "translation": "举报"
+        }
+      }
+    }
+  ]
+}

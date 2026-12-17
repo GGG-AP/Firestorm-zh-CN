@@ -1,0 +1,90 @@
+{
+  "tag": "floater",
+  "name": "Display Name",
+  "attributes": {
+    "title": {
+      "source": "Change Display Name",
+      "translation": "更改显示名"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "info_text",
+      "body": [
+        {
+          "source": "\n      Your display name is what other people see above your head. It is different from your login name. You can change it once a week.\n    ",
+          "translation": "显示名是其他人看到您头顶上显示的名称，与您的登录名不同。您每周可以更改一次。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "lockout_text",
+      "body": [
+        {
+          "source": "\n\t\tYou cannot change your Display Name until:\n[TIME].\n\t",
+          "translation": "您暂时无法更改显示名，直到：\n[TIME]。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "set_name_label",
+      "body": [
+        {
+          "source": "\n      New Display Name:\n    ",
+          "translation": "新显示名："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "name_confirm_label",
+      "body": [
+        {
+          "source": "\n      Type your new name again to confirm:\n    ",
+          "translation": "请再次输入新名称以确认："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "reset_btn",
+      "attributes": {
+        "label": {
+          "source": "Reset",
+          "translation": "重置"
+        },
+        "tool_tip": {
+          "source": "Use Username as a Display Name",
+          "translation": "将用户名用作显示名"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "save_btn",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        },
+        "tool_tip": {
+          "source": "Save your new Display Name",
+          "translation": "保存新的显示名"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "tag": "panel",
+  "name": "panel_ls_people",
+  "attributes": {
+    "label": {
+      "source": "People",
+      "translation": "用户"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_ls_input",
+      "children": [
+        {
+          "tag": "text",
+          "name": "search_text",
+          "body": [
+            {
+              "source": "\n\t\t\tEnter search terms:\n\t\t",
+              "translation": "输入搜索词："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_ls_scrolllist",
+      "children": [
+        {
+          "tag": "fs_scroll_list",
+          "name": "search_results_people",
+          "children": [
+            {
+              "tag": "columns",
+              "name": "username",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "姓名"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "people_back",
+          "attributes": {
+            "label": {
+              "source": "Back",
+              "translation": "上一页"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "people_next",
+          "attributes": {
+            "label": {
+              "source": "Next",
+              "translation": "下一页"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

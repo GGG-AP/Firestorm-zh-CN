@@ -1,0 +1,788 @@
+{
+  "tag": "floater",
+  "name": "buy land",
+  "attributes": {
+    "title": {
+      "source": "Buy Land",
+      "translation": "购买土地"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "can_resell",
+      "body": [
+        {
+          "source": "\n        May be resold.\n    ",
+          "translation": "可以转售。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "can_not_resell",
+      "body": [
+        {
+          "source": "\n        May not be resold.\n    ",
+          "translation": "不得转售。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "can_change",
+      "body": [
+        {
+          "source": "\n        May be joined or subdivided.\n    ",
+          "translation": "可以合并或分割。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "can_not_change",
+      "body": [
+        {
+          "source": "\n        May not be joined or subdivided.\n    ",
+          "translation": "不得合并或分割。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "cant_buy_for_group",
+      "body": [
+        {
+          "source": "\n        You do not have permission to buy land for your active group.\n    ",
+          "translation": "你没有权限为当前群组购买土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_land_selected",
+      "body": [
+        {
+          "source": "\n        No land selected.\n    ",
+          "translation": "未选择土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "multiple_parcels_selected",
+      "body": [
+        {
+          "source": "\n        Multiple different parcels selected. \nTry selecting a smaller area.\n    ",
+          "translation": "选择了多个不同的地块。\n请尝试选择较小的区域。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_permission",
+      "body": [
+        {
+          "source": "\n        You do not have permission to buy land for your active group.\n    ",
+          "translation": "你没有权限为当前群组购买土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "parcel_not_for_sale",
+      "body": [
+        {
+          "source": "\n        The selected parcel is not for sale.\n    ",
+          "translation": "所选地块不出售。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "group_already_owns",
+      "body": [
+        {
+          "source": "\n        The group already owns the parcel.\n    ",
+          "translation": "该群组已拥有此地块。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "you_already_own",
+      "body": [
+        {
+          "source": "\n        You already own the parcel.\n    ",
+          "translation": "你已拥有此地块。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "set_to_sell_to_other",
+      "body": [
+        {
+          "source": "\n        The selected parcel is set to sell to another party.\n    ",
+          "translation": "所选地块已设置为向他人出售。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_public_land",
+      "body": [
+        {
+          "source": "\n        The selected area has no public land.\n    ",
+          "translation": "所选区域没有公共土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "not_owned_by_you",
+      "body": [
+        {
+          "source": "\n        Land owned by another Resident is selected. \nTry selecting a smaller area.\n    ",
+          "translation": "所选土地属于其他居民。\n请尝试选择较小的区域。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "processing",
+      "body": [
+        {
+          "source": "\n        Processing your purchase...\n \n(This may take a minute or two.)\n    ",
+          "translation": "正在处理购买...\n \n（这可能需要一两分钟。）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "fetching_error",
+      "body": [
+        {
+          "source": "\n        There has been an error while fetching land buying information.\n    ",
+          "translation": "获取土地购买信息时出错。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "buying_will",
+      "body": [
+        {
+          "source": "\n        Buying this land will:\n    ",
+          "translation": "购买此土地后："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "buying_for_group",
+      "body": [
+        {
+          "source": "\n        Buying land for group will:\n    ",
+          "translation": "为群组购买土地后："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "cannot_buy_now",
+      "body": [
+        {
+          "source": "\n        Cannot buy now:\n    ",
+          "translation": "当前无法购买："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "not_for_sale",
+      "body": [
+        {
+          "source": "\n        Not for sale:\n    ",
+          "translation": "不出售："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "none_needed",
+      "body": [
+        {
+          "source": "\n        none needed\n    ",
+          "translation": "无需"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "must_upgrade",
+      "body": [
+        {
+          "source": "\n        Your account must be upgraded to own land.\n    ",
+          "translation": "账户必须升级后才能拥有土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "cant_own_land",
+      "body": [
+        {
+          "source": "\n        Your account can own land.\n    ",
+          "translation": "账户可以拥有土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "land_holdings",
+      "body": [
+        {
+          "source": "\n        You hold [BUYER] m² of land.\n    ",
+          "translation": "你持有 [BUYER] m² 土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pay_to_for_land",
+      "body": [
+        {
+          "source": "\n        Pay L$ [AMOUNT] to [SELLER] for this land\n    ",
+          "translation": "支付 L$ [AMOUNT] 给 [SELLER]，购买这块土地"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "buy_for_US",
+      "body": [
+        {
+          "source": "\n        Buy L$ [AMOUNT] for approx. [LOCAL_AMOUNT],\n    ",
+          "translation": "购买 L$ [AMOUNT]，约需 [LOCAL_AMOUNT]，"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "parcel_meters",
+      "body": [
+        {
+          "source": "\n        This parcel is [AMOUNT] m²\n    ",
+          "translation": "该地块面积为 [AMOUNT] m²"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "premium_land",
+      "body": [
+        {
+          "source": "\n        This land is premium, and will charge as [AMOUNT] m².\n    ",
+          "translation": "该土地为高级地块，将按 [AMOUNT] m² 计费。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "discounted_land",
+      "body": [
+        {
+          "source": "\n        This land is discounted, and will charge as [AMOUNT] m².\n    ",
+          "translation": "该土地有折扣，将按 [AMOUNT] m² 计费。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "meters_supports_object",
+      "body": [
+        {
+          "source": "\n        [AMOUNT] m²\nsupports [AMOUNT2] objects\n    ",
+          "translation": "[AMOUNT] m²\n支持 [AMOUNT2] 个对象"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "sold_with_objects",
+      "body": [
+        {
+          "source": "\n        sold with objects\n    ",
+          "translation": "含对象出售"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "sold_without_objects",
+      "body": [
+        {
+          "source": "\n        objects not included\n    ",
+          "translation": "不含对象"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "info_price_string",
+      "body": [
+        {
+          "source": "\n        L$ [PRICE]\n(L$ [PRICE_PER_SQM]/m²)\n[SOLD_WITH_OBJECTS]\n    ",
+          "translation": "L$ [PRICE]\n(L$ [PRICE_PER_SQM]/m²)\n[SOLD_WITH_OBJECTS]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "insufficient_land_credits",
+      "body": [
+        {
+          "source": "\n        The group [GROUP] will need sufficient contributed land use credits to cover this parcel before the purchase will complete.\n    ",
+          "translation": "群组 [GROUP] 需要足够的已贡献土地使用额度来覆盖该地块，购买才能完成。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "have_enough_lindens",
+      "body": [
+        {
+          "source": "\n        You have L$ [AMOUNT], which is enough to buy this land.\n    ",
+          "translation": "你有 L$ [AMOUNT]，足以购买这块土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "not_enough_lindens",
+      "body": [
+        {
+          "source": "\n        You have only L$ [AMOUNT], and need L$ [AMOUNT2] more.\n    ",
+          "translation": "你只有 L$ [AMOUNT]，还差 L$ [AMOUNT2]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "balance_left",
+      "body": [
+        {
+          "source": "\n        After the purchase, you will have L$ [AMOUNT] left.\n    ",
+          "translation": "购买后，你还会剩余 L$ [AMOUNT]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "balance_needed",
+      "body": [
+        {
+          "source": "\n        You need to buy at least L$ [AMOUNT] to afford this land.\n    ",
+          "translation": "至少需要购买 L$ [AMOUNT] 才能负担这块土地。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_parcel_selected",
+      "body": [
+        {
+          "source": "\n        (no parcel selected)\n    ",
+          "translation": "（未选择地块）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_name_label",
+      "body": [
+        {
+          "source": "\n        Region:\n    ",
+          "translation": "区域："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_name_text",
+      "body": [
+        {
+          "source": "\n        (unknown)\n    ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_type_label",
+      "body": [
+        {
+          "source": "\n        Type:\n    ",
+          "translation": "类型："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_type_text",
+      "body": [
+        {
+          "source": "\n        (unknown)\n    ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_name_label",
+      "body": [
+        {
+          "source": "\n        Estate:\n    ",
+          "translation": "领地："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_name_text",
+      "body": [
+        {
+          "source": "\n        (unknown)\n    ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_owner_label",
+      "body": [
+        {
+          "source": "\n        Estate Owner:\n    ",
+          "translation": "领地所有者："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_owner_text",
+      "body": [
+        {
+          "source": "\n        (unknown)\n    ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "resellable_changeable_label",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region:\n    ",
+          "translation": "在该区域已购土地："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "resellable_clause",
+      "body": [
+        {
+          "source": "\n        May or may not be resold.\n    ",
+          "translation": "可能可再出售，也可能不可再出售。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "changeable_clause",
+      "body": [
+        {
+          "source": "\n        May or may not be joined or subdivided.\n    ",
+          "translation": "可能可合并或分割，也可能不可合并或分割。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "covenant_text",
+      "body": [
+        {
+          "source": "\n        You must agree to the Estate Covenant:\n    ",
+          "translation": "必须同意领地契约："
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "name": "covenant_editor",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "agree_covenant",
+      "attributes": {
+        "label": {
+          "source": "I Agree to the Covenant Defined Above.",
+          "translation": "我同意上述契约。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "info_parcel_label",
+      "body": [
+        {
+          "source": "\n        Parcel:\n    ",
+          "translation": "地块："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "info_parcel",
+      "body": [
+        {
+          "source": "\n        Scotopteryx 138,204\n    ",
+          "translation": "Scotopteryx 138,204"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "info_size_label",
+      "body": [
+        {
+          "source": "\n        Size:\n    ",
+          "translation": "大小："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "info_size",
+      "body": [
+        {
+          "source": "\n        1024 m²\n    ",
+          "translation": "1024 平方米"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "info_price_label",
+      "body": [
+        {
+          "source": "\n        Price:\n    ",
+          "translation": "价格："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "info_price",
+      "body": [
+        {
+          "source": "\n        L$ 1500\n(L$ 1.1/m²)\nsold with objects\n    ",
+          "translation": "L$ 1500\n（L$ 1.1/平方米）\n随物件一同出售"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "info_action",
+      "body": [
+        {
+          "source": "\n        Buying this land will:\n    ",
+          "translation": "购买这块土地后："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "error_message",
+      "body": [
+        {
+          "source": "\n        Something ain't right.\n    ",
+          "translation": "出了点问题。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "error_web",
+      "attributes": {
+        "label": {
+          "source": "Go to website",
+          "translation": "前往网站"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "account_action",
+      "body": [
+        {
+          "source": "\n        Upgrade you to premium membership.\n    ",
+          "translation": "将你升级为高级会员。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "account_reason",
+      "body": [
+        {
+          "source": "\n        Only premimum members may own land.\n    ",
+          "translation": "只有高级会员才能拥有土地。"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "account_level",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "US$9.95/month,billedmonthly",
+          "attributes": {
+            "label": {
+              "source": "US$9.95/month, billed monthly",
+              "translation": "每月 US$9.95，按月计费"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "US$7.50/month,billedquarterly",
+          "attributes": {
+            "label": {
+              "source": "US$7.50/month, billed quarterly",
+              "translation": "每月 US$7.50，按季度计费"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "US$6.00/month,billedannually",
+          "attributes": {
+            "label": {
+              "source": "US$6.00/month, billed annually",
+              "translation": "每月 US$6.00，按年计费"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "land_use_action",
+      "body": [
+        {
+          "source": "\n        Increase your monthly land use fees to US$ 40/month.\n    ",
+          "translation": "将你的每月土地使用费提高到每月 US$ 40。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "land_use_reason",
+      "body": [
+        {
+          "source": "\n        You hold 1309 m² of land.\nThis parcel is 512 m² of land.\n    ",
+          "translation": "你持有 1309 平方米土地。\n这块地块为 512 平方米土地。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "purchase_action",
+      "body": [
+        {
+          "source": "\n        Pay Joe Resident L$ 4000 for the land\n    ",
+          "translation": "向居民 Joe 支付 L$ 4000 购买该土地"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "currency_reason",
+      "body": [
+        {
+          "source": "\n        You have L$ 2,100.\n    ",
+          "translation": "你有 L$ 2,100。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "currency_action",
+      "body": [
+        {
+          "source": "\n        Buy additional L$\n    ",
+          "translation": "购买更多 L$"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "currency_est",
+      "body": [
+        {
+          "source": "\n        for approx. [LOCAL_AMOUNT]\n    ",
+          "translation": "约需花费 [LOCAL_AMOUNT]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "currency_balance",
+      "body": [
+        {
+          "source": "\n        You have L$ 2,100.\n    ",
+          "translation": "你有 L$ 2,100。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "buy_btn",
+      "attributes": {
+        "label": {
+          "source": "Purchase",
+          "translation": "购买"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "remove_contribution",
+      "attributes": {
+        "label": {
+          "source": "Remove [AMOUNT] m² of contribution from group.",
+          "translation": "从群组移除 [AMOUNT] 平方米的贡献。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

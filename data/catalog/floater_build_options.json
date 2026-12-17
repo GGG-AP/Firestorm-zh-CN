@@ -1,0 +1,82 @@
+{
+  "tag": "floater",
+  "name": "build options floater",
+  "attributes": {
+    "title": {
+      "source": "Grid Options",
+      "translation": "网格选项"
+    }
+  },
+  "children": [
+    {
+      "tag": "spinner",
+      "name": "GridResolution",
+      "attributes": {
+        "label": {
+          "source": "Units (meters)",
+          "translation": "单位（米）"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "GridDrawSize",
+      "attributes": {
+        "label": {
+          "source": "Extents (meters)",
+          "translation": "范围（米）"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "DecimalPrecision",
+      "attributes": {
+        "label": {
+          "source": "Decimal Precision",
+          "translation": "小数位数"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "RotationStep",
+      "attributes": {
+        "label": {
+          "source": "Angle (degrees)",
+          "translation": "角度（度）"
+        },
+        "tool_tip": {
+          "source": "All rotations via rotation tool are constrained to multiples of this unit [Default: 1.0]",
+          "translation": "使用旋转工具进行的所有旋转都限制为此的倍数 [Default: 1.0]"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "GridSubUnit",
+      "attributes": {
+        "label": {
+          "source": "Snap to sub-units",
+          "translation": "吸附到子单元"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "grid_opacity_label",
+      "attributes": {
+        "tool_tip": {
+          "source": "Grid opacity",
+          "translation": "网格不透明度"
+        }
+      },
+      "body": [
+        {
+          "source": "\n            Opacity:\n   ",
+          "translation": "不透明度："
+        }
+      ]
+    }
+  ]
+}

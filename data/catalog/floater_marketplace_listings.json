@@ -1,0 +1,40 @@
+{
+  "tag": "floater",
+  "name": "floater_marketplace_listings",
+  "attributes": {
+    "title": {
+      "source": "Marketplace Listings",
+      "translation": "Marketplace 刊登"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "marketplace_listings_panel",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "background_panel",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "marketplace_listings_inventory_placeholder_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "marketplace_listings_inventory_placeholder_title",
+                  "body": [
+                    {
+                      "source": "\n            Loading...\n        ",
+                      "translation": "正在加载…"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

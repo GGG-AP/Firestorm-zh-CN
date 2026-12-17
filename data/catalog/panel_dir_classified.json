@@ -1,0 +1,234 @@
+{
+  "tag": "panel",
+  "name": "panel_dir_classified",
+  "attributes": {
+    "label": {
+      "source": "Classifieds",
+      "translation": "分类广告"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "searching_text",
+      "body": [
+        {
+          "source": "\n        Searching...\n    ",
+          "translation": "正在搜索..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "not_found_text",
+      "body": [
+        {
+          "source": "\n        None found.\n    ",
+          "translation": "未找到。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "found_text",
+      "body": [
+        {
+          "source": "\n        [COUNT] found.\n    ",
+          "translation": "找到 [COUNT] 条。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "find",
+      "body": [
+        {
+          "source": "\n        Enter search terms:\n    ",
+          "translation": "输入搜索词："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "Category",
+      "children": [
+        {
+          "tag": "combo_item",
+          "name": "AnyCategory",
+          "attributes": {
+            "label": {
+              "source": "Any Category",
+              "translation": "所有类别"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Shopping",
+          "attributes": {
+            "label": {
+              "source": "Shopping",
+              "translation": "购物"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "LandRental",
+          "attributes": {
+            "label": {
+              "source": "Land Rental",
+              "translation": "土地租赁"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "PropertyRental",
+          "attributes": {
+            "label": {
+              "source": "Property Rental",
+              "translation": "房产租赁"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "SpecialAttraction",
+          "attributes": {
+            "label": {
+              "source": "Special Attraction",
+              "translation": "特色景点"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "NewProducts",
+          "attributes": {
+            "label": {
+              "source": "New Products",
+              "translation": "新品"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Employment",
+          "attributes": {
+            "label": {
+              "source": "Employment",
+              "translation": "招聘"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Wanted",
+          "attributes": {
+            "label": {
+              "source": "Wanted",
+              "translation": "求购"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Service",
+          "attributes": {
+            "label": {
+              "source": "Service",
+              "translation": "服务"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Personal",
+          "attributes": {
+            "label": {
+              "source": "Personal",
+              "translation": "个人"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_general",
+      "attributes": {
+        "tool_tip": {
+          "source": "General",
+          "translation": "普通"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_moderate",
+      "attributes": {
+        "tool_tip": {
+          "source": "Moderate",
+          "translation": "中度"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_adult",
+      "attributes": {
+        "tool_tip": {
+          "source": "Adult",
+          "translation": "成人"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "results",
+      "children": [
+        {
+          "tag": "column",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "price",
+          "attributes": {
+            "label": {
+              "source": "Price",
+              "translation": "价格"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "prev_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Previous page",
+          "translation": "上一页"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "next_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Next page",
+          "translation": "下一页"
+        }
+      }
+    }
+  ]
+}

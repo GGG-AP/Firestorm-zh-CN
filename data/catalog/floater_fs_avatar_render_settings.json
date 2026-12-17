@@ -1,0 +1,88 @@
+{
+  "tag": "floater",
+  "name": "avatarrendersettings",
+  "attributes": {
+    "title": {
+      "source": "Avatar Display Exceptions",
+      "translation": "角色显示例外"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "av_render_never",
+      "body": [
+        {
+          "source": "\n\t\tNever\n\t",
+          "translation": "从不"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "av_render_always",
+      "body": [
+        {
+          "source": "\n\t\tAlways\n\t",
+          "translation": "始终"
+        }
+      ]
+    },
+    {
+      "tag": "filter_editor",
+      "name": "filter_input",
+      "attributes": {
+        "label": {
+          "source": "Filter Avatars",
+          "translation": "筛选角色"
+        }
+      }
+    },
+    {
+      "tag": "menu_button",
+      "name": "plus_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Add new person to the list",
+          "translation": "将新角色添加到列表"
+        }
+      }
+    },
+    {
+      "tag": "name_list",
+      "name": "avatar_list",
+      "children": [
+        {
+          "tag": "name_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "render_setting",
+          "attributes": {
+            "label": {
+              "source": "Full detail",
+              "translation": "完整细节"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "close_btn",
+      "attributes": {
+        "label": {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      }
+    }
+  ]
+}

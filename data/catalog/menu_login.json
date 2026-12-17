@@ -1,0 +1,408 @@
+{
+  "tag": "menu_bar",
+  "name": "Login Menu",
+  "children": [
+    {
+      "tag": "menu",
+      "name": "File",
+      "attributes": {
+        "label": {
+          "source": "Viewer",
+          "translation": "查看器"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Preferences...",
+          "attributes": {
+            "label": {
+              "source": "Preferences...",
+              "translation": "首选项…"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Close Window",
+          "attributes": {
+            "label": {
+              "source": "Close Window",
+              "translation": "关闭窗口"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Show Grid Picker",
+          "attributes": {
+            "label": {
+              "source": "Show Grid Picker",
+              "translation": "显示网格选择器"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Quit",
+          "attributes": {
+            "label": {
+              "source": "Exit [APP_NAME]",
+              "translation": "退出 [APP_NAME]"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Help",
+      "attributes": {
+        "label": {
+          "source": "Help",
+          "translation": "帮助"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Wiki",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Wiki",
+              "translation": "Firestorm Wiki"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Troubleshooting",
+          "attributes": {
+            "label": {
+              "source": "Troubleshooting",
+              "translation": "故障排除"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "How To",
+          "attributes": {
+            "label": {
+              "source": "Guidebook",
+              "translation": "指南"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "whitelist_folders",
+          "attributes": {
+            "label": {
+              "source": "Whitelist adviser",
+              "translation": "白名单顾问"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Report Bug",
+          "attributes": {
+            "label": {
+              "source": "Report Problem",
+              "translation": "报告问题"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "About Second Life",
+          "attributes": {
+            "label": {
+              "source": "About [APP_NAME]",
+              "translation": "关于 [APP_NAME]"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "current_grid_help_login",
+          "attributes": {
+            "label": {
+              "source": "[CURRENT_GRID] Help",
+              "translation": "[CURRENT_GRID] 帮助"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "current_grid_about_login",
+          "attributes": {
+            "label": {
+              "source": "About [CURRENT_GRID]",
+              "translation": "关于 [CURRENT_GRID]"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Show Debug Menu",
+      "attributes": {
+        "label": {
+          "source": "Show Debug Menu",
+          "translation": "显示调试菜单"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "Debug",
+      "attributes": {
+        "label": {
+          "source": "Debug",
+          "translation": "调试"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Debug Settings",
+          "attributes": {
+            "label": {
+              "source": "Show Debug Settings",
+              "translation": "显示调试设置"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Color Settings",
+          "attributes": {
+            "label": {
+              "source": "Show Color settings",
+              "translation": "显示颜色设置"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "UI Preview Tool",
+          "attributes": {
+            "label": {
+              "source": "XUI Preview Tool",
+              "translation": "XUI 预览工具"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Fonts",
+          "attributes": {
+            "label": {
+              "source": "Fonts",
+              "translation": "字体"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Show Font Test",
+              "attributes": {
+                "label": {
+                  "source": "Show Font Test",
+                  "translation": "显示字体测试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Fonts",
+              "attributes": {
+                "label": {
+                  "source": "Dump Fonts",
+                  "translation": "转储字体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Font Textures",
+              "attributes": {
+                "label": {
+                  "source": "Dump Font Textures",
+                  "translation": "转储字体纹理"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "UI Tests",
+          "attributes": {
+            "label": {
+              "source": "UI Tests",
+              "translation": "界面测试"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Textbox",
+              "attributes": {
+                "label": {
+                  "source": "Textbox",
+                  "translation": "文本框"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Text Editor",
+              "attributes": {
+                "label": {
+                  "source": "Text Editor",
+                  "translation": "文本编辑器"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Widgets",
+              "attributes": {
+                "label": {
+                  "source": "Widgets",
+                  "translation": "控件"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Inspectors",
+              "attributes": {
+                "label": {
+                  "source": "Inspectors",
+                  "translation": "检查器"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Set Window Size...",
+          "attributes": {
+            "label": {
+              "source": "Set Window Size...",
+              "translation": "设置窗口大小..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "TOS",
+          "attributes": {
+            "label": {
+              "source": "Show TOS",
+              "translation": "显示 TOS"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Critical",
+          "attributes": {
+            "label": {
+              "source": "Show Critical Message",
+              "translation": "显示重要消息"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Media Browser",
+          "attributes": {
+            "label": {
+              "source": "Media Browser",
+              "translation": "媒体浏览器"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Set Logging Level",
+          "attributes": {
+            "label": {
+              "source": "Set Logging Level",
+              "translation": "设置日志级别"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Debug",
+              "attributes": {
+                "label": {
+                  "source": "Debug",
+                  "translation": "调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Info",
+              "attributes": {
+                "label": {
+                  "source": "Info",
+                  "translation": "信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Warning",
+              "attributes": {
+                "label": {
+                  "source": "Warning",
+                  "translation": "警告"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Error",
+              "attributes": {
+                "label": {
+                  "source": "Error",
+                  "translation": "错误"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "None",
+              "attributes": {
+                "label": {
+                  "source": "None",
+                  "translation": "无"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Show Notifications Console",
+          "attributes": {
+            "label": {
+              "source": "Show Notifications Console",
+              "translation": "显示通知控制台"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

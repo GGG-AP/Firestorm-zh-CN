@@ -1,0 +1,36 @@
+{
+  "tag": "floater",
+  "name": "Event",
+  "attributes": {
+    "label": {
+      "source": "Event",
+      "translation": "活动"
+    },
+    "title": {
+      "source": "Event Details",
+      "translation": "活动详情"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "loading_text",
+      "body": [
+        {
+          "source": "\n\t\tLoading...\n\t",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "done_text",
+      "body": [
+        {
+          "source": "\n        Done\n    ",
+          "translation": "完成"
+        }
+      ]
+    }
+  ]
+}

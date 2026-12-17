@@ -1,0 +1,297 @@
+{
+  "tag": "teleport_messages",
+  "children": [
+    {
+      "tag": "message_set",
+      "name": "errors",
+      "children": [
+        {
+          "tag": "message",
+          "name": "invalid_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tTeleport attempts are limited to 6 per minute. If you are having trouble, wait one minute and try teleporting again. If the problem persists, log out and log in again.\n\t\t",
+              "translation": "传送尝试每分钟最多 6 次。如果遇到问题，请等待一分钟后再尝试传送。如果问题仍然存在，请注销并重新登录。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "invalid_region_handoff",
+          "body": [
+            {
+              "source": "\n\t\t\tProblem encountered processing your region crossing. You may need to log back in before you can cross regions.\nIf you continue to get this message, please check the [SUPPORT_SITE].\n\t\t",
+              "translation": "处理你跨区域移动时遇到问题。你可能需要重新登录才能跨区域。\n如果持续收到此消息，请查看 [SUPPORT_SITE]。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "blocked_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tSorry, teleport is currently blocked. Try again in a moment.\nIf you still cannot teleport, please log out and log back in to resolve the problem.\n\t\t",
+              "translation": "抱歉，传送当前已被阻止。请稍后再试。\n如果仍无法传送，请注销并重新登录以解决问题。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "nolandmark_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tSorry, but system was unable to locate landmark destination.\n\t\t",
+              "translation": "抱歉，系统无法找到地标目的地。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "timeout_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tSorry, but system was unable to complete the teleport connection.\nTry again in a moment.\n\t\t",
+              "translation": "抱歉，系统无法完成传送连接。\n请稍后再试。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "NoHelpIslandTP",
+          "body": [
+            {
+              "source": "\nYou cannot teleport back to Welcome Island.\nGo to [http://maps.secondlife.com/secondlife/Firestorm%20Social%20Island/8/6/2701 Firestorm Tutorial] to repeat the tutorial.\n\t\t",
+              "translation": "你无法传送回 Welcome Island。\n请前往 [http://maps.secondlife.com/secondlife/Firestorm%20Social%20Island/8/6/2701 Firestorm Tutorial] 重新学习教程。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "noaccess_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tSorry, you do not have access to that teleport destination.\n\t\t",
+              "translation": "抱歉，你无权进入该传送目的地。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "missing_attach_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tYour attachments have not arrived yet. Try waiting for a few more seconds or log out and back in again before attempting to teleport.\n\t\t",
+              "translation": "你的附件尚未到达。请再等待几秒，或注销并重新登录后再尝试传送。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "too_many_uploads_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tThe asset queue in this region is currently clogged so your teleport request will not be able to succeed in a timely manner. Please try again in a few minutes or go to a less busy area.\n\t\t",
+              "translation": "该区域的资源队列当前堵塞，因此你的传送请求无法及时成功。请几分钟后再试，或前往较不繁忙的区域。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "expired_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tSorry, but the system was unable to complete your teleport request in a timely fashion. Please try again in a few minutes.\n\t\t",
+              "translation": "抱歉，系统无法及时完成你的传送请求。请几分钟后再试。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "expired_region_handoff",
+          "body": [
+            {
+              "source": "\n\t\t\tSorry, but the system was unable to complete your region crossing in a timely fashion. Please try again in a few minutes.\n\t\t",
+              "translation": "抱歉，系统无法及时完成你的跨区域移动。请几分钟后再试。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "preexisting_tport",
+          "body": [
+            {
+              "source": "\n\t\t\tSorry, but the system was unable to start your teleport. Please try again in a few minutes.\n\t\t",
+              "translation": "抱歉，系统无法启动你的传送。请几分钟后再试。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "no_host",
+          "body": [
+            {
+              "source": "\n\t\t\tUnable to find teleport destination. The destination may be temporarily unavailable or no longer exists. Please try again in a few minutes.\n\t\t",
+              "translation": "找不到传送目的地。目的地可能暂时不可用或已不存在。请几分钟后再试。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "no_inventory_host",
+          "body": [
+            {
+              "source": "\n\t\t\tThe inventory system is currently unavailable.\n\t\t",
+              "translation": "物品栏系统当前不可用。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "MustGetAgeRegion",
+          "body": [
+            {
+              "source": "\n      You must be age 18 or over to enter this region.\n    ",
+              "translation": "你必须年满 18 岁才能进入该区域。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "RegionTPSpecialUsageBlocked",
+          "body": [
+            {
+              "source": "\n      Unable to enter region. '[REGION_NAME]' is a Skill Gaming Region, and you must meet certain criteria in order to enter. For details, please review the [http://wiki.secondlife.com/wiki/Linden_Lab_Official:Second_Life_Skill_Gaming_FAQ Skill Gaming FAQ].\n    ",
+              "translation": "无法进入区域。'[REGION_NAME]' 是技巧性博彩区域，你必须符合特定条件才能进入。有关详情，请查看 [http://wiki.secondlife.com/wiki/Linden_Lab_Official:Second_Life_Skill_Gaming_FAQ Skill Gaming FAQ]。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "message_set",
+      "name": "progress",
+      "children": [
+        {
+          "tag": "message",
+          "name": "sending_dest",
+          "body": [
+            {
+              "source": "\n\t\t\tSending to destination.\n\t\t",
+              "translation": "正在发送至目的地。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "redirecting",
+          "body": [
+            {
+              "source": "\n\t\t\tRedirecting to different location.\n\t\t",
+              "translation": "正在重定向到其他位置。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "relaying",
+          "body": [
+            {
+              "source": "\n\t\t\tRelaying to destination.\n\t\t",
+              "translation": "正在中继到目的地。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "sending_home",
+          "body": [
+            {
+              "source": "\n\t\t\tSending home location request.\n\t\t",
+              "translation": "正在发送返回家园位置的请求。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "sending_landmark",
+          "body": [
+            {
+              "source": "\n\t\t\tSending landmark location request.\n\t\t",
+              "translation": "正在发送地标位置请求。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "completing",
+          "body": [
+            {
+              "source": "\n\t\t\tCompleting teleport.\n\t\t",
+              "translation": "正在完成传送。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "completed_from",
+          "body": [
+            {
+              "source": "\n\t\t\tTeleport completed from [T_SLURL]\n\t\t",
+              "translation": "传送已完成，来自 [T_SLURL]"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "resolving",
+          "body": [
+            {
+              "source": "\n\t\t\tResolving destination.\n\t\t",
+              "translation": "正在解析目的地。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "contacting",
+          "body": [
+            {
+              "source": "\n\t\t\tContacting new region.\n\t\t",
+              "translation": "正在连接新区域。"
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "arriving",
+          "body": [
+            {
+              "source": "\n\t\t\tArriving...\n\t\t",
+              "translation": "正在抵达..."
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "requesting",
+          "body": [
+            {
+              "source": "\n\t\t\tRequesting Teleport...\n\t\t",
+              "translation": "正在请求传送..."
+            }
+          ]
+        },
+        {
+          "tag": "message",
+          "name": "pending",
+          "body": [
+            {
+              "source": "\n      Pending Teleport...\n    ",
+              "translation": "传送等待中..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

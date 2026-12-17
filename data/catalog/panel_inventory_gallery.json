@@ -1,0 +1,16 @@
+{
+  "tag": "panel",
+  "name": "Inventory Gallery",
+  "children": [
+    {
+      "tag": "text",
+      "name": "empty_txt",
+      "body": [
+        {
+          "source": "\n    Folder is empty.\n  ",
+          "translation": "文件夹为空。"
+        }
+      ]
+    }
+  ]
+}

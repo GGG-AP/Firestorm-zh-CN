@@ -1,0 +1,82 @@
+{
+  "tag": "floater",
+  "name": "MemLeak",
+  "attributes": {
+    "title": {
+      "source": "Simulate a Memory Leak",
+      "translation": "模拟内存泄漏"
+    }
+  },
+  "children": [
+    {
+      "tag": "spinner",
+      "name": "leak_speed",
+      "attributes": {
+        "label": {
+          "source": "Leaking Speed (bytes per frame):",
+          "translation": "泄漏速度（字节/帧）："
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_leak",
+      "attributes": {
+        "label": {
+          "source": "Max Leaked Memory (MB):",
+          "translation": "最大泄漏内存（MB）："
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "total_leaked_label",
+      "body": [
+        {
+          "source": "\n        Current leaked memory: [SIZE] KB\n    ",
+          "translation": "当前泄漏内存：[SIZE] KB"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "start_btn",
+      "attributes": {
+        "label": {
+          "source": "Start",
+          "translation": "开始"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "stop_btn",
+      "attributes": {
+        "label": {
+          "source": "Stop",
+          "translation": "停止"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "release_btn",
+      "attributes": {
+        "label": {
+          "source": "Release",
+          "translation": "释放"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "close_btn",
+      "attributes": {
+        "label": {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      }
+    }
+  ]
+}

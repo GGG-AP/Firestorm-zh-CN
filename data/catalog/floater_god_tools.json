@@ -1,0 +1,760 @@
+{
+  "tag": "floater",
+  "name": "godtools floater",
+  "attributes": {
+    "title": {
+      "source": "God Tools",
+      "translation": "管理员工具"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "GodTools Tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "grid",
+          "attributes": {
+            "label": {
+              "source": "Grid",
+              "translation": "网格"
+            }
+          },
+          "children": [
+            {
+              "tag": "button",
+              "name": "Flush This Region's Map Visibility Caches",
+              "attributes": {
+                "label": {
+                  "source": "Flush This Region's Map Visibility Caches",
+                  "translation": "刷新此区域的地图可见性缓存"
+                },
+                "label_selected": {
+                  "source": "Flush This Region's Map Visibility Caches",
+                  "translation": "刷新此区域的地图可见性缓存"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "region",
+          "attributes": {
+            "label": {
+              "source": "Region",
+              "translation": "区域"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "Region Name:",
+              "body": [
+                {
+                  "source": "\n                Region Name:\n            ",
+                  "translation": "区域名称："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "check prelude",
+              "attributes": {
+                "label": {
+                  "source": "Prelude",
+                  "translation": "导引区"
+                },
+                "tool_tip": {
+                  "source": "Set this to make the region a prelude",
+                  "translation": "勾选后将此区域设为导引区"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "check fixed sun",
+              "attributes": {
+                "label": {
+                  "source": "Fixed Sun",
+                  "translation": "固定太阳"
+                },
+                "tool_tip": {
+                  "source": "Fix the sun position (like in Region/Estate > Terrain)",
+                  "translation": "固定太阳位置（类似“区域/领地 > 地形”中的设置）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "check reset home",
+              "attributes": {
+                "label": {
+                  "source": "Reset Home On Teleport",
+                  "translation": "传送时重设家位置"
+                },
+                "tool_tip": {
+                  "source": "When Resident teleports out, reset their home to the destination position.",
+                  "translation": "当居民传送离开时，将其家位置重设为传送目的地。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "check visible",
+              "attributes": {
+                "label": {
+                  "source": "Visible",
+                  "translation": "可见"
+                },
+                "tool_tip": {
+                  "source": "Set this to make the region visible to non-gods",
+                  "translation": "勾选后此区域对非管理员可见"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "check damage",
+              "attributes": {
+                "label": {
+                  "source": "Damage",
+                  "translation": "伤害"
+                },
+                "tool_tip": {
+                  "source": "Set this to enable damage in this region",
+                  "translation": "勾选后在此区域启用伤害"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "block dwell",
+              "attributes": {
+                "label": {
+                  "source": "Block Traffic Tracking",
+                  "translation": "阻止流量统计"
+                },
+                "tool_tip": {
+                  "source": "Set this to make the region not compute traffic",
+                  "translation": "勾选后此区域不计算流量"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "block terraform",
+              "attributes": {
+                "label": {
+                  "source": "Block Terraform",
+                  "translation": "禁止地形编辑"
+                },
+                "tool_tip": {
+                  "source": "Set this to disallow people terraforming their land",
+                  "translation": "勾选后禁止用户编辑其土地地形"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "is sandbox",
+              "attributes": {
+                "label": {
+                  "source": "Sandbox",
+                  "translation": "沙盒"
+                },
+                "tool_tip": {
+                  "source": "Toggle whether this is a sandbox region",
+                  "translation": "切换此区域是否为沙盒区域"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Bake Terrain",
+              "attributes": {
+                "label": {
+                  "source": "Bake Terrain",
+                  "translation": "烘焙地形"
+                },
+                "label_selected": {
+                  "source": "Bake Terrain",
+                  "translation": "烘焙地形"
+                },
+                "tool_tip": {
+                  "source": "Save the current terrain as default",
+                  "translation": "将当前地形保存为默认地形"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Revert Terrain",
+              "attributes": {
+                "label": {
+                  "source": "Revert Terrain",
+                  "translation": "还原地形"
+                },
+                "label_selected": {
+                  "source": "Revert Terrain",
+                  "translation": "还原地形"
+                },
+                "tool_tip": {
+                  "source": "Replace the current terrain with default",
+                  "translation": "用默认地形替换当前地形"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Swap Terrain",
+              "attributes": {
+                "label": {
+                  "source": "Swap Terrain",
+                  "translation": "交换地形"
+                },
+                "label_selected": {
+                  "source": "Swap Terrain",
+                  "translation": "交换地形"
+                },
+                "tool_tip": {
+                  "source": "Swap current terrain with default",
+                  "translation": "将当前地形与默认地形交换"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "estate id",
+              "body": [
+                {
+                  "source": "\n                Estate ID:\n            ",
+                  "translation": "领地 ID："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "parent id",
+              "body": [
+                {
+                  "source": "\n                Parent ID:\n            ",
+                  "translation": "父级 ID："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "parentestate",
+              "attributes": {
+                "tool_tip": {
+                  "source": "This is the parent estate for this region",
+                  "translation": "这是本区域的父级领地"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Grid Pos: ",
+              "body": [
+                {
+                  "source": "\n                Grid Pos:\n            ",
+                  "translation": "网格位置："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "gridposx",
+              "attributes": {
+                "tool_tip": {
+                  "source": "This is the grid x position for this region",
+                  "translation": "这是本区域的网格 X 位置"
+                }
+              }
+            },
+            {
+              "tag": "line_editor",
+              "name": "gridposy",
+              "attributes": {
+                "tool_tip": {
+                  "source": "This is the grid y position for this region",
+                  "translation": "这是本区域的网格 Y 位置"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Redirect to Grid: ",
+              "body": [
+                {
+                  "source": "\n                Redirect to Grid:\n            ",
+                  "translation": "重定向到网格："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "billable factor text",
+              "body": [
+                {
+                  "source": "\n                Billable Factor:\n            ",
+                  "translation": "计费系数："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "land cost text",
+              "body": [
+                {
+                  "source": "\n                L$ per m²:\n            ",
+                  "translation": "每平方米 L$："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Refresh",
+              "attributes": {
+                "label": {
+                  "source": "Refresh",
+                  "translation": "刷新"
+                },
+                "label_selected": {
+                  "source": "Refresh",
+                  "translation": "刷新"
+                },
+                "tool_tip": {
+                  "source": "Click here to refresh the above information",
+                  "translation": "点击此处刷新以上信息"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Apply",
+              "attributes": {
+                "label": {
+                  "source": "Apply",
+                  "translation": "应用"
+                },
+                "label_selected": {
+                  "source": "Apply",
+                  "translation": "应用"
+                },
+                "tool_tip": {
+                  "source": "Click here to apply any changes from above",
+                  "translation": "点击此处应用以上更改"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Select Region",
+              "attributes": {
+                "label": {
+                  "source": "Select Region",
+                  "translation": "选择区域"
+                },
+                "label_selected": {
+                  "source": "Select Region",
+                  "translation": "选择区域"
+                },
+                "tool_tip": {
+                  "source": "Select the whole region with the land tool",
+                  "translation": "使用土地工具选择整个区域"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Autosave now",
+              "attributes": {
+                "label": {
+                  "source": "Autosave now",
+                  "translation": "立即自动保存"
+                },
+                "label_selected": {
+                  "source": "Autosave now",
+                  "translation": "立即自动保存"
+                },
+                "tool_tip": {
+                  "source": "Save gzipped state to autosave directory",
+                  "translation": "将 gzip 压缩状态保存到自动保存目录"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "objects",
+          "attributes": {
+            "label": {
+              "source": "Objects",
+              "translation": "物体"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "no_target",
+              "body": [
+                {
+                  "source": "\n                (no target)\n            ",
+                  "translation": "（无目标）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Region Name:",
+              "body": [
+                {
+                  "source": "\n                Region Name:\n            ",
+                  "translation": "区域名称："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "region name",
+              "body": [
+                {
+                  "source": "\n                Welsh\n            ",
+                  "translation": "Welsh"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "disable scripts",
+              "attributes": {
+                "label": {
+                  "source": "Disable Scripts",
+                  "translation": "禁用脚本"
+                },
+                "tool_tip": {
+                  "source": "Set this to disable all scripts in this region",
+                  "translation": "勾选后禁用本区域内的所有脚本"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "disable collisions",
+              "attributes": {
+                "label": {
+                  "source": "Disable Collisions",
+                  "translation": "禁用碰撞"
+                },
+                "tool_tip": {
+                  "source": "Set this to disable non-agent collisions in this region",
+                  "translation": "勾选后禁用本区域内非角色的碰撞"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "disable physics",
+              "attributes": {
+                "label": {
+                  "source": "Disable Physics",
+                  "translation": "禁用物理"
+                },
+                "tool_tip": {
+                  "source": "Set this to disable all physics in this region",
+                  "translation": "勾选后禁用本区域内的所有物理效果"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Apply",
+              "attributes": {
+                "label": {
+                  "source": "Apply",
+                  "translation": "应用"
+                },
+                "label_selected": {
+                  "source": "Apply",
+                  "translation": "应用"
+                },
+                "tool_tip": {
+                  "source": "Click here to apply any changes from above",
+                  "translation": "点击此处应用以上更改"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Set Target",
+              "attributes": {
+                "label": {
+                  "source": "Set Target",
+                  "translation": "设置目标"
+                },
+                "label_selected": {
+                  "source": "Set Target",
+                  "translation": "设置目标"
+                },
+                "tool_tip": {
+                  "source": "Set the target avatar for object deletion",
+                  "translation": "将目标角色设为待删除对象"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "target_avatar_name",
+              "body": [
+                {
+                  "source": "\n                (no target)\n            ",
+                  "translation": "（无目标）"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Delete Target's Scripted Objects On Others Land",
+              "attributes": {
+                "label": {
+                  "source": "Delete Target's Scripted Objects On Others Land",
+                  "translation": "删除目标在他人土地上的脚本物件"
+                },
+                "label_selected": {
+                  "source": "Delete Target's Scripted Objects On Others Land",
+                  "translation": "删除目标在他人土地上的脚本物件"
+                },
+                "tool_tip": {
+                  "source": "Delete all scripted objects owned by the target on land not owned by the target. (no copy) objects will be returned.",
+                  "translation": "删除目标所有位于非目标自有土地上的脚本物件。禁止复制的物件将被退回。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Delete Target's Scripted Objects On *Any* Land",
+              "attributes": {
+                "label": {
+                  "source": "Delete Target's Scripted Objects On *Any* Land",
+                  "translation": "删除目标在*任何*土地上的脚本物件"
+                },
+                "label_selected": {
+                  "source": "Delete Target's Scripted Objects On *Any* Land",
+                  "translation": "删除目标在*任何*土地上的脚本物件"
+                },
+                "tool_tip": {
+                  "source": "Delete all scripted objects owned by the target in this region. (no copy) objects will be returned.",
+                  "translation": "删除本区域内目标拥有的所有脚本物件。禁止复制的物件将被退回。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Delete *ALL* Of Target's Objects",
+              "attributes": {
+                "label": {
+                  "source": "Delete *ALL* Of Target's Objects",
+                  "translation": "删除目标的*全部*物件"
+                },
+                "label_selected": {
+                  "source": "Delete *ALL* Of Target's Objects",
+                  "translation": "删除目标的*全部*物件"
+                },
+                "tool_tip": {
+                  "source": "Delete all objects owned by the target in this region. (no copy) objects will be returned.",
+                  "translation": "删除本区域内目标拥有的所有物件。禁止复制的物件将被退回。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Get Top Colliders",
+              "attributes": {
+                "label": {
+                  "source": "Get Top Colliders",
+                  "translation": "获取碰撞最多的物件"
+                },
+                "label_selected": {
+                  "source": "Get Top Colliders",
+                  "translation": "获取碰撞最多的物件"
+                },
+                "tool_tip": {
+                  "source": "Gets list of objects experiencing the most narrowphase callbacks",
+                  "translation": "获取窄相位回调次数最多的物件列表"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Get Top Scripts",
+              "attributes": {
+                "label": {
+                  "source": "Get Top Scripts",
+                  "translation": "获取占用时间最多的脚本"
+                },
+                "label_selected": {
+                  "source": "Get Top Scripts",
+                  "translation": "获取占用时间最多的脚本"
+                },
+                "tool_tip": {
+                  "source": "Gets list of objects spending the most time running scripts",
+                  "translation": "获取运行脚本耗时最多的物件列表"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Scripts digest",
+              "attributes": {
+                "label": {
+                  "source": "Scripts digest",
+                  "translation": "脚本摘要"
+                },
+                "label_selected": {
+                  "source": "Scripts digest",
+                  "translation": "脚本摘要"
+                },
+                "tool_tip": {
+                  "source": "Gets a list of all scripts and number of occurences of each",
+                  "translation": "获取所有脚本的列表及各脚本的出现次数"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "request",
+          "attributes": {
+            "label": {
+              "source": "Request",
+              "translation": "请求"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "Destination:",
+              "body": [
+                {
+                  "source": "\n                Destination:\n            ",
+                  "translation": "目的地："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "destination",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "item1",
+                  "attributes": {
+                    "label": {
+                      "source": "Selection",
+                      "translation": "选择"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item2",
+                  "attributes": {
+                    "label": {
+                      "source": "Agent Region",
+                      "translation": "角色所在区域"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Request:",
+              "body": [
+                {
+                  "source": "\n                Request:\n            ",
+                  "translation": "请求："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "request",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "item1",
+                  "attributes": {
+                    "label": {
+                      "source": "colliders <steps>",
+                      "translation": "碰撞物件 <steps>"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item2",
+                  "attributes": {
+                    "label": {
+                      "source": "scripts <count>,<optional pattern>",
+                      "translation": "脚本 <count>,<optional pattern>"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item3",
+                  "attributes": {
+                    "label": {
+                      "source": "objects <pattern>",
+                      "translation": "物件 <pattern>"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item4",
+                  "attributes": {
+                    "label": {
+                      "source": "rez <asset_id>",
+                      "translation": "生成 <asset_id>"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Parameter:",
+              "body": [
+                {
+                  "source": "\n                Parameter:\n            ",
+                  "translation": "参数："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Make Request",
+              "attributes": {
+                "label": {
+                  "source": "Make Request",
+                  "translation": "发出请求"
+                },
+                "label_selected": {
+                  "source": "Make Request",
+                  "translation": "发出请求"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

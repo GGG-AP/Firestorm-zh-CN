@@ -1,0 +1,256 @@
+{
+  "tag": "panel",
+  "name": "Debug",
+  "attributes": {
+    "label": {
+      "source": "Debug",
+      "translation": "调试"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "region_text_lbl",
+      "body": [
+        {
+          "source": "\n        Region:\n    ",
+          "translation": "区域："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_text",
+      "body": [
+        {
+          "source": "\n        unknown\n    ",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "disable_scripts_check",
+      "attributes": {
+        "label": {
+          "source": "Disable Scripts",
+          "translation": "禁用脚本"
+        },
+        "tool_tip": {
+          "source": "Disable all scripts in this region",
+          "translation": "禁用此区域中的所有脚本"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "disable_collisions_check",
+      "attributes": {
+        "label": {
+          "source": "Disable Collisions",
+          "translation": "禁用碰撞"
+        },
+        "tool_tip": {
+          "source": "Disable non-avatar collisions in this region",
+          "translation": "禁用此区域中角色以外的碰撞"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "disable_physics_check",
+      "attributes": {
+        "label": {
+          "source": "Disable Physics",
+          "translation": "禁用物理"
+        },
+        "tool_tip": {
+          "source": "Disable all physics in this region",
+          "translation": "禁用此区域中的所有物理效果"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "apply_btn",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "objret_text_lbl",
+      "body": [
+        {
+          "source": "\n        Object Return\n    ",
+          "translation": "退回物件"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "resident_text_lbl",
+      "body": [
+        {
+          "source": "\n        Resident:\n    ",
+          "translation": "居民："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "choose_avatar_btn",
+      "attributes": {
+        "label": {
+          "source": "Choose",
+          "translation": "选择"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "options_text_lbl",
+      "body": [
+        {
+          "source": "\n        Options:\n    ",
+          "translation": "选项："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "return_scripts",
+      "attributes": {
+        "label": {
+          "source": "With scripts",
+          "translation": "包含脚本"
+        },
+        "tool_tip": {
+          "source": "Return only objects which have scripts",
+          "translation": "仅退回包含脚本的物件"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "return_other_land",
+      "attributes": {
+        "label": {
+          "source": "On someone else's land",
+          "translation": "位于他人土地上"
+        },
+        "tool_tip": {
+          "source": "Return only objects which are on land that isn't owned by selected user",
+          "translation": "仅退回位于非所选居民所有土地上的物件"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "return_estate_wide",
+      "attributes": {
+        "label": {
+          "source": "In every region of this estate",
+          "translation": "在此领地的每个区域"
+        },
+        "tool_tip": {
+          "source": "Return objects in all of the regions that make up this estate",
+          "translation": "退回构成此领地的所有区域中的物件"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "return_btn",
+      "attributes": {
+        "label": {
+          "source": "Return",
+          "translation": "退回"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "top_colliders_btn",
+      "attributes": {
+        "label": {
+          "source": "Get Top Colliders...",
+          "translation": "获取碰撞最多物件..."
+        },
+        "tool_tip": {
+          "source": "List of objects experiencing the most potential collisions",
+          "translation": "列出可能发生碰撞最多的物件"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "top_scripts_btn",
+      "attributes": {
+        "label": {
+          "source": "Get Top Scripts...",
+          "translation": "获取脚本耗时最多物件..."
+        },
+        "tool_tip": {
+          "source": "List of objects spending the most time running scripts",
+          "translation": "列出运行脚本耗时最多的物件"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "restart_btn",
+      "attributes": {
+        "label": {
+          "source": "Restart Region",
+          "translation": "重启区域"
+        },
+        "tool_tip": {
+          "source": "Give countdown of selected seconds and restart region",
+          "translation": "按所选秒数倒计时并重启区域"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "label_restart_delay",
+      "body": [
+        {
+          "source": "\n\t\tSeconds:\n\t",
+          "translation": "秒："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "cancel_restart_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel Restart",
+          "translation": "取消重启"
+        },
+        "tool_tip": {
+          "source": "Cancel region restart",
+          "translation": "取消区域重启"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "region_debug_console_btn",
+      "attributes": {
+        "label": {
+          "source": "Region Debug Console",
+          "translation": "区域调试控制台"
+        },
+        "tool_tip": {
+          "source": "Open Region Debug Console",
+          "translation": "打开区域调试控制台"
+        }
+      }
+    }
+  ]
+}

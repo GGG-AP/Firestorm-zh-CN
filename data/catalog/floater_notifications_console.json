@@ -1,0 +1,32 @@
+{
+  "tag": "floater",
+  "name": "notifications_console",
+  "attributes": {
+    "title": {
+      "source": "Notifications Console",
+      "translation": "通知控制台"
+    }
+  },
+  "children": [
+    {
+      "tag": "combo_box",
+      "name": "notification_types",
+      "attributes": {
+        "label": {
+          "source": "Select notification type",
+          "translation": "选择通知类型"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "add_notification",
+      "attributes": {
+        "label": {
+          "source": "Add",
+          "translation": "添加"
+        }
+      }
+    }
+  ]
+}

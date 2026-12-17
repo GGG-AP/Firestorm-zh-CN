@@ -1,0 +1,178 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Chat Options Menu",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "nearby_people",
+      "attributes": {
+        "label": {
+          "source": "Show Radar...",
+          "translation": "显示雷达..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "nearby_voice",
+      "attributes": {
+        "label": {
+          "source": "Show Nearby Voice...",
+          "translation": "显示附近语音..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "block_list",
+      "attributes": {
+        "label": {
+          "source": "Show Block List...",
+          "translation": "显示屏蔽列表..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "plain_text_chat_history",
+      "attributes": {
+        "label": {
+          "source": "Use V1 style chat headers",
+          "translation": "使用 V1 风格的聊天标题"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "chat_header_icons",
+      "attributes": {
+        "label": {
+          "source": "Show profile icons in chat headers",
+          "translation": "在聊天标题中显示个人资料图标"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "font_size",
+      "attributes": {
+        "label": {
+          "source": "Font size...",
+          "translation": "字体大小..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "font_size_small",
+          "attributes": {
+            "label": {
+              "source": "Small",
+              "translation": "小"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "font_size_medium",
+          "attributes": {
+            "label": {
+              "source": "Medium",
+              "translation": "中"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "font_size_large",
+          "attributes": {
+            "label": {
+              "source": "Large",
+              "translation": "大"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "font_size_huge",
+          "attributes": {
+            "label": {
+              "source": "Huge",
+              "translation": "超大"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "typing_chevron",
+      "attributes": {
+        "label": {
+          "source": "Additional chevron (>) as typing indicator",
+          "translation": "输入时显示附加指示符 (>)"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "new_message_notification",
+      "attributes": {
+        "label": {
+          "source": "Show new message notification",
+          "translation": "显示新消息通知"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_chat_bar",
+      "attributes": {
+        "label": {
+          "source": "Show chat bar",
+          "translation": "显示聊天栏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_channel_selection",
+      "attributes": {
+        "label": {
+          "source": "Show channel selection",
+          "translation": "显示频道选择"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_emoji_button",
+      "attributes": {
+        "label": {
+          "source": "Show emoji button",
+          "translation": "显示表情按钮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_send_button",
+      "attributes": {
+        "label": {
+          "source": "Show chat type / send button",
+          "translation": "显示聊天类型/发送按钮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_im_send_button",
+      "attributes": {
+        "label": {
+          "source": "Show send button in IM sessions",
+          "translation": "在即时消息中显示发送按钮"
+        }
+      }
+    }
+  ]
+}

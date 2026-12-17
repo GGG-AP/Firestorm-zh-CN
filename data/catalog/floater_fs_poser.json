@@ -1,0 +1,4724 @@
+{
+  "tag": "floater",
+  "name": "floater_poser",
+  "attributes": {
+    "title": {
+      "source": "Avatar and Animesh Poser",
+      "translation": "角色与 Animesh 姿势器"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "icon_save_query",
+      "body": [
+        {
+          "source": "Info",
+          "translation": "信息"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mPelvis",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mTorso",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mSpine1",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mSpine2",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mChest",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mSpine3",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mSpine4",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mNeck",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHead",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mSkull",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mShoulderLeft",
+      "body": [
+        {
+          "source": "SWAP_ROLL_AND_PITCH NEGATE_ROLL NEGATE_PITCH",
+          "translation": "SWAP_ROLL_AND_PITCH NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mElbowLeft",
+      "body": [
+        {
+          "source": "SWAP_ROLL_AND_PITCH NEGATE_PITCH",
+          "translation": "SWAP_ROLL_AND_PITCH NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mWristLeft",
+      "body": [
+        {
+          "source": "SWAP_ROLL_AND_PITCH NEGATE_PITCH",
+          "translation": "SWAP_ROLL_AND_PITCH NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mWristRight",
+      "body": [
+        {
+          "source": "SWAP_ROLL_AND_PITCH NEGATE_ROLL",
+          "translation": "SWAP_ROLL_AND_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mEyeRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mEyeLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mKneeLeft",
+      "body": [
+        {
+          "source": "NEGATE_PITCH NEGATE_ROLL",
+          "translation": "NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mKneeRight",
+      "body": [
+        {
+          "source": "NEGATE_PITCH NEGATE_ROLL",
+          "translation": "NEGATE_PITCH NEGATE_ROLL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceTeethLower",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceTeethUpper",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceLipCornerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceLipCornerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceLipUpperLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceLipUpperCenter",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceLipUpperRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceLipLowerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceLipLowerCenter",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceLipLowerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEyecornerInnerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEyecornerInnerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEyebrowOuterLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEyebrowOuterRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEyebrowCenterLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEyebrowCenterRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEyebrowInnerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEyebrowInnerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceCheekUpperLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceCheekLowerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceCheekUpperRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceCheekLowerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandThumb1Right",
+      "body": [
+        {
+          "source": "SWAP_ROLL_AND_PITCH NEGATE_PITCH",
+          "translation": "SWAP_ROLL_AND_PITCH NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandThumb2Right",
+      "body": [
+        {
+          "source": "SWAP_ROLL_AND_PITCH NEGATE_PITCH",
+          "translation": "SWAP_ROLL_AND_PITCH NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandThumb3Right",
+      "body": [
+        {
+          "source": "SWAP_ROLL_AND_PITCH NEGATE_PITCH",
+          "translation": "SWAP_ROLL_AND_PITCH NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandIndex1Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandIndex2Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandIndex3Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandMiddle1Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandMiddle2Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandMiddle3Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandRing1Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandRing2Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandRing3Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandPinky1Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandPinky2Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mHandPinky3Right",
+      "body": [
+        {
+          "source": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH",
+          "translation": "SWAP_X2Z_Y2X_Z2Y NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_LEFT_PEC",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_RIGHT_PEC",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_HEAD",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_NECK",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_BELLY",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_CHEST",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_PELVIS",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_UPPER_BACK",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_L_CLAVICLE",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_R_CLAVICLE",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_LEFT_HANDLE",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_RIGHT_HANDLE",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_L_UPPER_ARM",
+      "body": [
+        {
+          "source": "SWAP_X2Y_Y2Z_Z2X NEGATE_PITCH NEGATE_YAW",
+          "translation": "SWAP_X2Y_Y2Z_Z2X NEGATE_PITCH NEGATE_YAW"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_L_UPPER_LEG",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_R_UPPER_LEG",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_L_LOWER_LEG",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_R_LOWER_LEG",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_L_FOOT",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_R_FOOT",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mTail1",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mTail2",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mTail3",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mTail4",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mTail5",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mTail6",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceTongueBase",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceTongueTip",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEar1Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEar2Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEar1Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceEar2Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceNoseBase",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceNoseBridge",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceNoseLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceNoseCenter",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceNoseRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceForeheadLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceForeheadCenter",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_transform_mFaceForeheadRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_PITCH",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mPelvis",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mTorso",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mChest",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mNeck",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHead",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mCollarLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mShoulderLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mElbowLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mWristLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mCollarRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mShoulderRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mElbowRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mWristRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHipLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mKneeLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mAnkleLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFootLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mToeLeft",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHipRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mKneeRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mAnkleRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFootRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mToeRight",
+      "body": [
+        {
+          "source": "NEGATE_ROLL NEGATE_PITCH",
+          "translation": "NEGATE_ROLL NEGATE_PITCH"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandThumb1Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandThumb1Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandThumb2Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandThumb2Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandThumb3Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandThumb3Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandIndex1Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandIndex1Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandIndex2Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandIndex2Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandIndex3Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandIndex3Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandMiddle1Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandMiddle1Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandMiddle2Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandMiddle2Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandMiddle3Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandMiddle3Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandRing1Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandRing1Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandRing2Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandRing2Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandRing3Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandRing3Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandPinky1Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandPinky1Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandPinky2Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandPinky2Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandPinky3Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mHandPinky3Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mEyeRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mEyeLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceTeethLower",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceTeethUpper",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceLipCornerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceLipCornerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceLipUpperLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceLipUpperCenter",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceLipUpperRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceLipLowerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceLipLowerCenter",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceLipLowerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyeLidUpperLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyeLidUpperRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyecornerInnerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyecornerInnerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyeLidLowerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyeLidLowerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyebrowOuterLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyebrowOuterRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyebrowCenterLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyebrowCenterRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyebrowInnerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEyebrowInnerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceCheekUpperLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceCheekLowerLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceCheekUpperRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceCheekLowerRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceTongueBase",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceTongueTip",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEar1Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEar2Left",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEar1Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceEar2Right",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceNoseBase",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceNoseBridge",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceNoseLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceNoseCenter",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceNoseRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceForeheadLeft",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceForeheadCenter",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceForeheadRight",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "joint_frame_mFaceJaw",
+      "body": [
+        {
+          "source": "SWAP_YAW_AND_ROLL NEGATE_ALL",
+          "translation": "SWAP_YAW_AND_ROLL NEGATE_ALL"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mHead",
+      "body": [
+        {
+          "source": "Body",
+          "translation": "身体"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mFaceForeheadLeft",
+      "body": [
+        {
+          "source": "Forehead/Brows",
+          "translation": "额头/眉毛"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mEyeLeft",
+      "body": [
+        {
+          "source": "Eyes/Eye Lids",
+          "translation": "眼睛/眼睑"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mFaceCheekUpperLeft",
+      "body": [
+        {
+          "source": "Cheeks/Lips",
+          "translation": "脸颊/嘴唇"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mHandThumb1Left",
+      "body": [
+        {
+          "source": "Left Hand",
+          "translation": "左手"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mCollarLeft",
+      "body": [
+        {
+          "source": "Left Arm",
+          "translation": "左臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mHandThumb1Right",
+      "body": [
+        {
+          "source": "Right Hand",
+          "translation": "右手"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mCollarRight",
+      "body": [
+        {
+          "source": "Right Arm",
+          "translation": "右臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mHipLeft",
+      "body": [
+        {
+          "source": "Legs",
+          "translation": "腿部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mTail1",
+      "body": [
+        {
+          "source": "Tail",
+          "translation": "尾巴"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mHindLimbsRoot",
+      "body": [
+        {
+          "source": "Hind Limbs",
+          "translation": "后肢"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mWingsRoot",
+      "body": [
+        {
+          "source": "Wings",
+          "translation": "翅膀"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mFaceEar1Left",
+      "body": [
+        {
+          "source": "Ears/Nose",
+          "translation": "耳朵/鼻子"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_mSkull",
+      "body": [
+        {
+          "source": "Body",
+          "translation": "身体"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_HEAD",
+      "body": [
+        {
+          "source": "Body",
+          "translation": "身体"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_L_UPPER_ARM",
+      "body": [
+        {
+          "source": "Arms",
+          "translation": "手臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "header_L_UPPER_LEG",
+      "body": [
+        {
+          "source": "Legs",
+          "translation": "腿部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mPelvis",
+      "body": [
+        {
+          "source": "Whole Avatar",
+          "translation": "整个角色"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mTorso",
+      "body": [
+        {
+          "source": "Torso",
+          "translation": "躯干"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mSpine1",
+      "body": [
+        {
+          "source": "Spine 1",
+          "translation": "脊柱 1"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mSpine2",
+      "body": [
+        {
+          "source": "Spine 2",
+          "translation": "脊柱 2"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mSpine3",
+      "body": [
+        {
+          "source": "Spine 3",
+          "translation": "脊柱 3"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mSpine4",
+      "body": [
+        {
+          "source": "Spine 4",
+          "translation": "脊柱 4"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mChest",
+      "body": [
+        {
+          "source": "Chest",
+          "translation": "胸部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mNeck",
+      "body": [
+        {
+          "source": "Neck",
+          "translation": "颈部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHead",
+      "body": [
+        {
+          "source": "Head",
+          "translation": "头部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mSkull",
+      "body": [
+        {
+          "source": "Skull",
+          "translation": "头骨"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mEyeRight",
+      "body": [
+        {
+          "source": "Right Eye",
+          "translation": "右眼"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mEyeLeft",
+      "body": [
+        {
+          "source": "Left Eye",
+          "translation": "左眼"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceForeheadLeft",
+      "body": [
+        {
+          "source": "Forehead Left Side",
+          "translation": "左额头"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceForeheadRight",
+      "body": [
+        {
+          "source": "Forehead Right Side",
+          "translation": "右额头"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyebrowOuterLeft",
+      "body": [
+        {
+          "source": "Eyebrow Outer Left",
+          "translation": "左眉外侧"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyebrowCenterLeft",
+      "body": [
+        {
+          "source": "Eyebrow Middle Left",
+          "translation": "左眉中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyebrowInnerLeft",
+      "body": [
+        {
+          "source": "Eyebrow Inner Left",
+          "translation": "左眉内侧"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyebrowOuterRight",
+      "body": [
+        {
+          "source": "Eyebrow Outer Right",
+          "translation": "右眉外侧"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyebrowCenterRight",
+      "body": [
+        {
+          "source": "Eyebrow Middle Right",
+          "translation": "右眉中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyebrowInnerRight",
+      "body": [
+        {
+          "source": "Eyebrow Inner Right",
+          "translation": "右眉内侧"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyeLidUpperLeft",
+      "body": [
+        {
+          "source": "EyeLid Upper Left",
+          "translation": "左上眼睑"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyecornerInnerLeft",
+      "body": [
+        {
+          "source": "Eye Inner Corner Left",
+          "translation": "左内眼角"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyeLidLowerLeft",
+      "body": [
+        {
+          "source": "EyeLid Lower Left",
+          "translation": "左下眼睑"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyeLidUpperRight",
+      "body": [
+        {
+          "source": "EyeLid Upper Right",
+          "translation": "右上眼睑"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyecornerInnerRight",
+      "body": [
+        {
+          "source": "Eye Inner Corner Right",
+          "translation": "右内眼角"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEyeLidLowerRight",
+      "body": [
+        {
+          "source": "EyeLid Lower Right",
+          "translation": "右下眼睑"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEar1Left",
+      "body": [
+        {
+          "source": "Ear Upper Left",
+          "translation": "左耳上部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEar2Left",
+      "body": [
+        {
+          "source": "Ear Lower Left",
+          "translation": "左耳下部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEar1Right",
+      "body": [
+        {
+          "source": "Ear Upper Right",
+          "translation": "右耳上部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceEar2Right",
+      "body": [
+        {
+          "source": "Ear Lower Right",
+          "translation": "右耳下部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceNoseBase",
+      "body": [
+        {
+          "source": "Nose Base",
+          "translation": "鼻底"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceNoseBridge",
+      "body": [
+        {
+          "source": "Nose Bridge",
+          "translation": "鼻梁"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceNoseLeft",
+      "body": [
+        {
+          "source": "Nose Left",
+          "translation": "鼻子左"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceNoseCenter",
+      "body": [
+        {
+          "source": "Nose Middle",
+          "translation": "鼻子中"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceNoseRight",
+      "body": [
+        {
+          "source": "Nose Right",
+          "translation": "鼻子右"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceCheekLowerLeft",
+      "body": [
+        {
+          "source": "Cheek Lower Left",
+          "translation": "脸颊左下"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceCheekUpperLeft",
+      "body": [
+        {
+          "source": "Cheek Upper Left",
+          "translation": "脸颊左上"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceCheekLowerRight",
+      "body": [
+        {
+          "source": "Cheek Lower Right",
+          "translation": "脸颊右下"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceCheekUpperRight",
+      "body": [
+        {
+          "source": "Cheek Upper Right",
+          "translation": "脸颊右上"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceJaw",
+      "body": [
+        {
+          "source": "Jaw",
+          "translation": "下颌"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceTeethLower",
+      "body": [
+        {
+          "source": "Teeth Lower",
+          "translation": "下齿"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceLipLowerLeft",
+      "body": [
+        {
+          "source": "Lip Lower Left",
+          "translation": "下唇左"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceLipLowerRight",
+      "body": [
+        {
+          "source": "Lip Lower Right",
+          "translation": "下唇右"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceLipLowerCenter",
+      "body": [
+        {
+          "source": "Lip Lower Middle",
+          "translation": "下唇中"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceTongueBase",
+      "body": [
+        {
+          "source": "Tongue Base",
+          "translation": "舌根"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceTongueTip",
+      "body": [
+        {
+          "source": "Tongue Tip",
+          "translation": "舌尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceJawShaper",
+      "body": [
+        {
+          "source": "Jaw Shaper",
+          "translation": "下颌塑形"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceForeheadCenter",
+      "body": [
+        {
+          "source": "Forehead Middle",
+          "translation": "额头中"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceTeethUpper",
+      "body": [
+        {
+          "source": "Teeth Upper",
+          "translation": "上齿"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceLipUpperLeft",
+      "body": [
+        {
+          "source": "Lip Upper Left",
+          "translation": "上唇左"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceLipUpperRight",
+      "body": [
+        {
+          "source": "Lip Upper Right",
+          "translation": "上唇右"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceLipCornerLeft",
+      "body": [
+        {
+          "source": "Lip Corner Left",
+          "translation": "左唇角"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceLipCornerRight",
+      "body": [
+        {
+          "source": "Lip Corner Right",
+          "translation": "右唇角"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFaceLipUpperCenter",
+      "body": [
+        {
+          "source": "Lip Upper Middle",
+          "translation": "上唇中"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mCollarLeft",
+      "body": [
+        {
+          "source": "Collar",
+          "translation": "颈部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mShoulderLeft",
+      "body": [
+        {
+          "source": "Whole Arm",
+          "translation": "整条手臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mElbowLeft",
+      "body": [
+        {
+          "source": "Forearm",
+          "translation": "前臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWristLeft",
+      "body": [
+        {
+          "source": "Wrist",
+          "translation": "手腕"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandMiddle1Left",
+      "body": [
+        {
+          "source": "Middle Finger Base",
+          "translation": "中指根"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandMiddle2Left",
+      "body": [
+        {
+          "source": "Middle Finger Mid",
+          "translation": "中指中"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandMiddle3Left",
+      "body": [
+        {
+          "source": "Middle Finger Tip",
+          "translation": "中指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandIndex1Left",
+      "body": [
+        {
+          "source": "Index Finger Base",
+          "translation": "食指根"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandIndex2Left",
+      "body": [
+        {
+          "source": "Index Finger Mid",
+          "translation": "食指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandIndex3Left",
+      "body": [
+        {
+          "source": "Index Finger Tip",
+          "translation": "食指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandRing1Left",
+      "body": [
+        {
+          "source": "Ring Finger Base",
+          "translation": "无名指根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandRing2Left",
+      "body": [
+        {
+          "source": "Ring Finger Mid",
+          "translation": "无名指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandRing3Left",
+      "body": [
+        {
+          "source": "Ring Finger Tip",
+          "translation": "无名指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandPinky1Left",
+      "body": [
+        {
+          "source": "Pinky Finger Base",
+          "translation": "小指根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandPinky2Left",
+      "body": [
+        {
+          "source": "Pinky Finger Mid",
+          "translation": "小指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandPinky3Left",
+      "body": [
+        {
+          "source": "Pinky Finger Tip",
+          "translation": "小指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandThumb1Left",
+      "body": [
+        {
+          "source": "Thumb Base",
+          "translation": "拇指根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandThumb2Left",
+      "body": [
+        {
+          "source": "Thumb Mid",
+          "translation": "拇指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandThumb3Left",
+      "body": [
+        {
+          "source": "Thumb Tip",
+          "translation": "拇指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mCollarRight",
+      "body": [
+        {
+          "source": "Collar",
+          "translation": "颈部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mShoulderRight",
+      "body": [
+        {
+          "source": "Whole Arm",
+          "translation": "整条手臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mElbowRight",
+      "body": [
+        {
+          "source": "Forearm",
+          "translation": "前臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWristRight",
+      "body": [
+        {
+          "source": "Wrist",
+          "translation": "手腕"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandMiddle1Right",
+      "body": [
+        {
+          "source": "Middle Finger Base",
+          "translation": "中指根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandMiddle2Right",
+      "body": [
+        {
+          "source": "Middle Finger Mid",
+          "translation": "中指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandMiddle3Right",
+      "body": [
+        {
+          "source": "Middle Finger Tip",
+          "translation": "中指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandIndex1Right",
+      "body": [
+        {
+          "source": "Index Finger Base",
+          "translation": "食指根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandIndex2Right",
+      "body": [
+        {
+          "source": "Index Finger Mid",
+          "translation": "食指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandIndex3Right",
+      "body": [
+        {
+          "source": "Index Finger Tip",
+          "translation": "食指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandRing1Right",
+      "body": [
+        {
+          "source": "Ring Finger Base",
+          "translation": "无名指根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandRing2Right",
+      "body": [
+        {
+          "source": "Ring Finger Mid",
+          "translation": "无名指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandRing3Right",
+      "body": [
+        {
+          "source": "Ring Finger Tip",
+          "translation": "无名指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandPinky1Right",
+      "body": [
+        {
+          "source": "Pinky Finger Base",
+          "translation": "小指根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandPinky2Right",
+      "body": [
+        {
+          "source": "Pinky Finger Mid",
+          "translation": "小指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandPinky3Right",
+      "body": [
+        {
+          "source": "Pinky Finger Tip",
+          "translation": "小指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandThumb1Right",
+      "body": [
+        {
+          "source": "Thumb Base",
+          "translation": "拇指根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandThumb2Right",
+      "body": [
+        {
+          "source": "Thumb Mid",
+          "translation": "拇指中部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHandThumb3Right",
+      "body": [
+        {
+          "source": "Thumb Tip",
+          "translation": "拇指尖"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWingsRoot",
+      "body": [
+        {
+          "source": "Root",
+          "translation": "翼根"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing1Left",
+      "body": [
+        {
+          "source": "Left 1",
+          "translation": "左1"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing2Left",
+      "body": [
+        {
+          "source": "Left 2",
+          "translation": "左2"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing3Left",
+      "body": [
+        {
+          "source": "Left 3",
+          "translation": "左3"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing4Left",
+      "body": [
+        {
+          "source": "Left 4",
+          "translation": "左4"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing4FanLeft",
+      "body": [
+        {
+          "source": "Left Fan",
+          "translation": "左翼面"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing1Right",
+      "body": [
+        {
+          "source": "Right 1",
+          "translation": "右1"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing2Right",
+      "body": [
+        {
+          "source": "Right 2",
+          "translation": "右2"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing3Right",
+      "body": [
+        {
+          "source": "Right 3",
+          "translation": "右3"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing4Right",
+      "body": [
+        {
+          "source": "Right 4",
+          "translation": "右4"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mWing4FanRight",
+      "body": [
+        {
+          "source": "Right Fan",
+          "translation": "右翼面"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHipRight",
+      "body": [
+        {
+          "source": "Right Whole Leg",
+          "translation": "右整条腿"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mKneeRight",
+      "body": [
+        {
+          "source": "Right Knee",
+          "translation": "右膝"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mAnkleRight",
+      "body": [
+        {
+          "source": "Right Ankle",
+          "translation": "右脚踝"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFootRight",
+      "body": [
+        {
+          "source": "Right Foot",
+          "translation": "右脚"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mToeRight",
+      "body": [
+        {
+          "source": "Right Toe",
+          "translation": "右脚趾"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHipLeft",
+      "body": [
+        {
+          "source": "Left Whole Leg",
+          "translation": "左整条腿"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mKneeLeft",
+      "body": [
+        {
+          "source": "Left Knee",
+          "translation": "左膝"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mAnkleLeft",
+      "body": [
+        {
+          "source": "Left Ankle",
+          "translation": "左脚踝"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mFootLeft",
+      "body": [
+        {
+          "source": "Left Foot",
+          "translation": "左脚"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mToeLeft",
+      "body": [
+        {
+          "source": "Left Toe",
+          "translation": "左脚趾"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mTail1",
+      "body": [
+        {
+          "source": "Tail Base",
+          "translation": "尾巴根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mTail2",
+      "body": [
+        {
+          "source": "Tail 2",
+          "translation": "尾巴2"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mTail3",
+      "body": [
+        {
+          "source": "Tail 3",
+          "translation": "尾巴3"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mTail4",
+      "body": [
+        {
+          "source": "Tail 4",
+          "translation": "尾巴4"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mTail5",
+      "body": [
+        {
+          "source": "Tail 5",
+          "translation": "尾巴5"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mTail6",
+      "body": [
+        {
+          "source": "Tail Tip",
+          "translation": "尾巴末梢"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mGroin",
+      "body": [
+        {
+          "source": "Groin",
+          "translation": "腹股沟"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimbsRoot",
+      "body": [
+        {
+          "source": "Root",
+          "translation": "后肢根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimb1Left",
+      "body": [
+        {
+          "source": "Left Base",
+          "translation": "左后肢根部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimb2Left",
+      "body": [
+        {
+          "source": "Left 2",
+          "translation": "左 2"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimb3Left",
+      "body": [
+        {
+          "source": "Left 3",
+          "translation": "左 3"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimb4Left",
+      "body": [
+        {
+          "source": "Left 4",
+          "translation": "左 4"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimb1Right",
+      "body": [
+        {
+          "source": "Right Base",
+          "translation": "右基准"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimb2Right",
+      "body": [
+        {
+          "source": "Right 2",
+          "translation": "右 2"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimb3Right",
+      "body": [
+        {
+          "source": "Right 3",
+          "translation": "右 3"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_mHindLimb4Right",
+      "body": [
+        {
+          "source": "Right 4",
+          "translation": "右 4"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_HEAD",
+      "body": [
+        {
+          "source": "Head",
+          "translation": "头部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_NECK",
+      "body": [
+        {
+          "source": "Neck",
+          "translation": "颈部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_CHEST",
+      "body": [
+        {
+          "source": "Chest",
+          "translation": "胸部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_BUTT",
+      "body": [
+        {
+          "source": "Bottom",
+          "translation": "底部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_BELLY",
+      "body": [
+        {
+          "source": "Belly",
+          "translation": "腹部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_LEFT_PEC",
+      "body": [
+        {
+          "source": "Left Pec",
+          "translation": "左胸肌"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_RIGHT_PEC",
+      "body": [
+        {
+          "source": "Right Pec",
+          "translation": "右胸肌"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_L_CLAVICLE",
+      "body": [
+        {
+          "source": "Left Clavicle",
+          "translation": "左锁骨"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_R_CLAVICLE",
+      "body": [
+        {
+          "source": "Right Clavicle",
+          "translation": "右锁骨"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_L_UPPER_ARM",
+      "body": [
+        {
+          "source": "Left Upper Arm",
+          "translation": "左上臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_R_UPPER_ARM",
+      "body": [
+        {
+          "source": "Right Upper Arm",
+          "translation": "右上臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_L_LOWER_ARM",
+      "body": [
+        {
+          "source": "Left Lower Arm",
+          "translation": "左下臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_R_LOWER_ARM",
+      "body": [
+        {
+          "source": "Right Lower Arm",
+          "translation": "右下臂"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_L_HAND",
+      "body": [
+        {
+          "source": "Left Hand",
+          "translation": "左手"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_R_HAND",
+      "body": [
+        {
+          "source": "Right Hand",
+          "translation": "右手"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_UPPER_BACK",
+      "body": [
+        {
+          "source": "Upper Back",
+          "translation": "上背部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_LEFT_HANDLE",
+      "body": [
+        {
+          "source": "Left Waist",
+          "translation": "左腰"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_RIGHT_HANDLE",
+      "body": [
+        {
+          "source": "Right Waist",
+          "translation": "右腰"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_PELVIS",
+      "body": [
+        {
+          "source": "Pelvis",
+          "translation": "骨盆"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_L_UPPER_LEG",
+      "body": [
+        {
+          "source": "Left Upper Leg",
+          "translation": "左大腿"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_R_UPPER_LEG",
+      "body": [
+        {
+          "source": "Right Upper Leg",
+          "translation": "右大腿"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_L_LOWER_LEG",
+      "body": [
+        {
+          "source": "Left Lower Leg",
+          "translation": "左小腿"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_R_LOWER_LEG",
+      "body": [
+        {
+          "source": "Right Lower Leg",
+          "translation": "右小腿"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_L_FOOT",
+      "body": [
+        {
+          "source": "Left Foot",
+          "translation": "左脚"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_R_FOOT",
+      "body": [
+        {
+          "source": "Right Foot",
+          "translation": "右脚"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "LoadPoseLabel",
+      "body": [
+        {
+          "source": "Load Pose",
+          "translation": "加载姿势"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "SavePoseLabel",
+      "body": [
+        {
+          "source": "Save Pose",
+          "translation": "保存姿势"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "LoadDiffLabel",
+      "body": [
+        {
+          "source": "Load Diff",
+          "translation": "加载差异"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "SaveDiffLabel",
+      "body": [
+        {
+          "source": "Save Diff",
+          "translation": "保存差异"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "OverWriteLabel",
+      "body": [
+        {
+          "source": "Overwrite?",
+          "translation": "覆盖？"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "poser_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "regular_controls_layout",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "joints_parent_panel",
+              "children": [
+                {
+                  "tag": "tab_container",
+                  "name": "joints_tabs",
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "positionRotation_panel",
+                      "attributes": {
+                        "title": {
+                          "source": "Move",
+                          "translation": "移动"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "panel",
+                          "name": "move_tab_panel",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "av_position_updown_label",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tUp/Down:\n\t\t\t\t\t\t\t",
+                                  "translation": "上/下："
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "slider",
+                              "name": "av_position_updown",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Move the selected avatar up or down",
+                                  "translation": "上下移动所选角色"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text",
+                              "name": "av_position_leftright_label",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tLeft/Right:\n\t\t\t\t\t\t\t",
+                                  "translation": "左/右："
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "slider",
+                              "name": "av_position_leftright",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Move the selected avatar left or right",
+                                  "translation": "左右移动所选角色"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text",
+                              "name": "av_position_inout_label",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tIn/Out:\n\t\t\t\t\t\t\t",
+                                  "translation": "前/后："
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "slider",
+                              "name": "av_position_inout",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Move the selected avatar in or out",
+                                  "translation": "前后移动所选角色"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "check_box",
+                              "name": "unlock_pelvis_for_bvh_save_checkbox",
+                              "attributes": {
+                                "label": {
+                                  "source": "Unlock Pelvis in BVH",
+                                  "translation": "保存 BVH 时解锁骨盆"
+                                },
+                                "tool_tip": {
+                                  "source": "When you save this pose to BVH, the Pelvis will not be 'locked'. This means other animations in-world can 'move' the whole avatar. Use this if your pose is meant to play 'on top of' another pose.",
+                                  "translation": "保存此姿势为 BVH 时，骨盆不会被“锁定”。这意味着世界中的其他动画可以“移动”整个角色。如果希望此姿势叠加在另一个姿势上播放，请启用此选项。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "scroll_list",
+                              "name": "entireAv_joint_scroll",
+                              "children": [
+                                {
+                                  "tag": "scroll_list.columns",
+                                  "name": "joint",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Body Part",
+                                      "translation": "身体部位"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "body_joints_panel",
+                      "attributes": {
+                        "title": {
+                          "source": "Body",
+                          "translation": "身体"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "scroll_list",
+                          "name": "body_joints_scroll",
+                          "children": [
+                            {
+                              "tag": "scroll_list.columns",
+                              "name": "joint",
+                              "attributes": {
+                                "label": {
+                                  "source": "Body Part",
+                                  "translation": "身体部位"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "face_joints_panel",
+                      "attributes": {
+                        "title": {
+                          "source": "Face",
+                          "translation": "面部"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "scroll_list",
+                          "name": "face_joints_scroll",
+                          "children": [
+                            {
+                              "tag": "scroll_list.columns",
+                              "name": "joint",
+                              "attributes": {
+                                "label": {
+                                  "source": "Body Part",
+                                  "translation": "身体部位"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tab_container",
+                      "name": "hands_tabs",
+                      "attributes": {
+                        "title": {
+                          "source": "Hands",
+                          "translation": "手部"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "panel",
+                          "name": "hands_joints_panel",
+                          "attributes": {
+                            "title": {
+                              "source": "Adjust",
+                              "translation": "调整"
+                            }
+                          },
+                          "children": [
+                            {
+                              "tag": "scroll_list",
+                              "name": "hand_joints_scroll",
+                              "children": [
+                                {
+                                  "tag": "scroll_list.columns",
+                                  "name": "joint",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Body Part",
+                                      "translation": "身体部位"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "panel",
+                          "name": "hands_presets_panel",
+                          "attributes": {
+                            "title": {
+                              "source": "Presets",
+                              "translation": "预设"
+                            }
+                          },
+                          "children": [
+                            {
+                              "tag": "scroll_list",
+                              "name": "hand_presets_scroll",
+                              "children": [
+                                {
+                                  "tag": "scroll_list.columns",
+                                  "name": "load_file_name_column",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Preset Name",
+                                      "translation": "预设名称"
+                                    }
+                                  }
+                                },
+                                {
+                                  "tag": "scroll_list.columns",
+                                  "name": "load_file_date_column",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Date",
+                                      "translation": "日期"
+                                    }
+                                  }
+                                },
+                                {
+                                  "tag": "scroll_list.columns",
+                                  "name": "load_file_date_sort_column",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Date",
+                                      "translation": "日期"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "button_loadHandPoseLeft",
+                              "attributes": {
+                                "label": {
+                                  "source": "Set Left",
+                                  "translation": "设置左手"
+                                },
+                                "tool_tip": {
+                                  "source": "Click to set your left hand to the selected preset",
+                                  "translation": "点击将左手设置为所选预设"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "button_loadHandPoseRight",
+                              "attributes": {
+                                "label": {
+                                  "source": "Set Right",
+                                  "translation": "设置右手"
+                                },
+                                "tool_tip": {
+                                  "source": "Click to set your right hand to the selected preset",
+                                  "translation": "点击将右手设置为所选预设"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "misc_joints_panel",
+                      "attributes": {
+                        "title": {
+                          "source": "Misc",
+                          "translation": "其他"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "scroll_list",
+                          "name": "misc_joints_scroll",
+                          "children": [
+                            {
+                              "tag": "scroll_list.columns",
+                              "name": "joint",
+                              "attributes": {
+                                "label": {
+                                  "source": "Body Part",
+                                  "translation": "身体部位"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "collision_volumes_panel",
+                      "attributes": {
+                        "title": {
+                          "source": "Physics",
+                          "translation": "物理"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "scroll_list",
+                          "name": "collision_volumes_scroll",
+                          "children": [
+                            {
+                              "tag": "scroll_list.columns",
+                              "name": "joint",
+                              "attributes": {
+                                "label": {
+                                  "source": "Physics",
+                                  "translation": "物理"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "avatarSelection_panel",
+                      "attributes": {
+                        "title": {
+                          "source": "Model",
+                          "translation": "模型"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "scroll_list",
+                          "name": "avatarSelection_scroll",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Select the Avatar or Animesh you want to animate.",
+                              "translation": "选择要设置姿势的角色或 Animesh。"
+                            }
+                          },
+                          "children": [
+                            {
+                              "tag": "scroll_list.columns",
+                              "name": "name",
+                              "attributes": {
+                                "label": {
+                                  "source": "Select Someone to Pose...",
+                                  "translation": "选择要设置姿势的对象..."
+                                }
+                              }
+                            },
+                            {
+                              "tag": "scroll_list.columns",
+                              "name": "uuid",
+                              "attributes": {
+                                "label": {
+                                  "source": "UUID",
+                                  "translation": "UUID"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "scroll_list.columns",
+                              "name": "saveFileName",
+                              "attributes": {
+                                "label": {
+                                  "source": "SaveFileName",
+                                  "translation": "SaveFileName"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "refresh_avatars",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Refresh the list of avatars and animeshes",
+                              "translation": "刷新角色和 Animesh 列表"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "start_stop_posing_button",
+                          "attributes": {
+                            "label": {
+                              "source": "Start Posing",
+                              "translation": "开始设置姿势"
+                            },
+                            "label_selected": {
+                              "source": "Stop Posing",
+                              "translation": "停止设置姿势"
+                            },
+                            "tool_tip": {
+                              "source": "Start posing the selected avatar or animesh, if you are allowed to.",
+                              "translation": "如果有权限，开始为所选角色或 Animesh 设置姿势。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "set_t_pose_button",
+                          "attributes": {
+                            "label": {
+                              "source": "Set to T-Pose",
+                              "translation": "设为 T 姿势"
+                            },
+                            "tool_tip": {
+                              "source": "Click to set the selected avatar to a 'T-Pose'",
+                              "translation": "点击将所选角色设为“T 姿势”"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "settings_panel",
+                      "attributes": {
+                        "title": {
+                          "source": "Settings",
+                          "translation": "设置"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "trackpad_sensitivity_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tTrackpad Sensitivity:\n\t\t\t\t\t\t",
+                              "translation": "触控板灵敏度："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "slider",
+                          "name": "trackpad_sensitivity_slider",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Adjusts the sensitivity of the trackball",
+                              "translation": "调整轨迹球的灵敏度"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "check_box",
+                          "name": "stop_posing_on_close_checkbox",
+                          "attributes": {
+                            "label": {
+                              "source": "Stop posing when closed",
+                              "translation": "关闭时停止设置姿势"
+                            },
+                            "tool_tip": {
+                              "source": "Not stopping your pose can be helpful if you do a lot of work, and don't want to accidentally lose it.",
+                              "translation": "如果做了很多工作并且不希望意外丢失，不停止姿势可能会有帮助。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "check_box",
+                          "name": "also_save_bvh_checkbox",
+                          "attributes": {
+                            "label": {
+                              "source": "Write BVH when saving",
+                              "translation": "保存时写入 BVH"
+                            },
+                            "tool_tip": {
+                              "source": "When you save your pose, also write a BVH file. BVH can be uploaded via the 'Build > Upload > Animation' to pose yourself or others in-world. This needs joints to reset their 'base' to zero, because BVH requires original work.",
+                              "translation": "保存姿势时同时写入 BVH 文件。可通过“建造 > 上传 > 动画”上传 BVH，在场景中为自己或他人设置姿势。这需要将关节的“基础”重置为零，因为 BVH 要求从原始状态开始。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "check_box",
+                          "name": "confirm_overwrite_on_save_checkbox",
+                          "attributes": {
+                            "label": {
+                              "source": "Confirm Overwrite",
+                              "translation": "确认覆盖"
+                            },
+                            "tool_tip": {
+                              "source": "When you save a pose, if the file already exists, you need to click the save button again to confirm you are sure you want to overwrite.",
+                              "translation": "保存姿势时，如果文件已存在，需要再次点击保存按钮以确认覆盖。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "check_box",
+                          "name": "natural_direction_checkbox",
+                          "attributes": {
+                            "label": {
+                              "source": "Use natural alignment",
+                              "translation": "使用自然对齐"
+                            },
+                            "tool_tip": {
+                              "source": "The skeleton has unnatural joint rotations by default. This complicates posing. When checked, the joints will rotate in a more natural way.",
+                              "translation": "骨骼默认具有不自然的关节旋转，这会使设置姿势变得复杂。勾选后，关节将以更自然的方式旋转。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "check_box",
+                          "name": "show_joint_markers_checkbox",
+                          "attributes": {
+                            "label": {
+                              "source": "Show joint markers",
+                              "translation": "显示关节标记"
+                            },
+                            "tool_tip": {
+                              "source": "Show small indicators to aid joint selection when posing.",
+                              "translation": "显示小型指示标记，便于在设置姿势时选择关节。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "check_box",
+                          "name": "dof_edit_mode_checkbox",
+                          "attributes": {
+                            "label": {
+                              "source": "Enable DoF in Edit Mode",
+                              "translation": "在编辑模式中启用景深"
+                            },
+                            "tool_tip": {
+                              "source": "When using the Manipulator, Depth of Field normally disables automatically. This keeps Depth of Field on when editing poses or prims.",
+                              "translation": "使用操控器时，景深通常会关闭。此选项可在编辑姿势或基本体时保持景深开启。"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "toggleVisualManipulators",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Toggle the visual manipulators on and off",
+                      "translation": "开启或关闭可视操控器"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "joint_manipulation_panel",
+              "children": [
+                {
+                  "tag": "tab_container",
+                  "name": "modifier_tabs",
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "trackball_panel",
+                      "attributes": {
+                        "label": {
+                          "source": "Rotate",
+                          "translation": "旋转"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "fs_virtual_trackpad",
+                          "name": "limb_rotation",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Change the rotation of the currently selected body part(s). Hold Ctrl to move slow. Roll the wheel to adjust the 3rd axis. Use Shift or Alt to swap which rotations change",
+                              "translation": "调整当前所选身体部位的旋转。按住 Ctrl 可缓慢移动，滚动滚轮可调整第三轴。使用 Shift 或 Alt 可切换要更改的旋转轴。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "limb_pitch_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tUp/Down:\n\t\t\t\t\t\t",
+                              "translation": "上/下："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "limb_yaw_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tLeft/Right:\n\t\t\t\t\t\t",
+                              "translation": "左/右："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "limb_roll_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tRoll:\n\t\t\t\t\t\t",
+                              "translation": "翻滚："
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "position_panel",
+                      "attributes": {
+                        "title": {
+                          "source": "Move / Scale",
+                          "translation": "移动 / 缩放"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pos_x_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tPosition X:\n\t\t\t\t\t\t",
+                              "translation": "位置 X："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "pos_y_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tPosition Y:\n\t\t\t\t\t\t",
+                              "translation": "位置 Y："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "pos_z_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tPosition Z:\n\t\t\t\t\t\t",
+                              "translation": "位置 Z："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "scale_x_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tScale X:\n\t\t\t\t\t\t",
+                              "translation": "缩放 X："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "scale_y_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tScale Y:\n\t\t\t\t\t\t",
+                              "translation": "缩放 Y："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "scale_z_label",
+                          "body": [
+                            {
+                              "source": "\n\t\t\t\t\t\t\tScale Z:\n\t\t\t\t\t\t",
+                              "translation": "缩放 Z："
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "trackball_button_panel",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "undo_change",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Undo the last change",
+                          "translation": "撤销上一次更改"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "button_redo_change",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Re-do the last change",
+                          "translation": "重做上一次更改"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "poser_joint_reset",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Click to reset the selected body part(s) to when you first started posing",
+                          "translation": "单击即可将所选身体部位重置为刚开始摆姿势时的状态"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "delta_mode_toggle",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "If changing multiple joints, each changes by the same amount instead of getting the same change. Also used for breaking Gimbal Lock.",
+                          "translation": "更改多个关节时，每个关节都会按相同的量变化，而不是得到相同的更改。也用于解除万向节锁。"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "toggle_LockWorldRotation",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Lock rotation in the world for the selected limb(s). Limbs that are world-locked keep the same rotation in-world when their parent-limbs move. Eg: lock your eyes and turn your head, your eyes keep looking (mostly) in the same direction.",
+                          "translation": "锁定所选肢体在世界坐标系中的旋转。当父肢体移动时，被世界锁定的肢体仍保持相同的世界旋转。例如：锁定眼睛并转动头部，眼睛仍会（大致）朝同一方向看。"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "button_toggleMirrorRotation",
+                      "attributes": {
+                        "label": {
+                          "source": "Mirror",
+                          "translation": "镜像"
+                        },
+                        "tool_tip": {
+                          "source": "Mirror changes to the opposite joint.",
+                          "translation": "将更改镜像到对侧关节。"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "button_toggleSympatheticRotation",
+                      "attributes": {
+                        "label": {
+                          "source": "Copy",
+                          "translation": "复制"
+                        },
+                        "tool_tip": {
+                          "source": "Copy changes to the opposite joint.",
+                          "translation": "将更改复制到对侧关节。"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "poser_world_frame_toggle",
+                      "attributes": {
+                        "label": {
+                          "source": "W",
+                          "translation": "W"
+                        },
+                        "tool_tip": {
+                          "source": "Make rotational changes relative to World",
+                          "translation": "使旋转变为相对于世界"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "poser_avatar_frame_toggle",
+                      "attributes": {
+                        "label": {
+                          "source": "A",
+                          "translation": "A"
+                        },
+                        "tool_tip": {
+                          "source": "Make rotational changes relative to Avatar",
+                          "translation": "使旋转变为相对于角色"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "poser_screen_frame_toggle",
+                      "attributes": {
+                        "label": {
+                          "source": "S",
+                          "translation": "S"
+                        },
+                        "tool_tip": {
+                          "source": "Make rotational changes relative to Screen",
+                          "translation": "使旋转变为相对于屏幕"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "button_symmetrize_left_to_right",
+                      "attributes": {
+                        "label": {
+                          "source": "Copy L > R",
+                          "translation": "复制左 > 右"
+                        },
+                        "tool_tip": {
+                          "source": "Click to copy change from left side to right side.",
+                          "translation": "单击可将更改从左侧复制到右侧。"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "button_symmetrize_right_to_left",
+                      "attributes": {
+                        "label": {
+                          "source": "Copy R > L",
+                          "translation": "复制右 > 左"
+                        },
+                        "tool_tip": {
+                          "source": "Click to copy change from right side to left side.",
+                          "translation": "单击可将更改从右侧复制到左侧。"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "poses_loadSave",
+              "children": [
+                {
+                  "tag": "scroll_list",
+                  "name": "poses_scroll",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Load a pose for who you are animating.",
+                      "translation": "为正在调整动画的角色加载姿势。"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "scroll_list.columns",
+                      "name": "load_file_name_column",
+                      "attributes": {
+                        "label": {
+                          "source": "Name",
+                          "translation": "名称"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "scroll_list.columns",
+                      "name": "load_file_date_column",
+                      "attributes": {
+                        "label": {
+                          "source": "Date",
+                          "translation": "日期"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "scroll_list.columns",
+                      "name": "load_file_date_sort_column",
+                      "attributes": {
+                        "label": {
+                          "source": "Date",
+                          "translation": "日期"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "line_editor",
+                  "name": "pose_save_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Enter Pose Name To Save...",
+                      "translation": "输入要保存的姿势名称..."
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "button_controls_layout",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "button_controls_panel",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "FlipPose_avatar",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Flip the whole pose left/right",
+                      "translation": "左右翻转整个姿势"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "FlipJoint_avatar",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Mirror the selected body part(s) left/right",
+                      "translation": "左右镜像选定的身体部位"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "button_RecaptureParts",
+                  "attributes": {
+                    "label": {
+                      "source": "Recap",
+                      "translation": "重新捕捉"
+                    },
+                    "tool_tip": {
+                      "source": "If the selected body part(s) is/are OFF, this Recaptures what those body parts are doing right now.",
+                      "translation": "如果选定的身体部位已关闭，此操作会重新捕捉这些身体部位当前的姿势。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "toggle_PosingSelectedBones",
+                  "attributes": {
+                    "label": {
+                      "source": "Part(s) On/Off",
+                      "translation": "部位开/关"
+                    },
+                    "tool_tip": {
+                      "source": "Turn the Poser on or off for the selected body part(s). When off, that body part animates like normal (with your AO or a pose-ball/etc.)",
+                      "translation": "启用或禁用选定身体部位的姿势。禁用后，该身体部位会正常播放动画（例如由 AO 或姿势球等控制）。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "toggleLoadSavePanel",
+                  "attributes": {
+                    "label": {
+                      "source": "Own Poses",
+                      "translation": "自有姿势"
+                    },
+                    "tool_tip": {
+                      "source": "Load, save and manage the poses you make",
+                      "translation": "加载、保存和管理你制作的姿势"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "open_poseDir_button",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Manage your pose directory",
+                      "translation": "管理姿势目录"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_button",
+                  "name": "load_poses_button",
+                  "attributes": {
+                    "label": {
+                      "source": "Load Pose",
+                      "translation": "加载姿势"
+                    },
+                    "tool_tip": {
+                      "source": "Load the currently selected pose.",
+                      "translation": "加载当前选定的姿势。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "save_poses_button",
+                  "attributes": {
+                    "label": {
+                      "source": "Save Diff",
+                      "translation": "保存差异"
+                    },
+                    "tool_tip": {
+                      "source": "A Diff is just your changes to an existing Pose. Start from a T-Pose to save a new work.",
+                      "translation": "差异只是你对现有姿势所做的更改。请从 T 姿势开始保存新作品。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

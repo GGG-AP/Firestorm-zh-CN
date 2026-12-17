@@ -1,0 +1,58 @@
+{
+  "tag": "floater",
+  "name": "floater_avatar_render_settings",
+  "attributes": {
+    "title": {
+      "source": "Avatar Display Exceptions",
+      "translation": "角色显示例外"
+    }
+  },
+  "children": [
+    {
+      "tag": "name_list",
+      "name": "render_settings_list",
+      "children": [
+        {
+          "tag": "name_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "姓名"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "setting",
+          "attributes": {
+            "label": {
+              "source": "Full detail",
+              "translation": "完全细节"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "add_subpanel",
+      "children": [
+        {
+          "tag": "menu_button",
+          "name": "plus_btn",
+          "attributes": {
+            "label": {
+              "source": "Add someone...",
+              "translation": "添加角色…"
+            },
+            "tool_tip": {
+              "source": "Actions on selected person",
+              "translation": "对所选角色执行操作"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "tag": "panel",
+  "name": "nearby_chat",
+  "children": [
+    {
+      "tag": "line_editor",
+      "name": "chat_box",
+      "attributes": {
+        "label": {
+          "source": "Click here to chat.",
+          "translation": "单击此处聊天。"
+        },
+        "tool_tip": {
+          "source": "Press Enter to say, Ctrl+Enter to shout",
+          "translation": "按 Enter 键说话，Ctrl+Enter 喊话"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "show_nearby_chat",
+      "attributes": {
+        "tool_tip": {
+          "source": "Shows/hides nearby chat log",
+          "translation": "显示或隐藏附近聊天记录"
+        }
+      }
+    }
+  ]
+}

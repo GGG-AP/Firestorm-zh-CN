@@ -1,0 +1,36 @@
+{
+  "tag": "panel",
+  "name": "panel_group_notify",
+  "children": [
+    {
+      "tag": "button",
+      "name": "btn_ok",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_notices",
+      "attributes": {
+        "label": {
+          "source": "Group Notices",
+          "translation": "群组通知"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_groupchat",
+      "attributes": {
+        "label": {
+          "source": "Group Chat",
+          "translation": "群组聊天"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "tag": "floater",
+  "name": "floater_about",
+  "attributes": {
+    "title": {
+      "source": "About [APP_NAME]",
+      "translation": "关于 [APP_NAME]"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "about_tab",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "support_panel",
+          "attributes": {
+            "label": {
+              "source": "Info",
+              "translation": "信息"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "support_intro",
+              "body": [
+                {
+                  "source": "\nFor the latest information about Firestorm, visit \nhttps://www.firestormviewer.org\n      ",
+                  "translation": "如需了解 Firestorm 的最新信息，请访问 \nhttps://www.firestormviewer.org"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "copy_btn",
+              "attributes": {
+                "label": {
+                  "source": "Copy to Clipboard",
+                  "translation": "复制到剪贴板"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "credits_panel",
+          "attributes": {
+            "label": {
+              "source": "Linden Lab Credits",
+              "translation": "Linden Lab 鸣谢"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "linden_intro",
+              "body": [
+                {
+                  "source": "\nFirestorm would not be possible without the decision from Linden Lab to make their Second Life viewer source code available.\n\nSecond Life is brought to you by the Lindens, \nwith open source contributions from:\n      ",
+                  "translation": "如果没有 Linden Lab 决定开放其 Second Life 查看器源代码，Firestorm 就不可能存在。\n\nSecond Life 由 Lindens 提供，\n并得到以下开源贡献者的贡献："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "fs_credits_panel",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Credits",
+              "translation": "Firestorm 鸣谢"
+            }
+          },
+          "children": [
+            {
+              "tag": "scroll_container",
+              "name": "fs_credits_scroll_container",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "fs_credits_scroll_container_content_panel",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "firestorm_intro",
+                      "body": [
+                        {
+                          "source": "\nFirestorm is a community development project to improve the SecondLife(tm) Viewer experience. We package contributions from various community developers along with code from Linden Lab and ourselves to bring you a quality, feature-rich viewer experience backed up by a large volunteer support team. Firestorm is brought to you by The Phoenix Firestorm Project, Inc., a non-profit organization.\n\nThe Firestorm Development Team:\n                ",
+                          "translation": "Firestorm 是一个社区开发项目，旨在改进 Second Life(tm) 查看器体验。我们整合了来自众多社区开发者的贡献，以及 Linden Lab 和我们自己的代码，为大家带来高质量、功能丰富的查看器体验，并配有庞大的志愿者支持团队。Firestorm 由非营利组织 The Phoenix Firestorm Project, Inc. 提供。\n\nFirestorm 开发团队："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "fs_contrib_intro",
+                      "body": [
+                        {
+                          "source": "\nAdditional code generously contributed to Firestorm by:\n                ",
+                          "translation": "以下人员慷慨贡献了附加代码："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "fs_support_intro",
+                      "body": [
+                        {
+                          "source": "\nSpecial thanks to our Firestorm Support Team, Beta Testers, wiki editors, educators and translators:\n                ",
+                          "translation": "特别感谢我们的 Firestorm 支持团队、Beta 测试人员、wiki 编辑、教育工作者和翻译人员："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "fs_art_intro",
+                      "body": [
+                        {
+                          "source": "\nFirestorm includes Starlight, modified for Firestorm. It is provided by residents for residents, with the intention of providing an alternative, brighter, and hopefully easier to use interface. For further details see <nolink>https://wiki.secondlife.com/wiki/Viewer_Skins/Starlight</nolink>.\n\nUI Artists and Designers:\n                ",
+                          "translation": "Firestorm 包含经过修改的 Starlight，专为 Firestorm 而调整。它由居民为居民提供，旨在提供一个替代性的、更明亮、并有望更易于使用的界面。更多详情请参阅<nolink>https://wiki.secondlife.com/wiki/Viewer_Skins/Starlight</nolink>。\n\n界面设计师："
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "licenses_panel",
+          "attributes": {
+            "label": {
+              "source": "Licenses",
+              "translation": "许可证"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "regioninfo",
+  "attributes": {
+    "title": {
+      "source": "Region / Estate",
+      "translation": "区域 / 领地"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_experiences",
+  "attributes": {
+    "title": {
+      "source": "Experiences",
+      "translation": "体验"
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "tag": "floater",
+  "name": "floater_pathfinding_characters",
+  "attributes": {
+    "title": {
+      "source": "Pathfinding Characters",
+      "translation": "寻路角色"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "messaging_get_inprogress",
+      "body": [
+        {
+          "source": "Querying for pathfinding characters ...",
+          "translation": "正在查询寻路角色……"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_get_error",
+      "body": [
+        {
+          "source": "Error detected while querying for pathfinding characters.",
+          "translation": "查询寻路角色时出错。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_complete_none_found",
+      "body": [
+        {
+          "source": "No pathfinding characters.",
+          "translation": "没有寻路角色。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_complete_available",
+      "body": [
+        {
+          "source": "[NUM_SELECTED] characters selected out of [NUM_TOTAL].",
+          "translation": "已选择 [NUM_SELECTED] 个角色，共 [NUM_TOTAL] 个。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_not_enabled",
+      "body": [
+        {
+          "source": "This region is not enabled for pathfinding.",
+          "translation": "此区域未启用寻路。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "character_cpu_time",
+      "body": [
+        {
+          "source": "[CPU_TIME] µs",
+          "translation": "[CPU_TIME] µs"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "pathfinding_chars_main",
+      "children": [
+        {
+          "tag": "scroll_list",
+          "name": "objects_scroll_list",
+          "children": [
+            {
+              "tag": "scroll_list.columns",
+              "name": "name",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "description",
+              "attributes": {
+                "label": {
+                  "source": "Description",
+                  "translation": "描述"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "owner",
+              "attributes": {
+                "label": {
+                  "source": "Owner",
+                  "translation": "所有者"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "cpu_time",
+              "attributes": {
+                "label": {
+                  "source": "CPU",
+                  "translation": "CPU"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "altitude",
+              "attributes": {
+                "label": {
+                  "source": "Altitude",
+                  "translation": "高度"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "messaging_status",
+          "body": [
+            {
+              "source": "\n      Characters:\n    ",
+              "translation": "角色："
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "refresh_objects_list",
+          "attributes": {
+            "label": {
+              "source": "Refresh list",
+              "translation": "刷新列表"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "select_all_objects",
+          "attributes": {
+            "label": {
+              "source": "Select all",
+              "translation": "全选"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "select_none_objects",
+          "attributes": {
+            "label": {
+              "source": "Select none",
+              "translation": "全不选"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "pathfinding_chars_actions",
+      "children": [
+        {
+          "tag": "text",
+          "name": "actions_label",
+          "body": [
+            {
+              "source": "\n      Actions on selected characters:\n    ",
+              "translation": "对所选角色执行操作："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "show_beacon",
+          "attributes": {
+            "label": {
+              "source": "Show beacon",
+              "translation": "显示信标"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "show_physics_capsule",
+          "attributes": {
+            "label": {
+              "source": "Show physics capsule",
+              "translation": "显示物理胶囊"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "take_objects",
+          "attributes": {
+            "label": {
+              "source": "Take",
+              "translation": "取得"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "take_copy_objects",
+          "attributes": {
+            "label": {
+              "source": "Take copy",
+              "translation": "取得副本"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "teleport_me_to_object",
+          "attributes": {
+            "label": {
+              "source": "Teleport me to it",
+              "translation": "传送我到那里"
+            },
+            "tool_tip": {
+              "source": "Enabled only when one character is selected.",
+              "translation": "仅在选中一个角色时可用。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "return_objects",
+          "attributes": {
+            "label": {
+              "source": "Return",
+              "translation": "退回"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "delete_objects",
+          "attributes": {
+            "label": {
+              "source": "Delete",
+              "translation": "删除"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

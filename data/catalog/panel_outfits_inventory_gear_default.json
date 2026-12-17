@@ -1,0 +1,56 @@
+{
+  "tag": "menu",
+  "name": "menu_gear_default",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "wear",
+      "attributes": {
+        "label": {
+          "source": "Replace Current Outfit",
+          "translation": "替换当前装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove",
+      "attributes": {
+        "label": {
+          "source": "Remove From Current Outfit",
+          "translation": "从当前装扮中移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rename",
+      "attributes": {
+        "label": {
+          "source": "Rename",
+          "translation": "重命名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_link",
+      "attributes": {
+        "label": {
+          "source": "Remove Link",
+          "translation": "移除链接"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "delete",
+      "attributes": {
+        "label": {
+          "source": "Delete Outfit",
+          "translation": "删除装扮"
+        }
+      }
+    }
+  ]
+}

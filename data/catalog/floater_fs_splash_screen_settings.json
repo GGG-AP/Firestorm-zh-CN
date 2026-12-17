@@ -1,0 +1,122 @@
+{
+  "tag": "floater",
+  "name": "splash_screen_settings",
+  "attributes": {
+    "title": {
+      "source": "Splash Screen Settings",
+      "translation": "启动画面设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "description",
+      "body": [
+        {
+          "source": "\n        Configure splash screen display options here. These settings will take effect after the next viewer restart.\n    ",
+          "translation": "在此配置启动画面的显示选项。这些设置将在下次重新启动查看器后生效。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "section_visibility",
+      "body": [
+        {
+          "source": "\n        Section Visibility:\n    ",
+          "translation": "区域可见性："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "hide_top_bar",
+      "attributes": {
+        "label": {
+          "source": "Hide top bar",
+          "translation": "隐藏顶部栏"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "hide_blogs",
+      "attributes": {
+        "label": {
+          "source": "Hide blogs section",
+          "translation": "隐藏博客区域"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "hide_destinations",
+      "attributes": {
+        "label": {
+          "source": "Hide destinations section",
+          "translation": "隐藏目的地区域"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "section_accessibility",
+      "body": [
+        {
+          "source": "\n        Accessibility Options:\n    ",
+          "translation": "辅助功能选项："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "use_gray_mode",
+      "attributes": {
+        "label": {
+          "source": "Enable grayscale mode",
+          "translation": "启用灰度模式"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "use_high_contrast",
+      "attributes": {
+        "label": {
+          "source": "Enable high contrast mode",
+          "translation": "启用高对比度模式"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "use_all_caps",
+      "attributes": {
+        "label": {
+          "source": "Enable all caps mode",
+          "translation": "启用全大写模式"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "use_larger_fonts",
+      "attributes": {
+        "label": {
+          "source": "Use larger fonts",
+          "translation": "使用较大字体"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "no_transparency",
+      "attributes": {
+        "label": {
+          "source": "Disable transparency effects",
+          "translation": "关闭透明效果"
+        }
+      }
+    }
+  ]
+}

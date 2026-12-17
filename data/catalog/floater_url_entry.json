@@ -1,0 +1,56 @@
+{
+  "tag": "floater",
+  "name": "url_entry",
+  "children": [
+    {
+      "tag": "text",
+      "name": "media_label",
+      "body": [
+        {
+          "source": "\n        Media URL:\n    ",
+          "translation": "媒体 URL："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "clear_btn",
+      "attributes": {
+        "label": {
+          "source": "Clear",
+          "translation": "清除"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "loading_label",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    }
+  ]
+}

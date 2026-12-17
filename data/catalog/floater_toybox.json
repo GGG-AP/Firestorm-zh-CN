@@ -1,0 +1,74 @@
+{
+  "tag": "floater",
+  "name": "Toybox",
+  "attributes": {
+    "title": {
+      "source": "Toolbar Buttons",
+      "translation": "工具栏按钮"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "toybox label 1",
+      "body": [
+        {
+          "source": "\n      Add or remove buttons by dragging them to or from the toolbars.\n  ",
+          "translation": "将按钮拖入或拖出工具栏，即可添加或移除按钮。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "toybox label 2",
+      "body": [
+        {
+          "source": "\n      Buttons will appear as shown or as icon-only depending on each toolbar's settings.\n  ",
+          "translation": "按钮将根据各工具栏的设置显示为完整按钮或仅显示图标。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "btn_clear_all",
+      "attributes": {
+        "label": {
+          "source": "Clear all toolbars",
+          "translation": "清除所有工具栏"
+        },
+        "label_selected": {
+          "source": "Clear all toolbars",
+          "translation": "清除所有工具栏"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_restore_defaults",
+      "attributes": {
+        "label": {
+          "source": "Restore defaults",
+          "translation": "恢复默认设置"
+        },
+        "label_selected": {
+          "source": "Restore defaults",
+          "translation": "恢复默认设置"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_toolbars_locked",
+      "attributes": {
+        "label": {
+          "source": "Locked",
+          "translation": "已锁定"
+        },
+        "tool_tip": {
+          "source": "Check this box to lock the toolbars, so the buttons can't be dragged or removed by accident.",
+          "translation": "勾选此项可锁定工具栏，避免按钮被意外拖动或移除。"
+        }
+      }
+    }
+  ]
+}

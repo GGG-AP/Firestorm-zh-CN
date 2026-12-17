@@ -1,0 +1,176 @@
+{
+  "tag": "panel",
+  "name": "bulk_ban_panel",
+  "attributes": {
+    "label": {
+      "source": "Ban Residents",
+      "translation": "封禁居民"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "loading",
+      "body": [
+        {
+          "source": "\n    (loading...)\n  ",
+          "translation": "（加载中...）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ban_selection_too_large",
+      "body": [
+        {
+          "source": "\n    Group bans not sent: too many Residents selected. Group bans are limited to 100 per request.\n  ",
+          "translation": "群组封禁未发送：所选居民过多。每次请求最多可封禁 100 名居民。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ban_not_permitted",
+      "body": [
+        {
+          "source": "\n    Group ban not sent: you do not have 'Manage ban list' ability.\n  ",
+          "translation": "群组封禁未发送：你没有“管理封禁列表”权限。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ban_limit_fail",
+      "body": [
+        {
+          "source": "\n    Group ban not sent: your group have reached limit of allowed ban records.\n  ",
+          "translation": "群组封禁未发送：你的群组已达到允许的封禁记录数量上限。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "partial_ban",
+      "body": [
+        {
+          "source": "\n    Some group bans were not sent:\n[REASONS]\n  ",
+          "translation": "部分群组封禁未发送：\n[REASONS]"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ban_failed",
+      "body": [
+        {
+          "source": "\n    Group bans were not sent:\n[REASONS]\n  ",
+          "translation": "群组封禁未发送：\n[REASONS]"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "residents_already_banned",
+      "body": [
+        {
+          "source": "\n    - The following resident(s) are already banned: [RESIDENTS].\n  ",
+          "translation": "- 以下居民已被封禁：[RESIDENTS]。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ban_limit_reached",
+      "body": [
+        {
+          "source": "\n    - Ban limit reached, following agents not banned: [RESIDENTS].\n  ",
+          "translation": "- 已达封禁数量上限，以下成员未被封禁：[RESIDENTS]。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "cant_ban_yourself",
+      "body": [
+        {
+          "source": "\n    - You cannot ban yourself from a group.\n  ",
+          "translation": "- 你不能将自己从群组中封禁。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "help_text",
+      "body": [
+        {
+          "source": "\n    You can select multiple Residents to ban from your group. Click 'Open Resident Chooser' to start.\n  ",
+          "translation": "你可以选择多名居民并从群组中封禁。点击“打开居民选择器”开始。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "add_button",
+      "attributes": {
+        "label": {
+          "source": "Open Resident Chooser",
+          "translation": "打开居民选择器"
+        }
+      }
+    },
+    {
+      "tag": "name_list",
+      "name": "banned_agent_list",
+      "attributes": {
+        "tool_tip": {
+          "source": "Hold the Ctrl key and click Resident names to multi-select",
+          "translation": "按住 Ctrl 键并点击居民姓名可多选"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_button",
+      "attributes": {
+        "label": {
+          "source": "Remove Selected from List",
+          "translation": "从列表中移除所选"
+        },
+        "tool_tip": {
+          "source": "Removes the Residents selected above from the ban list",
+          "translation": "将上方所选的居民从封禁列表中移除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ban_button",
+      "attributes": {
+        "label": {
+          "source": "Ban Residents",
+          "translation": "封禁居民"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_button",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "string",
+      "name": "GroupBulkBan",
+      "body": [
+        {
+          "source": "\n    Group Ban\n  ",
+          "translation": "群组封禁"
+        }
+      ]
+    }
+  ]
+}

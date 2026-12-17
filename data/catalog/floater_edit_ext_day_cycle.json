@@ -1,0 +1,446 @@
+{
+  "tag": "floater",
+  "name": "env_edit_extdaycycle",
+  "attributes": {
+    "title": {
+      "source": "Edit Day Cycle",
+      "translation": "编辑昼夜循环"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "title_new",
+      "body": [
+        {
+          "source": "Create a New Day Cycle",
+          "translation": "新建昼夜循环"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_edit",
+      "body": [
+        {
+          "source": "Edit Day Cycle",
+          "translation": "编辑昼夜循环"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "hint_new",
+      "body": [
+        {
+          "source": "Name your day cycle, adjust the controls to create it, and click \"Save\".",
+          "translation": "为昼夜循环命名，调整控件以创建它，然后单击“保存”。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "hint_edit",
+      "body": [
+        {
+          "source": "To edit your day cycle, adjust the controls below and click \"Save\".",
+          "translation": "要编辑昼夜循环，请调整下方控件，然后单击“保存”。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "sky_track_label",
+      "body": [
+        {
+          "source": "Sky [ALT]",
+          "translation": "天空 [ALT]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "sky_label",
+      "body": [
+        {
+          "source": "Sky",
+          "translation": "天空"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "water_label",
+      "body": [
+        {
+          "source": "Water",
+          "translation": "水体"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "commit_parcel",
+      "body": [
+        {
+          "source": "Apply To Parcel",
+          "translation": "应用到地块"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "commit_region",
+      "body": [
+        {
+          "source": "Apply To Region",
+          "translation": "应用到区域"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "outer_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "name_and_import",
+          "children": [
+            {
+              "tag": "text",
+              "name": "label",
+              "body": [
+                {
+                  "source": "\n                Day Cycle Name:\n            ",
+                  "translation": "昼夜循环名称："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "btn_import",
+              "attributes": {
+                "label": {
+                  "source": "Import",
+                  "translation": "导入"
+                },
+                "tool_tip": {
+                  "source": "Import legacy settings from disk.",
+                  "translation": "从磁盘导入旧版设置。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "content",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "content_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "timeline_track_selection",
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "timeline_layers",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "sky4_track",
+                          "attributes": {
+                            "label": {
+                              "source": "Sky 4",
+                              "translation": "天空 4"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "sky3_track",
+                          "attributes": {
+                            "label": {
+                              "source": "Sky 3",
+                              "translation": "天空 3"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "sky2_track",
+                          "attributes": {
+                            "label": {
+                              "source": "Sky 2",
+                              "translation": "天空 2"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "sky1_track",
+                          "attributes": {
+                            "label": {
+                              "source": "Ground Level",
+                              "translation": "地面"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "water_track",
+                          "attributes": {
+                            "label": {
+                              "source": "Water",
+                              "translation": "水体"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "timeline",
+                      "children": [
+                        {
+                          "tag": "layout_stack",
+                          "name": "track_options_ls",
+                          "children": [
+                            {
+                              "tag": "layout_panel",
+                              "name": "track_options_lp",
+                              "children": [
+                                {
+                                  "tag": "button",
+                                  "name": "copy_track",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Clone Track From",
+                                      "translation": "克隆轨道来源"
+                                    }
+                                  }
+                                },
+                                {
+                                  "tag": "button",
+                                  "name": "load_track",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Load Track From",
+                                      "translation": "加载轨道来源"
+                                    }
+                                  }
+                                },
+                                {
+                                  "tag": "button",
+                                  "name": "clear_track",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Clear Track",
+                                      "translation": "清除轨道"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "layout_panel",
+                              "name": "track_progress_lp",
+                              "children": [
+                                {
+                                  "tag": "layout_stack",
+                                  "name": "progress_control",
+                                  "children": [
+                                    {
+                                      "tag": "layout_panel",
+                                      "name": "skip_back",
+                                      "children": [
+                                        {
+                                          "tag": "button",
+                                          "name": "skip_back_btn",
+                                          "attributes": {
+                                            "tool_tip": {
+                                              "source": "Step back",
+                                              "translation": "后移一步"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "layout_panel",
+                                      "name": "skip_forward",
+                                      "children": [
+                                        {
+                                          "tag": "button",
+                                          "name": "skip_forward_btn",
+                                          "attributes": {
+                                            "tool_tip": {
+                                              "source": "Step forward",
+                                              "translation": "前移一步"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "layout_panel",
+                              "name": "frames_lp",
+                              "children": [
+                                {
+                                  "tag": "button",
+                                  "name": "add_frame",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Add [FRAME]",
+                                      "translation": "添加[FRAME]"
+                                    }
+                                  }
+                                },
+                                {
+                                  "tag": "button",
+                                  "name": "btn_load_frame",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Load [FRAME]",
+                                      "translation": "加载[FRAME]"
+                                    }
+                                  }
+                                },
+                                {
+                                  "tag": "button",
+                                  "name": "delete_frame",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Delete [FRAME]",
+                                      "translation": "删除[FRAME]"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "frame_edit_controls",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "icn_lock_edit",
+                      "body": [
+                        {
+                          "source": "\n                        Select a key frame from the timeline above to edit settings.\n                    ",
+                          "translation": "从上方时间线选择一个关键帧以编辑设置。"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "frame_settings_water",
+                  "children": [
+                    {
+                      "tag": "tab_container",
+                      "name": "water_tabs",
+                      "children": [
+                        {
+                          "tag": "panel",
+                          "name": "water_panel",
+                          "attributes": {
+                            "label": {
+                              "source": "Water",
+                              "translation": "水体"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "frame_settings_sky",
+                  "children": [
+                    {
+                      "tag": "tab_container",
+                      "name": "sky_tabs",
+                      "children": [
+                        {
+                          "tag": "panel",
+                          "name": "atmosphere_panel",
+                          "attributes": {
+                            "label": {
+                              "source": "Atmosphere & Lighting",
+                              "translation": "大气 & 光照"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "panel",
+                          "name": "clouds_panel",
+                          "attributes": {
+                            "label": {
+                              "source": "Clouds",
+                              "translation": "云层"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "panel",
+                          "name": "moon_panel",
+                          "attributes": {
+                            "label": {
+                              "source": "Sun & Moon",
+                              "translation": "太阳 & 月亮"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "buttons",
+          "children": [
+            {
+              "tag": "button",
+              "name": "save_btn",
+              "attributes": {
+                "label": {
+                  "source": "Save",
+                  "translation": "保存"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "cancel_btn",
+              "attributes": {
+                "label": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

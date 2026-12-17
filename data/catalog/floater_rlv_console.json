@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "rlv_console",
+  "attributes": {
+    "title": {
+      "source": "RLVa console",
+      "translation": "RLVa 控制台"
+    }
+  }
+}

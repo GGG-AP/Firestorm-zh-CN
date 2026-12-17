@@ -1,0 +1,136 @@
+{
+  "tag": "floater",
+  "name": "outgoing call",
+  "attributes": {
+    "title": {
+      "source": "Calling",
+      "translation": "正在呼叫"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "localchat",
+      "body": [
+        {
+          "source": "\n        Nearby Voice Chat\n    ",
+          "translation": "附近语音聊天"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "anonymous",
+      "body": [
+        {
+          "source": "\n        anonymous\n    ",
+          "translation": "匿名"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "VoiceInviteP2P",
+      "body": [
+        {
+          "source": "\n        is calling.\n    ",
+          "translation": "正在呼叫。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "VoiceInviteAdHoc",
+      "body": [
+        {
+          "source": "\n        has joined a Voice Chat call with a conference chat.\n    ",
+          "translation": "已加入语音聊天会议通话。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "connecting",
+      "body": [
+        {
+          "source": "\nConnecting to [CALLEE_NAME]\n    ",
+          "translation": "正在连接到 [CALLEE_NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "calling",
+      "body": [
+        {
+          "source": "\nCalling [CALLEE_NAME]\n    ",
+          "translation": "正在呼叫 [CALLEE_NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "noanswer",
+      "body": [
+        {
+          "source": "\nNo Answer.  Please try again later.\n    ",
+          "translation": "无人接听。请稍后重试。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "nearby",
+      "body": [
+        {
+          "source": "\n    You have been disconnected from [VOICE_CHANNEL_NAME].  [RECONNECT_NEARBY]\n  ",
+          "translation": "你与 [VOICE_CHANNEL_NAME] 的连接已断开。[RECONNECT_NEARBY]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "nearby_P2P_by_other",
+      "body": [
+        {
+          "source": "\n    Your call has ended.  [RECONNECT_NEARBY]\n  ",
+          "translation": "通话已结束。[RECONNECT_NEARBY]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "nearby_P2P_by_agent",
+      "body": [
+        {
+          "source": "\n    You have ended the call.  [RECONNECT_NEARBY]\n  ",
+          "translation": "你已结束通话。[RECONNECT_NEARBY]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "leaving",
+      "body": [
+        {
+          "source": "\nLeaving [CURRENT_CHAT].\n    ",
+          "translation": "正在离开 [CURRENT_CHAT]。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

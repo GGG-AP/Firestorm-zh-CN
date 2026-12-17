@@ -1,0 +1,332 @@
+{
+  "tag": "floater",
+  "name": "floater_script_colors",
+  "attributes": {
+    "title": {
+      "source": "Script Editor Preferences",
+      "translation": "脚本编辑器首选项"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "color_pickers_label",
+      "body": [
+        {
+          "source": "\n\tChoose desired colors:\n    ",
+          "translation": "选择所需颜色："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "text_label",
+      "body": [
+        {
+          "source": "\n        Text\n    ",
+          "translation": "文本"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "cursor_label",
+      "body": [
+        {
+          "source": "\n        Cursor\n    ",
+          "translation": "光标"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "background_label",
+      "body": [
+        {
+          "source": "\n        Background\n    ",
+          "translation": "背景"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "section_label",
+      "body": [
+        {
+          "source": "\n        Sections\n    ",
+          "translation": "分节"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "datatype_label",
+      "body": [
+        {
+          "source": "\n        Data Types\n    ",
+          "translation": "数据类型"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_label",
+      "body": [
+        {
+          "source": "\n        Events\n    ",
+          "translation": "事件"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "comment_label",
+      "body": [
+        {
+          "source": "\n        Comment\n    ",
+          "translation": "注释"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "function_label",
+      "body": [
+        {
+          "source": "\n        Function\n    ",
+          "translation": "函数"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "string_literal_label",
+      "body": [
+        {
+          "source": "\n        String Literals\n    ",
+          "translation": "字符串字面量"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "constant_label",
+      "body": [
+        {
+          "source": "\n        Constant\n    ",
+          "translation": "常量"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "i_constant_label",
+      "body": [
+        {
+          "source": "\n        Integer Const\n    ",
+          "translation": "整数常量"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "s_constant_label",
+      "body": [
+        {
+          "source": "\n        String Const\n    ",
+          "translation": "字符串常量"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "f_constant_label",
+      "body": [
+        {
+          "source": "\n        Float Const\n    ",
+          "translation": "浮点常量"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "c_constant_label",
+      "body": [
+        {
+          "source": "\n        Compound\n    ",
+          "translation": "复合常量"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "flow_control_label",
+      "body": [
+        {
+          "source": "\n        Flow Control\n    ",
+          "translation": "流程控制"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "preprocessor_label",
+      "body": [
+        {
+          "source": "\n        Preprocessor\n    ",
+          "translation": "预处理器"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "prefs_label",
+      "body": [
+        {
+          "source": "\n\t\tScript Editor Options:\n    ",
+          "translation": "脚本编辑器选项："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "convert_tabs_to_spaces_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Convert tabs to spaces",
+          "translation": "将制表符转换为空格"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "preproc_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Enable LSL preprocessor",
+          "translation": "启用 LSL 预处理器"
+        },
+        "tool_tip": {
+          "source": "When checked, the LSL preprocessor is enabled.",
+          "translation": "勾选后启用 LSL 预处理器。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "preprocoptimizer_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Script optimizer",
+          "translation": "脚本优化器"
+        },
+        "tool_tip": {
+          "source": "When checked, the LSL preprocessor will optimize space used by scripts.",
+          "translation": "勾选后，LSL 预处理器将优化脚本占用的空间。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "preprocswitch_checkbox",
+      "attributes": {
+        "label": {
+          "source": "switch() statement",
+          "translation": "switch() 语句"
+        },
+        "tool_tip": {
+          "source": "When checked, the LSL preprocessor will allow the use of the switch() statement for script flow control.",
+          "translation": "勾选后，LSL 预处理器将允许使用 switch() 语句进行脚本流程控制。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "preproclazy_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Lazy lists",
+          "translation": "延迟列表"
+        },
+        "tool_tip": {
+          "source": "When checked, the LSL preprocessor will allow the use of syntax extensions for list handling.",
+          "translation": "勾选后，LSL 预处理器将允许使用列表处理的语法扩展。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "preprocinclude_checkbox",
+      "attributes": {
+        "label": {
+          "source": "#includes from local disk",
+          "translation": "从本地磁盘 #include"
+        },
+        "tool_tip": {
+          "source": "When checked, the LSL preprocessor will allow #include statements to reference files on your local disk.",
+          "translation": "勾选后，LSL 预处理器将允许 #include 语句引用本地磁盘上的文件。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "lslpreprocinclude_textbox",
+      "body": [
+        {
+          "source": "\n\t\tPreprocessor include path:\n\t",
+          "translation": "预处理器包含路径："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "SetPreprocInclude",
+      "attributes": {
+        "label_selected": {
+          "source": "Browse",
+          "translation": "浏览"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "advanced_label",
+      "body": [
+        {
+          "source": "\n\t\tAdvanced Options:\n    ",
+          "translation": "高级选项："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "FSllOwnerSayToScriptDebugWindow_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Route llOwnerSay to script debug window",
+          "translation": "将 llOwnerSay 输出到脚本调试窗口"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSScriptEditorRecompileButton_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Enable recompile button (useful for #include scripts)",
+          "translation": "启用重新编译按钮（适用于使用 #include 的脚本）"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "close_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    }
+  ]
+}

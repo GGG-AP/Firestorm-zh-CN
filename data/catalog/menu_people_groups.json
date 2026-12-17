@@ -1,0 +1,86 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_group_plus",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Activate",
+      "attributes": {
+        "label": {
+          "source": "Activate",
+          "translation": "启用"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "View Info",
+      "attributes": {
+        "label": {
+          "source": "View Info",
+          "translation": "查看信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy SLurl to clipboard",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl to clipboard",
+          "translation": "复制 SLurl 到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Chat",
+      "attributes": {
+        "label": {
+          "source": "Chat",
+          "translation": "聊天"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Call",
+      "attributes": {
+        "label": {
+          "source": "Voice call",
+          "translation": "语音通话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Favorite",
+      "attributes": {
+        "label": {
+          "source": "Pin group",
+          "translation": "固定群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Unfavorite",
+      "attributes": {
+        "label": {
+          "source": "Unpin group",
+          "translation": "取消固定群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Leave",
+      "attributes": {
+        "label": {
+          "source": "Leave",
+          "translation": "离开"
+        }
+      }
+    }
+  ]
+}

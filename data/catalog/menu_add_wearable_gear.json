@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Add Wearable Gear Menu",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_most_recent",
+      "attributes": {
+        "label": {
+          "source": "Sort by Most Recent",
+          "translation": "按最近使用排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by Name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_type",
+      "attributes": {
+        "label": {
+          "source": "Sort by Type",
+          "translation": "按类型排序"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+{
+  "tag": "mimetypes",
+  "name": "default",
+  "children": [
+    {
+      "tag": "widgetset",
+      "name": "web",
+      "children": [
+        {
+          "tag": "label",
+          "name": "web_label",
+          "body": [
+            {
+              "source": "\n\t\t\tWeb Content\n\t\t",
+              "translation": "网页内容"
+            }
+          ]
+        },
+        {
+          "tag": "tooltip",
+          "name": "web_tooltip",
+          "body": [
+            {
+              "source": "\n\t\t\tThis location has Web content\n\t\t",
+              "translation": "此位置有网页内容"
+            }
+          ]
+        },
+        {
+          "tag": "playtip",
+          "name": "web_playtip",
+          "body": [
+            {
+              "source": "\n\t\t\tShow Web content\n\t\t",
+              "translation": "显示网页内容"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "widgetset",
+      "name": "movie",
+      "children": [
+        {
+          "tag": "label",
+          "name": "movie_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMovie\n\t\t",
+              "translation": "视频"
+            }
+          ]
+        },
+        {
+          "tag": "tooltip",
+          "name": "movie_tooltip",
+          "body": [
+            {
+              "source": "\n\t\t\tThere is a movie to play here\n\t\t",
+              "translation": "此处有可播放的视频"
+            }
+          ]
+        },
+        {
+          "tag": "playtip",
+          "name": "movie_playtip",
+          "body": [
+            {
+              "source": "\n\t\t\tPlay movie\n\t\t",
+              "translation": "播放视频"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "widgetset",
+      "name": "image",
+      "children": [
+        {
+          "tag": "label",
+          "name": "image_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage\n\t\t",
+              "translation": "图像"
+            }
+          ]
+        },
+        {
+          "tag": "tooltip",
+          "name": "image_tooltip",
+          "body": [
+            {
+              "source": "\n\t\t\tThere is an image at this location\n\t\t",
+              "translation": "此位置有一张图像"
+            }
+          ]
+        },
+        {
+          "tag": "playtip",
+          "name": "image_playtip",
+          "body": [
+            {
+              "source": "\n\t\t\tView this location's image\n\t\t",
+              "translation": "查看此位置的图像"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "widgetset",
+      "name": "audio",
+      "children": [
+        {
+          "tag": "label",
+          "name": "audio_label",
+          "body": [
+            {
+              "source": "\n\t\t\tAudio\n\t\t",
+              "translation": "音频"
+            }
+          ]
+        },
+        {
+          "tag": "tooltip",
+          "name": "audio_tooltip",
+          "body": [
+            {
+              "source": "\n\t\t\tThere is audio at this location\n\t\t",
+              "translation": "此位置有音频"
+            }
+          ]
+        },
+        {
+          "tag": "playtip",
+          "name": "audio_playtip",
+          "body": [
+            {
+              "source": "\n\t\t\tPlay this location's audio\n\t\t",
+              "translation": "播放此位置的音频"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "widgetset",
+      "name": "none",
+      "children": [
+        {
+          "tag": "label",
+          "name": "none_label",
+          "body": [
+            {
+              "source": "\n\t\t\tNo Content\n\t\t",
+              "translation": "无内容"
+            }
+          ]
+        },
+        {
+          "tag": "tooltip",
+          "name": "none_tooltip",
+          "body": [
+            {
+              "source": "\n\t\t\tNo media here\n\t\t",
+              "translation": "此处无媒体"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "scheme",
+      "name": "rtsp",
+      "children": [
+        {
+          "tag": "label",
+          "name": "rtsp_label",
+          "body": [
+            {
+              "source": "\n\t\t\tReal Time Streaming\n\t\t",
+              "translation": "实时流媒体"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "blank",
+      "children": [
+        {
+          "tag": "label",
+          "name": "blank_label",
+          "body": [
+            {
+              "source": "\n\t\t\t- None -\n\t\t",
+              "translation": "- 无 -"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "none/none",
+      "children": [
+        {
+          "tag": "label",
+          "name": "none/none_label",
+          "body": [
+            {
+              "source": "\n\t\t\t- None -\n\t\t",
+              "translation": "- 无 -"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "audio/*",
+      "children": [
+        {
+          "tag": "label",
+          "name": "audio2_label",
+          "body": [
+            {
+              "source": "\n\t\t\tAudio\n\t\t",
+              "translation": "音频"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/*",
+      "children": [
+        {
+          "tag": "label",
+          "name": "video2_label",
+          "body": [
+            {
+              "source": "\n\t\t\tVideo\n\t\t",
+              "translation": "视频"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "image/*",
+      "children": [
+        {
+          "tag": "label",
+          "name": "image2_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage\n\t\t",
+              "translation": "图像"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/vnd.secondlife.qt.legacy",
+      "children": [
+        {
+          "tag": "label",
+          "name": "vnd.secondlife.qt.legacy_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMovie (QuickTime)\n\t\t",
+              "translation": "视频（QuickTime）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/javascript",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/javascript_label",
+          "body": [
+            {
+              "source": "\n\t\t\tJavascript\n\t\t",
+              "translation": "Javascript"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/ogg",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/ogg_label",
+          "body": [
+            {
+              "source": "\n\t\t\tOgg Audio/Video\n\t\t",
+              "translation": "Ogg 音频/视频"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/pdf",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/pdf_label",
+          "body": [
+            {
+              "source": "\n\t\t\tPDF Document\n\t\t",
+              "translation": "PDF 文档"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/postscript",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/postscript_label",
+          "body": [
+            {
+              "source": "\n\t\t\tPostscript Document\n\t\t",
+              "translation": "PostScript 文档"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/rtf",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/rtf_label",
+          "body": [
+            {
+              "source": "\n\t\t\tRich Text (RTF)\n\t\t",
+              "translation": "富文本（RTF）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/smil",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/smil_label",
+          "body": [
+            {
+              "source": "\n\t\t\tSynchronized Multimedia Integration Language (SMIL)\n\t\t",
+              "translation": "同步多媒体集成语言（SMIL）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/xhtml+xml",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/xhtml+xml_label",
+          "body": [
+            {
+              "source": "\n\t\t\tWeb Page (XHTML)\n\t\t",
+              "translation": "网页（XHTML）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/x-director",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/x-director_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMacromedia Director\n\t\t",
+              "translation": "Macromedia Director"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "application/octet-stream",
+      "children": [
+        {
+          "tag": "label",
+          "name": "application/octet-stream_label",
+          "body": [
+            {
+              "source": "\n            Stream\n        ",
+              "translation": "流"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "audio/mid",
+      "children": [
+        {
+          "tag": "label",
+          "name": "audio/mid_label",
+          "body": [
+            {
+              "source": "\n\t\t\tAudio (MIDI)\n\t\t",
+              "translation": "音频（MIDI）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "audio/mpeg",
+      "children": [
+        {
+          "tag": "label",
+          "name": "audio/mpeg_label",
+          "body": [
+            {
+              "source": "\n\t\t\tAudio (MP3)\n\t\t",
+              "translation": "音频（MP3）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "audio/x-aiff",
+      "children": [
+        {
+          "tag": "label",
+          "name": "audio/x-aiff_label",
+          "body": [
+            {
+              "source": "\n\t\t\tAudio (AIFF)\n\t\t",
+              "translation": "音频（AIFF）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "audio/x-wav",
+      "children": [
+        {
+          "tag": "label",
+          "name": "audio/x-wav_label",
+          "body": [
+            {
+              "source": "\n\t\t\tAudio (WAV)\n\t\t",
+              "translation": "音频（WAV）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "image/bmp",
+      "children": [
+        {
+          "tag": "label",
+          "name": "image/bmp_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage (BMP)\n\t\t",
+              "translation": "图像（BMP）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "image/gif",
+      "children": [
+        {
+          "tag": "label",
+          "name": "image/gif_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage (GIF)\n\t\t",
+              "translation": "图像（GIF）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "image/jpeg",
+      "children": [
+        {
+          "tag": "label",
+          "name": "image/jpeg_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage (JPEG)\n\t\t",
+              "translation": "图像（JPEG）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "image/png",
+      "children": [
+        {
+          "tag": "label",
+          "name": "image/png_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage (PNG)\n\t\t",
+              "translation": "图像（PNG）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "image/svg+xml",
+      "children": [
+        {
+          "tag": "label",
+          "name": "image/svg+xml_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage (SVG)\n\t\t",
+              "translation": "图像（SVG）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "image/tiff",
+      "children": [
+        {
+          "tag": "label",
+          "name": "image/tiff_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage (TIFF)\n\t\t",
+              "translation": "图像（TIFF）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "text/html",
+      "children": [
+        {
+          "tag": "label",
+          "name": "text/html_label",
+          "body": [
+            {
+              "source": "\n\t\t\tWeb Page\n\t\t",
+              "translation": "网页"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "text/plain",
+      "children": [
+        {
+          "tag": "label",
+          "name": "text/plain_label",
+          "body": [
+            {
+              "source": "\n\t\t\tText\n\t\t",
+              "translation": "文本"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "text/xml",
+      "children": [
+        {
+          "tag": "label",
+          "name": "text/xml_label",
+          "body": [
+            {
+              "source": "\n\t\t\tXML\n\t\t",
+              "translation": "XML"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/mpeg",
+      "children": [
+        {
+          "tag": "label",
+          "name": "video/mpeg_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMovie (MPEG)\n\t\t",
+              "translation": "影片（MPEG）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/mp4",
+      "children": [
+        {
+          "tag": "label",
+          "name": "video/mp4_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMovie (MP4)\n\t\t",
+              "translation": "影片（MP4）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/x-flv",
+      "children": [
+        {
+          "tag": "label",
+          "name": "video/x-flv_label",
+          "body": [
+            {
+              "source": "\n            Movie (flv)\n        ",
+              "translation": "影片（FLV）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/quicktime",
+      "children": [
+        {
+          "tag": "label",
+          "name": "video/quicktime_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMovie (QuickTime)\n\t\t",
+              "translation": "影片（QuickTime）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/x-ms-asf",
+      "children": [
+        {
+          "tag": "label",
+          "name": "video/x-ms-asf_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMovie (Windows Media ASF)\n\t\t",
+              "translation": "影片（Windows Media ASF）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/x-ms-wmv",
+      "children": [
+        {
+          "tag": "label",
+          "name": "video/x-ms-wmv_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMovie (Windows Media WMV)\n\t\t",
+              "translation": "影片（Windows Media WMV）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "mimetype",
+      "name": "video/x-msvideo",
+      "children": [
+        {
+          "tag": "label",
+          "name": "video/x-msvideo_label",
+          "body": [
+            {
+              "source": "\n\t\t\tMovie (AVI)\n\t\t",
+              "translation": "影片（AVI）"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

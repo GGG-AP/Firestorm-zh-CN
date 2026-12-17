@@ -1,0 +1,128 @@
+{
+  "tag": "floater",
+  "name": "settings picker",
+  "attributes": {
+    "title": {
+      "source": "Select Settings",
+      "translation": "选择设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "pick title",
+      "body": [
+        {
+          "source": "\n        Pick:\n    ",
+          "translation": "选择："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pick_track",
+      "body": [
+        {
+          "source": "\n        Select Track\n    ",
+          "translation": "选择轨道"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pick_settings",
+      "body": [
+        {
+          "source": "\n        Select Settings\n    ",
+          "translation": "选择设置"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "track_water",
+      "body": [
+        {
+          "source": "\n        Water\n    ",
+          "translation": "水体"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "track_ground",
+      "body": [
+        {
+          "source": "\n        Ground\n    ",
+          "translation": "地面"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "track_sky",
+      "body": [
+        {
+          "source": "\n        Sky[NUM]\n    ",
+          "translation": "天空[NUM]"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "test_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "inv_list",
+          "children": [
+            {
+              "tag": "filter_editor",
+              "name": "flt_inventory_search",
+              "attributes": {
+                "label": {
+                  "source": "Filter Settings",
+                  "translation": "筛选设置"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "temp",
+          "children": [
+            {
+              "tag": "button",
+              "name": "btn_select",
+              "attributes": {
+                "label": {
+                  "source": "OK",
+                  "translation": "确定"
+                },
+                "label_selected": {
+                  "source": "OK",
+                  "translation": "确定"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "btn_cancel",
+              "attributes": {
+                "label": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                },
+                "label_selected": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

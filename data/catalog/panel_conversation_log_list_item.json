@@ -1,0 +1,36 @@
+{
+  "tag": "panel",
+  "name": "conversation_log_list_item",
+  "children": [
+    {
+      "tag": "icon",
+      "name": "voice_session_icon",
+      "attributes": {
+        "tool_tip": {
+          "source": "Included a voice conversation",
+          "translation": "包含语音通话"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "unread_ims_icon",
+      "attributes": {
+        "tool_tip": {
+          "source": "Messages arrived while you were logged out",
+          "translation": "你离线期间收到的消息"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "delete_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Remove this entry",
+          "translation": "移除此条目"
+        }
+      }
+    }
+  ]
+}

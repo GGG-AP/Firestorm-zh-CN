@@ -1,0 +1,48 @@
+{
+  "tag": "floater",
+  "name": "preview lsl text",
+  "attributes": {
+    "title": {
+      "source": "Script: Rotation script",
+      "translation": "脚本：旋转脚本"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n        Script: [NAME]\n    ",
+          "translation": "脚本：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "path_txt",
+      "attributes": {
+        "tool_tip": {
+          "source": "Inventory location: [PATH]",
+          "translation": "物品栏位置：[PATH]"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        Inventory location: [PATH]\n    ",
+          "translation": "物品栏位置：[PATH]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "desc txt",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    }
+  ]
+}

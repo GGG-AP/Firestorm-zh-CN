@@ -1,0 +1,176 @@
+{
+  "tag": "context_menu",
+  "name": "Nearby People Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "view_profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "im",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "私聊"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "offer_teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "request_teleport",
+      "attributes": {
+        "label": {
+          "source": "Request Teleport",
+          "translation": "请求传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "voice_call",
+      "attributes": {
+        "label": {
+          "source": "Voice call",
+          "translation": "语音通话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "chat_history",
+      "attributes": {
+        "label": {
+          "source": "View chat transcripts...",
+          "translation": "查看聊天记录..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set...",
+          "translation": "添加到联系人分组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friend",
+      "attributes": {
+        "label": {
+          "source": "Remove Friend",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "invite_to_group",
+      "attributes": {
+        "label": {
+          "source": "Invite to group...",
+          "translation": "邀请加入群组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "共享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "block_unblock",
+      "attributes": {
+        "label": {
+          "source": "Block/Unblock",
+          "translation": "屏蔽/取消屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "freeze",
+      "attributes": {
+        "label": {
+          "source": "Freeze",
+          "translation": "冻结"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "eject",
+      "attributes": {
+        "label": {
+          "source": "Eject",
+          "translation": "逐出"
+        }
+      }
+    }
+  ]
+}

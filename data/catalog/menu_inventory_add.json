@@ -1,0 +1,384 @@
+{
+  "tag": "menu",
+  "name": "menu_inventory_add",
+  "children": [
+    {
+      "tag": "menu",
+      "name": "upload",
+      "attributes": {
+        "label": {
+          "source": "Upload",
+          "translation": "上传"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Upload Image",
+          "attributes": {
+            "label": {
+              "source": "Image...",
+              "translation": "图像..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Upload Sound",
+          "attributes": {
+            "label": {
+              "source": "Sound (L$[COST])...",
+              "translation": "声音 (L$[COST])..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Upload Animation",
+          "attributes": {
+            "label": {
+              "source": "Animation (L$[COST])...",
+              "translation": "动画 (L$[COST])..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Upload Model",
+          "attributes": {
+            "label": {
+              "source": "Model...",
+              "translation": "模型..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Upload Material",
+          "attributes": {
+            "label": {
+              "source": "Material...",
+              "translation": "材质..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Bulk Upload",
+          "attributes": {
+            "label": {
+              "source": "Bulk...",
+              "translation": "批量上传..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "import linkset",
+          "attributes": {
+            "label": {
+              "source": "Import Linkset...",
+              "translation": "导入链接集..."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Folder",
+      "attributes": {
+        "label": {
+          "source": "New Folder",
+          "translation": "新建文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Script",
+      "attributes": {
+        "label": {
+          "source": "New Script",
+          "translation": "新建脚本"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Note",
+      "attributes": {
+        "label": {
+          "source": "New Notecard",
+          "translation": "新建记事卡"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Gesture",
+      "attributes": {
+        "label": {
+          "source": "New Gesture",
+          "translation": "新手势"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Material",
+      "attributes": {
+        "label": {
+          "source": "New Material",
+          "translation": "新建材质"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "New Clothes",
+      "attributes": {
+        "label": {
+          "source": "New Clothes",
+          "translation": "新建服装"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "New Shirt",
+          "attributes": {
+            "label": {
+              "source": "New Shirt",
+              "translation": "新建衬衫"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Pants",
+          "attributes": {
+            "label": {
+              "source": "New Pants",
+              "translation": "新建裤子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Shoes",
+          "attributes": {
+            "label": {
+              "source": "New Shoes",
+              "translation": "新建鞋子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Socks",
+          "attributes": {
+            "label": {
+              "source": "New Socks",
+              "translation": "新建袜子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Jacket",
+          "attributes": {
+            "label": {
+              "source": "New Jacket",
+              "translation": "新建夹克"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Skirt",
+          "attributes": {
+            "label": {
+              "source": "New Skirt",
+              "translation": "新建裙子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Gloves",
+          "attributes": {
+            "label": {
+              "source": "New Gloves",
+              "translation": "新建手套"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Undershirt",
+          "attributes": {
+            "label": {
+              "source": "New Undershirt",
+              "translation": "新建内衫"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Underpants",
+          "attributes": {
+            "label": {
+              "source": "New Underpants",
+              "translation": "新建内裤"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Alpha",
+          "attributes": {
+            "label": {
+              "source": "New Alpha",
+              "translation": "新建 Alpha"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Tattoo",
+          "attributes": {
+            "label": {
+              "source": "New Tattoo",
+              "translation": "新建文身"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Universal",
+          "attributes": {
+            "label": {
+              "source": "New Universal",
+              "translation": "新建通用"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Physics",
+          "attributes": {
+            "label": {
+              "source": "New Physics",
+              "translation": "新建物理"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "New Body Parts",
+      "attributes": {
+        "label": {
+          "source": "New Body Parts",
+          "translation": "新建身体部位"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "New Shape",
+          "attributes": {
+            "label": {
+              "source": "New Shape",
+              "translation": "新建身形"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Skin",
+          "attributes": {
+            "label": {
+              "source": "New Skin",
+              "translation": "新建皮肤"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Hair",
+          "attributes": {
+            "label": {
+              "source": "New Hair",
+              "translation": "新建头发"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Eyes",
+          "attributes": {
+            "label": {
+              "source": "New Eyes",
+              "translation": "新建眼睛"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "New Settings",
+      "attributes": {
+        "label": {
+          "source": "New Settings",
+          "translation": "新建设置"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "New Sky",
+          "attributes": {
+            "label": {
+              "source": "New Sky",
+              "translation": "新建天空"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Water",
+          "attributes": {
+            "label": {
+              "source": "New Water",
+              "translation": "新建水体"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Day Cycle",
+          "attributes": {
+            "label": {
+              "source": "New Day Cycle",
+              "translation": "新的昼夜循环"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Shop",
+      "attributes": {
+        "label": {
+          "source": "Shop...",
+          "translation": "商店..."
+        }
+      }
+    }
+  ]
+}

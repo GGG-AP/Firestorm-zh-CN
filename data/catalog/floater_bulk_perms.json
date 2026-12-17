@@ -1,0 +1,326 @@
+{
+  "tag": "floater",
+  "name": "floaterbulkperms",
+  "attributes": {
+    "title": {
+      "source": "Adjust Content Permissions",
+      "translation": "调整内容权限"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "nothing_to_modify_text",
+      "body": [
+        {
+          "source": "\n        Selection contains no editable contents.\n    ",
+          "translation": "所选内容中没有可编辑的内容。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_text",
+      "body": [
+        {
+          "source": "\n        Setting permissions on [NAME]\n    ",
+          "translation": "正在设置 [NAME] 的权限"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "start_text",
+      "body": [
+        {
+          "source": "\n        Starting permission change requests...\n    ",
+          "translation": "正在开始权限更改请求..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "done_text",
+      "body": [
+        {
+          "source": "\n        Finished permission change requests.\n    ",
+          "translation": "已完成权限更改请求。"
+        }
+      ]
+    },
+    {
+      "tag": "icon",
+      "name": "icon_animation",
+      "attributes": {
+        "tool_tip": {
+          "source": "Animation",
+          "translation": "动画"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_bodypart",
+      "attributes": {
+        "tool_tip": {
+          "source": "Body Parts",
+          "translation": "身体部位"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_clothing",
+      "attributes": {
+        "tool_tip": {
+          "source": "Clothing",
+          "translation": "服装"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_gesture",
+      "attributes": {
+        "tool_tip": {
+          "source": "Gestures",
+          "translation": "手势"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_notecard",
+      "attributes": {
+        "tool_tip": {
+          "source": "Notecards",
+          "translation": "记事卡"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_object",
+      "attributes": {
+        "tool_tip": {
+          "source": "Objects",
+          "translation": "物体"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_script",
+      "attributes": {
+        "tool_tip": {
+          "source": "Scripts",
+          "translation": "脚本"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_sound",
+      "attributes": {
+        "tool_tip": {
+          "source": "Sounds",
+          "translation": "声音"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_texture",
+      "attributes": {
+        "tool_tip": {
+          "source": "Textures",
+          "translation": "纹理"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_setting",
+      "attributes": {
+        "tool_tip": {
+          "source": "Environment settings",
+          "translation": "环境设置"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "icon_materials",
+      "attributes": {
+        "tool_tip": {
+          "source": "Materials",
+          "translation": "材质"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "check_all",
+      "attributes": {
+        "label": {
+          "source": "√ All",
+          "translation": "√ 全部"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "check_none",
+      "attributes": {
+        "label": {
+          "source": "Clear",
+          "translation": "全不选"
+        },
+        "label_selected": {
+          "source": "None",
+          "translation": "无"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "newperms",
+      "body": [
+        {
+          "source": "\n        Adjust Content Permissions To\n    ",
+          "translation": "调整内容权限为"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "GroupLabel",
+      "body": [
+        {
+          "source": "\n       Group:\n    ",
+          "translation": "群组："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "share_with_group",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "共享"
+        },
+        "tool_tip": {
+          "source": "Allow all members of the set group to share your modify permissions for this object. You must Deed to enable role restrictions.",
+          "translation": "允许该群组的所有成员共享你对这个对象的修改权限。必须转让才能使角色限制生效。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "AnyoneLabel",
+      "body": [
+        {
+          "source": "\n        Anyone:\n    ",
+          "translation": "任何人："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "everyone_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        },
+        "tool_tip": {
+          "source": "Anyone can take a copy of the object. Object and all of its contents must be copy and transfer permissive",
+          "translation": "任何人都可以复制该对象。对象及其所有内容都必须允许复制和转让"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "NextOwnerLabel",
+      "body": [
+        {
+          "source": "\n        Next owner:\n    ",
+          "translation": "下一个所有者："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "next_owner_modify",
+      "attributes": {
+        "label": {
+          "source": "Modify",
+          "translation": "修改"
+        },
+        "tool_tip": {
+          "source": "Next owner can edit properties like item name or scale of this object.",
+          "translation": "下一个所有者可以编辑该对象属性，如物品名称或缩放比例。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "next_owner_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        },
+        "tool_tip": {
+          "source": "Next owner can make unlimited copies of this object. Copies maintain creator information, and can never be more permissive than the item being copied.",
+          "translation": "下一个所有者可以无限次复制该对象。副本会保留创建者信息，且权限永远不会比被复制的物品更宽松。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "next_owner_transfer",
+      "attributes": {
+        "label": {
+          "source": "Transfer",
+          "translation": "转让"
+        },
+        "tool_tip": {
+          "source": "Next owner can give away or resell this object.",
+          "translation": "下一个所有者可以赠送或转售该对象。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ok",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "apply",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "close",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

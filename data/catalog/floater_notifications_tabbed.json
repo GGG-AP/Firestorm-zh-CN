@@ -1,0 +1,174 @@
+{
+  "tag": "floater",
+  "name": "floater_notifications_tabbed",
+  "attributes": {
+    "title": {
+      "source": "Notifications",
+      "translation": "通知"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "system_tab_title",
+      "body": [
+        {
+          "source": "\n    System ([COUNT])\n  ",
+          "translation": "系统 ([COUNT])"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "transactions_tab_title",
+      "body": [
+        {
+          "source": "\n    Transactions ([COUNT])\n  ",
+          "translation": "交易 ([COUNT])"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "group_invitations_tab_title",
+      "body": [
+        {
+          "source": "\n    Invitations ([COUNT])\n  ",
+          "translation": "邀请 ([COUNT])"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "group_notices_tab_title",
+      "body": [
+        {
+          "source": "\n    Group ([COUNT])\n  ",
+          "translation": "群组 ([COUNT])"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_notification_tabbed_window",
+      "body": [
+        {
+          "source": "\n    Notifications\n  ",
+          "translation": "通知"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "TabButtonsStack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "TabButtonsLayoutPanel",
+          "children": [
+            {
+              "tag": "tab_container",
+              "name": "notifications_tab_container",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "system_notification_list_tab",
+                  "attributes": {
+                    "label": {
+                      "source": "System (0)",
+                      "translation": "系统 (0)"
+                    }
+                  }
+                },
+                {
+                  "tag": "panel",
+                  "name": "transaction_notifications_tab",
+                  "attributes": {
+                    "label": {
+                      "source": "Transactions (0)",
+                      "translation": "交易 (0)"
+                    }
+                  }
+                },
+                {
+                  "tag": "panel",
+                  "name": "group_invite_notifications_tab",
+                  "attributes": {
+                    "label": {
+                      "source": "Invitations (0)",
+                      "translation": "邀请 (0)"
+                    }
+                  }
+                },
+                {
+                  "tag": "panel",
+                  "name": "group_notice_notifications_tab",
+                  "attributes": {
+                    "label": {
+                      "source": "Group (0)",
+                      "translation": "群组 (0)"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_stack",
+              "name": "ButtonsStack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "CondenseAllButtonPanel",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "collapse_all_button",
+                      "attributes": {
+                        "label": {
+                          "source": "Collapse all",
+                          "translation": "全部收起"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "GapLayoutPanel",
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "GapPanel",
+                      "attributes": {
+                        "label": {
+                          "source": "Gap Panel",
+                          "translation": "间隔面板"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "DeleteAllButtonPanel",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "delete_all_button",
+                      "attributes": {
+                        "label": {
+                          "source": "Delete all",
+                          "translation": "全部删除"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

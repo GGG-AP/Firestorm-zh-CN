@@ -1,0 +1,32 @@
+{
+  "tag": "panel",
+  "name": "panel_notify_textbox",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "control_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "btn_submit",
+          "attributes": {
+            "label": {
+              "source": "Submit",
+              "translation": "提交"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "ignore_btn",
+          "attributes": {
+            "label": {
+              "source": "Ignore",
+              "translation": "忽略"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

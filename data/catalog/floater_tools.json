@@ -1,0 +1,3556 @@
+{
+  "tag": "floater",
+  "name": "toolbox floater",
+  "attributes": {
+    "short_title": {
+      "source": "Build Tools",
+      "translation": "建造工具"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "grid_screen_text",
+      "body": [
+        {
+          "source": "\n    Screen\n  ",
+          "translation": "屏幕"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "grid_local_text",
+      "body": [
+        {
+          "source": "\n    Local\n  ",
+          "translation": "本地"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "grid_world_text",
+      "body": [
+        {
+          "source": "\n    World\n  ",
+          "translation": "世界"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "grid_reference_text",
+      "body": [
+        {
+          "source": "\n    Reference\n  ",
+          "translation": "参考"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "grid_attachment_text",
+      "body": [
+        {
+          "source": "\n    Attachment\n  ",
+          "translation": "附件"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_rotate",
+      "body": [
+        {
+          "source": "\n        Drag colored bands to rotate object\n    ",
+          "translation": "拖动彩色条带以旋转物体"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_scale",
+      "body": [
+        {
+          "source": "\n        Click and drag to stretch selected side\n    ",
+          "translation": "单击并拖动以拉伸所选侧"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_move",
+      "body": [
+        {
+          "source": "\n        Drag to move, shift-drag to copy\n    ",
+          "translation": "拖动以移动，按住 Shift 拖动以复制"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_modifyland",
+      "body": [
+        {
+          "source": "\n        Click and hold to modify land\n    ",
+          "translation": "单击并按住以修改土地"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_camera",
+      "body": [
+        {
+          "source": "\n        Click and drag to move camera\n    ",
+          "translation": "单击并拖动以移动相机"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_grab",
+      "body": [
+        {
+          "source": "\n        Drag to move, Ctrl to lift, Ctrl+Shift to rotate\n    ",
+          "translation": "拖动以移动，按 Ctrl 抬起，按 Ctrl+Shift 旋转"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_place",
+      "body": [
+        {
+          "source": "\n        Click inworld to build\n    ",
+          "translation": "在世界中单击以建造"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_selectland",
+      "body": [
+        {
+          "source": "\n        Click and drag to select land\n    ",
+          "translation": "单击并拖动以选择土地"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_selectcount",
+      "body": [
+        {
+          "source": "\n        [OBJ_COUNT] objects selected, land impact [LAND_IMPACT], prims [PRIM_COUNT]\n    ",
+          "translation": "已选择 [OBJ_COUNT] 个物体，土地影响 [LAND_IMPACT]，基本体 [PRIM_COUNT]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "status_remaining_capacity",
+      "body": [
+        {
+          "source": "\n        Remaining capacity [LAND_CAPACITY].\n    ",
+          "translation": "剩余容量 [LAND_CAPACITY]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "link_number",
+      "body": [
+        {
+          "source": "\n\t\tLink number:\n\t",
+          "translation": "链接编号："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "selected_faces",
+      "body": [
+        {
+          "source": "\n\t\tFaces:\n\t",
+          "translation": "面："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "button focus",
+      "attributes": {
+        "tool_tip": {
+          "source": "Focus",
+          "translation": "聚焦"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "button move",
+      "attributes": {
+        "tool_tip": {
+          "source": "Move",
+          "translation": "移动"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "button edit",
+      "attributes": {
+        "tool_tip": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "button create",
+      "attributes": {
+        "tool_tip": {
+          "source": "Create",
+          "translation": "创建"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "button land",
+      "attributes": {
+        "tool_tip": {
+          "source": "Land",
+          "translation": "土地"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "text status",
+      "body": [
+        {
+          "source": "\n        Drag to move, shift-drag to copy\n    ",
+          "translation": "拖动以移动，按住 Shift 拖动以复制"
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "focus_radio_group",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "radio zoom",
+          "attributes": {
+            "label": {
+              "source": "Zoom",
+              "translation": "缩放"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio orbit",
+          "attributes": {
+            "label": {
+              "source": "Orbit (Ctrl)",
+              "translation": "环绕（Ctrl）"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio pan",
+          "attributes": {
+            "label": {
+              "source": "Pan (Ctrl+Shift)",
+              "translation": "平移（Ctrl+Shift）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "move_radio_group",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "radio move",
+          "attributes": {
+            "label": {
+              "source": "Move",
+              "translation": "移动"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio lift",
+          "attributes": {
+            "label": {
+              "source": "Lift (Ctrl)",
+              "translation": "举起（Ctrl）"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio spin",
+          "attributes": {
+            "label": {
+              "source": "Spin (Ctrl+Shift)",
+              "translation": "旋转（Ctrl+Shift）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "edit_radio_group",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "radio position",
+          "attributes": {
+            "label": {
+              "source": "Move",
+              "translation": "移动"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio rotate",
+          "attributes": {
+            "label": {
+              "source": "Rotate (Ctrl)",
+              "translation": "旋转（Ctrl）"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio stretch",
+          "attributes": {
+            "label": {
+              "source": "Stretch (Ctrl+Shift)",
+              "translation": "伸展（Ctrl+Shift）"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio select face",
+          "attributes": {
+            "label": {
+              "source": "Select Face",
+              "translation": "选择面"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio align",
+          "attributes": {
+            "label": {
+              "source": "Align",
+              "translation": "对齐"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox edit linked parts",
+      "attributes": {
+        "label": {
+          "source": "Edit linked",
+          "translation": "编辑链接部分"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "prev_part_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Select previous linked part or face",
+          "translation": "选择上一个链接的部分或面"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "next_part_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Select next linked part or face",
+          "translation": "选择下一个链接的部分或面"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "link_btn",
+      "attributes": {
+        "label": {
+          "source": "Link",
+          "translation": "链接"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "unlink_btn",
+      "attributes": {
+        "label": {
+          "source": "Unlink",
+          "translation": "取消链接"
+        }
+      }
+    },
+    {
+      "tag": "combo_box",
+      "name": "combobox grid mode",
+      "attributes": {
+        "tool_tip": {
+          "source": "Choose the type of grid ruler for positioning the object",
+          "translation": "选择用于定位对象的网格标尺类型"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "World",
+          "attributes": {
+            "label": {
+              "source": "World grid",
+              "translation": "世界网格"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Local",
+          "attributes": {
+            "label": {
+              "source": "Local grid",
+              "translation": "局部网格"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Reference",
+          "attributes": {
+            "label": {
+              "source": "Reference grid",
+              "translation": "参考网格"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox uniform",
+      "attributes": {
+        "label": {
+          "source": "Stretch Both Sides",
+          "translation": "两侧同时伸展"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox stretch textures",
+      "attributes": {
+        "label": {
+          "source": "Stretch Textures",
+          "translation": "伸展纹理"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox snap to grid",
+      "attributes": {
+        "label": {
+          "source": "Snap",
+          "translation": "吸附到网格"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox actual root",
+      "attributes": {
+        "label": {
+          "source": "Edit axis at root",
+          "translation": "在根部编辑轴"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox show highlight",
+      "attributes": {
+        "label": {
+          "source": "Show Highlight",
+          "translation": "显示高亮"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox select probes",
+      "attributes": {
+        "label": {
+          "source": "Select Reflection Probes",
+          "translation": "选择反射探针"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Options...",
+      "attributes": {
+        "tool_tip": {
+          "source": "See more grid options",
+          "translation": "查看更多网格选项"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolCube",
+      "attributes": {
+        "tool_tip": {
+          "source": "Cube",
+          "translation": "立方体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolPrism",
+      "attributes": {
+        "tool_tip": {
+          "source": "Prism",
+          "translation": "棱柱体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolPyramid",
+      "attributes": {
+        "tool_tip": {
+          "source": "Pyramid",
+          "translation": "金字塔"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolTetrahedron",
+      "attributes": {
+        "tool_tip": {
+          "source": "Tetrahedron",
+          "translation": "四面体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolCylinder",
+      "attributes": {
+        "tool_tip": {
+          "source": "Cylinder",
+          "translation": "圆柱体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolHemiCylinder",
+      "attributes": {
+        "tool_tip": {
+          "source": "Hemicylinder",
+          "translation": "半圆柱体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolCone",
+      "attributes": {
+        "tool_tip": {
+          "source": "Cone",
+          "translation": "圆锥"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolHemiCone",
+      "attributes": {
+        "tool_tip": {
+          "source": "Hemicone",
+          "translation": "半圆锥"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolSphere",
+      "attributes": {
+        "tool_tip": {
+          "source": "Sphere",
+          "translation": "球体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolHemiSphere",
+      "attributes": {
+        "tool_tip": {
+          "source": "Hemisphere",
+          "translation": "半球体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolTorus",
+      "attributes": {
+        "tool_tip": {
+          "source": "Torus",
+          "translation": "圆环体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolTube",
+      "attributes": {
+        "tool_tip": {
+          "source": "Tube",
+          "translation": "管体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolRing",
+      "attributes": {
+        "tool_tip": {
+          "source": "Ring",
+          "translation": "环"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolTree",
+      "attributes": {
+        "tool_tip": {
+          "source": "Tree",
+          "translation": "树"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ToolGrass",
+      "attributes": {
+        "tool_tip": {
+          "source": "Grass",
+          "translation": "草"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox sticky",
+      "attributes": {
+        "label": {
+          "source": "Keep Tool selected",
+          "translation": "保持工具选中"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox copy selection",
+      "attributes": {
+        "label": {
+          "source": "Copy selection",
+          "translation": "复制选中对象"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox copy centers",
+      "attributes": {
+        "label": {
+          "source": "Center Copy",
+          "translation": "居中复制"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkbox copy rotates",
+      "attributes": {
+        "label": {
+          "source": "Rotate Copy",
+          "translation": "旋转复制"
+        }
+      }
+    },
+    {
+      "tag": "radio_group",
+      "name": "land_radio_group",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "radio select land",
+          "attributes": {
+            "label": {
+              "source": "Select Land",
+              "translation": "选择土地"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio flatten",
+          "attributes": {
+            "label": {
+              "source": "Flatten",
+              "translation": "平整"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio raise",
+          "attributes": {
+            "label": {
+              "source": "Raise",
+              "translation": "抬高"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio lower",
+          "attributes": {
+            "label": {
+              "source": "Lower",
+              "translation": "降低"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio smooth",
+          "attributes": {
+            "label": {
+              "source": "Smooth",
+              "translation": "平滑"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio noise",
+          "attributes": {
+            "label": {
+              "source": "Roughen",
+              "translation": "粗糙化"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio revert",
+          "attributes": {
+            "label": {
+              "source": "Revert",
+              "translation": "还原"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Bulldozer:",
+      "body": [
+        {
+          "source": "\n        Bulldozer:\n    ",
+          "translation": "推土机："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Dozer Size:",
+      "body": [
+        {
+          "source": "\n        Size\n    ",
+          "translation": "尺寸"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Strength:",
+      "body": [
+        {
+          "source": "\n        Strength\n    ",
+          "translation": "强度"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "button apply to selection",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        },
+        "label_selected": {
+          "source": "Apply",
+          "translation": "应用"
+        },
+        "tool_tip": {
+          "source": "Modify selected land",
+          "translation": "修改所选土地"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "link_num_obj_count",
+      "attributes": {
+        "tool_tip": {
+          "source": "Link number may not be accurate.",
+          "translation": "链接序号可能不准确。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "selection_empty",
+      "body": [
+        {
+          "source": "\n\t\tNothing selected.\n\t",
+          "translation": "未选择任何对象。"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "Object Info Tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "General",
+          "attributes": {
+            "label": {
+              "source": "General",
+              "translation": "常规"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "text deed continued",
+              "body": [
+                {
+                  "source": "\n\t\tDeed\n\t ",
+                  "translation": "转让"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "text deed",
+              "body": [
+                {
+                  "source": "\n\t\tDeed\n\t",
+                  "translation": "转让"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "text modify info 1",
+              "body": [
+                {
+                  "source": "\n                You can modify this object\n            ",
+                  "translation": "你可以修改此物件"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "text modify info 2",
+              "body": [
+                {
+                  "source": "\n                You can modify these objects\n            ",
+                  "translation": "你可以修改这些物件"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "text modify info 3",
+              "body": [
+                {
+                  "source": "\n                You can't modify this object\n            ",
+                  "translation": "你无法修改此物件"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "text modify info 4",
+              "body": [
+                {
+                  "source": "\n                You can't modify these objects\n            ",
+                  "translation": "你无法修改这些物件"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "text modify info 5",
+              "body": [
+                {
+                  "source": "\n                You can't modify this object across a region boundary\n            ",
+                  "translation": "你无法跨区域边界修改此物件"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "text modify info 6",
+              "body": [
+                {
+                  "source": "\n                You can't modify these objects across a region boundary\n            ",
+                  "translation": "你无法跨区域边界修改这些物件"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "text modify warning",
+              "body": [
+                {
+                  "source": "\n                You must select entire object to set permissions\n            ",
+                  "translation": "必须选择整个物件才能设置权限"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "Cost Default",
+              "body": [
+                {
+                  "source": "\n                Price: L$\n            ",
+                  "translation": "价格：L$"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "Cost Total",
+              "body": [
+                {
+                  "source": "\n                Total Price: L$\n            ",
+                  "translation": "总价：L$"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "Cost Per Unit",
+              "body": [
+                {
+                  "source": "\n                Price Per: L$\n            ",
+                  "translation": "单价：L$"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "Cost Mixed",
+              "body": [
+                {
+                  "source": "\n                Mixed Price\n            ",
+                  "translation": "混合价格"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "Sale Mixed",
+              "body": [
+                {
+                  "source": "\n                Mixed Sale\n            ",
+                  "translation": "混合出售"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "multiple selection",
+              "body": [
+                {
+                  "source": "\n                Multiple selection\n            ",
+                  "translation": "多选"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Name:",
+              "body": [
+                {
+                  "source": "\n                Name:\n            ",
+                  "translation": "名称："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "Object Name",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The name is limited to 63 characters. Longer prim names are cut short. Names can only consist of printable characters found in the ASCII-7 (non-extended) character set, with the exception of the vertical bar/pipe '|'.",
+                  "translation": "名称限于 63 个字符。较长的图元名称会被截断。名称只能由 ASCII-7（非扩展）字符集中的可打印字符组成，竖线/管道符“|”除外。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Description:",
+              "body": [
+                {
+                  "source": "\n                Description:\n            ",
+                  "translation": "描述："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "Object Description",
+              "attributes": {
+                "tool_tip": {
+                  "source": "When people have 'Hover Tips on All Objects' selected in the viewer's settings, they'll see the object description pop-up for any object under their mouse pointer. The prim description is limited to 127 bytes any string longer then that will be truncated.",
+                  "translation": "当用户在查看器设置中勾选“所有物件悬停提示”时，将鼠标指针悬停在物件上会弹出该物件的描述。图元描述限于 127 字节，超出部分会被截断。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Creator:",
+              "body": [
+                {
+                  "source": "\n                Creator:\n            ",
+                  "translation": "创建者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Creator Name",
+              "body": [
+                {
+                  "source": "\n                secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect TestString PleaseIgnore (please.ignore)\n            ",
+                  "translation": "secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect TestString PleaseIgnore (please.ignore)"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Owner:",
+              "body": [
+                {
+                  "source": "\n                Owner:\n            ",
+                  "translation": "所有者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Owner Name",
+              "body": [
+                {
+                  "source": "\n                secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect TestString PleaseIgnore (please.ignore)\n            ",
+                  "translation": "secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect TestString PleaseIgnore (please.ignore)"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Last Owner:",
+              "body": [
+                {
+                  "source": "\n                Last Owner:\n            ",
+                  "translation": "前所有者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Last Owner Name",
+              "body": [
+                {
+                  "source": "\n                secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect TestString PleaseIgnore (please.ignore)\n            ",
+                  "translation": "secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect TestString PleaseIgnore (please.ignore)"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Group:",
+              "body": [
+                {
+                  "source": "\n                Group:\n            ",
+                  "translation": "群组："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Group Name",
+              "body": [
+                {
+                  "source": "\n                secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect Loading...\n            ",
+                  "translation": "secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect 正在加载..."
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "button set group",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose a group to share this object's permissions",
+                  "translation": "选择要将此物件权限共享的群组"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "checkbox share with group",
+              "attributes": {
+                "label": {
+                  "source": "Share",
+                  "translation": "共享"
+                },
+                "tool_tip": {
+                  "source": "Allow all members of the set group to share your modify permissions for this object. You must Deed to enable role restrictions.",
+                  "translation": "允许该群组的所有成员共享您对此对象的修改权限。必须执行转让才能启用角色限制。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "button deed",
+              "attributes": {
+                "label": {
+                  "source": "Deed",
+                  "translation": "转让"
+                },
+                "label_selected": {
+                  "source": "Deed",
+                  "translation": "转让"
+                },
+                "tool_tip": {
+                  "source": "Deeding gives this item away with next owner permissions. Group shared objects can be deeded by a group officer.",
+                  "translation": "转让会按下一个所有者的权限将此物品赠出。群组共享的对象可由群组管理人员执行转让。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label click action",
+              "body": [
+                {
+                  "source": "\n                Click to:\n            ",
+                  "translation": "单击后："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "clickaction",
+              "attributes": {
+                "tool_tip": {
+                  "source": "A click action enables you to interact with an object with a single left click. Each click action has a special cursor indicating what it does. Some click actions have requirements to function. For example Touch and Pay require scripts",
+                  "translation": "单击操作使您只需左键单击即可与对象交互。每种单击操作都有特定的光标来指示其作用。部分单击操作需要满足条件才能生效，例如“触摸”和“付款”需要脚本。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Touch/grab(default)",
+                  "attributes": {
+                    "label": {
+                      "source": "Touch  (default)",
+                      "translation": "触摸（默认）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Sitonobject",
+                  "attributes": {
+                    "label": {
+                      "source": "Sit on object",
+                      "translation": "坐在对象上"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Buyobject",
+                  "attributes": {
+                    "label": {
+                      "source": "Buy object",
+                      "translation": "购买对象"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Payobject",
+                  "attributes": {
+                    "label": {
+                      "source": "Pay object",
+                      "translation": "向对象付款"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Open",
+                  "attributes": {
+                    "label": {
+                      "source": "Open",
+                      "translation": "打开"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Zoom",
+                  "attributes": {
+                    "label": {
+                      "source": "Zoom",
+                      "translation": "缩放"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Ignoreobject",
+                  "attributes": {
+                    "label": {
+                      "source": "Ignore object",
+                      "translation": "忽略对象"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "None",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "checkbox for sale",
+              "attributes": {
+                "label": {
+                  "source": "For Sale:",
+                  "translation": "出售："
+                },
+                "tool_tip": {
+                  "source": "Lets people buy this object, its content or it copy inworld for specified price.",
+                  "translation": "允许其他人在虚拟世界中以指定价格购买此对象、其内容或其副本。"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "sale type",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Select whether purchaser will receive a copy, copy of the content or item itself.",
+                  "translation": "选择购买者将收到副本、内容副本还是物品本身。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Copy",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "副本"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Contents",
+                  "attributes": {
+                    "label": {
+                      "source": "Contents",
+                      "translation": "内容"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Original",
+                  "attributes": {
+                    "label": {
+                      "source": "Original",
+                      "translation": "原件"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Edit Cost",
+              "attributes": {
+                "label": {
+                  "source": "Price: L$",
+                  "translation": "价格：L$"
+                },
+                "tool_tip": {
+                  "source": "Object cost.",
+                  "translation": "对象价格。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "button mark for sale",
+              "attributes": {
+                "label": {
+                  "source": "Apply",
+                  "translation": "应用"
+                },
+                "tool_tip": {
+                  "source": "Mark/Update object(s) for sale.",
+                  "translation": "将对象标记为出售或更新出售设置。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "btnCopyKeys",
+              "attributes": {
+                "label": {
+                  "source": "Copy Keys",
+                  "translation": "复制键值"
+                },
+                "tool_tip": {
+                  "source": "Copies the selected object's root key to the clipboard. Shift-click copies all of the selected objects' keys",
+                  "translation": "将所选对象的根键值复制到剪贴板。按住 Shift 单击可复制所有所选对象的键值。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "search_check",
+              "attributes": {
+                "label": {
+                  "source": "Show in search",
+                  "translation": "在搜索中显示"
+                },
+                "tool_tip": {
+                  "source": "Let people see this object in search results",
+                  "translation": "允许人们在搜索结果中看到此对象"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "perms_build",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "perm_modify",
+                  "body": [
+                    {
+                      "source": "\n                You can modify this object\n            ",
+                      "translation": "您可以修改此对象"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "Anyone can:",
+                  "body": [
+                    {
+                      "source": "\n                 Anyone:\n            ",
+                      "translation": "任何人："
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox allow everyone move",
+                  "attributes": {
+                    "label": {
+                      "source": "Move",
+                      "translation": "移动"
+                    },
+                    "tool_tip": {
+                      "source": "Anyone can move the object.",
+                      "translation": "任何人都可以移动此物体。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox allow everyone copy",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "复制"
+                    },
+                    "tool_tip": {
+                      "source": "Anyone can take a copy of the object. Object and all of its contents must be copy and transfer permissive.",
+                      "translation": "任何人都可以获取此物体的副本。物体及其所有内容必须允许复制和转让。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox allow export",
+                  "attributes": {
+                    "label": {
+                      "source": "Export",
+                      "translation": "导出"
+                    },
+                    "tool_tip": {
+                      "source": "Anyone can export this Object.",
+                      "translation": "任何人都可以导出此物体。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "Next owner can:",
+                  "body": [
+                    {
+                      "source": "\n                  Next owner:\n            ",
+                      "translation": "下一个所有者："
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox next owner can modify",
+                  "attributes": {
+                    "label": {
+                      "source": "Modify",
+                      "translation": "修改"
+                    },
+                    "tool_tip": {
+                      "source": "Next owner can edit properties like item name or scale of this object.",
+                      "translation": "下一个所有者可以编辑此物体的属性，例如物品名称或尺寸。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox next owner can copy",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "复制"
+                    },
+                    "tool_tip": {
+                      "source": "Next owner can make unlimited copies of this object. Copies maintain creator information, and can never be more permissive than the item being copied.",
+                      "translation": "下一个所有者可以无限复制此物体。副本会保留创建者信息，且权限不能高于被复制的物品。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox next owner can transfer",
+                  "attributes": {
+                    "label": {
+                      "source": "Transfer",
+                      "translation": "转让"
+                    },
+                    "tool_tip": {
+                      "source": "Next owner can give away or resell this object.",
+                      "translation": "下一个所有者可以赠送或转售此物体。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "B:",
+                  "body": [
+                    {
+                      "source": "\n                B:\n            ",
+                      "translation": "B:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "O:",
+                  "body": [
+                    {
+                      "source": "\n                O:\n            ",
+                      "translation": "O:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "G:",
+                  "body": [
+                    {
+                      "source": "\n                G:\n            ",
+                      "translation": "G:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "E:",
+                  "body": [
+                    {
+                      "source": "\n                E:\n            ",
+                      "translation": "E:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "N:",
+                  "body": [
+                    {
+                      "source": "\n                N:\n            ",
+                      "translation": "N:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "F:",
+                  "body": [
+                    {
+                      "source": "\n                F:\n            ",
+                      "translation": "F:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "pathfinding_attrs_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "pathfinding_attributes_label",
+                  "body": [
+                    {
+                      "source": "\n        Pathfinding attributes:\n      ",
+                      "translation": "寻路属性："
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Object",
+          "attributes": {
+            "label": {
+              "source": "Object",
+              "translation": "物体"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "paste_position",
+              "body": [
+                {
+                  "source": "\nPaste Position\n[VALUE]\n            ",
+                  "translation": "粘贴位置\n[VALUE]"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "paste_size",
+              "body": [
+                {
+                  "source": "\nPaste Size\n[VALUE]\n            ",
+                  "translation": "粘贴尺寸\n[VALUE]"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "paste_rotation",
+              "body": [
+                {
+                  "source": "\nPaste Rotation\n[VALUE]\n            ",
+                  "translation": "粘贴旋转\n[VALUE]"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "checkbox locked",
+              "attributes": {
+                "label": {
+                  "source": "Locked",
+                  "translation": "锁定"
+                },
+                "tool_tip": {
+                  "source": "Prevents object from being moved or deleted. Frequently useful during building to avoid unintended edits.",
+                  "translation": "防止物体被移动或删除。建造时常用，可避免意外编辑。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Physical Checkbox Ctrl",
+              "attributes": {
+                "label": {
+                  "source": "Physical",
+                  "translation": "物理"
+                },
+                "tool_tip": {
+                  "source": "Allows object to be pushed and affected by gravity",
+                  "translation": "允许物体被推动并受重力影响"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Temporary Checkbox Ctrl",
+              "attributes": {
+                "label": {
+                  "source": "Temporary",
+                  "translation": "临时"
+                },
+                "tool_tip": {
+                  "source": "Causes object to be deleted 1 minute after creation",
+                  "translation": "使物件在创建 1 分钟后删除"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Phantom Checkbox Ctrl",
+              "attributes": {
+                "label": {
+                  "source": "Phantom",
+                  "translation": "幻影"
+                },
+                "tool_tip": {
+                  "source": "Causes object to not collide with other objects or avatars",
+                  "translation": "使物件不会与其他对象或角色发生碰撞"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label position",
+              "body": [
+                {
+                  "source": "\n                Position (meters)\n            ",
+                  "translation": "位置（米）"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Pos X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Pos Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Pos Z",
+              "attributes": {
+                "label": {
+                  "source": "Z",
+                  "translation": "Z"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "copy_pos_btn",
+              "attributes": {
+                "label": {
+                  "source": "C",
+                  "translation": "C"
+                },
+                "tool_tip": {
+                  "source": "Copy Position",
+                  "translation": "复制位置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_pos_btn",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Paste Position",
+                  "translation": "粘贴位置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_pos_clip_btn",
+              "attributes": {
+                "label": {
+                  "source": "p",
+                  "translation": "p"
+                },
+                "tool_tip": {
+                  "source": "Try pasting Position from Clipboard",
+                  "translation": "尝试从剪贴板粘贴位置"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label size",
+              "body": [
+                {
+                  "source": "\n                Size (meters)\n            ",
+                  "translation": "尺寸（米）"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Scale X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Scale Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Scale Z",
+              "attributes": {
+                "label": {
+                  "source": "Z",
+                  "translation": "Z"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "copy_size_btn",
+              "attributes": {
+                "label": {
+                  "source": "C",
+                  "translation": "C"
+                },
+                "tool_tip": {
+                  "source": "Copy Size",
+                  "translation": "复制尺寸"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_size_btn",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Paste Size",
+                  "translation": "粘贴尺寸"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_size_clip_btn",
+              "attributes": {
+                "label": {
+                  "source": "p",
+                  "translation": "p"
+                },
+                "tool_tip": {
+                  "source": "Try pasting Size from Clipboard",
+                  "translation": "尝试从剪贴板粘贴尺寸"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label rotation",
+              "body": [
+                {
+                  "source": "\n                Rotation (degrees)\n            ",
+                  "translation": "旋转（度）"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Rot X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Rot Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Rot Z",
+              "attributes": {
+                "label": {
+                  "source": "Z",
+                  "translation": "Z"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "copy_rot_btn",
+              "attributes": {
+                "label": {
+                  "source": "C",
+                  "translation": "C"
+                },
+                "tool_tip": {
+                  "source": "Copy Rotation",
+                  "translation": "复制旋转"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_rot_btn",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Paste Rotation",
+                  "translation": "粘贴旋转"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_rot_clip_btn",
+              "attributes": {
+                "label": {
+                  "source": "p",
+                  "translation": "p"
+                },
+                "tool_tip": {
+                  "source": "Try pasting Rotation from Clipboard",
+                  "translation": "尝试从剪贴板粘贴旋转"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "copy_params_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Copy Object Parameters to Clipboard",
+                  "translation": "将对象参数复制到剪贴板"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_params_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Paste Object Parameters from Clipboard",
+                  "translation": "从剪贴板粘贴对象参数"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "comboBaseType",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Box",
+                  "attributes": {
+                    "label": {
+                      "source": "Box",
+                      "translation": "盒子"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Cylinder",
+                  "attributes": {
+                    "label": {
+                      "source": "Cylinder",
+                      "translation": "圆柱体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Prism",
+                  "attributes": {
+                    "label": {
+                      "source": "Prism",
+                      "translation": "棱柱"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Sphere",
+                  "attributes": {
+                    "label": {
+                      "source": "Sphere",
+                      "translation": "球体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Torus",
+                  "attributes": {
+                    "label": {
+                      "source": "Torus",
+                      "translation": "圆环体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Tube",
+                  "attributes": {
+                    "label": {
+                      "source": "Tube",
+                      "translation": "圆管"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Ring",
+                  "attributes": {
+                    "label": {
+                      "source": "Ring",
+                      "translation": "环形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Sculpted",
+                  "attributes": {
+                    "label": {
+                      "source": "Sculpted",
+                      "translation": "雕刻"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathLineProfileHalfCircle",
+                  "attributes": {
+                    "label": {
+                      "source": "Line->Half-Circle",
+                      "translation": "线→半圆"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathCircleProfileHalfCircle",
+                  "attributes": {
+                    "label": {
+                      "source": "Circle->Half-Circle",
+                      "translation": "圆→半圆"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathCircle2ProfileSquare",
+                  "attributes": {
+                    "label": {
+                      "source": "Circle2->Square",
+                      "translation": "圆2→方形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathCircle2ProfileTriangle",
+                  "attributes": {
+                    "label": {
+                      "source": "Circle2->Triangle",
+                      "translation": "圆2→三角形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathCircle2ProfileCircle",
+                  "attributes": {
+                    "label": {
+                      "source": "Circle2->Circle",
+                      "translation": "圆2→圆"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathCircle2ProfileHalfCircle",
+                  "attributes": {
+                    "label": {
+                      "source": "Circle2->Half-Circle",
+                      "translation": "圆2→半圆"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathTestProfileSquare",
+                  "attributes": {
+                    "label": {
+                      "source": "Test->Square",
+                      "translation": "测试→方形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathTestProfileTriangle",
+                  "attributes": {
+                    "label": {
+                      "source": "Test->Triangle",
+                      "translation": "测试→三角形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathTestProfileCircle",
+                  "attributes": {
+                    "label": {
+                      "source": "Test->Circle",
+                      "translation": "测试→圆"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "PathTestProfileHalfCircle",
+                  "attributes": {
+                    "label": {
+                      "source": "Test->Half-Circle",
+                      "translation": "测试→半圆"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Path33Profile0",
+                  "attributes": {
+                    "label": {
+                      "source": "33->Circle",
+                      "translation": "33→圆"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Path33Profile1",
+                  "attributes": {
+                    "label": {
+                      "source": "33->Square",
+                      "translation": "33→方形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Path33Profile2",
+                  "attributes": {
+                    "label": {
+                      "source": "33->Triangle",
+                      "translation": "33→三角形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Path33Profile5",
+                  "attributes": {
+                    "label": {
+                      "source": "33->HalfCircle",
+                      "translation": "33→半圆"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text cut",
+              "body": [
+                {
+                  "source": "\n                Path Cut (begin/end)\n            ",
+                  "translation": "路径切分（开始/结束）"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "cut begin",
+              "attributes": {
+                "label": {
+                  "source": "B",
+                  "translation": "B"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "cut end",
+              "attributes": {
+                "label": {
+                  "source": "E",
+                  "translation": "E"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "text hollow",
+              "body": [
+                {
+                  "source": "\n                Hollow\n            ",
+                  "translation": "中空"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text skew",
+              "body": [
+                {
+                  "source": "\n                Skew\n            ",
+                  "translation": "倾斜"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Hollow Shape",
+              "body": [
+                {
+                  "source": "\n                Hollow Shape\n            ",
+                  "translation": "中空形状"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "hole",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Default",
+                  "attributes": {
+                    "label": {
+                      "source": "Default",
+                      "translation": "默认"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Circle",
+                  "attributes": {
+                    "label": {
+                      "source": "Circle",
+                      "translation": "圆形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Square",
+                  "attributes": {
+                    "label": {
+                      "source": "Square",
+                      "translation": "方形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Triangle",
+                  "attributes": {
+                    "label": {
+                      "source": "Triangle",
+                      "translation": "三角形"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text twist",
+              "body": [
+                {
+                  "source": "\n                Twist (begin/end)\n            ",
+                  "translation": "扭曲（起始/结束）"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Twist Begin",
+              "attributes": {
+                "label": {
+                  "source": "B",
+                  "translation": "起始"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Twist End",
+              "attributes": {
+                "label": {
+                  "source": "E",
+                  "translation": "结束"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "scale_taper",
+              "body": [
+                {
+                  "source": "\n                Taper\n            ",
+                  "translation": "锥化"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "scale_hole",
+              "body": [
+                {
+                  "source": "\n                Hole Size\n            ",
+                  "translation": "孔尺寸"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Taper Scale X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Taper Scale Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "text topshear",
+              "body": [
+                {
+                  "source": "\n                Top Shear\n            ",
+                  "translation": "顶部倾斜"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Shear X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Shear Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "advanced_cut",
+              "body": [
+                {
+                  "source": "\n                Profile Cut (begin/end)\n            ",
+                  "translation": "剖面切割（起始/结束）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "advanced_dimple",
+              "body": [
+                {
+                  "source": "\n                Dimple (begin/end)\n            ",
+                  "translation": "凹痕（起始/结束）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "advanced_slice",
+              "body": [
+                {
+                  "source": "\n                Slice (begin/end)\n            ",
+                  "translation": "切片（起始/结束）"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Path Limit Begin",
+              "attributes": {
+                "label": {
+                  "source": "B",
+                  "translation": "起始"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Path Limit End",
+              "attributes": {
+                "label": {
+                  "source": "E",
+                  "translation": "结束"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "text taper2",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Does not work on all prim types.",
+                  "translation": "并非适用于所有基本体类型。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n                Taper Profile\n            ",
+                  "translation": "锥化轮廓"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Taper X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Taper Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "text radius delta",
+              "body": [
+                {
+                  "source": "\n                Radius\n            ",
+                  "translation": "半径"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text revolutions",
+              "body": [
+                {
+                  "source": "\n                Revolutions\n            ",
+                  "translation": "旋转次数"
+                }
+              ]
+            },
+            {
+              "tag": "texture_picker",
+              "name": "sculpt texture control",
+              "attributes": {
+                "label": {
+                  "source": "Sculpt Texture",
+                  "translation": "雕刻纹理"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "sculpt mirror control",
+              "attributes": {
+                "label": {
+                  "source": "Mirror",
+                  "translation": "镜像"
+                },
+                "tool_tip": {
+                  "source": "Flips sculpted prim along the X axis",
+                  "translation": "沿 X 轴翻转雕刻元素"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "sculpt invert control",
+              "attributes": {
+                "label": {
+                  "source": "Inside-out",
+                  "translation": "内外翻转"
+                },
+                "tool_tip": {
+                  "source": "Inverts the sculpted prims normals, making it appear inside-out",
+                  "translation": "反转雕刻元素的法线，使其呈现内外翻转效果"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label sculpt type",
+              "body": [
+                {
+                  "source": "\n                Stitching type\n            ",
+                  "translation": "拼接类型"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "sculpt type control",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The \"none\" option has been removed because it is identical with \"Plane\".",
+                  "translation": "“无”选项已移除，因为它与“平面”相同。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Sphere",
+                  "attributes": {
+                    "label": {
+                      "source": "Sphere",
+                      "translation": "球体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Torus",
+                  "attributes": {
+                    "label": {
+                      "source": "Torus",
+                      "translation": "圆环体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Plane",
+                  "attributes": {
+                    "label": {
+                      "source": "Plane / None",
+                      "translation": "平面/无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Cylinder",
+                  "attributes": {
+                    "label": {
+                      "source": "Cylinder",
+                      "translation": "圆柱体"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "mesh_info_label",
+              "body": [
+                {
+                  "source": "\n                   Mesh Information:\n        ",
+                  "translation": "网格信息："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "mesh_lod_label",
+              "body": [
+                {
+                  "source": "\nHigh:\nMedium:\nLow:\nLowest:\n        ",
+                  "translation": "高：\n中：\n低：\n最低："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "LOD_show_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Default",
+                  "attributes": {
+                    "label": {
+                      "source": "Default",
+                      "translation": "默认"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "High",
+                  "attributes": {
+                    "label": {
+                      "source": "High",
+                      "translation": "高"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Medium",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Low",
+                  "attributes": {
+                    "label": {
+                      "source": "Low",
+                      "translation": "低"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Lowest/Imposter",
+                  "attributes": {
+                    "label": {
+                      "source": "Lowest",
+                      "translation": "最低"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LOD_swap_defaults_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The default LOD factor setting that will be applied by most viewers.",
+                  "translation": "大多数查看器应用的默认细节层次系数设置。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "LOD_swap_usr_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Your current setting, taken from RenderVolumeLODFactor",
+                  "translation": "当前设置，取自 RenderVolumeLODFactor"
+                }
+              }
+            },
+            {
+              "tag": "string",
+              "name": "ll_lod_tooltip_msg",
+              "body": [
+                {
+                  "source": "Linden Lab Second Life Viewer default ([FACTOR])",
+                  "translation": "Linden Lab Second Life 查看器默认值 ([FACTOR])"
+                }
+              ]
+            },
+            {
+              "tag": "string",
+              "name": "fs_lod_tooltip_msg",
+              "body": [
+                {
+                  "source": "[APP_NAME] Viewer default ([FACTOR])",
+                  "translation": "[APP_NAME] 查看器默认值 ([FACTOR])"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LOD_swap_usr_current",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Your current LOD Factor",
+                  "translation": "当前细节层次系数"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "LOD_swap_LOD_Change_label",
+              "body": [
+                {
+                  "source": "\nHigh ↔ Med\nMed ↔ Low\nLow ↔ Lwst         \n        ",
+                  "translation": "高 ↔ 中\n中 ↔ 低\n低 ↔ 最低"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LODSwapTableDscriptionsText",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Best practice: Creators should ensure good LOD behaviour for Default settings across all viewers.",
+                  "translation": "最佳实践：创建者应确保默认设置在所有查看器中都有良好的细节层次表现。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n          This table shows the LOD change boundaries in metres from the camera.\n        ",
+                  "translation": "此表显示从相机出发的细节层次切换距离（单位：米）。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Features",
+          "attributes": {
+            "label": {
+              "source": "Features",
+              "translation": "功能"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "None",
+              "body": [
+                {
+                  "source": "None",
+                  "translation": "无"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "Prim",
+              "body": [
+                {
+                  "source": "Prim",
+                  "translation": "图元"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "Convex Hull",
+              "body": [
+                {
+                  "source": "Convex Hull",
+                  "translation": "凸包"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "select_single",
+              "body": [
+                {
+                  "source": "\n                Select only one primitive to edit features.\n            ",
+                  "translation": "只能选择一个图元来编辑功能。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "edit_object",
+              "body": [
+                {
+                  "source": "\n                Edit object features:\n            ",
+                  "translation": "编辑对象功能："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "Animated Mesh Checkbox Ctrl",
+              "attributes": {
+                "label": {
+                  "source": "Animated Mesh",
+                  "translation": "动画网格"
+                },
+                "tool_tip": {
+                  "source": "Allows rigged mesh objects to be animated independently",
+                  "translation": "允许已绑定的网格对象独立播放动画"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Flexible1D Checkbox Ctrl",
+              "attributes": {
+                "label": {
+                  "source": "Flexible Path",
+                  "translation": "柔性路径"
+                },
+                "tool_tip": {
+                  "source": "Allows object to flex about the Z axis (Client-side only)",
+                  "translation": "允许物件绕 Z 轴弯曲（仅客户端生效）"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "copy_features_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Copy Feature Parameters to Clipboard",
+                  "translation": "将属性参数复制到剪贴板"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_features_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Paste Feature Parameters from Clipboard",
+                  "translation": "从剪贴板粘贴属性参数"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FlexNumSections",
+              "attributes": {
+                "label": {
+                  "source": "Softness",
+                  "translation": "柔和度"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FlexGravity",
+              "attributes": {
+                "label": {
+                  "source": "Gravity",
+                  "translation": "重力"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FlexFriction",
+              "attributes": {
+                "label": {
+                  "source": "Drag",
+                  "translation": "阻力"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FlexWind",
+              "attributes": {
+                "label": {
+                  "source": "Wind",
+                  "translation": "风力"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FlexTension",
+              "attributes": {
+                "label": {
+                  "source": "Tension",
+                  "translation": "张力"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FlexForceX",
+              "attributes": {
+                "label": {
+                  "source": "Force X",
+                  "translation": "X 轴力"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FlexForceY",
+              "attributes": {
+                "label": {
+                  "source": "Force Y",
+                  "translation": "Y 轴力"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FlexForceZ",
+              "attributes": {
+                "label": {
+                  "source": "Force Z",
+                  "translation": "Z 轴力"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Light Checkbox Ctrl",
+              "attributes": {
+                "label": {
+                  "source": "Light",
+                  "translation": "光源"
+                },
+                "tool_tip": {
+                  "source": "Causes object to emit light",
+                  "translation": "使物件发光"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "colorswatch",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Click to open color picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "light texture control",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Click to choose a projection image (only has effect with deferred rendering enabled)",
+                  "translation": "点击选择投射图像（仅在启用延迟渲染时生效）"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Light Intensity",
+              "attributes": {
+                "label": {
+                  "source": "Intensity",
+                  "translation": "强度"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Light FOV",
+              "attributes": {
+                "label": {
+                  "source": "FOV",
+                  "translation": "视野"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Light Radius",
+              "attributes": {
+                "label": {
+                  "source": "Radius",
+                  "translation": "半径"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Light Focus",
+              "attributes": {
+                "label": {
+                  "source": "Focus",
+                  "translation": "焦点"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Light Falloff",
+              "attributes": {
+                "label": {
+                  "source": "Falloff",
+                  "translation": "衰减"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Light Ambiance",
+              "attributes": {
+                "label": {
+                  "source": "Ambiance",
+                  "translation": "环境光"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Reflection Probe",
+              "attributes": {
+                "label": {
+                  "source": "Reflection Probe",
+                  "translation": "反射探针"
+                },
+                "tool_tip": {
+                  "source": "Adjusts how objects within this volume receive reflections when PBR is enabled",
+                  "translation": "启用 PBR 时，调整此体积内物件接收反射的方式"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "Probe Volume Type",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose the probe influence volume",
+                  "translation": "选择探针影响体积"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Sphere",
+                  "attributes": {
+                    "label": {
+                      "source": "Sphere",
+                      "translation": "球体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Box",
+                  "attributes": {
+                    "label": {
+                      "source": "Box",
+                      "translation": "盒子"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "Probe Dynamic",
+              "attributes": {
+                "label": {
+                  "source": "Dynamic",
+                  "translation": "动态"
+                },
+                "tool_tip": {
+                  "source": "When enabled, Avatars will appear in reflections within this probe's influence volume.",
+                  "translation": "启用后，角色将出现在此探针影响范围内的反射中。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Probe Update Label",
+              "body": [
+                {
+                  "source": "\n            Probe Update\n          ",
+                  "translation": "探针更新"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "Probe Update Type",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Determines how the probe updates.  Static updates the slowest and without avatars.  Dynamic updates more frequently, with avatars visible in the probes.  Mirror (Environment) turns this probe into a realtime planar projected probe that only reflects the environment, but does not calculate ambiance.  Mirror (Everything) is similar to Mirror (Environment), but it reflects particles and avatars.",
+                  "translation": "决定探针的更新方式。静态更新最慢，且不包含角色。动态更新更频繁，探针中可见角色。镜像（环境）将此探针变为仅反射环境的实时平面投射探针，但不计算环境光。镜像（全部）与镜像（环境）类似，但还会反射粒子和角色。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Static",
+                  "attributes": {
+                    "label": {
+                      "source": "Static",
+                      "translation": "静态"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Dynamic",
+                  "attributes": {
+                    "label": {
+                      "source": "Dynamic",
+                      "translation": "动态"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Mirror",
+                  "attributes": {
+                    "label": {
+                      "source": "Mirror (Environment)",
+                      "translation": "镜面（环境）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Dynamic Mirror",
+                  "attributes": {
+                    "label": {
+                      "source": "Mirror (Everything)",
+                      "translation": "镜面（全部）"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Probe Ambiance",
+              "attributes": {
+                "label": {
+                  "source": "Ambiance",
+                  "translation": "环境光"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Probe Near Clip",
+              "attributes": {
+                "label": {
+                  "source": "Near Clip",
+                  "translation": "近裁剪"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label physicsshapetype",
+              "body": [
+                {
+                  "source": "\n                Physics Shape Type:\n          ",
+                  "translation": "物理形状类型："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "Physics Shape Type Combo Ctrl",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose the physics shape type",
+                  "translation": "选择物理形状类型"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "PhysicsViewToggle",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Toggle the physics view on in edit mode",
+                  "translation": "在编辑模式下切换物理视图"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "material",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Stone",
+                  "attributes": {
+                    "label": {
+                      "source": "Stone",
+                      "translation": "石头"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Metal",
+                  "attributes": {
+                    "label": {
+                      "source": "Metal",
+                      "translation": "金属"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Glass",
+                  "attributes": {
+                    "label": {
+                      "source": "Glass",
+                      "translation": "玻璃"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Wood",
+                  "attributes": {
+                    "label": {
+                      "source": "Wood",
+                      "translation": "木头"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Flesh",
+                  "attributes": {
+                    "label": {
+                      "source": "Flesh",
+                      "translation": "肌肤"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Plastic",
+                  "attributes": {
+                    "label": {
+                      "source": "Plastic",
+                      "translation": "塑料"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Rubber",
+                  "attributes": {
+                    "label": {
+                      "source": "Rubber",
+                      "translation": "橡胶"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Physics Gravity",
+              "attributes": {
+                "label": {
+                  "source": "Gravity",
+                  "translation": "重力"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Physics Friction",
+              "attributes": {
+                "label": {
+                  "source": "Friction",
+                  "translation": "摩擦力"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Physics Density",
+              "attributes": {
+                "label": {
+                  "source": "Density in 100 kg/m^3",
+                  "translation": "密度（100 kg/m^3）"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Physics Restitution",
+              "attributes": {
+                "label": {
+                  "source": "Bounciness",
+                  "translation": "弹性"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Contents",
+          "attributes": {
+            "label": {
+              "source": "Content",
+              "translation": "内容"
+            }
+          },
+          "children": [
+            {
+              "tag": "button",
+              "name": "button new script",
+              "attributes": {
+                "label": {
+                  "source": "New Script",
+                  "translation": "新脚本"
+                },
+                "label_selected": {
+                  "source": "New Script",
+                  "translation": "新脚本"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "button new notecard",
+              "attributes": {
+                "label": {
+                  "source": "New Notecard",
+                  "translation": "新记事卡"
+                },
+                "label_selected": {
+                  "source": "New Notecard",
+                  "translation": "新记事卡"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "button permissions",
+              "attributes": {
+                "label": {
+                  "source": "Permissions",
+                  "translation": "权限"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "button refresh",
+              "attributes": {
+                "label": {
+                  "source": "Refresh",
+                  "translation": "刷新"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "btn_reset_scripts",
+              "attributes": {
+                "label": {
+                  "source": "Reset Scripts",
+                  "translation": "重置脚本"
+                }
+              }
+            },
+            {
+              "tag": "filter_editor",
+              "name": "contents_filter",
+              "attributes": {
+                "label": {
+                  "source": "Enter filter text",
+                  "translation": "输入筛选文本"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "land info panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "label_parcel_info",
+          "body": [
+            {
+              "source": "\n            Parcel Information\n        ",
+              "translation": "地块信息"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_area_price",
+          "body": [
+            {
+              "source": "\n            Price: L$[PRICE] for [AREA] m²\n        ",
+              "translation": "价格：L$[PRICE]，[AREA] m²"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_area",
+          "body": [
+            {
+              "source": "\n            Area: [AREA] m²\n        ",
+              "translation": "面积：[AREA] m²"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "button about land",
+          "attributes": {
+            "label": {
+              "source": "About Land",
+              "translation": "关于土地"
+            },
+            "label_selected": {
+              "source": "About Land",
+              "translation": "关于土地"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "checkbox show owners",
+          "attributes": {
+            "label": {
+              "source": "Show owners",
+              "translation": "显示所有者"
+            },
+            "tool_tip": {
+              "source": "Colorize the parcels according to the type of owner: \n\nGreen = Your land \nAqua = Your group's land \nRed = Owned by others \nYellow = For sale \nPurple = For auction \nGrey = Public",
+              "translation": "根据所有者类型为地块着色：\n\n绿色 = 你的土地 \n青色 = 你所在群组的土地 \n红色 = 他人所有 \n黄色 = 待售 \n紫色 = 拍卖中 \n灰色 = 公共"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "label_parcel_modify",
+          "body": [
+            {
+              "source": "\n            Modify Parcel\n        ",
+              "translation": "修改地块"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "button subdivide land",
+          "attributes": {
+            "label": {
+              "source": "Subdivide",
+              "translation": "分割"
+            },
+            "label_selected": {
+              "source": "Subdivide",
+              "translation": "分割"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "button join land",
+          "attributes": {
+            "label": {
+              "source": "Join",
+              "translation": "合并"
+            },
+            "label_selected": {
+              "source": "Join",
+              "translation": "合并"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "label_parcel_trans",
+          "body": [
+            {
+              "source": "\n            Land Transactions\n        ",
+              "translation": "土地交易"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "button buy land",
+          "attributes": {
+            "label": {
+              "source": "Buy Land",
+              "translation": "购买土地"
+            },
+            "label_selected": {
+              "source": "Buy Land",
+              "translation": "购买土地"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "button abandon land",
+          "attributes": {
+            "label": {
+              "source": "Abandon Land",
+              "translation": "放弃土地"
+            },
+            "label_selected": {
+              "source": "Abandon Land",
+              "translation": "放弃土地"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

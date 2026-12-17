@@ -1,0 +1,412 @@
+{
+  "tag": "panel",
+  "name": "people_panel",
+  "attributes": {
+    "label": {
+      "source": "People",
+      "translation": "人物"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "no_friends_msg",
+      "body": [
+        {
+          "source": "\n      To add someone as a friend, right-click on their avatar or their name.\n\nLooking for places with more people?\n\n[secondlife:///app/floater/destinations Destination Guide] has locations chosen by the grid operator staff.\n\n[secondlife:///app/search/ Search] lets you search all the grid for certain keywords.\n    ",
+          "translation": "要将某人添加为好友，请右键单击其角色或姓名。\n\n想找人气更旺的地方？\n\n[secondlife:///app/floater/destinations Destination Guide]提供了由网格运营人员挑选的地点。\n\n[secondlife:///app/search/ Search]可按关键词在网格内搜索。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "no_filtered_friends_msg",
+      "body": [
+        {
+          "source": "\n         Didn't find what you're looking for? Try [secondlife:///app/search/people/[SEARCH_TERM] Search].\n    ",
+          "translation": "没找到你要找的内容？试试[secondlife:///app/search/people/[SEARCH_TERM]搜索]。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "no_groups_msg",
+      "body": [
+        {
+          "source": "\nYou are not a member of any groups.\n\nLearn about [https://community.secondlife.com/knowledgebase/joining-and-participating-in-groups-r51/ groups].\n  ",
+          "translation": "你不是任何群组的成员。\n\n了解[https://community.secondlife.com/knowledgebase/joining-and-participating-in-groups-r51/ groups]。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "empty_list",
+      "body": [
+        {
+          "source": "\n    This contact set is empty.\n    ",
+          "translation": "此联系人集为空。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "no_sets",
+      "body": [
+        {
+          "source": "\n    No sets\n    ",
+          "translation": "没有集"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "all_sets",
+      "body": [
+        {
+          "source": "\n    All sets\n    ",
+          "translation": "所有集"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "pseudonyms",
+      "body": [
+        {
+          "source": "\n    Aliases\n    ",
+          "translation": "别名"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "AllFriendsTitle",
+      "body": [
+        {
+          "source": "\n    All ([ALL])\n    ",
+          "translation": "全部（[ALL]）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "OnlineFriendsTitle",
+      "body": [
+        {
+          "source": "\n    Online ([ONLINE])\n    ",
+          "translation": "在线（[ONLINE]）"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "nearby_panel",
+          "attributes": {
+            "label": {
+              "source": "Nearby",
+              "translation": "附近"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "friends_panel",
+          "attributes": {
+            "label": {
+              "source": "Friends",
+              "translation": "好友"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "friends_buttons_panel",
+              "children": [
+                {
+                  "tag": "filter_editor",
+                  "name": "friends_filter_input",
+                  "attributes": {
+                    "label": {
+                      "source": "Filter People",
+                      "translation": "筛选人物"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "gear_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Actions on selected person",
+                      "translation": "对选中人物执行操作"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_button",
+                  "name": "friends_view_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "View/sort options",
+                      "translation": "查看/排序选项"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "friends_add_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Offer friendship to a resident",
+                      "translation": "向居民发出好友邀请"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "GlobalOnlineStatusToggle",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Toggle global online status visibility",
+                      "translation": "切换全局在线状态的可见性"
+                    }
+                  }
+                },
+                {
+                  "tag": "dnd_button",
+                  "name": "friends_del_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Remove selected person as a friend",
+                      "translation": "将选中人物从好友中移除"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "tab_container",
+              "name": "friends_accordion",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "tab_online",
+                  "attributes": {
+                    "title": {
+                      "source": "Online",
+                      "translation": "在线"
+                    }
+                  }
+                },
+                {
+                  "tag": "panel",
+                  "name": "tab_all",
+                  "attributes": {
+                    "title": {
+                      "source": "All",
+                      "translation": "全部"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "groups_panel",
+          "attributes": {
+            "label": {
+              "source": "Groups",
+              "translation": "群组"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "groups_buttons_panel",
+              "children": [
+                {
+                  "tag": "filter_editor",
+                  "name": "groups_filter_input",
+                  "attributes": {
+                    "label": {
+                      "source": "Filter Groups",
+                      "translation": "筛选群组"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_button",
+                  "name": "groups_gear_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Actions on selected group",
+                      "translation": "对所选群组的操作"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_button",
+                  "name": "groups_view_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "View/sort options",
+                      "translation": "查看/排序选项"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_button",
+                  "name": "plus_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Join group/Create new group",
+                      "translation": "加入群组/创建新群组"
+                    }
+                  }
+                },
+                {
+                  "tag": "dnd_button",
+                  "name": "minus_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Leave selected group",
+                      "translation": "退出所选群组"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "groupcount",
+              "body": [
+                {
+                  "source": "\n              You belong to [COUNT] groups ([REMAINING] remaining).\n            ",
+                  "translation": "您属于 [COUNT] 个群组（还可加入 [REMAINING] 个）。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "recent_panel",
+          "attributes": {
+            "label": {
+              "source": "Recent",
+              "translation": "最近"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "recent_buttons_panel",
+              "children": [
+                {
+                  "tag": "filter_editor",
+                  "name": "recent_filter_input",
+                  "attributes": {
+                    "label": {
+                      "source": "Filter People",
+                      "translation": "筛选人员"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "gear_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Actions on selected person",
+                      "translation": "对选中人物执行操作"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_button",
+                  "name": "recent_view_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "View/sort options",
+                      "translation": "查看/排序选项"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "add_friend_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Offer friendship to a resident",
+                      "translation": "向居民发送好友邀请"
+                    }
+                  }
+                },
+                {
+                  "tag": "dnd_button",
+                  "name": "recent_del_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Remove selected person as a friend",
+                      "translation": "将所选人员从好友名单中移除"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "blocked_panel",
+          "attributes": {
+            "label": {
+              "source": "Blocked",
+              "translation": "已屏蔽"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "panel_block_list_sidetray",
+              "attributes": {
+                "label": {
+                  "source": "Blocked Residents & Objects",
+                  "translation": "已屏蔽的居民 & 物件"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "contact_sets_panel",
+          "attributes": {
+            "label": {
+              "source": "Contact Sets",
+              "translation": "联系人分组"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "panel_people_contacts_sidetray",
+              "attributes": {
+                "label": {
+                  "source": "Contact Sets",
+                  "translation": "联系人分组"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "tag": "floater",
+  "name": "panel_im",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "ls_control_panel",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "gprofile_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "group_info_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show this group's profile",
+                  "translation": "显示此群组的资料"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "profile_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "view_profile_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show this resident's profile",
+                  "translation": "显示此居民的资料"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "friend_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "add_friend_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Add this resident as a friend",
+                  "translation": "将此居民添加为好友"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "tp_panel",
+          "children": [
+            {
+              "tag": "menu_button",
+              "name": "teleport_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Offer or request a teleport",
+                  "translation": "提供或请求传送"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "share_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "share_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Send an item to this resident",
+                  "translation": "向此居民发送物品"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "pay_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "pay_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Send money to this resident",
+                  "translation": "向此居民付款"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "call_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "call_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Add a voice to this chat",
+                  "translation": "在此聊天中发起语音通话"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "end_call_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "end_call_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "End Voice Call",
+                  "translation": "结束语音通话"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "voice_ctrls_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "voice_ctrls_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Voice Properties",
+                  "translation": "语音设置"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "im_history_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "im_history_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Open this conversation's past transcripts.",
+                  "translation": "打开此会话的历史记录"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "add_participant_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "add_participant_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Add someone to this conversation",
+                  "translation": "将某人加入此会话"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "send_sysinfo_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "send_sysinfo_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Send system info",
+                  "translation": "发送系统信息"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_options_btn",
+          "children": [
+            {
+              "tag": "menu_button",
+              "name": "chat_options_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Chat Options",
+                  "translation": "聊天选项"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_chat_search_btn",
+          "children": [
+            {
+              "tag": "button",
+              "name": "chat_search_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Search chat",
+                  "translation": "搜索聊天记录"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "support_panel",
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSSupportGroupChatPrefix_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Specify version",
+                  "translation": "附加版本信息"
+                },
+                "tool_tip": {
+                  "source": "Adds current viewer version, viewer skin, operating system and RLVa status to the front of messages sent by you to this group which will assist support staff in correctly diagnosing your issues and improve accuracy in answering your questions",
+                  "translation": "在您发送到此群组的消息开头附加当前查看器版本、查看器皮肤、操作系统和 RLVa 状态，以帮助支持人员准确诊断问题并提高回答的准确性"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "testing_panel",
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSSupportGroupChatPrefixTesting_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Specify build",
+                  "translation": "附加构建信息"
+                },
+                "tool_tip": {
+                  "source": "Adds current viewer version, viewer skin, operating system and RLVa status to the front of messages sent by you to this group which will assist support staff in correctly diagnosing your issues and improve accuracy in answering your questions. (This is seperate from the support groups)",
+                  "translation": "在您发送到此群组的消息开头附加当前查看器版本、查看器皮肤、操作系统和 RLVa 状态，以帮助支持人员准确诊断问题并提高回答的准确性。（此设置与支持群组无关）"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "chat_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "panel_im_control_lp",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "im_panels",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "unread_messages_holder",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "unread_messages_text",
+                      "body": [
+                        {
+                          "source": "\n            Unread Messages: [NUM]\n          ",
+                          "translation": "未读消息：[NUM]"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "chat_layout_panel",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "input_panels",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "emoji_button_layout_panel",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "emoji_picker_toggle_btn",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Show emoji panel",
+                                  "translation": "显示表情面板"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "emoji_recent_panel_toggle_btn",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Shows/hides recent emojis",
+                                  "translation": "显示/隐藏最近使用的表情"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "input_button_layout_panel",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "send_chat",
+                              "attributes": {
+                                "label": {
+                                  "source": "Send",
+                                  "translation": "发送"
+                                },
+                                "tool_tip": {
+                                  "source": "Sends the IM",
+                                  "translation": "发送即时消息"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "emoji_recent_layout_panel",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "emoji_recent_empty_text",
+                      "body": [
+                        {
+                          "source": "Recently used emojis will appear here",
+                          "translation": "最近使用的表情将显示在这里"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

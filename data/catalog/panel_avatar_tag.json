@@ -1,0 +1,32 @@
+{
+  "tag": "panel",
+  "name": "avatar_tag_notification",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "msg_caption",
+      "children": [
+        {
+          "tag": "text",
+          "name": "sender_tag_name",
+          "body": [
+            {
+              "source": "\n\t      Angela Tester\n    \t",
+              "translation": "Angela Tester"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "name": "msg_text",
+      "body": [
+        {
+          "source": "\n     The quick brown fox jumps over the lazy dog.\n    ",
+          "translation": "The quick brown fox jumps over the lazy dog."
+        }
+      ]
+    }
+  ]
+}

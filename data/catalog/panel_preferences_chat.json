@@ -1,0 +1,2506 @@
+{
+  "tag": "panel",
+  "name": "chat",
+  "attributes": {
+    "label": {
+      "source": "Text Chat",
+      "translation": "文字聊天"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Firestorm Prefs",
+          "translation": "Firestorm 首选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "ChatVisuals",
+          "attributes": {
+            "label": {
+              "source": "Visuals",
+              "translation": "外观"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "console_font_size",
+              "body": [
+                {
+                  "source": "\n                Onscreen console font size:\n            ",
+                  "translation": "屏幕控制台字体大小："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "chat_console_font_size",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "consradio",
+                  "attributes": {
+                    "label": {
+                      "source": "Small",
+                      "translation": "小"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "consradio2",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "consradio3",
+                  "attributes": {
+                    "label": {
+                      "source": "Large",
+                      "translation": "大"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "consradio4",
+                  "attributes": {
+                    "label": {
+                      "source": "Huge",
+                      "translation": "超大"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "play_avatar_animations",
+              "attributes": {
+                "label": {
+                  "source": "Play avatar animations (such as shouting)",
+                  "translation": "播放角色动画（如大喊）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSIMSystemMessageBrackets",
+              "attributes": {
+                "label": {
+                  "source": "Wrap system chat messages in brackets (V1 style chat headers only)",
+                  "translation": "用方括号包裹系统聊天消息（仅限 V1 风格聊天标题）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSChatHistoryShowYou",
+              "attributes": {
+                "label": {
+                  "source": "Show \"You\" in chat transcript instead of your name",
+                  "translation": "在聊天记录中显示“你”而不是你的名字"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "EmotesUseItalic",
+              "attributes": {
+                "label": {
+                  "source": "Emotes use italic font",
+                  "translation": "表情使用斜体"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSEmphasizeShoutWhisper",
+              "attributes": {
+                "label": {
+                  "source": "Bold shouting, Italicize whispering",
+                  "translation": "大喊加粗，耳语使用斜体"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSMarkObjects",
+              "attributes": {
+                "label": {
+                  "source": "Mark objects with (no name) when they speak to avoid spoofing",
+                  "translation": "对象发言时标记为“(无名称)”以防冒充"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSllOwnerSayToScriptDebugWindow_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Route llOwnerSay to script debug window",
+                  "translation": "将 llOwnerSay 消息路由到脚本调试窗口"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "bubble_text_chat",
+              "attributes": {
+                "label": {
+                  "source": "Show chat in bubbles above avatars",
+                  "translation": "在角色上方以气泡显示聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBubblesHideConsoleAndToasts",
+              "attributes": {
+                "label": {
+                  "source": "Don't show chat in Nearby Chat console and toasts",
+                  "translation": "不在附近聊天控制台和通知中显示聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "bubble_text_typing",
+              "attributes": {
+                "label": {
+                  "source": "Show typing indicator in bubbles above avatars",
+                  "translation": "在角色上方的气泡中显示输入指示器"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowTypingStateInNameTag",
+              "attributes": {
+                "label": {
+                  "source": "Show typing indicator in nametag above avatars",
+                  "translation": "在角色上方的名牌中显示输入指示器"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSSecondsinChatTimestamps",
+              "attributes": {
+                "label": {
+                  "source": "Show seconds in timestamps [HH:MM:SS]",
+                  "translation": "在时间戳中显示秒数 [HH:MM:SS]"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "show_timestamps_label",
+              "body": [
+                {
+                  "source": "\n             Show timestamps in:\n            ",
+                  "translation": "在以下位置显示时间戳："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "show_timestamps_nearby_chat",
+              "attributes": {
+                "label": {
+                  "source": "Nearby Chat",
+                  "translation": "附近聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_timestamps_im",
+              "attributes": {
+                "label": {
+                  "source": "IMs",
+                  "translation": "即时消息"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_timestamps_transcripts",
+              "attributes": {
+                "label": {
+                  "source": "Transcript",
+                  "translation": "聊天记录"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowOnscreenConsole",
+              "attributes": {
+                "label": {
+                  "source": "Show on-screen chat console",
+                  "translation": "显示屏幕上的聊天控制台"
+                },
+                "tool_tip": {
+                  "source": "Show/Hide the chat console text, when the Conversations window is not displayed",
+                  "translation": "“对话”窗口未显示时，显示或隐藏聊天控制台文字"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSConsoleClassicDrawMode",
+              "attributes": {
+                "label": {
+                  "source": "Use classic draw mode for console",
+                  "translation": "控制台使用经典绘制模式"
+                },
+                "tool_tip": {
+                  "source": "Classic draw mode renders the console background as single block over all lines with width of the longest line.",
+                  "translation": "经典绘制模式将所有行的控制台背景绘制为单个块，宽度与最长行一致。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ChatFullWidth",
+              "attributes": {
+                "label": {
+                  "source": "Use full width of screen for console",
+                  "translation": "控制台使用屏幕全宽"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "fade_chat_time",
+              "attributes": {
+                "label": {
+                  "source": "Fade chat after:",
+                  "translation": "聊天淡出时间："
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "text_box4",
+              "body": [
+                {
+                  "source": "\n                (seconds)\n            ",
+                  "translation": "(秒)"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text_box5",
+              "body": [
+                {
+                  "source": "\n                (# lines)\n            ",
+                  "translation": "(行数)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "ChatWindows",
+          "attributes": {
+            "label": {
+              "source": "Chat Windows",
+              "translation": "聊天窗口"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "font_size",
+              "body": [
+                {
+                  "source": "\n                Chat window font size:\n            ",
+                  "translation": "聊天窗口字号："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "chat_font_size",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "radio",
+                  "attributes": {
+                    "label": {
+                      "source": "Small",
+                      "translation": "小"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio2",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio3",
+                  "attributes": {
+                    "label": {
+                      "source": "Large",
+                      "translation": "大"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio4",
+                  "attributes": {
+                    "label": {
+                      "source": "Huge",
+                      "translation": "特大"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "IMShowNamesForP2PConv",
+              "attributes": {
+                "label": {
+                  "source": "Show names in direct IMs",
+                  "translation": "在直接私聊中显示名字"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "plain_text_chat_history",
+              "attributes": {
+                "label": {
+                  "source": "Use V1 style chat headers",
+                  "translation": "使用 V1 样式聊天标题"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowChatMiniIcons",
+              "attributes": {
+                "label": {
+                  "source": "When using [SHORT_VIEWER_GENERATION] style chat headers, show mini icons",
+                  "translation": "使用 [SHORT_VIEWER_GENERATION] 样式聊天标题时，显示小图标"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "LogShowHistory",
+              "attributes": {
+                "label": {
+                  "source": "Show the end of last conversation",
+                  "translation": "显示上次对话的末尾"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSTypingChevronPrefix",
+              "attributes": {
+                "label": {
+                  "source": "Add additional chevron (>) as typing indicator to IM sessions",
+                  "translation": "在私聊中添加额外尖括号 (>) 作为输入指示"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "show_unread_messages_label",
+              "body": [
+                {
+                  "source": "\n                 Show new message notification for:\n            ",
+                  "translation": "显示新消息通知："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSNotifyUnreadChatMessages",
+              "attributes": {
+                "label": {
+                  "source": "Nearby chat",
+                  "translation": "附近聊天"
+                },
+                "tool_tip": {
+                  "source": "Shows a notification with the number of new unread messages in the nearby chat window if new messages arrive while the view is scrolled back to read the chat history.",
+                  "translation": "当视图向上滚动查看聊天记录时，如有新消息到达，则在附近聊天窗口中显示新未读消息数量的通知。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSNotifyUnreadIMMessages",
+              "attributes": {
+                "label": {
+                  "source": "Instant and group messages",
+                  "translation": "即时消息和群组消息"
+                },
+                "tool_tip": {
+                  "source": "Shows a notification with the number of new unread messages in the instant/group message window if new messages arrive while the view is scrolled back to read the chat history.",
+                  "translation": "当视图向上滚动查看聊天记录时，如有新消息到达，则在即时消息/群组消息窗口中显示新未读消息数量的通知。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "show_ims_in_label",
+              "body": [
+                {
+                  "source": "\n                 Show IMs in:\n            ",
+                  "translation": "即时消息显示位置："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "chat_window",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show your Instant Messages in separate floaters, or in one floater with many tabs (Requires restart)",
+                  "translation": "将即时消息显示在单独的浮动窗口中，或显示在一个包含多个标签页的浮动窗口中（需要重新启动）"
+                }
+              },
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "radio",
+                  "attributes": {
+                    "label": {
+                      "source": "Separate windows",
+                      "translation": "单独窗口"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio2",
+                  "attributes": {
+                    "label": {
+                      "source": "Tabs",
+                      "translation": "标签页"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "req_restart_ims",
+              "body": [
+                {
+                  "source": "\n                 (requires restart)\n            ",
+                  "translation": "（需要重启）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "tab_direction_label",
+              "body": [
+                {
+                  "source": "\n              Chat Tab Mode Orientation:\n            ",
+                  "translation": "聊天标签页方向："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "chat_tab_direction",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Change flow of the chat/IM tabs between horizontal and vertical when consolidated tab mode is active. (Requires restart)",
+                  "translation": "启用合并标签页模式时，在水平和垂直之间切换聊天/即时消息标签页的排列方向。（需要重启）"
+                }
+              },
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "radio_horizontal",
+                  "attributes": {
+                    "label": {
+                      "source": "Horizontal",
+                      "translation": "水平"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio_vertical",
+                  "attributes": {
+                    "label": {
+                      "source": "Vertical",
+                      "translation": "垂直"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "req_restart_chattabs",
+              "body": [
+                {
+                  "source": "\n                 (requires restart)\n            ",
+                  "translation": "（需要重启）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAutoOrderIMTabs",
+              "attributes": {
+                "label": {
+                  "source": "Order IM tabs by type:",
+                  "translation": "即时消息标签页排序方式："
+                },
+                "tool_tip": {
+                  "source": "Use automatic tab ordering for IM tabs inside the conversations floater.",
+                  "translation": "在会话浮动窗口内自动对即时消息标签页排序。"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSAutoOrderIMTabsPriorities",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "group_conf_im",
+                  "attributes": {
+                    "label": {
+                      "source": "Groups, Conferences, IMs",
+                      "translation": "群组、会议、即时消息"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "group_im_conf",
+                  "attributes": {
+                    "label": {
+                      "source": "Groups, IMs, Conferences",
+                      "translation": "群组、即时消息、会议"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "conf_group_im",
+                  "attributes": {
+                    "label": {
+                      "source": "Conferences, Groups, IMs",
+                      "translation": "会议、群组、即时消息"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "conf_im_group",
+                  "attributes": {
+                    "label": {
+                      "source": "Conferences, IMs, Groups",
+                      "translation": "会议、即时消息、群组"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "im_group_conf",
+                  "attributes": {
+                    "label": {
+                      "source": "IMs, Groups, Conferences",
+                      "translation": "即时消息、群组、会议"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "im_conf_group",
+                  "attributes": {
+                    "label": {
+                      "source": "IMs, Conferences, Groups",
+                      "translation": "即时消息、会议、群组"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAutoOrderIMTabsAtTop",
+              "attributes": {
+                "label": {
+                  "source": "Add new tabs as first",
+                  "translation": "新标签页置顶"
+                },
+                "tool_tip": {
+                  "source": "Add new IM tabs as first in their chat type group.",
+                  "translation": "将新的即时消息标签页添加到其聊天类型分组中的首位。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSIMTabNameFormat_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tName format for IM tabs:\n\t\t\t",
+                  "translation": "即时消息标签页名称格式："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSIMTabNameFormat",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "display_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Display Name",
+                      "translation": "显示名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "user_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Username",
+                      "translation": "用户名"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "display_user_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Display Name (Username)",
+                      "translation": "显示名称（用户名）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "user_display_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Username (Display Name)",
+                      "translation": "用户名（显示名称）"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSHighlightGroupMods",
+              "attributes": {
+                "label": {
+                  "source": "Enable group moderator message highlighting",
+                  "translation": "启用群组管理人员消息高亮显示"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Moderator Name Style",
+              "body": [
+                {
+                  "source": "\n              Names:\n            ",
+                  "translation": "名称："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "mod_name_style",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "normal",
+                  "attributes": {
+                    "label": {
+                      "source": "Normal",
+                      "translation": "常规"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "BOLD",
+                  "attributes": {
+                    "label": {
+                      "source": "Bold",
+                      "translation": "粗体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ITALIC",
+                  "attributes": {
+                    "label": {
+                      "source": "Italic",
+                      "translation": "斜体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "BOLDITALIC",
+                  "attributes": {
+                    "label": {
+                      "source": "Bold & Italic",
+                      "translation": "粗体 & 斜体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "UNDERLINE",
+                  "attributes": {
+                    "label": {
+                      "source": "Underline",
+                      "translation": "下划线"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "BOLDUNDERLINE",
+                  "attributes": {
+                    "label": {
+                      "source": "Bold & Underline",
+                      "translation": "粗体 & 下划线"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ITALICUNDERLINE",
+                  "attributes": {
+                    "label": {
+                      "source": "Italic & Underline",
+                      "translation": "斜体 & 下划线"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "BOLDITALICUNDERLINE",
+                  "attributes": {
+                    "label": {
+                      "source": "Bold, Italic & Underline",
+                      "translation": "粗体、斜体 & 下划线"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Moderator Text Style",
+              "body": [
+                {
+                  "source": "\n              Text:\n            ",
+                  "translation": "文字："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "mod_text_style",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "normal",
+                  "attributes": {
+                    "label": {
+                      "source": "Normal",
+                      "translation": "常规"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "BOLD",
+                  "attributes": {
+                    "label": {
+                      "source": "Bold",
+                      "translation": "粗体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ITALIC",
+                  "attributes": {
+                    "label": {
+                      "source": "Italic",
+                      "translation": "斜体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "BOLDITALIC",
+                  "attributes": {
+                    "label": {
+                      "source": "Bold & Italic",
+                      "translation": "粗体 & 斜体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "UNDERLINE",
+                  "attributes": {
+                    "label": {
+                      "source": "Underline",
+                      "translation": "下划线"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "BOLDUNDERLINE",
+                  "attributes": {
+                    "label": {
+                      "source": "Bold & Underline",
+                      "translation": "粗体 & 下划线"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ITALICUNDERLINE",
+                  "attributes": {
+                    "label": {
+                      "source": "Italic & Underline",
+                      "translation": "斜体 & 下划线"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "BOLDITALICUNDERLINE",
+                  "attributes": {
+                    "label": {
+                      "source": "Bold, Italic & Underline",
+                      "translation": "粗体、斜体 & 下划线"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSMuteAllGroups",
+              "attributes": {
+                "label": {
+                  "source": "Disable ALL group chats",
+                  "translation": "禁用所有群组聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSMuteGroupWhenNoticesDisabled",
+              "attributes": {
+                "label": {
+                  "source": "When 'Receive group notices' is disabled, disable group chat as well",
+                  "translation": "禁用“接收群组通知”时，同时禁用群组聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSIgnoreAdHocSessions",
+              "attributes": {
+                "label": {
+                  "source": "Automatically ignore and leave all conference (ad-hoc) chats",
+                  "translation": "自动忽略并退出所有会议（临时）聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSReportIgnoredAdHocSession",
+              "attributes": {
+                "label": {
+                  "source": "Report ignored conference chats in nearby chat",
+                  "translation": "在附近聊天中报告已忽略的会议聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDontIgnoreAdHocFromFriends",
+              "attributes": {
+                "label": {
+                  "source": "Don't ignore conference chats invitations from my friends",
+                  "translation": "不忽略好友发起的会议聊天邀请"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "group_snooze_time_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Amount of time a group chat will be muted when pressing the \"Snooze\" button. Setting a value of 0 will effectively just close the window until the next group message arrives.",
+                  "translation": "按下“稍后提醒”按钮后，群组聊天将被静音的时长。设为 0 时仅关闭窗口，直到收到下一条群组消息。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n              Group Chat Snooze Duration:\n            ",
+                  "translation": "群组聊天静音时长："
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "GroupSnoozeTime",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Amount of time a group chat will be muted when pressing the \"Snooze\" button. Setting a value of 0 will effectively just close the window until the next group message arrives.",
+                  "translation": "按下“稍后提醒”按钮后，群组聊天将被静音的时长。设为 0 时仅关闭窗口，直到收到下一条群组消息。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "group_snooze_time_seconds_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Amount of time a group chat will be muted when pressing the \"Snooze\" button. Setting a value of 0 will effectively just close the window until the next group message arrives.",
+                  "translation": "按下“稍后提醒”按钮后，群组聊天将被静音的时长。设为 0 时仅关闭窗口，直到收到下一条群组消息。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n                seconds\n            ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSEnablePerGroupSnoozeDuration",
+              "attributes": {
+                "label": {
+                  "source": "Set group chat snooze duration individually per group",
+                  "translation": "按群组单独设置群组聊天静音时长"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "ChatTyping",
+          "attributes": {
+            "label": {
+              "source": "Typing",
+              "translation": "输入"
+            }
+          },
+          "children": [
+            {
+              "tag": "button",
+              "name": "autoreplace_showgui",
+              "attributes": {
+                "label": {
+                  "source": "Auto-Replace...",
+                  "translation": "自动替换..."
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "spellcheck_showgui",
+              "attributes": {
+                "label": {
+                  "source": "Spell Checking...",
+                  "translation": "拼写检查..."
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "translation_settings_btn",
+              "attributes": {
+                "label": {
+                  "source": "Translation...",
+                  "translation": "翻译..."
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "play_typing_animation",
+              "attributes": {
+                "label": {
+                  "source": "Play typing animation when chatting",
+                  "translation": "聊天时播放输入动画"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "play_typing_animation_emote",
+              "attributes": {
+                "label": {
+                  "source": "Play typing animation also when emoting",
+                  "translation": "使用表情动作时也播放输入动画"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "play_typing_sound",
+              "attributes": {
+                "label": {
+                  "source": "Hear typing sound when people type in nearby chat",
+                  "translation": "附近有人输入时播放键入声音"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSSendTypingState",
+              "attributes": {
+                "label": {
+                  "source": "Send typing notifications to other avatars during IM sessions",
+                  "translation": "私聊时向其他角色发送正在输入的通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSChatbarGestureAutoCompleteEnable",
+              "attributes": {
+                "label": {
+                  "source": "Enable auto-completion of gestures in nearby chat bar",
+                  "translation": "在附近聊天输入栏中启用手势自动补全"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSChatbarNamePrediction",
+              "attributes": {
+                "label": {
+                  "source": "Enable automatic name prediction in nearby chat bar",
+                  "translation": "在附近聊天输入栏中启用名称自动补全"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "AllowMUpose",
+              "attributes": {
+                "label": {
+                  "source": "\":\" as a synonym for \"/me\"",
+                  "translation": "使用 \":\" 作为 \"/me\" 的同义词"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "AutoCloseOOC",
+              "attributes": {
+                "label": {
+                  "source": "Auto-close ((OOC)) parentheses",
+                  "translation": "自动补全 ((OOC)) 双括号"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseChatMentionAutoComplete",
+              "attributes": {
+                "label": {
+                  "source": "Enable automatic @ mentions window while typing in chat bars",
+                  "translation": "在聊天栏输入时自动弹出 @ 提及窗口"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSEnableEmojiWindowPopupWhileTyping",
+              "attributes": {
+                "label": {
+                  "source": "Enable automatic emoji picker window while typing in chat bars",
+                  "translation": "在聊天栏输入时自动弹出表情选择窗口"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowEmojiButton",
+              "attributes": {
+                "label": {
+                  "source": "Show emoji button in chat bar for IM sessions and Nearby Chat",
+                  "translation": "在私聊和附近聊天的聊天栏中显示表情按钮"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowIMSendButton",
+              "attributes": {
+                "label": {
+                  "source": "Show send chat button in chat bar for IM sessions",
+                  "translation": "在私聊的聊天栏中显示发送按钮"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSNearbyChatbar",
+              "attributes": {
+                "label": {
+                  "source": "Add a chat bar in the Nearby Chat window",
+                  "translation": "在附近聊天窗口中添加聊天输入栏"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowChatChannel",
+              "attributes": {
+                "label": {
+                  "source": "Show channel selection in chat bar",
+                  "translation": "在聊天栏中显示频道选择"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowChatType",
+              "attributes": {
+                "label": {
+                  "source": "Show chat type / send chat button in chat bar",
+                  "translation": "在聊天栏中显示聊天类型 / 发送聊天按钮"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "AutohideChatBar",
+              "attributes": {
+                "label": {
+                  "source": "Autohide main chatbar",
+                  "translation": "自动隐藏主聊天栏"
+                },
+                "tool_tip": {
+                  "source": "Hide the chat bar from the bottom button bar and only show it as an overlay when needed.",
+                  "translation": "从底部按钮栏隐藏聊天栏，仅在需要时以悬浮方式显示。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "CloseChatOnReturn",
+              "attributes": {
+                "label": {
+                  "source": "Deselect chat after sending a message",
+                  "translation": "发送消息后取消选中聊天框"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSCloseChatOnReturnInMouselook",
+              "attributes": {
+                "label": {
+                  "source": "Only in mouselook",
+                  "translation": "仅在鼠标视角模式下"
+                },
+                "tool_tip": {
+                  "source": "When 'Deselect chat after sending a message' is checked, only deselect chat in mouselook.",
+                  "translation": "勾选“发送消息后取消选中聊天框”后，仅在鼠标视角模式下取消选中聊天。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSCloseChatOnReturnOnlyForNearbyChatControl",
+              "attributes": {
+                "label": {
+                  "source": "Only for nearby chat bar",
+                  "translation": "仅适用于附近聊天栏"
+                },
+                "tool_tip": {
+                  "source": "When 'Deselect chat after sending a message' is checked, only deselect for the nearby chat bar.",
+                  "translation": "勾选“发送消息后取消选中聊天框”后，仅对附近聊天栏生效。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUnfocusChatHistoryOnReturn",
+              "attributes": {
+                "label": {
+                  "source": "De-focus chat history as well",
+                  "translation": "同时取消聚焦聊天记录"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "textUseKeyboardShortcuts",
+              "body": [
+                {
+                  "source": "\n\t\t\t  Use Keyboard Shortcuts:\n\t\t",
+                  "translation": "键盘快捷键："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseCtrlShout",
+              "attributes": {
+                "label": {
+                  "source": "Ctrl+Enter (Shout)",
+                  "translation": "Ctrl+Enter（呼喊）"
+                },
+                "tool_tip": {
+                  "source": "Enable this if you would like to use the keyboard shortcut Ctrl+Enter to Shout in Nearby Chat.",
+                  "translation": "如需使用键盘快捷键 Ctrl+Enter 在附近聊天中呼喊，请启用此项。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseShiftWhisper",
+              "attributes": {
+                "label": {
+                  "source": "Shift+Enter (Whisper)",
+                  "translation": "Shift+Enter（低语）"
+                },
+                "tool_tip": {
+                  "source": "Enable this if you would like to use the keyboard shortcut Shift+Enter to Whisper in Nearby Chat",
+                  "translation": "如需使用键盘快捷键 Shift+Enter 在附近聊天中低语，请启用此项。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseAltOOC",
+              "attributes": {
+                "label": {
+                  "source": "Alt+Enter ((OOC))",
+                  "translation": "Alt+Enter ((OOC))"
+                },
+                "tool_tip": {
+                  "source": "Enable this if you would like to use the keyboard shortcut Alt+Enter to send ((OOC)) messages to Nearby Chat.",
+                  "translation": "如需使用键盘快捷键 Alt+Enter 向附近聊天发送 ((OOC)) 消息，请启用此项。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "ChatNotices",
+          "attributes": {
+            "label": {
+              "source": "Notices",
+              "translation": "通知"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "disable_toast_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t Enable incoming chat popups:\n\t\t",
+                  "translation": "启用收到聊天消息时弹出提示："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "EnableGroupChatPopups",
+              "attributes": {
+                "label": {
+                  "source": "Group Chats",
+                  "translation": "群组聊天"
+                },
+                "tool_tip": {
+                  "source": "Check to see popups when a Group Chat message arrives",
+                  "translation": "勾选后，收到群组聊天消息时会弹出提示。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "EnableIMChatPopups",
+              "attributes": {
+                "label": {
+                  "source": "IM Chats",
+                  "translation": "即时消息"
+                },
+                "tool_tip": {
+                  "source": "Check to see popups when an instant message arrives",
+                  "translation": "勾选后，收到即时消息时会弹出提示。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseNearbyChatConsole",
+              "attributes": {
+                "label": {
+                  "source": "Use console for chat popups instead of floating toasts (Viewer 1.x style)",
+                  "translation": "使用控制台显示聊天弹出提示，而非浮动通知（Viewer 1.x 风格）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLogImToChatConsole",
+              "attributes": {
+                "label": {
+                  "source": "Show IMs in chat console",
+                  "translation": "在聊天控制台中显示即时消息"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLogGroupImToChatConsole",
+              "attributes": {
+                "label": {
+                  "source": "Show group chat in chat console",
+                  "translation": "在聊天控制台中显示群组聊天"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSShowGroupNameLength_label",
+              "body": [
+                {
+                  "source": "\n\t\t\tLength of group name to be printed in chat transcript\n\t\t",
+                  "translation": "聊天记录中显示的群组名称长度"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "FSShowGroupNameLength",
+              "attributes": {
+                "tool_tip": {
+                  "source": "-1 for full group name, 0 for disabled",
+                  "translation": "-1 表示显示完整群组名称，0 表示禁用"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSOpenIMContainerOnOfflineMessage",
+              "attributes": {
+                "label": {
+                  "source": "Open Conversations when an offline message has been received",
+                  "translation": "收到离线消息时打开会话窗口"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSRestoreOpenIMs",
+              "attributes": {
+                "label": {
+                  "source": "Restore conversations with residents from previous session",
+                  "translation": "恢复上次会话中与用户的会话"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "send_im_to_email",
+              "attributes": {
+                "label": {
+                  "source": "Email me IMs when I'm offline ([EMAIL])",
+                  "translation": "离线时通过电子邮件向我发送即时消息（[EMAIL]）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "email_settings_login_to_change",
+              "body": [
+                {
+                  "source": "\n\t\t Login to change offline IMs to Email settings\n\t\t",
+                  "translation": "登录后可更改离线 IM 发送至电子邮件的设置"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowIMInChatHistory",
+              "attributes": {
+                "label": {
+                  "source": "Show IMs and Group Chat in Nearby Chat Window",
+                  "translation": "在附近聊天窗口中显示 IM 和群聊"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLogIMInChatHistory",
+              "attributes": {
+                "label": {
+                  "source": "Save IMs and Group Chat in Nearby Chat",
+                  "translation": "在附近聊天中保存 IM 和群聊"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSIMChatHistoryFade_label",
+              "body": [
+                {
+                  "source": "\n\t\t\tFade IM text into the background of the chat transcript window\n\t\t",
+                  "translation": "将 IM 文本淡出到聊天记录窗口的背景中"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "FSIMChatHistoryFade",
+              "attributes": {
+                "tool_tip": {
+                  "source": "0.25-1.0, 0.25 for a lot of fade, 1 for no fade",
+                  "translation": "0.25-1.0，0.25 表示明显淡出，1 表示不淡出"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowMessageCountInWindowTitle",
+              "attributes": {
+                "label": {
+                  "source": "Show number of unread IMs in Firestorm's window title",
+                  "translation": "在 Firestorm 窗口标题中显示未读 IM 数量"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAnnounceIncomingIM",
+              "attributes": {
+                "label": {
+                  "source": "Announce incoming IMs as soon as the sender starts typing",
+                  "translation": "发送者开始输入时立即播报收到的 IM"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSIMChatFlashOnFriendStatusChange",
+              "attributes": {
+                "label": {
+                  "source": "Flash IM tabs when friends come online or go offline",
+                  "translation": "好友上线或离线时闪烁 IM 标签页"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSNotifyNearbyChatFlash",
+              "attributes": {
+                "label": {
+                  "source": "Flash chat toolbar button if new nearby chat arrives",
+                  "translation": "收到新的附近聊天时闪烁聊天工具栏按钮"
+                },
+                "tool_tip": {
+                  "source": "Flashes the chat toolbar button if a new nearby chat arrives. The nearby chat window must be docked to the conversations window and the conversations window must be closed for the button to flash.",
+                  "translation": "收到新的附近聊天时闪烁聊天工具栏按钮。附近聊天窗口必须停靠在对话窗口中，且对话窗口必须关闭，此按钮才会闪烁。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSNotifyIMFlash",
+              "attributes": {
+                "label": {
+                  "source": "Flash chat toolbar button if a new IM arrives",
+                  "translation": "收到新的 IM 时闪烁聊天工具栏按钮"
+                },
+                "tool_tip": {
+                  "source": "Flashes the chat toolbar button if a new (group) IM arrives. The IM window must be docked to the conversations window and the conversations window must be closed for the button to flash. This option is only available if IMs will be shown in tabs instead of separate windows (see \"General\" tab).",
+                  "translation": "收到新的（群组）IM 时闪烁聊天工具栏按钮。IM 窗口必须停靠在对话窗口中，且对话窗口必须关闭，此按钮才会闪烁。仅当 IM 显示在标签页而非独立窗口中时，此选项才可用（请参阅“常规”标签页）。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSReportMutedGroupChat",
+              "attributes": {
+                "label": {
+                  "source": "Report muted group chat in nearby chat",
+                  "translation": "在附近聊天中报告已屏蔽的群聊"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSGroupNoticesToIMLog",
+              "attributes": {
+                "label": {
+                  "source": "Show group notices in group chats, in addition to toasts",
+                  "translation": "除弹出通知外，还在群聊中显示群组公告"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBetterGroupNoticesToIMLog",
+              "attributes": {
+                "label": {
+                  "source": "Show their subjects and authors as well",
+                  "translation": "同时显示公告的主题和作者"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "ChatRadar",
+          "attributes": {
+            "label": {
+              "source": "Radar",
+              "translation": "雷达"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "reportChatRangeEnter",
+              "attributes": {
+                "label": {
+                  "source": "Radar reports when avatars enter chat range",
+                  "translation": "角色进入聊天范围时雷达发出报告"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PlayModeUISndRadarChatEnter",
+              "attributes": {
+                "label": {
+                  "source": "Play sound UUID:",
+                  "translation": "播放声音 UUID："
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Prev_UISndRadarChatEnter",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_UISndRadarChatEnter",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "reportChatRangeLeave",
+              "attributes": {
+                "label": {
+                  "source": "Radar reports when avatars leave chat range",
+                  "translation": "角色离开聊天范围时雷达发出报告"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PlayModeUISndRadarChatLeave",
+              "attributes": {
+                "label": {
+                  "source": "Play sound UUID:",
+                  "translation": "播放声音 UUID："
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Prev_UISndRadarChatLeave",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_UISndRadarChatLeave",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "reportDrawRangeEnter",
+              "attributes": {
+                "label": {
+                  "source": "Radar reports when avatars enter draw distance",
+                  "translation": "角色进入绘制距离时雷达发出报告"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PlayModeUISndRadarDrawEnter",
+              "attributes": {
+                "label": {
+                  "source": "Play sound UUID:",
+                  "translation": "播放声音 UUID："
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Prev_UISndRadarDrawEnter",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_UISndRadarDrawEnter",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "reportDrawRangeLeaave",
+              "attributes": {
+                "label": {
+                  "source": "Radar reports when avatars leave draw distance",
+                  "translation": "角色离开绘制距离时通过雷达报告"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PlayModeUISndRadarDrawLeave",
+              "attributes": {
+                "label": {
+                  "source": "Play sound UUID:",
+                  "translation": "播放声音 UUID："
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Prev_UISndRadarDrawLeave",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_UISndRadarDrawLeave",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RadarReportSimRangeEnter",
+              "attributes": {
+                "label": {
+                  "source": "Radar reports when avatars enter the region",
+                  "translation": "角色进入区域时通过雷达报告"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PlayModeUISndRadarSimEnter",
+              "attributes": {
+                "label": {
+                  "source": "Play sound UUID:",
+                  "translation": "播放声音 UUID："
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Prev_UISndRadarSimEnter",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_UISndRadarSimEnter",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RadarReportSimRangeLeave",
+              "attributes": {
+                "label": {
+                  "source": "Radar reports when avatars leave the region",
+                  "translation": "角色离开区域时通过雷达报告"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PlayModeUISndRadarSimLeave",
+              "attributes": {
+                "label": {
+                  "source": "Play sound UUID:",
+                  "translation": "播放声音 UUID："
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Prev_UISndRadarSimLeave",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_UISndRadarSimLeave",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RadarEnterChannelAlert",
+              "attributes": {
+                "label": {
+                  "source": "Report enter alerts to scripts",
+                  "translation": "向脚本报告角色进入提醒"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RadarLeaveChannelAlert",
+              "attributes": {
+                "label": {
+                  "source": "Report exit alerts to scripts",
+                  "translation": "向脚本报告角色离开提醒"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSRadarEnhanceByBridge",
+              "attributes": {
+                "label": {
+                  "source": "Enhance Radar with LSL-Client Bridge",
+                  "translation": "使用 LSL-Client Bridge 增强雷达功能"
+                },
+                "tool_tip": {
+                  "source": "If this is enabled, radar functions responsible for determining avatar locations at high altitudes are assisted by the LSL-Client Bridge, particularly when they're beyond draw distance.",
+                  "translation": "启用后，用于确定高海拔角色位置的雷达功能将由 LSL-Client Bridge 协助，尤其是角色超出绘制距离时。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "AgeAlertLabel",
+              "body": [
+                {
+                  "source": "\n\t\tAge Alert:\n\t  ",
+                  "translation": "年龄提醒："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "RadarAvatarAgeAlertValueLabel",
+              "body": [
+                {
+                  "source": "\n\t\t\tThreshold:\n\t\t",
+                  "translation": "阈值："
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "RadarAvatarAgeAlertValue",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Also colors the age column in the radar. Set to -1 to disable.",
+                  "translation": "同时为雷达中的年龄列着色。设为 -1 可禁用。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "RadarAvatarAgeAlertValueLabelSuffix",
+              "body": [
+                {
+                  "source": "\n\t\t\tDays\n\t\t",
+                  "translation": "天"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "RadarAvatarAgeAlert",
+              "attributes": {
+                "label": {
+                  "source": "Radar reports avatars younger than the specified age",
+                  "translation": "雷达报告年龄低于指定值的角色"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PlayModeUISndRadarAgeAlert",
+              "attributes": {
+                "label": {
+                  "source": "Play sound UUID:",
+                  "translation": "播放声音 UUID："
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Prev_UISndRadarAgeAlert",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_UISndRadarAgeAlert",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "ChatKeywordAlerts",
+          "attributes": {
+            "label": {
+              "source": "Keyword Alerts",
+              "translation": "关键词提醒"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSKeywordOn",
+              "attributes": {
+                "label": {
+                  "source": "Enable Keyword Alerts",
+                  "translation": "启用关键词提醒"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSKeywordInChat",
+              "attributes": {
+                "label": {
+                  "source": "Look for Keywords In Nearby Chat",
+                  "translation": "在附近聊天中查找关键词"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSKeywordInIM",
+              "attributes": {
+                "label": {
+                  "source": "Look for Keywords In IMs and Group Chat",
+                  "translation": "在私聊和群组聊天中查找关键词"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSKeywordSpeakersName",
+              "attributes": {
+                "label": {
+                  "source": "Check sender's name for keywords",
+                  "translation": "检查发件人姓名是否包含关键词"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSKeywordCaseSensitive",
+              "attributes": {
+                "label": {
+                  "source": "All Keywords are case-sensitive",
+                  "translation": "所有关键词区分大小写"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSKeywordMatchWholeWords",
+              "attributes": {
+                "label": {
+                  "source": "Only match whole words",
+                  "translation": "仅匹配完整单词"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "textFSKeywords",
+              "body": [
+                {
+                  "source": "\n\t\t  Keywords (separated by commas):\n\t\t",
+                  "translation": "关键词（用逗号分隔）："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSKeywordChangeColor",
+              "attributes": {
+                "label": {
+                  "source": "Enable Color Alert",
+                  "translation": "启用颜色提醒"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "colorswatch",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Click to open color picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSKeywordPlaySound",
+              "attributes": {
+                "label": {
+                  "source": "Play alert sound",
+                  "translation": "播放提醒声音"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "textFSKeywordSound",
+              "body": [
+                {
+                  "source": "\n\t\t  Alert Sound UUID:\n\t\t",
+                  "translation": "提醒声音 UUID："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Prev_UISndFSKeywordSound",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_UISndFSKeywordSound",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-CmdLine",
+          "attributes": {
+            "label": {
+              "source": "CmdLine",
+              "translation": "命令行"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "chat_cmd_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Enable usage of chat bar as a command line",
+                  "translation": "启用聊天栏作为命令行"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineCalc_txt",
+              "body": [
+                {
+                  "source": "\n\t  Calc. expressions (usage: cmd SIN(2+2))\n\t",
+                  "translation": "计算表达式（用法：cmd SIN(2+2)）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineDrawDistance_txt",
+              "body": [
+                {
+                  "source": "\n\t  Change Draw Dist (usage: cmd meters)\n\t",
+                  "translation": "更改显示距离（用法：cmd meters）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineBandWidth_txt",
+              "body": [
+                {
+                  "source": "\n\t  Max. Bandwidth (usage: cmd kbps)\n\t",
+                  "translation": "最大带宽（用法：cmd kbps）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineCopyCam_txt",
+              "body": [
+                {
+                  "source": "\n\t  Copy camera position to clipboard\n\t",
+                  "translation": "将相机位置复制到剪贴板"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLinePasteCam_txt",
+              "body": [
+                {
+                  "source": "\n\t  Set cam params (cmd pos|focus|roll)\n\t",
+                  "translation": "设置相机参数（用法：cmd pos|focus|roll）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineAO_txt",
+              "body": [
+                {
+                  "source": "\n\t  Turn AO on/off (usage: cmd on/off)\n\t",
+                  "translation": "打开/关闭 AO（用法：cmd on/off）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineClearChat_txt",
+              "body": [
+                {
+                  "source": "\n\t  Clear the chat transcript (usage: cmd)\n\t",
+                  "translation": "清除聊天记录（用法：cmd）"
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "FSCmdLineClearChat",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Clears the Chat Transcript to prevent lag effects from chat spammers.",
+                  "translation": "清除聊天记录，避免聊天刷屏造成卡顿。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineMedia_txt",
+              "body": [
+                {
+                  "source": "\n\t  Set the media url (usage: cmd url type)\n\t",
+                  "translation": "设置媒体 URL（用法：cmd url type）"
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "FSCmdLineMedia",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Sets and plays your media stream to the entered url",
+                  "translation": "使用输入的 URL 设置并播放媒体流"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineMusic_txt",
+              "body": [
+                {
+                  "source": "\n\t  Set the music stream url (usage: cmd url)\n\t",
+                  "translation": "设置音乐流 URL（用法：cmd url）"
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "FSCmdLineMusic",
+              "attributes": {
+                "tool_tip": {
+                  "source": "sets and plays your music stream to the entered url",
+                  "translation": "使用输入的 URL 设置并播放音乐流"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineRezPlatform_txt",
+              "body": [
+                {
+                  "source": "\n\t  Rez a platform (usage: cmd 0 - 64)\n\t",
+                  "translation": "创建平台（用法：cmd 0 - 64）"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "FSCmdLinePlatformSize",
+              "attributes": {
+                "label": {
+                  "source": "Width",
+                  "translation": "宽度"
+                },
+                "tool_tip": {
+                  "source": "How big do you want the platform to appear to be?",
+                  "translation": "平台显示为多大？"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineKeyToName_txt",
+              "body": [
+                {
+                  "source": "\n\t  Get avatar name from key (usage: cmd key)\n\t",
+                  "translation": "通过 UUID 获取角色名称（用法：cmd key）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineRollDice_txt",
+              "body": [
+                {
+                  "source": "\n\t  Roll dice (usage: cmd dice faces mt mv)\n\t",
+                  "translation": "掷骰子（用法：cmd dice faces mt mv）"
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "FSCmdLineRollDice",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Rolls dice - cmd [number of dice] [number of faces] [modifier type (optional)] [modifier value (optional)]. Example: cmd 1 20, cmd 2 40 + 5. Lack of parameters is equal to cmd 1 6 (standard die).",
+                  "translation": "掷骰子 - cmd [number of dice] [number of faces] [modifier type (optional)] [modifier value (optional)]。示例：cmd 1 20、cmd 2 40 + 5。省略参数等同于 cmd 1 6（标准骰子）。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineTrackPos_txt",
+              "body": [
+                {
+                  "source": "\n\t  Track position or avatar (cmd pos or name)\n\t",
+                  "translation": "追踪位置或角色（cmd pos 或 name）"
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "FSCmdLineTrackPos",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Sets a world map beacon at a position (cpcampos format) or partial avatar name",
+                  "translation": "在世界地图上为某个位置（cpcampos 格式）或部分角色名称设置信标"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLinePos_txt",
+              "body": [
+                {
+                  "source": "\n\t  Teleport within region (usage: cmd x y z)\n\t",
+                  "translation": "在区域内传送（用法：cmd x y z）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineGround_txt",
+              "body": [
+                {
+                  "source": "\n\t  Teleport to ground (usage: cmd)\n\t",
+                  "translation": "传送到地面（用法：cmd）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineHeight_txt",
+              "body": [
+                {
+                  "source": "\n\t  Teleport to altitude (usage: cmd z)\n\t",
+                  "translation": "传送到指定高度（用法：cmd z）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdTeleportToCam_txt",
+              "body": [
+                {
+                  "source": "\n\t  Teleport to cam position (usage: cmd)\n\t",
+                  "translation": "传送到相机位置（用法：cmd）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineOfferTp_txt",
+              "body": [
+                {
+                  "source": "\n\t  Offer teleport to avatar (usage: cmd key)\n\t",
+                  "translation": "向角色发送传送邀请（用法：cmd key）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineTP2_txt",
+              "body": [
+                {
+                  "source": "\n\t  Teleport to avatar (usage: cmd name)\n\t",
+                  "translation": "传送到角色处（用法：cmd name）"
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "FSCmdLineTP2",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The syntax of this command allows partial names and is not case sensitive. Better results if used while the Radar is open.",
+                  "translation": "此命令的语法支持部分名称且不区分大小写。打开雷达时效果更好。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineTeleportHome_txt",
+              "body": [
+                {
+                  "source": "\n\t  Teleport home (usage: cmd)\n\t",
+                  "translation": "传送回家（用法：cmd）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCmdLineMapTo_txt",
+              "body": [
+                {
+                  "source": "\n\t  Teleport to region (usage: cmd region | x y z)\n\t",
+                  "translation": "传送到区域（用法：cmd region | x y z）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "toggle",
+              "attributes": {
+                "label": {
+                  "source": "Use same position between regions",
+                  "translation": "在不同区域间使用同一位置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSCmdLineAnnounceToChannel",
+              "attributes": {
+                "label": {
+                  "source": "Send commands output to channel:",
+                  "translation": "将命令输出发送到频道："
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

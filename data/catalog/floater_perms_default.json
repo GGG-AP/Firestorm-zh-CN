@@ -1,0 +1,240 @@
+{
+  "tag": "floater",
+  "name": "perms default",
+  "attributes": {
+    "title": {
+      "source": "Default Creation Permissions",
+      "translation": "默认创建权限"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "default permissions",
+      "attributes": {
+        "label": {
+          "source": "Default Permissions",
+          "translation": "默认权限"
+        }
+      },
+      "children": [
+        {
+          "tag": "text",
+          "name": "label_1",
+          "body": [
+            {
+              "source": "\n         Next owner:\n      ",
+              "translation": "下一个所有者："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_2",
+          "body": [
+            {
+              "source": "\n          Copy\n      ",
+              "translation": "复制"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_3",
+          "body": [
+            {
+              "source": "\n          Modify\n      ",
+              "translation": "修改"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_4",
+          "body": [
+            {
+              "source": "\n          Transfer\n      ",
+              "translation": "转移"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_5",
+          "body": [
+            {
+              "source": "\n          Share with group\n      ",
+              "translation": "与群组共享"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_6",
+          "body": [
+            {
+              "source": "\n          Allow anyone to copy\n      ",
+              "translation": "允许任何人复制"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_7",
+          "attributes": {
+            "tool_tip": {
+              "source": "Set default permissions for when Objects are created",
+              "translation": "设置创建对象时的默认权限"
+            }
+          },
+          "body": [
+            {
+              "source": "\n          Objects\n      ",
+              "translation": "物体"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_8",
+          "attributes": {
+            "tool_tip": {
+              "source": "Set default permissions for uploaded items",
+              "translation": "设置上传内容的默认权限"
+            }
+          },
+          "body": [
+            {
+              "source": "\n          Uploads\n      ",
+              "translation": "上传内容"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_9",
+          "attributes": {
+            "tool_tip": {
+              "source": "Set default permissions for when Scripts are created",
+              "translation": "设置创建脚本时的默认权限"
+            }
+          },
+          "body": [
+            {
+              "source": "\n          Scripts\n      ",
+              "translation": "脚本"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_10",
+          "attributes": {
+            "tool_tip": {
+              "source": "Set default permissions for when Notecards are created",
+              "translation": "设置创建记事卡时的默认权限"
+            }
+          },
+          "body": [
+            {
+              "source": "\n        Notecards\n      ",
+              "translation": "记事卡"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_11",
+          "attributes": {
+            "tool_tip": {
+              "source": "Set default permissions for when Gestures are created",
+              "translation": "设置创建手势时的默认权限"
+            }
+          },
+          "body": [
+            {
+              "source": "\n          Gestures\n      ",
+              "translation": "手势"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_12",
+          "attributes": {
+            "tool_tip": {
+              "source": "Set default permissions for when Clothing or Body Parts are created",
+              "translation": "设置创建服装或身体部位时的默认权限"
+            }
+          },
+          "body": [
+            {
+              "source": "\n          Wearables\n      ",
+              "translation": "服装"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_13",
+          "attributes": {
+            "tool_tip": {
+              "source": "Set default permissions for when Environment settings are created",
+              "translation": "设置创建环境设置时的默认权限"
+            }
+          },
+          "body": [
+            {
+              "source": "\n          Settings\n      ",
+              "translation": "设置"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_14",
+          "attributes": {
+            "tool_tip": {
+              "source": "Set default permissions for when GLTF Materials are created",
+              "translation": "设置创建 GLTF 材质时的默认权限"
+            }
+          },
+          "body": [
+            {
+              "source": "\n          Materials\n      ",
+              "translation": "材质"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "ok",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

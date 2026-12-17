@@ -1,0 +1,124 @@
+{
+  "tag": "floater",
+  "name": "snapshot_guide_settings",
+  "attributes": {
+    "title": {
+      "source": "Frame Guide Settings",
+      "translation": "取景辅助线设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "color_and_appearance_label",
+      "body": [
+        {
+          "source": "\n            Guide Color and Appearance\n        ",
+          "translation": "辅助线颜色与外观"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "guide_thickness",
+      "attributes": {
+        "label": {
+          "source": "Thickness (px)",
+          "translation": "粗细（像素）"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "guide_opacity",
+      "attributes": {
+        "label": {
+          "source": "Opacity",
+          "translation": "不透明度"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "style_label",
+      "body": [
+        {
+          "source": "\n            Guide Style\n        ",
+          "translation": "辅助线样式"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "guide_style_combo",
+      "attributes": {
+        "tool_tip": {
+          "source": "Choose which framing guide to display",
+          "translation": "选择要显示的取景辅助线"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "rule_of_thirds",
+          "attributes": {
+            "label": {
+              "source": "Rule of Thirds",
+              "translation": "三分法"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "golden_ratio_top_left",
+          "attributes": {
+            "label": {
+              "source": "Golden Ratio (Top Left)",
+              "translation": "黄金分割（左上）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "golden_ratio_top_right",
+          "attributes": {
+            "label": {
+              "source": "Golden Ratio (Top Right)",
+              "translation": "黄金分割（右上）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "golden_ratio_bottom_left",
+          "attributes": {
+            "label": {
+              "source": "Golden Ratio (Bottom Left)",
+              "translation": "黄金分割（左下）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "golden_ratio_bottom_right",
+          "attributes": {
+            "label": {
+              "source": "Golden Ratio (Bottom Right)",
+              "translation": "黄金分割（右下）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "diagonal",
+          "attributes": {
+            "label": {
+              "source": "Diagonal",
+              "translation": "对角线"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

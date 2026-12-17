@@ -1,0 +1,290 @@
+{
+  "tag": "floater",
+  "name": "buy currency",
+  "attributes": {
+    "title": {
+      "source": "Buy L$",
+      "translation": "购买 L$"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "buy_currency",
+      "body": [
+        {
+          "source": "\n        Buy L$ [LINDENS] for approx. [LOCALAMOUNT]\n    ",
+          "translation": "购买 L$ [LINDENS]，约需 [LOCALAMOUNT]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "info_cannot_buy",
+      "body": [
+        {
+          "source": "\n        Unable to Buy\n    ",
+          "translation": "无法购买"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "estimated_zero",
+      "body": [
+        {
+          "source": "\n        US$ 0.00\n    ",
+          "translation": "US$ 0.00"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "outer_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "layout_panel_title",
+          "children": [
+            {
+              "tag": "text",
+              "name": "info_need_more",
+              "body": [
+                {
+                  "source": "\n          You need more L$\n      ",
+                  "translation": "你的 L$ 不足"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "info_buying",
+              "body": [
+                {
+                  "source": "\n          Buy L$\n      ",
+                  "translation": "购买 L$"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_panel_price",
+          "children": [
+            {
+              "tag": "text",
+              "name": "target_price_label",
+              "body": [
+                {
+                  "source": "\n          You need\n      ",
+                  "translation": "你需要"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "target_price",
+              "body": [
+                {
+                  "source": "\n          L$ [AMT]\n      ",
+                  "translation": "L$ [AMT]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_panel_balance",
+          "children": [
+            {
+              "tag": "text",
+              "name": "balance_label",
+              "body": [
+                {
+                  "source": "\n        You now have\n      ",
+                  "translation": "你现有"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "balance_amount",
+              "body": [
+                {
+                  "source": "\n        L$ [AMT]\n      ",
+                  "translation": "L$ [AMT]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_panel_required",
+          "children": [
+            {
+              "tag": "text",
+              "name": "required_label",
+              "body": [
+                {
+                  "source": "\n        You should buy at least\n      ",
+                  "translation": "你至少应购买"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "required_amount",
+              "body": [
+                {
+                  "source": "\n        L$ [AMT]\n      ",
+                  "translation": "L$ [AMT]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_panel_action",
+          "children": [
+            {
+              "tag": "text",
+              "name": "currency_action",
+              "body": [
+                {
+                  "source": "\n          Choose amount to buy\n      ",
+                  "translation": "选择购买数量"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "currency_label",
+              "body": [
+                {
+                  "source": "\n        L$\n      ",
+                  "translation": "L$"
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "currency_amt",
+              "attributes": {
+                "label": {
+                  "source": "L$",
+                  "translation": "L$"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "currency_est",
+              "body": [
+                {
+                  "source": "\n       Approx. [LOCALAMOUNT]\n      ",
+                  "translation": "约合 [LOCALAMOUNT]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "getting_data",
+              "body": [
+                {
+                  "source": "\n          Estimating...\n      ",
+                  "translation": "正在估算…"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "total_label",
+              "body": [
+                {
+                  "source": "\n          Your new balance will be\n      ",
+                  "translation": "新余额将为"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "total_amount",
+              "body": [
+                {
+                  "source": "\n          L$ [AMT]\n      ",
+                  "translation": "L$ [AMT]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_panel_msg",
+          "children": [
+            {
+              "tag": "text",
+              "name": "exchange_rate_note",
+              "body": [
+                {
+                  "source": "\nRe-enter amount to see the latest exchange rate.\n      ",
+                  "translation": "请重新输入金额以查看最新汇率。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "purchase_warning_repurchase",
+              "body": [
+                {
+                  "source": "\nAfter you receive your L$, you should try your\npurchase again.\n      ",
+                  "translation": "收到 L$ 后，请重新尝试\n购买。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_panel_buttons",
+          "children": [
+            {
+              "tag": "text",
+              "name": "contacting",
+              "body": [
+                {
+                  "source": "\n          Contacting LindeX...\n        ",
+                  "translation": "正在连接 LindeX..."
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "buy_btn",
+              "attributes": {
+                "label": {
+                  "source": "Buy now",
+                  "translation": "立即购买"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "cancel_btn",
+              "attributes": {
+                "label": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

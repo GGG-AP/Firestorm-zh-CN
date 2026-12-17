@@ -1,0 +1,48 @@
+{
+  "tag": "floater",
+  "name": "avatar_align_mini",
+  "attributes": {
+    "title": {
+      "source": "Compass",
+      "translation": "指南针"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "pnl_toolbar",
+      "children": [
+        {
+          "tag": "button",
+          "name": "btn_rotate_left_1",
+          "attributes": {
+            "tool_tip": {
+              "source": "Rotate your avatar 1° to the left",
+              "translation": "将角色向左旋转 1°"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "btn_rotate_right_1",
+          "attributes": {
+            "tool_tip": {
+              "source": "Rotate your avatar 1° to the right",
+              "translation": "将角色向右旋转 1°"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "btn_avatar",
+          "attributes": {
+            "tool_tip": {
+              "source": "Face towards the nearest avatar",
+              "translation": "将角色转向最近的角色的方向"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

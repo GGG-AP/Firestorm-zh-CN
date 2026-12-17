@@ -1,0 +1,186 @@
+{
+  "tag": "context_menu",
+  "name": "Outfit Wearable Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "wear_replace",
+      "attributes": {
+        "label": {
+          "source": "Replace",
+          "translation": "替换"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "wear_wear",
+      "attributes": {
+        "label": {
+          "source": "Wear",
+          "translation": "穿戴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "wear_add",
+      "attributes": {
+        "label": {
+          "source": "Add",
+          "translation": "添加"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "wearable_attach_to",
+      "attributes": {
+        "label": {
+          "source": "Attach to",
+          "translation": "附加到"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "wearable_attach_to_hud",
+      "attributes": {
+        "label": {
+          "source": "Attach to HUD",
+          "translation": "附加到 HUD"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "touch",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "take_off_or_detach",
+      "attributes": {
+        "label": {
+          "source": "Take Off / Detach",
+          "translation": "脱下/卸下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "detach",
+      "attributes": {
+        "label": {
+          "source": "Detach",
+          "translation": "卸下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "take_off",
+      "attributes": {
+        "label": {
+          "source": "Take Off",
+          "translation": "脱下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "object_profile",
+      "attributes": {
+        "label": {
+          "source": "Item Profile",
+          "translation": "物品资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "favorites_add",
+      "attributes": {
+        "label": {
+          "source": "Add to favorites",
+          "translation": "添加到收藏夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "favorites_remove",
+      "attributes": {
+        "label": {
+          "source": "Remove from favorites",
+          "translation": "从收藏夹中移除"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "favorites_assign_folder",
+      "attributes": {
+        "label": {
+          "source": "Assign to Folder",
+          "translation": "分配到文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_original",
+      "attributes": {
+        "label": {
+          "source": "Show Original",
+          "translation": "显示原件"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "delete_from_outfit",
+      "attributes": {
+        "label": {
+          "source": "Delete from outfit",
+          "translation": "从装扮中删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "create_new",
+      "attributes": {
+        "label": {
+          "source": "Create New",
+          "translation": "新建"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "--no options--",
+      "attributes": {
+        "label": {
+          "source": "--no options--",
+          "translation": "--无选项--"
+        }
+      }
+    }
+  ]
+}

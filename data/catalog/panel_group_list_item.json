@@ -1,0 +1,36 @@
+{
+  "tag": "panel",
+  "name": "group_list_item",
+  "children": [
+    {
+      "tag": "button",
+      "name": "notices_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Group Notices",
+          "translation": "群组通知"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "info_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "More info",
+          "translation": "更多信息"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "profile_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "View profile",
+          "translation": "查看资料"
+        }
+      }
+    }
+  ]
+}

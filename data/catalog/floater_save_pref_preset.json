@@ -1,0 +1,42 @@
+{
+  "tag": "floater",
+  "name": "save_pref_preset",
+  "attributes": {
+    "title": {
+      "source": "Save Graphic Preset",
+      "translation": "保存图形预设"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "Preset",
+      "body": [
+        {
+          "source": "\n     Type a name for the preset or choose an existing preset.\n    ",
+          "translation": "输入预设名称，或选择一个现有预设。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "save",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

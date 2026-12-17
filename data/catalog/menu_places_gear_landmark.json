@@ -1,0 +1,146 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_ladmark_gear",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "teleport",
+      "attributes": {
+        "label": {
+          "source": "Teleport",
+          "translation": "传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_on_map",
+      "attributes": {
+        "label": {
+          "source": "Show on Map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "more_info",
+      "attributes": {
+        "label": {
+          "source": "View/Edit Landmark",
+          "translation": "查看/编辑地标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Move to Landmarks",
+      "attributes": {
+        "label": {
+          "source": "Move to Landmarks",
+          "translation": "移至“地标”"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Move to Favorites",
+      "attributes": {
+        "label": {
+          "source": "Move to Favorites",
+          "translation": "移至“收藏夹”"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_slurl",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl",
+          "translation": "复制 SLurl"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "create_pick",
+      "attributes": {
+        "label": {
+          "source": "Create Pick",
+          "translation": "创建精选地点"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "restore_item",
+      "attributes": {
+        "label": {
+          "source": "Restore Item",
+          "translation": "恢复物品"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "cut",
+      "attributes": {
+        "label": {
+          "source": "Cut",
+          "translation": "剪切"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_landmark",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rename",
+      "attributes": {
+        "label": {
+          "source": "Rename",
+          "translation": "重命名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    }
+  ]
+}

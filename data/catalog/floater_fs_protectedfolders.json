@@ -1,0 +1,70 @@
+{
+  "tag": "floater",
+  "name": "floater_fs_protected_folders",
+  "attributes": {
+    "title": {
+      "source": "Protected Folders",
+      "translation": "受保护的文件夹"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "UnknownFolder",
+      "body": [
+        {
+          "source": "\n\t\t(Unknown Folder)\n\t",
+          "translation": "（未知文件夹）"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "buttons_panel",
+      "children": [
+        {
+          "tag": "filter_editor",
+          "name": "filter_input",
+          "attributes": {
+            "label": {
+              "source": "Filter Protected Folders",
+              "translation": "筛选受保护的文件夹"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "remove_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Remove folder from protected folder list",
+              "translation": "从受保护的文件夹列表中移除文件夹"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_fs_protected_folders",
+      "children": [
+        {
+          "tag": "scroll_list",
+          "name": "folder_list",
+          "children": [
+            {
+              "tag": "scroll_list.columns",
+              "name": "name",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

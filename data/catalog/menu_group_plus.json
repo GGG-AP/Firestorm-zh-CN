@@ -1,0 +1,26 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_group_plus",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "item_join",
+      "attributes": {
+        "label": {
+          "source": "Join Group...",
+          "translation": "加入群组..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "item_new",
+      "attributes": {
+        "label": {
+          "source": "New Group...",
+          "translation": "新建群组..."
+        }
+      }
+    }
+  ]
+}

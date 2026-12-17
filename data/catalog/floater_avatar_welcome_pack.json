@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "Avatar Welcome Pack",
+  "attributes": {
+    "title": {
+      "source": "Avatar Welcome Pack",
+      "translation": "角色入门礼包"
+    }
+  }
+}

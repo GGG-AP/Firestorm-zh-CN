@@ -1,0 +1,497 @@
+{
+  "tag": "panel",
+  "name": "main inventory panel",
+  "attributes": {
+    "label": {
+      "source": "Things",
+      "translation": "物品"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "ItemcountFetching",
+      "body": [
+        {
+          "source": "\n    Fetching [ITEM_COUNT] Elements... [FILTER]\n  ",
+          "translation": "正在获取 [ITEM_COUNT] 个元素... [FILTER]"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ItemcountCompleted",
+      "body": [
+        {
+          "source": "\n    [ITEM_COUNT] Elements [FILTER]\n  ",
+          "translation": "[ITEM_COUNT] 个元素 [FILTER]"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ItemcountUnknown",
+      "body": [
+        {
+          "source": "\n    Fetched [ITEM_COUNT] Elements [FILTER]\n  ",
+          "translation": "已获取 [ITEM_COUNT] 个元素 [FILTER]"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "inventory_title",
+      "body": [
+        {
+          "source": "Inventory",
+          "translation": "物品栏"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "top_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "nav_buttons",
+          "children": [
+            {
+              "tag": "button",
+              "name": "back_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Back",
+                  "translation": "后退"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "forward_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Forward",
+                  "translation": "前进"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "up_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Go up one level",
+                  "translation": "上一级"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "filter_panel",
+          "children": [
+            {
+              "tag": "filter_editor",
+              "name": "inventory search editor",
+              "attributes": {
+                "label": {
+                  "source": "Filter Inventory",
+                  "translation": "筛选物品栏"
+                },
+                "tool_tip": {
+                  "source": "Type in one or more words to search for, separated by '+' ",
+                  "translation": "输入一个或多个搜索词，用“+”分隔"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "ctrl_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "collapse_expand_buttons",
+          "children": [
+            {
+              "tag": "button",
+              "name": "collapse_btn",
+              "attributes": {
+                "label": {
+                  "source": "Collapse",
+                  "translation": "收起"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "expand_btn",
+              "attributes": {
+                "label": {
+                  "source": "Expand",
+                  "translation": "展开"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "filter_ctrls",
+          "children": [
+            {
+              "tag": "combo_box",
+              "name": "filter_combo_box",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "All Types",
+                      "translation": "所有类型"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Animations",
+                      "translation": "动画"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Calling Cards",
+                      "translation": "名片"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Clothing / Body Parts",
+                      "translation": "服装／身体部件"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Gestures",
+                      "translation": "手势"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Landmarks",
+                      "translation": "地标"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Notecards",
+                      "translation": "记事卡"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Objects",
+                      "translation": "物体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Scripts",
+                      "translation": "脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Sounds",
+                      "translation": "声音"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Textures",
+                      "translation": "纹理"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Snapshots",
+                      "translation": "快照"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Materials",
+                      "translation": "材质"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Settings",
+                      "translation": "设置"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Folders",
+                      "translation": "文件夹"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Only Coalesced",
+                      "translation": "仅合并项"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "attributes": {
+                    "label": {
+                      "source": "Custom...",
+                      "translation": "自定义…"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "menu_button",
+              "name": "options_visibility_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show search visibility options",
+                  "translation": "显示搜索结果可见性选项"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "default_inventory_panel",
+      "children": [
+        {
+          "tag": "tab_container",
+          "name": "inventory filter tabs",
+          "children": [
+            {
+              "tag": "inventory_panel",
+              "name": "All Items",
+              "attributes": {
+                "label": {
+                  "source": "Inventory",
+                  "translation": "物品栏"
+                }
+              }
+            },
+            {
+              "tag": "recent_inventory_panel",
+              "name": "Recent Items",
+              "attributes": {
+                "label": {
+                  "source": "Recent",
+                  "translation": "最近"
+                }
+              }
+            },
+            {
+              "tag": "worn_inventory_panel",
+              "name": "Worn Items",
+              "attributes": {
+                "label": {
+                  "source": "Worn",
+                  "translation": "已穿戴"
+                }
+              }
+            },
+            {
+              "tag": "favorites_inventory_panel",
+              "name": "Favorites",
+              "attributes": {
+                "label": {
+                  "source": "Favorites",
+                  "translation": "收藏"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "options_gear_btn_panel",
+          "children": [
+            {
+              "tag": "menu_button",
+              "name": "options_gear_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show additional options",
+                  "translation": "显示更多选项"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "add_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "add_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Add new item",
+                  "translation": "添加新物品"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "new_inventory_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "new_inv_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Additional Inventory Window",
+                  "translation": "新物品栏窗口"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "show_filters_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "show_filters_inv_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show Filters - Shows the filter side menu when selected. Becomes highlighted when any filter is enabled.",
+                  "translation": "显示过滤器 - 选中后显示过滤侧边菜单。启用任意过滤器时高亮显示。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "view_mode_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "view_mode_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Switch between views",
+                  "translation": "切换视图"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "dummy_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "ItemcountText",
+              "attributes": {
+                "tool_tip": {
+                  "source": "[ITEMS] Items, [CATEGORIES] Folders",
+                  "translation": "[ITEMS] 个物品，[CATEGORIES] 个文件夹"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n          Elements\n          ",
+                  "translation": "元素"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "trash_btn_panel",
+          "children": [
+            {
+              "tag": "dnd_button",
+              "name": "trash_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Remove selected item",
+                  "translation": "删除所选物品"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

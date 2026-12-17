@@ -1,0 +1,74 @@
+{
+  "tag": "floater",
+  "name": "region_tracker",
+  "attributes": {
+    "title": {
+      "source": "Region Tracker",
+      "translation": "区域追踪器"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "refresh",
+      "attributes": {
+        "tool_tip": {
+          "source": "Refresh",
+          "translation": "刷新"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove",
+      "attributes": {
+        "tool_tip": {
+          "source": "Remove region(s)",
+          "translation": "移除区域"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "open_map",
+      "attributes": {
+        "tool_tip": {
+          "source": "Open map",
+          "translation": "打开地图"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "region_list",
+      "attributes": {
+        "tool_tip": {
+          "source": "Double click an entry to open it on the world map.",
+          "translation": "双击条目可在世界地图中打开。"
+        }
+      },
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "region_label",
+          "attributes": {
+            "label": {
+              "source": "Label",
+              "translation": "标签"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "region_name",
+          "attributes": {
+            "label": {
+              "source": "Region",
+              "translation": "区域"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

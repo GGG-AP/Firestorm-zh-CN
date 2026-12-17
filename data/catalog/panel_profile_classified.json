@@ -1,0 +1,364 @@
+{
+  "tag": "panel",
+  "name": "panel_profile_classified",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "type_mature",
+      "body": [
+        {
+          "source": "\n        Moderate\n    ",
+          "translation": "中度"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "type_pg",
+      "body": [
+        {
+          "source": "\n        General Content\n    ",
+          "translation": "普通内容"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "l$_price",
+      "body": [
+        {
+          "source": "\n        L$[PRICE]\n    ",
+          "translation": "L$[PRICE]"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "click_through_text_fmt",
+      "body": [
+        {
+          "source": "\n        [TELEPORT] teleport, [MAP] map, [PROFILE] profile\n    ",
+          "translation": "[TELEPORT] 传送，[MAP] 地图，[PROFILE] 个人资料"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "auto_renew_on",
+      "body": [
+        {
+          "source": "\n        Enabled\n    ",
+          "translation": "已启用"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "auto_renew_off",
+      "body": [
+        {
+          "source": "\n        Disabled\n    ",
+          "translation": "已停用"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "location_notice",
+      "body": [
+        {
+          "source": "\n        (will update after save)\n    ",
+          "translation": "（保存后将更新）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "publish_label",
+      "body": [
+        {
+          "source": "\n        Publish\n    ",
+          "translation": "发布"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "save_label",
+      "body": [
+        {
+          "source": "\n        Save\n    ",
+          "translation": "保存"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "main_classifieds_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "scroll_layout_panel",
+          "children": [
+            {
+              "tag": "scroll_container",
+              "name": "profile_scroll",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "info_scroll_content_panel",
+                  "children": [
+                    {
+                      "tag": "icon",
+                      "name": "edit_icon",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Click to select an image",
+                          "translation": "点击选择图像"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "layout_stack",
+                      "name": "info_panel",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "main_info_panel",
+                          "children": [
+                            {
+                              "tag": "text_editor",
+                              "name": "creation_date",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Creation date",
+                                  "translation": "创建日期"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text_editor",
+                              "name": "price_for_listing",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Price for listing.",
+                                  "translation": "刊登价格。"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "clickthrough_layout_panel",
+                          "children": [
+                            {
+                              "tag": "text_editor",
+                              "name": "click_through_text",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Click through data",
+                                  "translation": "点击数据"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "edit_panel",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "Name:",
+                          "body": [
+                            {
+                              "source": "\n                    Title:\n                ",
+                              "translation": "标题："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "description_label",
+                          "body": [
+                            {
+                              "source": "\n                    Description:\n                ",
+                              "translation": "描述："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "location_label",
+                          "body": [
+                            {
+                              "source": "\n                    Location:\n                ",
+                              "translation": "位置："
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "classified_location_edit",
+                          "body": [
+                            {
+                              "source": "\n                    loading...\n                ",
+                              "translation": "加载中..."
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "set_to_curr_location_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Set to Current Location",
+                              "translation": "设为当前位置"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "icons_combo_box",
+                          "name": "content_type_edit",
+                          "attributes": {
+                            "label": {
+                              "source": "General Content",
+                              "translation": "普通内容"
+                            }
+                          },
+                          "children": [
+                            {
+                              "tag": "icons_combo_box.item",
+                              "name": "mature_ci",
+                              "attributes": {
+                                "label": {
+                                  "source": "Moderate Content",
+                                  "translation": "中度内容"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "icons_combo_box.item",
+                              "name": "pg_ci",
+                              "attributes": {
+                                "label": {
+                                  "source": "General Content",
+                                  "translation": "普通内容"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "check_box",
+                          "name": "auto_renew_edit",
+                          "attributes": {
+                            "label": {
+                              "source": "Auto renew each week",
+                              "translation": "每周自动续订"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "util_buttons_lp",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "util_buttons_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "teleport_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "teleport_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Teleport",
+                          "translation": "传送"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "map_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "show_on_map_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Map",
+                          "translation": "地图"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "edit_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "edit_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Edit",
+                          "translation": "编辑"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "publish_layout_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "publish_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "cancel_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "cancel_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Cancel",
+                          "translation": "取消"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

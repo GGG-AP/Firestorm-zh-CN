@@ -1,0 +1,402 @@
+{
+  "tag": "floater",
+  "name": "floater_lagmeter",
+  "attributes": {
+    "title": {
+      "source": "Lag Meter",
+      "translation": "延迟测量器"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "max_title_msg",
+      "body": [
+        {
+          "source": "\n        Lag Meter\n    ",
+          "translation": "延迟测量器"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "min_title_msg",
+      "body": [
+        {
+          "source": "\n        Lag\n    ",
+          "translation": "延迟"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_text_msg",
+      "body": [
+        {
+          "source": "\n        Client\n    ",
+          "translation": "客户端"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_frame_time_window_bg_msg",
+      "body": [
+        {
+          "source": "\n        Normal, window in background\n    ",
+          "translation": "正常，窗口在后台"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_frame_time_critical_msg",
+      "body": [
+        {
+          "source": "\n        Client frame rate below [CLIENT_FRAME_RATE_CRITICAL]\n    ",
+          "translation": "客户端帧率低于 [CLIENT_FRAME_RATE_CRITICAL]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_frame_time_warning_msg",
+      "body": [
+        {
+          "source": "\n        Client frame rate between [CLIENT_FRAME_RATE_CRITICAL] and [CLIENT_FRAME_RATE_WARNING]\n    ",
+          "translation": "客户端帧率介于 [CLIENT_FRAME_RATE_CRITICAL] 和 [CLIENT_FRAME_RATE_WARNING] 之间"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_frame_time_normal_msg",
+      "body": [
+        {
+          "source": "\n        Normal\n    ",
+          "translation": "正常"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_draw_distance_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible cause: Draw distance set too high\n    ",
+          "translation": "可能原因：绘制距离设置过高"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_texture_loading_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible cause: Images loading\n    ",
+          "translation": "可能原因：图像正在加载"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_texture_memory_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible cause: Too many images in memory\n    ",
+          "translation": "可能原因：内存中的图像过多"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "client_complex_objects_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible cause: Too many complex objects in scene\n    ",
+          "translation": "可能原因：场景中的复杂对象过多"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "network_text_msg",
+      "body": [
+        {
+          "source": "\n        Network\n    ",
+          "translation": "网络"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "network_packet_loss_critical_msg",
+      "body": [
+        {
+          "source": "\n        Connection is dropping over [NETWORK_PACKET_LOSS_CRITICAL]% of packets\n    ",
+          "translation": "连接丢包率超过 [NETWORK_PACKET_LOSS_CRITICAL]%，正在丢失% of 数据包"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "network_packet_loss_warning_msg",
+      "body": [
+        {
+          "source": "\n        Connection is dropping [NETWORK_PACKET_LOSS_WARNING]%-[NETWORK_PACKET_LOSS_CRITICAL]% of packets\n    ",
+          "translation": "连接丢包率为 [NETWORK_PACKET_LOSS_WARNING]%-[NETWORK_PACKET_LOSS_CRITICAL]%，正在丢失% of 数据包"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "network_performance_normal_msg",
+      "body": [
+        {
+          "source": "\n        Normal\n    ",
+          "translation": "正常"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "network_ping_critical_msg",
+      "body": [
+        {
+          "source": "\n        Connection ping time is over [NETWORK_PING_CRITICAL] ms\n    ",
+          "translation": "连接延迟超过 [NETWORK_PING_CRITICAL] 毫秒"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "network_ping_warning_msg",
+      "body": [
+        {
+          "source": "\n        Connection ping time is [NETWORK_PING_WARNING]-[NETWORK_PING_CRITICAL] ms\n    ",
+          "translation": "连接延迟为 [NETWORK_PING_WARNING]-[NETWORK_PING_CRITICAL] 毫秒"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "network_packet_loss_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible bad connection or 'Bandwidth' pref too high.\n    ",
+          "translation": "可能是连接不良，或“带宽”首选项设置过高。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "network_ping_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible bad connection or file-sharing app.\n    ",
+          "translation": "可能是连接不良，或正在运行文件共享应用。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_text_msg",
+      "body": [
+        {
+          "source": "\n        Server\n    ",
+          "translation": "服务器"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_frame_time_critical_msg",
+      "body": [
+        {
+          "source": "\n        Simulator framerate below [SERVER_FRAME_RATE_CRITICAL]\n    ",
+          "translation": "模拟器帧率低于 [SERVER_FRAME_RATE_CRITICAL]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_frame_time_warning_msg",
+      "body": [
+        {
+          "source": "\n        Simulator framerate between [SERVER_FRAME_RATE_CRITICAL] and [SERVER_FRAME_RATE_WARNING]\n    ",
+          "translation": "模拟器帧率介于 [SERVER_FRAME_RATE_CRITICAL] 和 [SERVER_FRAME_RATE_WARNING] 之间"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_frame_time_normal_msg",
+      "body": [
+        {
+          "source": "\n        Normal\n    ",
+          "translation": "正常"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_physics_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible Cause: Too many physical objects\n    ",
+          "translation": "可能原因：物理对象过多"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_scripts_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible Cause: Too many scripted objects\n    ",
+          "translation": "可能原因：脚本对象过多"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_net_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible Cause: Too much network traffic\n    ",
+          "translation": "可能原因：网络流量过大"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_agent_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible Cause: Too many moving people in region\n    ",
+          "translation": "可能原因：区域中移动的角色过多"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_images_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible Cause: Too many image calculations\n    ",
+          "translation": "可能原因：图像计算过多"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "server_generic_cause_msg",
+      "body": [
+        {
+          "source": "\n        Possible Cause: Simulator load too heavy\n    ",
+          "translation": "可能原因：模拟器负载过重"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "client_lagmeter",
+      "attributes": {
+        "tool_tip": {
+          "source": "Client lag status",
+          "translation": "客户端延迟状态"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "client",
+      "body": [
+        {
+          "source": "\n        Client\n    ",
+          "translation": "客户端"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "client_text",
+      "body": [
+        {
+          "source": "\n        Normal\n    ",
+          "translation": "正常"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "network_lagmeter",
+      "attributes": {
+        "tool_tip": {
+          "source": "Network lag status",
+          "translation": "网络延迟状态"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "network",
+      "body": [
+        {
+          "source": "\n        Network\n    ",
+          "translation": "网络"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "network_text",
+      "body": [
+        {
+          "source": "\n        Normal\n    ",
+          "translation": "正常"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "server_lagmeter",
+      "attributes": {
+        "tool_tip": {
+          "source": "Server lag status",
+          "translation": "服务器延迟状态"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "server",
+      "body": [
+        {
+          "source": "\n        Server\n    ",
+          "translation": "服务器"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "server_text",
+      "body": [
+        {
+          "source": "\n        Normal\n    ",
+          "translation": "正常"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "minimize",
+      "attributes": {
+        "tool_tip": {
+          "source": "Toggle floater size",
+          "translation": "切换浮动窗口大小"
+        }
+      }
+    }
+  ]
+}

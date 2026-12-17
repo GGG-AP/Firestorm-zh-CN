@@ -1,0 +1,384 @@
+{
+  "tag": "floater",
+  "name": "move_floater",
+  "children": [
+    {
+      "tag": "string",
+      "name": "walk_forward_tooltip",
+      "body": [
+        {
+          "source": "\n        Walk Forward (press Up Arrow or W)\n    ",
+          "translation": "向前走（按上方向键或 W）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "walk_back_tooltip",
+      "body": [
+        {
+          "source": "\n        Walk Backwards (press Down Arrow or S)\n    ",
+          "translation": "向后走（按下方向键或 S）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "walk_left_tooltip",
+      "body": [
+        {
+          "source": "\n        Walk left (press Shift + Left Arrow or A)\n    ",
+          "translation": "向左走（按 Shift + 左方向键或 A）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "walk_right_tooltip",
+      "body": [
+        {
+          "source": "\n        Walk right (press Shift + Right Arrow or D)\n    ",
+          "translation": "向右走（按 Shift + 右方向键或 D）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "run_forward_tooltip",
+      "body": [
+        {
+          "source": "\n        Run Forward (press Up Arrow or W)\n    ",
+          "translation": "向前跑（按上方向键或 W）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "run_back_tooltip",
+      "body": [
+        {
+          "source": "\n        Run Backwards (press Down Arrow or S)\n    ",
+          "translation": "向后跑（按下方向键或 S）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "run_left_tooltip",
+      "body": [
+        {
+          "source": "\n        Run left (press Shift + Left Arrow or A)\n    ",
+          "translation": "向左跑（按 Shift + 左方向键或 A）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "run_right_tooltip",
+      "body": [
+        {
+          "source": "\n        Run right (press Shift + Right Arrow or D)\n    ",
+          "translation": "向右跑（按 Shift + 右方向键或 D）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "fly_forward_tooltip",
+      "body": [
+        {
+          "source": "\n        Fly Forward (press Up Arrow or W)\n    ",
+          "translation": "向前飞（按上方向键或 W）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "fly_back_tooltip",
+      "body": [
+        {
+          "source": "\n        Fly Backwards (press Down Arrow or S)\n    ",
+          "translation": "向后飞（按下方向键或 S）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "fly_left_tooltip",
+      "body": [
+        {
+          "source": "\n        Fly left (press Shift + Left Arrow or A)\n    ",
+          "translation": "向左飞（按 Shift + 左方向键或 A）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "fly_right_tooltip",
+      "body": [
+        {
+          "source": "\n        Fly right (press Shift + Right Arrow or D)\n    ",
+          "translation": "向右飞（按 Shift + 右方向键或 D）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "fly_up_tooltip",
+      "body": [
+        {
+          "source": "\n        Fly up (press E)\n    ",
+          "translation": "向上飞（按 E）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "fly_down_tooltip",
+      "body": [
+        {
+          "source": "\n        Fly down (press C)\n    ",
+          "translation": "向下飞（按 C）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "jump_tooltip",
+      "body": [
+        {
+          "source": "\n        Jump (press E)\n    ",
+          "translation": "跳跃（按 E）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "crouch_tooltip",
+      "body": [
+        {
+          "source": "\n        Crouch (press C)\n    ",
+          "translation": "蹲下（按 C）"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_actions",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "ls_vertical",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "lp_row1",
+              "children": [
+                {
+                  "tag": "layout_stack",
+                  "name": "ls_horizontal1",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_col1_1",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "turn left btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Turn left (press Left Arrow or A)",
+                              "translation": "向左转（按左方向键或 A）"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_col1_2",
+                      "children": [
+                        {
+                          "tag": "joystick_turn",
+                          "name": "forward btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Walk forward (press up arrow or W)",
+                              "translation": "向前走（按上方向键或 W）"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_col1_3",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "turn right btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Turn right (press Right Arrow or D)",
+                              "translation": "向右转（按右方向键或 D）"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_col1_4",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "move up btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Fly up (press E)",
+                              "translation": "向上飞（按 E）"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "lp_row2",
+              "children": [
+                {
+                  "tag": "layout_stack",
+                  "name": "ls_horizontal2",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_col2_1",
+                      "children": [
+                        {
+                          "tag": "joystick_slide",
+                          "name": "move left btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Walk left (press Shift + Left Arrow or A)",
+                              "translation": "向左走（按 Shift + 左方向键或 A）"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_col2_2",
+                      "children": [
+                        {
+                          "tag": "joystick_turn",
+                          "name": "backward btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Walk backward (press down arrow or S)",
+                              "translation": "向后退（按下方向键或 S）"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_col2_3",
+                      "children": [
+                        {
+                          "tag": "joystick_slide",
+                          "name": "move right btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Walk right (press Shift + Right Arrow or D)",
+                              "translation": "向右走（按 Shift + 右方向键或 D）"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_col2_4",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "move down btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Fly down (press C)",
+                              "translation": "向下飞（按 C）"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "lp_row3",
+              "children": [
+                {
+                  "tag": "layout_stack",
+                  "name": "ls_horizontal3",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "modes_container",
+                      "children": [
+                        {
+                          "tag": "panel",
+                          "name": "panel_modes",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "mode_walk_btn",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Walking mode",
+                                  "translation": "行走模式"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "mode_run_btn",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Running mode",
+                                  "translation": "奔跑模式"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "mode_fly_btn",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Flying mode",
+                                  "translation": "飞行模式"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

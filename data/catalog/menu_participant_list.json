@@ -1,0 +1,248 @@
+{
+  "tag": "context_menu",
+  "name": "Participant List Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "View Profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add Friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set",
+          "translation": "添加到联系人分组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "IM",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "即时消息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Call",
+      "attributes": {
+        "label": {
+          "source": "Call",
+          "translation": "通话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "SortByName",
+      "attributes": {
+        "label": {
+          "source": "Sort by Name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "SortByRecentSpeakers",
+      "attributes": {
+        "label": {
+          "source": "Sort by Recent Speakers",
+          "translation": "按最近发言者排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "View Icons",
+      "attributes": {
+        "label": {
+          "source": "View People Icons",
+          "translation": "显示人物图标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Block/Unblock",
+      "attributes": {
+        "label": {
+          "source": "Block Voice",
+          "translation": "屏蔽语音"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "MuteText",
+      "attributes": {
+        "label": {
+          "source": "Block Text",
+          "translation": "屏蔽文字"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Moderator Options",
+      "attributes": {
+        "label": {
+          "source": "Moderator Options",
+          "translation": "主持人选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "EjectSelected",
+          "attributes": {
+            "label": {
+              "source": "Eject from Group",
+              "translation": "从群组中踢出"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "AllowTextChat",
+          "attributes": {
+            "label": {
+              "source": "Allow text chat",
+              "translation": "允许文字聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ForbidTextChat",
+          "attributes": {
+            "label": {
+              "source": "Forbid text chat",
+              "translation": "禁止文字聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceMuteSelected",
+          "attributes": {
+            "label": {
+              "source": "Mute this participant",
+              "translation": "将此参与者静音"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceUnMuteSelected",
+          "attributes": {
+            "label": {
+              "source": "Unmute this participant",
+              "translation": "取消此参与者静音"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceMute",
+          "attributes": {
+            "label": {
+              "source": "Mute everyone",
+              "translation": "将所有人静音"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceUnmute",
+          "attributes": {
+            "label": {
+              "source": "Unmute everyone",
+              "translation": "取消所有人静音"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "BanMember",
+      "attributes": {
+        "label": {
+          "source": "Ban member",
+          "translation": "封禁成员"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "mention_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Mention URI to clipboard",
+          "translation": "复制提及 URI 到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "mention_in_chat",
+      "attributes": {
+        "label": {
+          "source": "Mention User in Chat",
+          "translation": "在聊天中提及用户"
+        }
+      }
+    }
+  ]
+}

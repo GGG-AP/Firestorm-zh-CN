@@ -1,0 +1,46 @@
+{
+  "tag": "menu",
+  "name": "IMChiclet P2P Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Show Profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add Friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Send IM",
+      "attributes": {
+        "label": {
+          "source": "Show Session",
+          "translation": "显示会话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "End Session",
+      "attributes": {
+        "label": {
+          "source": "End Session",
+          "translation": "结束会话"
+        }
+      }
+    }
+  ]
+}

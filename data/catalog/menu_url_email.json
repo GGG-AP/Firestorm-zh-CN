@@ -1,0 +1,26 @@
+{
+  "tag": "context_menu",
+  "name": "Email Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "email_open_external",
+      "attributes": {
+        "label": {
+          "source": "Compose Email in an External client",
+          "translation": "使用外部客户端撰写电子邮件"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "email_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy Email to clipboard",
+          "translation": "复制电子邮件到剪贴板"
+        }
+      }
+    }
+  ]
+}

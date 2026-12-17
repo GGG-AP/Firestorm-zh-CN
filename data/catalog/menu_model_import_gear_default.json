@@ -1,0 +1,56 @@
+{
+  "tag": "toggleable_menu",
+  "name": "model_menu_gear_default",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "show_edges",
+      "attributes": {
+        "label": {
+          "source": "Show edges",
+          "translation": "显示边缘"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_physics",
+      "attributes": {
+        "label": {
+          "source": "Show physics",
+          "translation": "显示物理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_textures",
+      "attributes": {
+        "label": {
+          "source": "Show textures",
+          "translation": "显示纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_skin_weight",
+      "attributes": {
+        "label": {
+          "source": "Show skin weight",
+          "translation": "显示蒙皮权重"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_joint_positions",
+      "attributes": {
+        "label": {
+          "source": "Show joint positions",
+          "translation": "显示关节位置"
+        }
+      }
+    }
+  ]
+}

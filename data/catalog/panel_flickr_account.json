@@ -1,0 +1,42 @@
+{
+  "tag": "panel",
+  "name": "panel_flickr_account",
+  "children": [
+    {
+      "tag": "text",
+      "name": "account_caption_label",
+      "body": [
+        {
+          "source": "\n    Not connected to Flickr.\n  ",
+          "translation": "尚未连接 Flickr。"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_buttons",
+      "children": [
+        {
+          "tag": "button",
+          "name": "connect_btn",
+          "attributes": {
+            "label": {
+              "source": "Connect...",
+              "translation": "连接…"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "disconnect_btn",
+          "attributes": {
+            "label": {
+              "source": "Disconnect",
+              "translation": "断开连接"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

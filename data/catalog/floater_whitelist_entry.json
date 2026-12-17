@@ -1,0 +1,52 @@
+{
+  "tag": "floater",
+  "name": "whitelist_entry",
+  "attributes": {
+    "title": {
+      "source": "Whitelist Entry",
+      "translation": "白名单条目"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "media_label",
+      "body": [
+        {
+          "source": "\n        Enter a URL or URL pattern to add to the list of allowed domains\n    ",
+          "translation": "输入要添加到允许域名列表的 URL 或 URL 模式"
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "whitelist_entry",
+      "attributes": {
+        "tool_tip": {
+          "source": "Enter a URL or URL pattern to White List",
+          "translation": "输入要加入白名单的 URL 或 URL 模式"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

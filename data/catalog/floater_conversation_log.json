@@ -1,0 +1,48 @@
+{
+  "tag": "floater",
+  "name": "floater_conversation_log",
+  "attributes": {
+    "title": {
+      "source": "Conversation Log",
+      "translation": "聊天记录"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "buttons_panel",
+      "children": [
+        {
+          "tag": "filter_editor",
+          "name": "people_filter_input",
+          "attributes": {
+            "label": {
+              "source": "Filter People",
+              "translation": "筛选角色"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "conversations_gear_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Actions on selected person or group",
+              "translation": "对所选角色或群组执行操作"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "conversation_view_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "View/sort options",
+              "translation": "查看/排序选项"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

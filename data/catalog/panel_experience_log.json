@@ -1,0 +1,126 @@
+{
+  "tag": "panel",
+  "name": "panel_experience_log",
+  "attributes": {
+    "label": {
+      "source": "Events",
+      "translation": "事件"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "ls1",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "list panel",
+          "children": [
+            {
+              "tag": "scroll_list",
+              "name": "experience_log_list",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "time",
+                  "attributes": {
+                    "label": {
+                      "source": "Time",
+                      "translation": "时间"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "event",
+                  "attributes": {
+                    "label": {
+                      "source": "Event",
+                      "translation": "事件"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "experience_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Experience",
+                      "translation": "体验"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "object_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Object",
+                      "translation": "物体"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "btn_notify",
+              "attributes": {
+                "label": {
+                  "source": "Notify",
+                  "translation": "通知"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "btn_profile_xp",
+              "attributes": {
+                "label": {
+                  "source": "Profile",
+                  "translation": "个人资料"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "btn_report_xp",
+              "attributes": {
+                "label": {
+                  "source": "Report",
+                  "translation": "举报"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "button_panel",
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "notify_all",
+              "attributes": {
+                "label": {
+                  "source": "Notify All Events   Days",
+                  "translation": "通知所有事件   天"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "btn_clear",
+              "attributes": {
+                "label": {
+                  "source": "Clear",
+                  "translation": "清除"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

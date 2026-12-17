@@ -1,0 +1,360 @@
+{
+  "tag": "panel",
+  "name": "nearby_media",
+  "children": [
+    {
+      "tag": "string",
+      "name": "media_item_count_format",
+      "body": [
+        {
+          "source": "(%ld media items)",
+          "translation": "（%ld 个媒体项）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "parcel_media_name",
+      "body": [
+        {
+          "source": "Parcel Streaming Media",
+          "translation": "地块流媒体"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "parcel_audio_name",
+      "body": [
+        {
+          "source": "Parcel Streaming Audio",
+          "translation": "地块流音频"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "playing_suffix",
+      "body": [
+        {
+          "source": "(playing)",
+          "translation": "（播放中）"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "minimized_controls",
+      "children": [
+        {
+          "tag": "button",
+          "name": "all_nearby_media_disable_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Turn all nearby media off",
+              "translation": "关闭附近全部媒体"
+            },
+            "label": {
+              "source": "Stop All",
+              "translation": "全部停止"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "all_nearby_media_enable_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Turn all nearby media on",
+              "translation": "开启附近全部媒体"
+            },
+            "label": {
+              "source": "Start All",
+              "translation": "全部开始"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "open_prefs_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Bring up media prefs",
+              "translation": "打开媒体首选项"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "more_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Advanced Controls",
+              "translation": "高级控制"
+            },
+            "label": {
+              "source": "More >>",
+              "translation": "更多 >>"
+            },
+            "label_selected": {
+              "source": "<< Less",
+              "translation": "<< 更少"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "nearby_media_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "nearby_media_title",
+          "body": [
+            {
+              "source": "\n\t  Nearby Media\n\t",
+              "translation": "附近媒体"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "show_text",
+          "body": [
+            {
+              "source": "\n\t  Show:\n\t",
+              "translation": "显示："
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "show_combo",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "All",
+              "attributes": {
+                "label": {
+                  "source": "All",
+                  "translation": "全部"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "WithinParcel",
+              "attributes": {
+                "label": {
+                  "source": "In this Parcel",
+                  "translation": "在此地块内"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "OutsideParcel",
+              "attributes": {
+                "label": {
+                  "source": "Outside this Parcel",
+                  "translation": "在此地块外"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "OnOthers",
+              "attributes": {
+                "label": {
+                  "source": "On other Avatars",
+                  "translation": "在其他角色上"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "scroll_list",
+          "name": "media_list",
+          "children": [
+            {
+              "tag": "scroll_list.columns",
+              "name": "media_proximity",
+              "attributes": {
+                "label": {
+                  "source": "Proximity",
+                  "translation": "邻近"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "media_visibility",
+              "attributes": {
+                "label": {
+                  "source": "Visible",
+                  "translation": "可见"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "media_class",
+              "attributes": {
+                "label": {
+                  "source": "Class",
+                  "translation": "类型"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "media_name",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "media_debug",
+              "attributes": {
+                "label": {
+                  "source": "Debug",
+                  "translation": "调试"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "media_controls_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "media_controls",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "stop",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "stop_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Stop selected media",
+                          "translation": "停止所选媒体"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "play",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "play_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Play selected media",
+                          "translation": "播放所选媒体"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "pause",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "pause_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Pause selected media",
+                          "translation": "暂停所选媒体"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "volume_slider_ctrl",
+                  "children": [
+                    {
+                      "tag": "slider_bar",
+                      "name": "volume_slider",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Audio volume for selected media",
+                          "translation": "所选媒体的音频音量"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "mute",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "mute_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Mute audio on selected media",
+                          "translation": "将所选媒体静音"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "zoom",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "zoom_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Zoom into selected media",
+                          "translation": "放大到所选媒体"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "unzoom",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "unzoom_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Zoom back from selected media",
+                          "translation": "从所选媒体缩小"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

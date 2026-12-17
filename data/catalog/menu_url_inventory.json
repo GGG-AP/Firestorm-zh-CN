@@ -1,0 +1,36 @@
+{
+  "tag": "context_menu",
+  "name": "Url Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "show_item",
+      "attributes": {
+        "label": {
+          "source": "Show Inventory Item",
+          "translation": "显示物品栏物品"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Name to clipboard",
+          "translation": "复制名称到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl to clipboard",
+          "translation": "复制 SLurl 到剪贴板"
+        }
+      }
+    }
+  ]
+}

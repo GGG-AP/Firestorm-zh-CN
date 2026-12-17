@@ -1,0 +1,172 @@
+{
+  "tag": "floater",
+  "name": "linkreplace",
+  "attributes": {
+    "title": {
+      "source": "Replace Inventory Links",
+      "translation": "替换物品栏链接"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "Ready",
+      "body": [
+        {
+          "source": "\n\t\tReady...\n\t",
+          "translation": "就绪..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "TargetNotFound",
+      "body": [
+        {
+          "source": "\n\t\tTarget item not found.\n\t",
+          "translation": "未找到目标物品。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ItemsIdentical",
+      "body": [
+        {
+          "source": "\n\t\tSource and target are identical.\n\t",
+          "translation": "源物品和目标物品相同。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ItemsFound",
+      "body": [
+        {
+          "source": "\n\t\tFound [NUM] inventory links.\n\t",
+          "translation": "找到 [NUM] 个物品栏链接。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ItemsRemaining",
+      "body": [
+        {
+          "source": "\n\t\tLinks remaining: [NUM]\n\t",
+          "translation": "剩余链接：[NUM]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ReplaceFinished",
+      "body": [
+        {
+          "source": "\n\t\tFinished replacing inventory links.\n\t",
+          "translation": "物品栏链接替换完成。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "source_label",
+      "body": [
+        {
+          "source": "\n\t\tOld:\n\t",
+          "translation": "旧："
+        }
+      ]
+    },
+    {
+      "tag": "inventory_link_replace_drop_target",
+      "name": "source_uuid_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "Drag and drop the current inventory item here that should be replaced.",
+          "translation": "将当前物品栏中的物品拖放到此处以替换。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "delete_text",
+      "body": [
+        {
+          "source": "\n\t\tLinks to this item will be removed.\n\t",
+          "translation": "指向此物品的链接将被移除。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "target_label",
+      "body": [
+        {
+          "source": "\n\t\tNew:\n\t",
+          "translation": "新："
+        }
+      ]
+    },
+    {
+      "tag": "inventory_link_replace_drop_target",
+      "name": "target_uuid_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "Drag and drop new inventory item here.",
+          "translation": "将物品栏中的新物品拖放到此处。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "delete_links_only",
+      "attributes": {
+        "label": {
+          "source": "Delete links only",
+          "translation": "仅删除链接"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "status_text",
+      "body": [
+        {
+          "source": "\n\t\tReady...\n\t",
+          "translation": "就绪..."
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "btn_refresh",
+      "attributes": {
+        "label": {
+          "source": "Refresh",
+          "translation": "刷新"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_start",
+      "attributes": {
+        "label": {
+          "source": "Start",
+          "translation": "开始"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_stop",
+      "attributes": {
+        "label": {
+          "source": "Stop",
+          "translation": "停止"
+        }
+      }
+    }
+  ]
+}

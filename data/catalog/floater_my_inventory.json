@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_my_inventory",
+  "attributes": {
+    "title": {
+      "source": "Inventory",
+      "translation": "物品栏"
+    }
+  }
+}

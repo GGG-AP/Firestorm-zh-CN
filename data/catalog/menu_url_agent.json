@@ -1,0 +1,228 @@
+{
+  "tag": "context_menu",
+  "name": "Url Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "show_agent",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "send_im",
+      "attributes": {
+        "label": {
+          "source": "Send IM...",
+          "translation": "发送即时消息..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "chat_history",
+      "attributes": {
+        "label": {
+          "source": "View chat transcripts...",
+          "translation": "查看聊天记录..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend...",
+          "translation": "添加好友..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set...",
+          "translation": "添加到联系人分组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_agent",
+      "attributes": {
+        "label": {
+          "source": "Zoom at Resident",
+          "translation": "聚焦到居民"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleportto_agent",
+      "attributes": {
+        "label": {
+          "source": "Teleport to Resident",
+          "translation": "传送到居民"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "offer_teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "request_teleport",
+      "attributes": {
+        "label": {
+          "source": "Request Teleport",
+          "translation": "请求传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "track_agent",
+      "attributes": {
+        "label": {
+          "source": "Track Resident",
+          "translation": "追踪居民"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friend",
+      "attributes": {
+        "label": {
+          "source": "Remove Friend...",
+          "translation": "移除好友..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "report_abuse",
+      "attributes": {
+        "label": {
+          "source": "Report Abuse",
+          "translation": "举报违规行为"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Block",
+      "attributes": {
+        "label": {
+          "source": "Block",
+          "translation": "屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "GroupModerationSubmenu",
+      "attributes": {
+        "label": {
+          "source": "Moderator Options",
+          "translation": "管理员选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "AllowGroupChat",
+          "attributes": {
+            "label": {
+              "source": "Allow text chat",
+              "translation": "允许文字聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ForbidGroupChat",
+          "attributes": {
+            "label": {
+              "source": "Forbid text chat",
+              "translation": "禁止文字聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "BanGroupMember",
+          "attributes": {
+            "label": {
+              "source": "Ban member",
+              "translation": "封禁成员"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "BanEjectMember",
+          "attributes": {
+            "label": {
+              "source": "Eject member",
+              "translation": "踢出成员"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Name to clipboard",
+          "translation": "复制名称到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy Url to clipboard",
+          "translation": "复制 URL 到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "mention_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Mention URI to clipboard",
+          "translation": "复制提及 URI 到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "mention_in_chat",
+      "attributes": {
+        "label": {
+          "source": "Mention User in Chat",
+          "translation": "在聊天中提及用户"
+        }
+      }
+    }
+  ]
+}

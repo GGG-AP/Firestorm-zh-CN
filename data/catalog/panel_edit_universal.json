@@ -1,0 +1,186 @@
+{
+  "tag": "panel",
+  "name": "edit_universal_panel",
+  "children": [
+    {
+      "tag": "scroll_container",
+      "name": "avatar_universal_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "avatar_universal_color_panel",
+          "children": [
+            {
+              "tag": "texture_picker",
+              "name": "Head Universal Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Head Tattoo",
+                  "translation": "头部纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Upper Universal Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Upper Tattoo",
+                  "translation": "上半身纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Lower Universal Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Lower Tattoo",
+                  "translation": "下半身纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Skirt Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Skirt Tattoo",
+                  "translation": "裙子纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Hair Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Hair Tattoo",
+                  "translation": "头发纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Eyes Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Eyes Tattoo",
+                  "translation": "眼部纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Left Arm Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Left Arm Tattoo",
+                  "translation": "左臂纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Left Leg Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Left Leg Tattoo",
+                  "translation": "左腿纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Aux1 Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Aux1 Tattoo",
+                  "translation": "辅助纹身 1"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Aux2 Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Aux2 Tattoo",
+                  "translation": "辅助纹身 2"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Aux3 Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Aux3 Tattoo",
+                  "translation": "辅助纹身 3"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "Color/Tint",
+              "attributes": {
+                "label": {
+                  "source": "Color/Tint",
+                  "translation": "颜色/色调"
+                },
+                "tool_tip": {
+                  "source": "Click to open color picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

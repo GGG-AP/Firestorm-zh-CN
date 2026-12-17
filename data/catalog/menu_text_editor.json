@@ -1,0 +1,126 @@
+{
+  "tag": "context_menu",
+  "name": "Text editor context menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Suggestion 1",
+      "attributes": {
+        "label": {
+          "source": "(unknown)",
+          "translation": "（未知）"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Suggestion 2",
+      "attributes": {
+        "label": {
+          "source": "(unknown)",
+          "translation": "（未知）"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Suggestion 3",
+      "attributes": {
+        "label": {
+          "source": "(unknown)",
+          "translation": "（未知）"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Suggestion 4",
+      "attributes": {
+        "label": {
+          "source": "(unknown)",
+          "translation": "（未知）"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Suggestion 5",
+      "attributes": {
+        "label": {
+          "source": "(unknown)",
+          "translation": "（未知）"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Dictionary",
+      "attributes": {
+        "label": {
+          "source": "Add to Dictionary",
+          "translation": "添加到词典"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Ignore",
+      "attributes": {
+        "label": {
+          "source": "Add to Ignore",
+          "translation": "添加到忽略列表"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Cut",
+      "attributes": {
+        "label": {
+          "source": "Cut",
+          "translation": "剪切"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Select All",
+      "attributes": {
+        "label": {
+          "source": "Select All",
+          "translation": "全选"
+        }
+      }
+    }
+  ]
+}

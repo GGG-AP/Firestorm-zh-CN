@@ -1,0 +1,76 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_gesture_gear",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "activate",
+      "attributes": {
+        "label": {
+          "source": "Activate/Deactivate selected gesture",
+          "translation": "激活/停用所选动作"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rename",
+      "attributes": {
+        "label": {
+          "source": "Rename",
+          "translation": "重命名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_gesture",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_uuid",
+      "attributes": {
+        "label": {
+          "source": "Copy UUID",
+          "translation": "复制 UUID"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "save_to_outfit",
+      "attributes": {
+        "label": {
+          "source": "Save to current outfit",
+          "translation": "保存到当前装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit_gesture",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    }
+  ]
+}

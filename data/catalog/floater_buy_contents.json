@@ -1,0 +1,100 @@
+{
+  "tag": "floater",
+  "name": "floater_buy_contents",
+  "attributes": {
+    "title": {
+      "source": "Buy Contents",
+      "translation": "购买内容"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "no_copy_text",
+      "body": [
+        {
+          "source": "\n        (no copy)\n    ",
+          "translation": "（不可复制）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_modify_text",
+      "body": [
+        {
+          "source": "\n        (no modify)\n    ",
+          "translation": "（不可修改）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_transfer_text",
+      "body": [
+        {
+          "source": "\n        (no transfer)\n    ",
+          "translation": "（不可转让）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "contains_text",
+      "body": [
+        {
+          "source": "\n        <nolink>[NAME]</nolink> contains:\n    ",
+          "translation": "<nolink>[NAME]</nolink> 包含："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "buy_text",
+      "body": [
+        {
+          "source": "\n        Buy for L$[AMOUNT] from [NAME]?\n    ",
+          "translation": "是否以 L$[AMOUNT] 向 [NAME] 购买？"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "wear_check",
+      "attributes": {
+        "label": {
+          "source": "Wear clothing now",
+          "translation": "立即穿上服装"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "buy_btn",
+      "attributes": {
+        "label": {
+          "source": "Buy",
+          "translation": "购买"
+        },
+        "label_selected": {
+          "source": "Buy",
+          "translation": "购买"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

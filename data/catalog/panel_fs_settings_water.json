@@ -1,0 +1,222 @@
+{
+  "tag": "panel",
+  "name": "panel_fs_settings_water",
+  "attributes": {
+    "label": {
+      "source": "Water",
+      "translation": "水体"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "P_Wave_Fog",
+      "attributes": {
+        "label": {
+          "source": "Fog",
+          "translation": "雾"
+        }
+      },
+      "children": [
+        {
+          "tag": "text",
+          "name": "water_fog_label",
+          "attributes": {
+            "tool_tip": {
+              "source": "Water Fog Color - This changes the color of the volume tint of the water, essentially defining the color of the water itself. If your water has no fog, it will appear crystal clear and colorless.",
+              "translation": "水雾颜色 - 更改水体的体积色调颜色，实际上就是定义水本身的颜色。如果水体没有雾，它会显得清澈无色。"
+            }
+          },
+          "body": [
+            {
+              "source": "\n\t\tWater Fog Color\n\t\t",
+              "translation": "水雾颜色"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "normal_map_label",
+          "attributes": {
+            "tool_tip": {
+              "source": "Normal Map - Image used for determining reflections and refractions. Any texture may be used for this setting- but true normal maps work best.",
+              "translation": "法线贴图 - 用于确定反射和折射的图像。此设置可使用任意纹理，但真正的法线贴图效果最佳。"
+            }
+          },
+          "body": [
+            {
+              "source": "\n\t\tNormal Map\n\t\t",
+              "translation": "法线贴图"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Wave_Fog_2",
+      "attributes": {
+        "label": {
+          "source": "Fog",
+          "translation": "雾"
+        }
+      },
+      "children": [
+        {
+          "tag": "text",
+          "name": "density_exponent_label",
+          "body": [
+            {
+              "source": "\n\t\tDensity Exponent:\n\t\t",
+              "translation": "密度指数："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "underwater_modifier_label",
+          "body": [
+            {
+              "source": "\n\t\tUnderwater Modifier:\n\t\t",
+              "translation": "水下修饰："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "FresnelScaleText",
+          "body": [
+            {
+              "source": "\n\t\tFresel Scale:\n\t\t",
+              "translation": "菲涅耳缩放："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "FresnelOffsetText",
+          "body": [
+            {
+              "source": "\n\t\tFresnel Offset:\n\t\t",
+              "translation": "菲涅耳偏移："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Water_Wave",
+      "attributes": {
+        "label": {
+          "source": "Wave",
+          "translation": "波浪"
+        }
+      },
+      "children": [
+        {
+          "tag": "text",
+          "name": "large_wave_speed_label",
+          "body": [
+            {
+              "source": "\n\t\tLarge Wave Speed\n\t\t",
+              "translation": "大波浪速度："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "small_wave_speed_label",
+          "body": [
+            {
+              "source": "\n\t\tSmall Wave Speed\n\t\t",
+              "translation": "小波浪速度："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "reflection_wavelet_scale_label",
+          "body": [
+            {
+              "source": "\n\t\tReflection Wavelet Scale\n\t\t",
+              "translation": "反射小波缩放："
+            }
+          ]
+        },
+        {
+          "tag": "slider",
+          "name": "water_normal_scale_x",
+          "attributes": {
+            "label": {
+              "source": "X:",
+              "translation": "X："
+            }
+          }
+        },
+        {
+          "tag": "slider",
+          "name": "water_normal_scale_y",
+          "attributes": {
+            "label": {
+              "source": "Y:",
+              "translation": "Y："
+            }
+          }
+        },
+        {
+          "tag": "slider",
+          "name": "water_normal_scale_z",
+          "attributes": {
+            "label": {
+              "source": "Z:",
+              "translation": "Z："
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Water_Reflection",
+      "attributes": {
+        "label": {
+          "source": "Refraction",
+          "translation": "折射"
+        }
+      },
+      "children": [
+        {
+          "tag": "text",
+          "name": "refraction_scale_above_label",
+          "body": [
+            {
+              "source": "\n\t\tRefract Scale (Above):\n\t\t",
+              "translation": "折射缩放（上方）："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "refraction_scale_below_label",
+          "body": [
+            {
+              "source": "\n\t\tRefract Scale (Below):\n\t\t",
+              "translation": "折射缩放（下方）："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "blur_multiplier_label",
+          "body": [
+            {
+              "source": "\n\t\tBlur Multiplier:\n\t\t",
+              "translation": "模糊倍数："
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

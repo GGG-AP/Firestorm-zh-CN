@@ -1,0 +1,398 @@
+{
+  "tag": "floater",
+  "name": "experience_profile",
+  "attributes": {
+    "title": {
+      "source": "Experience Profile",
+      "translation": "体验资料"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "empty_slurl",
+      "body": [
+        {
+          "source": "\n    (none)\n  ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "maturity_icon_general",
+      "body": [
+        {
+          "source": "\n    \"Parcel_PG_Light\"\n  ",
+          "translation": "\"Parcel_PG_Light\""
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "maturity_icon_moderate",
+      "body": [
+        {
+          "source": "\n    \"Parcel_M_Light\"\n  ",
+          "translation": "\"Parcel_M_Light\""
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "maturity_icon_adult",
+      "body": [
+        {
+          "source": "\n    \"Parcel_R_Light\"\n  ",
+          "translation": "\"Parcel_R_Light\""
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "tab_container",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "panel_experience_info",
+          "children": [
+            {
+              "tag": "scroll_container",
+              "name": "xp_scroll",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "scrolling_panel",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "ls1",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "top panel",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "edit_btn",
+                              "attributes": {
+                                "label": {
+                                  "source": "Edit",
+                                  "translation": "编辑"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "maturity panel",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "ContentRating",
+                              "body": [
+                                {
+                                  "source": "\n                Rating:\n              ",
+                                  "translation": "分级："
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "location panel",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "Location",
+                              "body": [
+                                {
+                                  "source": "\n                Location:\n              ",
+                                  "translation": "位置："
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "marketplace panel",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "Marketplace",
+                              "body": [
+                                {
+                                  "source": "\n                Marketplace store:\n              ",
+                                  "translation": "Marketplace 商店："
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "owner panel",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "Owner",
+                              "body": [
+                                {
+                                  "source": "\n                Owner:\n              ",
+                                  "translation": "所有者："
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "group_panel",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "Group",
+                              "body": [
+                                {
+                                  "source": "\n                Group:\n              ",
+                                  "translation": "群组："
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "perm panel",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "allow_btn",
+                              "attributes": {
+                                "label": {
+                                  "source": "Allow",
+                                  "translation": "允许"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "forget_btn",
+                              "attributes": {
+                                "label": {
+                                  "source": "Forget",
+                                  "translation": "忘记"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "block_btn",
+                              "attributes": {
+                                "label": {
+                                  "source": "Block",
+                                  "translation": "屏蔽"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text",
+                              "name": "privileged",
+                              "body": [
+                                {
+                                  "source": "\n                This experience is enabled for all residents.\n              ",
+                                  "translation": "所有居民均可使用此体验。"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "report_btn",
+                              "attributes": {
+                                "label": {
+                                  "source": "Report Abuse",
+                                  "translation": "举报违规行为"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "edit_panel_experience_info",
+          "children": [
+            {
+              "tag": "scroll_container",
+              "name": "edit_xp_scroll",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "edit_scrolling_panel",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "Group_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Group",
+                          "translation": "群组"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "edit_ContentRating",
+                      "body": [
+                        {
+                          "source": "\n            Rating:\n          ",
+                          "translation": "分级："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "icons_combo_box",
+                      "name": "edit_ContentRatingText",
+                      "attributes": {
+                        "label": {
+                          "source": "Moderate",
+                          "translation": "中度"
+                        },
+                        "tool_tip": {
+                          "source": "Increasing the maturity rating on an experience will reset permission for all residents which have allowed the experience.",
+                          "translation": "提高体验的内容分级将重置所有已允许该体验的居民的权限。"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "icons_combo_box.item",
+                          "name": "Adult",
+                          "attributes": {
+                            "label": {
+                              "source": "Adult",
+                              "translation": "成人"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "icons_combo_box.item",
+                          "name": "Mature",
+                          "attributes": {
+                            "label": {
+                              "source": "Moderate",
+                              "translation": "中度"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "icons_combo_box.item",
+                          "name": "PG",
+                          "attributes": {
+                            "label": {
+                              "source": "General",
+                              "translation": "普通"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "edit_Location",
+                      "body": [
+                        {
+                          "source": "\n            Location:\n          ",
+                          "translation": "位置："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "name": "location_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Set to Current",
+                          "translation": "设为当前位置"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "clear_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Clear Location",
+                          "translation": "清除位置"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "edit_marketplace",
+                      "body": [
+                        {
+                          "source": "\n            Marketplace store:\n          ",
+                          "translation": "市场商店："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "check_box",
+                      "name": "edit_enable_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Enable Experience",
+                          "translation": "启用体验"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "check_box",
+                      "name": "edit_private_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Hide In Search",
+                          "translation": "在搜索中隐藏"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "cancel_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Back",
+                          "translation": "返回"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "save_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Save",
+                          "translation": "保存"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

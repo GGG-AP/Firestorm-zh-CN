@@ -1,0 +1,66 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_group_plus",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_recent_speakers",
+      "attributes": {
+        "label": {
+          "source": "Sort by Recent Speakers",
+          "translation": "按最近发言排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by Name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_distance",
+      "attributes": {
+        "label": {
+          "source": "Sort by Distance",
+          "translation": "按距离排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_arrival",
+      "attributes": {
+        "label": {
+          "source": "Sort by Recent arrival",
+          "translation": "按最近到达排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "view_icons",
+      "attributes": {
+        "label": {
+          "source": "View People Icons",
+          "translation": "显示人物图标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "view_map",
+      "attributes": {
+        "label": {
+          "source": "View Map",
+          "translation": "显示地图"
+        }
+      }
+    }
+  ]
+}

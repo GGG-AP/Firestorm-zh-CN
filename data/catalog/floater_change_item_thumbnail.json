@@ -1,0 +1,122 @@
+{
+  "tag": "floater",
+  "name": "change_item_thumbnail",
+  "attributes": {
+    "title": {
+      "source": "Change Item Image",
+      "translation": "更改物品图片"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "multiple_item_names",
+      "body": [
+        {
+          "source": "\n      Multiple items selected\n  ",
+          "translation": "已选择多个物品"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_item_thumbnail",
+      "body": [
+        {
+          "source": "\n    Change Item Image\n  ",
+          "translation": "更改物品图片"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_folder_thumbnail",
+      "body": [
+        {
+          "source": "\n    Change Folder Image\n  ",
+          "translation": "更改文件夹图片"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "tooltip_upload_local",
+      "body": [
+        {
+          "source": "\n    Upload from computer\n  ",
+          "translation": "从电脑上传"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "tooltip_upload_snapshot",
+      "body": [
+        {
+          "source": "\n    Use snapshot tool\n  ",
+          "translation": "使用截图工具"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "tooltip_use_texture",
+      "body": [
+        {
+          "source": "\n    Choose texture\n  ",
+          "translation": "选择纹理"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "tooltip_copy_to_clipboard",
+      "body": [
+        {
+          "source": "\n    Copy to clipboard\n  ",
+          "translation": "复制到剪贴板"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "tooltip_paste_from_clipboard",
+      "body": [
+        {
+          "source": "\n    Paste from clipboard\n  ",
+          "translation": "从剪贴板粘贴"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "tooltip_remove_image",
+      "body": [
+        {
+          "source": "\n    Remove image\n  ",
+          "translation": "移除图片"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "multiple_lbl",
+      "body": [
+        {
+          "source": "\n      Multiple thumbnails\n  ",
+          "translation": "多个缩略图"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "tooltip_text",
+      "body": [
+        {
+          "source": "\n    tooltip\n  ",
+          "translation": "工具提示"
+        }
+      ]
+    }
+  ]
+}

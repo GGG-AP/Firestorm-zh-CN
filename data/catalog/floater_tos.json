@@ -1,0 +1,84 @@
+{
+  "tag": "floater",
+  "name": "modal container",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "loading_url",
+      "body": [
+        {
+          "source": "\n      data:text/html;charset=utf-8;base64,PGh0bWw+DQo8aGVhZD4NCjxzdHlsZT4NCmJvZHkgew0KICBmb250LWZhbWlseTogIkRlamEgVnUgU2FucyIsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWY7DQogIGNvbG9yOiAjZmZmOw0KICBiYWNrZ3JvdW5kLWNvbG9yOiByZ2IoMzEsIDMxLCAzMSk7DQp9DQphIHsNCiAgICBjb2xvcjogcmdiKDkyLCAxNzcsIDE0Nik7DQogICAgdGV4dC1kZWNvcmF0aW9uOiBub25lOw0KfQ0KI2NlbnRlcmVkIHsNCiAgcG9zaXRpb246IHJlbGF0aXZlOw0KICBmbG9hdDogbGVmdDsNCiAgdG9wOiA1MCU7DQogIGxlZnQ6IDUwJTsNCiAgdHJhbnNmb3JtOiB0cmFuc2xhdGUoLTUwJSwgLTUwJSk7DQp9DQo8L3N0eWxlPg0KPC9oZWFkPg0KPGJvZHk+DQo8ZGl2IGlkPSJjZW50ZXJlZCI+TG9hZGluZyA8YSB0YXJnZXQ9Il9leHRlcm5hbCIgaHJlZj0iaHR0cDovL3NlY29uZGxpZmUuY29tL2FwcC90b3MvIj5UZXJtcyBvZiBTZXJ2aWNlPC9hPi4uLjwvZGl2Pg0KPC9ib2R5Pg0KPC9odG1sPg==\n    ",
+          "translation": "data:text/html;charset=utf-8;base64,PGh0bWw+DQo8aGVhZD4NCjxzdHlsZT4NCmJvZHkgew0KICBmb250LWZhbWlseTogIkRlamEgVnUgU2FucyIsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWY7DQogIGNvbG9yOiAjZmZmOw0KICBiYWNrZ3JvdW5kLWNvbG9yOiByZ2IoMzEsIDMxLCAzMSk7DQp9DQphIHsNCiAgICBjb2xvcjogcmdiKDkyLCAxNzcsIDE0Nik7DQogICAgdGV4dC1kZWNvcmF0aW9uOiBub25lOw0KfQ0KI2NlbnRlcmVkIHsNCiAgcG9zaXRpb246IHJlbGF0aXZlOw0KICBmbG9hdDogbGVmdDsNCiAgdG9wOiA1MCU7DQogIGxlZnQ6IDUwJTsNCiAgdHJhbnNmb3JtOiB0cmFuc2xhdGUoLTUwJSwgLTUwJSk7DQp9DQo8L3N0eWxlPg0KPC9oZWFkPg0KPGJvZHk+DQo8ZGl2IGlkPSJjZW50ZXJlZCI+TG9hZGluZyA8YSB0YXJnZXQ9Il9leHRlcm5hbCIgaHJlZj0iaHR0cDovL3NlY29uZGxpZmUuY29tL2FwcC90b3MvIj5UZXJtcyBvZiBTZXJ2aWNlPC9hPi4uLjwvZGl2Pg0KPC9ib2R5Pg0KPC9odG1sPg=="
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "tos_heading",
+      "body": [
+        {
+          "source": "\n        Please read the following Terms and Conditions, Privacy Policy, and Terms of Service, including the requirements for the use of arbitration and the waiver of any class or group claim to resolve disputes. To continue logging in, you must accept these agreements.\n    ",
+          "translation": "请阅读以下使用条款、隐私政策和服务条款，包括提交仲裁的要求以及放弃任何集体或群体索赔以解决争议的规定。要继续登录，您必须接受这些协议。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "external_tos_required",
+      "body": [
+        {
+          "source": "\n       You will need to go to https://my.secondlife.com and log in to accept the Terms of Service before you can proceed. Thank you!\n     ",
+          "translation": "您需要前往 https://my.secondlife.com 并登录接受服务条款后才能继续。谢谢！"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "agree_chk",
+      "attributes": {
+        "label": {
+          "source": "I have read and consent to",
+          "translation": "我已阅读并同意"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "agree_list",
+      "body": [
+        {
+          "source": "the Terms and Conditions, Privacy Policy, Terms of Service, and acknowledge receipt of the Privacy Policy.\n    ",
+          "translation": "使用条款、隐私政策和服务条款，并确认已收到隐私政策。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Continue",
+      "attributes": {
+        "label": {
+          "source": "Continue",
+          "translation": "继续"
+        },
+        "label_selected": {
+          "source": "Continue",
+          "translation": "继续"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

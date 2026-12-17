@@ -1,0 +1,20 @@
+{
+  "tag": "panel",
+  "name": "panel_hide_beacon",
+  "children": [
+    {
+      "tag": "button",
+      "name": "hide_beacon_btn",
+      "attributes": {
+        "label": {
+          "source": "Hide beacon",
+          "translation": "隐藏标记"
+        },
+        "tool_tip": {
+          "source": "Stop tracking and hide beacon",
+          "translation": "停止追踪并隐藏标记"
+        }
+      }
+    }
+  ]
+}

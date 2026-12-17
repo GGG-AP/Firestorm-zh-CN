@@ -1,0 +1,52 @@
+{
+  "tag": "floater",
+  "name": "block by name",
+  "attributes": {
+    "title": {
+      "source": "Block Object by Name",
+      "translation": "按名称屏蔽对象"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "message",
+      "body": [
+        {
+          "source": "\n        Block an object:\n    ",
+          "translation": "屏蔽对象："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "note",
+      "body": [
+        {
+          "source": "\n      * Only blocks object text, not sounds\n    ",
+          "translation": "* 仅屏蔽对象文字，不屏蔽声音"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "OK",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

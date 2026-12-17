@@ -1,0 +1,42 @@
+{
+  "tag": "floater",
+  "name": "associate listing",
+  "attributes": {
+    "title": {
+      "source": "Associate Listing",
+      "translation": "关联商品链接"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "message",
+      "body": [
+        {
+          "source": "\n        Listing ID:\n    ",
+          "translation": "商品链接 ID："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "OK",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

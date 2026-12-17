@@ -1,0 +1,280 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Gear Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Sit Down Here",
+      "attributes": {
+        "label": {
+          "source": "Sit Down",
+          "translation": "坐下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Stand Up",
+      "attributes": {
+        "label": {
+          "source": "Stand Up",
+          "translation": "站起"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Take Off >",
+      "attributes": {
+        "label": {
+          "source": "Take Off",
+          "translation": "脱下"
+        }
+      },
+      "children": [
+        {
+          "tag": "context_menu",
+          "name": "Clothes >",
+          "attributes": {
+            "label": {
+              "source": "Clothes",
+              "translation": "服装"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Shirt",
+              "attributes": {
+                "label": {
+                  "source": "Shirt",
+                  "translation": "衬衫"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Pants",
+              "attributes": {
+                "label": {
+                  "source": "Pants",
+                  "translation": "裤子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Skirt",
+              "attributes": {
+                "label": {
+                  "source": "Skirt",
+                  "translation": "裙子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Shoes",
+              "attributes": {
+                "label": {
+                  "source": "Shoes",
+                  "translation": "鞋子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Socks",
+              "attributes": {
+                "label": {
+                  "source": "Socks",
+                  "translation": "袜子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Jacket",
+              "attributes": {
+                "label": {
+                  "source": "Jacket",
+                  "translation": "夹克"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Gloves",
+              "attributes": {
+                "label": {
+                  "source": "Gloves",
+                  "translation": "手套"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Undershirt",
+              "attributes": {
+                "label": {
+                  "source": "Undershirt",
+                  "translation": "内衣"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Underpants",
+              "attributes": {
+                "label": {
+                  "source": "Underpants",
+                  "translation": "内裤"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Tattoo",
+                  "translation": "纹身"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Alpha",
+                  "translation": "Alpha"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "All Clothes",
+              "attributes": {
+                "label": {
+                  "source": "All Clothes",
+                  "translation": "所有服装"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "context_menu",
+          "name": "Inspect Self Detach HUD",
+          "attributes": {
+            "label": {
+              "source": "HUD",
+              "translation": "HUD"
+            }
+          }
+        },
+        {
+          "tag": "context_menu",
+          "name": "Inspect Self Detach",
+          "attributes": {
+            "label": {
+              "source": "Detach",
+              "translation": "卸下"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Detach All",
+          "attributes": {
+            "label": {
+              "source": "Detach All",
+              "translation": "全部卸下"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Chenge Outfit",
+      "attributes": {
+        "label": {
+          "source": "Change Outfit",
+          "translation": "更换装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Edit Outfit",
+      "attributes": {
+        "label": {
+          "source": "Edit Outfit",
+          "translation": "编辑装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Edit My Shape",
+      "attributes": {
+        "label": {
+          "source": "Edit Shape",
+          "translation": "编辑身形"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Friends...",
+      "attributes": {
+        "label": {
+          "source": "Friends",
+          "translation": "好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Groups...",
+      "attributes": {
+        "label": {
+          "source": "Groups",
+          "translation": "群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Profile...",
+      "attributes": {
+        "label": {
+          "source": "Profile",
+          "translation": "个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Debug...",
+      "attributes": {
+        "label": {
+          "source": "Debug Textures",
+          "translation": "调试纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Dump XML",
+      "attributes": {
+        "label": {
+          "source": "Dump XML",
+          "translation": "转储 XML"
+        }
+      }
+    }
+  ]
+}

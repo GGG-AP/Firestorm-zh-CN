@@ -1,0 +1,84 @@
+{
+  "tag": "floater",
+  "name": "avatarinfo",
+  "attributes": {
+    "title": {
+      "source": "Profile",
+      "translation": "个人资料"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_profile_view",
+      "children": [
+        {
+          "tag": "tab_container",
+          "name": "panel_profile_tabs",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "panel_profile_secondlife",
+              "attributes": {
+                "label": {
+                  "source": "2nd Life",
+                  "translation": "第二人生"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "panel_profile_web",
+              "attributes": {
+                "label": {
+                  "source": "Feed",
+                  "translation": "动态"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "panel_profile_picks",
+              "attributes": {
+                "label": {
+                  "source": "Picks",
+                  "translation": "精选地点"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "panel_profile_classifieds",
+              "attributes": {
+                "label": {
+                  "source": "Classifieds",
+                  "translation": "分类广告"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "panel_profile_firstlife",
+              "attributes": {
+                "label": {
+                  "source": "1st Life",
+                  "translation": "现实生活"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "panel_profile_notes",
+              "attributes": {
+                "label": {
+                  "source": "Notes",
+                  "translation": "备注"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

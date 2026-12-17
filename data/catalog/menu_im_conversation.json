@@ -1,0 +1,136 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Conversation Gear Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "View Profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add Friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friend",
+      "attributes": {
+        "label": {
+          "source": "Remove friend",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "offer_teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "invite_to_group",
+      "attributes": {
+        "label": {
+          "source": "Invite to group...",
+          "translation": "邀请加入群组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "chat_history",
+      "attributes": {
+        "label": {
+          "source": "Chat transcript...",
+          "translation": "聊天记录…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Report Abuse",
+      "attributes": {
+        "label": {
+          "source": "Report Abuse",
+          "translation": "举报违规行为"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Block/Unblock",
+      "attributes": {
+        "label": {
+          "source": "Block Voice",
+          "translation": "屏蔽语音"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "MuteText",
+      "attributes": {
+        "label": {
+          "source": "Block Text",
+          "translation": "屏蔽文字"
+        }
+      }
+    }
+  ]
+}

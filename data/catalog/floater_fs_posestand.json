@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_fs_posestand",
+  "attributes": {
+    "title": {
+      "source": "Pose Stand",
+      "translation": "姿势台"
+    }
+  }
+}

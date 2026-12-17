@@ -1,0 +1,78 @@
+{
+  "tag": "panel",
+  "name": "panel_picks",
+  "attributes": {
+    "label": {
+      "source": "Picks",
+      "translation": "精选地点"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "main_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "buttons_header",
+          "children": [
+            {
+              "tag": "text",
+              "name": "header_text",
+              "body": [
+                {
+                  "source": "\n        Tell everyone about your favorite places in [GRID].\n      ",
+                  "translation": "告诉大家你在 [GRID] 中最喜欢的地方。"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "new_btn",
+              "attributes": {
+                "label": {
+                  "source": "New...",
+                  "translation": "新建…"
+                },
+                "tool_tip": {
+                  "source": "Create a new pick at the current location",
+                  "translation": "在当前地点创建新的精选地点"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "delete_btn",
+              "attributes": {
+                "label": {
+                  "source": "Delete...",
+                  "translation": "删除…"
+                },
+                "tool_tip": {
+                  "source": "Delete currently selected pick",
+                  "translation": "删除当前选中的精选地点"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "main_body",
+          "children": [
+            {
+              "tag": "text",
+              "name": "picks_panel_text",
+              "body": [
+                {
+                  "source": "\n        Loading...\n      ",
+                  "translation": "正在加载…"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

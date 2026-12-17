@@ -1,0 +1,66 @@
+{
+  "tag": "menu",
+  "name": "NearBy Chat Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "nearby_people",
+      "attributes": {
+        "label": {
+          "source": "Show Nearby People...",
+          "translation": "显示附近的人…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "muted_text",
+      "attributes": {
+        "label": {
+          "source": "Show Blocked Text",
+          "translation": "显示已屏蔽文字"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_buddy_icons",
+      "attributes": {
+        "label": {
+          "source": "Show Buddy Icons",
+          "translation": "显示好友图标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_names",
+      "attributes": {
+        "label": {
+          "source": "Show Names",
+          "translation": "显示姓名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_icons_and_names",
+      "attributes": {
+        "label": {
+          "source": "Show Icons and Names",
+          "translation": "显示图标和名称"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "font_size",
+      "attributes": {
+        "label": {
+          "source": "Font Size",
+          "translation": "字体大小"
+        }
+      }
+    }
+  ]
+}

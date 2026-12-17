@@ -1,0 +1,416 @@
+{
+  "tag": "floater",
+  "name": "floater_report_abuse",
+  "attributes": {
+    "title": {
+      "source": "Report Abuse",
+      "translation": "举报违规行为"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Screenshot",
+      "body": [
+        {
+          "source": "\n        Screenshot\n    ",
+          "translation": "截图"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "chat_report_format",
+      "body": [
+        {
+          "source": "\nTime: [MSG_TIME]\nText: [MSG_DESCRIPTION]\n    ",
+          "translation": "时间：[MSG_TIME]\n文本：[MSG_DESCRIPTION]"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "refresh_screenshot",
+      "attributes": {
+        "tool_tip": {
+          "source": "Refresh Screenshot",
+          "translation": "刷新截图"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "reporter_title",
+      "body": [
+        {
+          "source": "\n        Reporter:\n    ",
+          "translation": "举报者："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "reporter_field",
+      "body": [
+        {
+          "source": "\n        Loremipsum Dolorsitamut Longnamez\n    ",
+          "translation": "Loremipsum Dolorsitamut Longnamez"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "sim_title",
+      "body": [
+        {
+          "source": "\n        Region:\n    ",
+          "translation": "区域："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "sim_field",
+      "body": [
+        {
+          "source": "\n        Region Name\n    ",
+          "translation": "区域名称"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "pos_title",
+      "body": [
+        {
+          "source": "\n        Position:\n    ",
+          "translation": "位置："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "select_object_label",
+      "body": [
+        {
+          "source": "\n        Click the button, then the abusive object:\n    ",
+          "translation": "点击按钮，然后点击违规对象："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "pick_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Object Picker - Identify an object as the subject of this report",
+          "translation": "对象选择器 - 指定作为本次举报主题的对象"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "object_name_label",
+      "body": [
+        {
+          "source": "\n        Object:\n    ",
+          "translation": "对象："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "object_name",
+      "body": [
+        {
+          "source": "\n        Consetetur Sadipscing\n    ",
+          "translation": "Consetetur Sadipscing"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "owner_name_label",
+      "body": [
+        {
+          "source": "\n        Owner:\n    ",
+          "translation": "所有者："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "owner_name",
+      "body": [
+        {
+          "source": "\n        Hendrerit Vulputate Kamawashi Longname\n    ",
+          "translation": "Hendrerit Vulputate Kamawashi Longname"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "category_combo",
+      "attributes": {
+        "tool_tip": {
+          "source": "Category -- select the category that best describes this report",
+          "translation": "类别 -- 选择最符合此报告的类别"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "Select_category",
+          "attributes": {
+            "label": {
+              "source": "Select category",
+              "translation": "选择类别"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Age__Age_play",
+          "attributes": {
+            "label": {
+              "source": "Age > Age play",
+              "translation": "年龄 > 年龄扮演"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Assault__Safe_area",
+          "attributes": {
+            "label": {
+              "source": "Assault > Shooting, pushing, or shoving another Resident in a Safe Area",
+              "translation": "攻击 > 在安全区域射击、推搡或撞击其他居民"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Disclosure__Real_world_information",
+          "attributes": {
+            "label": {
+              "source": "Disclosure > Real world information",
+              "translation": "信息披露 > 现实世界信息"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Disturbing_the_peace__Excessive_scripted_objects",
+          "attributes": {
+            "label": {
+              "source": "Disturbing the peace > Excessive scripted objects",
+              "translation": "扰乱治安 > 过多的脚本物件"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Disturbing_the_peace__Object_littering",
+          "attributes": {
+            "label": {
+              "source": "Disturbing the peace > Object littering",
+              "translation": "扰乱治安 > 随意堆叠物件"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Disturbing_the_peace__Repetitive_spam",
+          "attributes": {
+            "label": {
+              "source": "Disturbing the peace > Repetitive spam",
+              "translation": "扰乱治安 > 重复刷屏"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Fraud__US$",
+          "attributes": {
+            "label": {
+              "source": "Fraud > L$ or USD $",
+              "translation": "欺诈 > L$ 或美元"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Harassment__Solicting_inciting_others_to_violate_ToS",
+          "attributes": {
+            "label": {
+              "source": "Harassment > Targeted behavior intended to disrupt",
+              "translation": "骚扰 > 蓄意扰乱他人"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Indecency__Broadly_offensive_content_or_conduct",
+          "attributes": {
+            "label": {
+              "source": "Indecency > Broadly offensive content or conduct",
+              "translation": "猥亵 > 普遍令人反感的內容或行为"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Indecency__Inappropriate_avatar_name",
+          "attributes": {
+            "label": {
+              "source": "Indecency > Inappropriate avatar name",
+              "translation": "猥亵 > 不当的角色名称"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Indecency__Mature_content_in_PG_region",
+          "attributes": {
+            "label": {
+              "source": "Indecency > Inappropriate content or conduct for Region Rating",
+              "translation": "猥亵 > 不符合区域分级的内容或行为"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Intolerance",
+          "attributes": {
+            "label": {
+              "source": "Intolerance",
+              "translation": "不容忍"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Land__Encroachment__Objects_textures",
+          "attributes": {
+            "label": {
+              "source": "Land > Encroachment > Objects or textures",
+              "translation": "土地 > 侵占 > 物件或纹理"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Wagering_gambling",
+          "attributes": {
+            "label": {
+              "source": "Skill Gaming Policy Violation",
+              "translation": "违反技巧游戏政策"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "abuser_name_title",
+      "body": [
+        {
+          "source": "\n        Abuser name:\n    ",
+          "translation": "违规者名称："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "select_abuser",
+      "attributes": {
+        "label": {
+          "source": "Choose",
+          "translation": "选择"
+        },
+        "tool_tip": {
+          "source": "Select the name of the abuser from a list",
+          "translation": "从列表中选择违规者名称"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "abuser_name_title2",
+      "body": [
+        {
+          "source": "\n        Location of Abuse:\n    ",
+          "translation": "违规位置："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "sum_title",
+      "body": [
+        {
+          "source": "\n        Summary:\n    ",
+          "translation": "摘要："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "dscr_title",
+      "body": [
+        {
+          "source": "\n        Details:\n    ",
+          "translation": "详情："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "bug_aviso",
+      "body": [
+        {
+          "source": "\n        Please be as specific as possible\n    ",
+          "translation": "请尽可能提供具体细节"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "incomplete_title",
+      "body": [
+        {
+          "source": "\n        * Incomplete reports won't be investigated\n    ",
+          "translation": "* 不完整的报告不会受到调查"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "send_btn",
+      "attributes": {
+        "label": {
+          "source": "Report Abuse",
+          "translation": "举报违规行为"
+        },
+        "label_selected": {
+          "source": "Report Abuse",
+          "translation": "举报违规行为"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

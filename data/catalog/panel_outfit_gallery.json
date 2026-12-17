@@ -1,0 +1,72 @@
+{
+  "tag": "panel",
+  "name": "Outfit Gallery",
+  "children": [
+    {
+      "tag": "string",
+      "name": "outfit_photo_string",
+      "body": [
+        {
+          "source": "\n    Photo of \"[OUTFIT_NAME]\" outfit\n  ",
+          "translation": "“[OUTFIT_NAME]”装扮的照片"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "no_outfits_msg",
+      "body": [
+        {
+          "source": "\n    You don't have any outfits yet. Try [secondlife:///app/search/all/ Search]\n  ",
+          "translation": "你还没有任何装扮。试试[secondlife:///app/search/all/ Search]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "no_matched_outfits_msg",
+      "body": [
+        {
+          "source": "\n    Didn't find what you're looking for? Try [secondlife:///app/search/all/[SEARCH_TERM] Search].\n  ",
+          "translation": "没找到想要的内容？试试[secondlife:///app/search/all/[SEARCH_TERM] 搜索]。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "no_outfits_txt",
+      "body": [
+        {
+          "source": "\n    Searching...\n  ",
+          "translation": "正在搜索..."
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "OutfitcountText",
+          "body": [
+            {
+              "source": "\n          [COUNT] Outfits\n      ",
+              "translation": "[COUNT] 个装扮"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "avatar_complexity_label",
+          "body": [
+            {
+              "source": "\n          Complexity: [WEIGHT]\n      ",
+              "translation": "复杂度：[WEIGHT]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

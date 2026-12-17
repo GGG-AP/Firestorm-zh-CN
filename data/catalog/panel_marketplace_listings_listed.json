@@ -1,0 +1,10 @@
+{
+  "tag": "inventory_panel",
+  "name": "Active Items",
+  "attributes": {
+    "label": {
+      "source": "Listed",
+      "translation": "已刊登"
+    }
+  }
+}

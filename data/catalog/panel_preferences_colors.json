@@ -1,0 +1,1268 @@
+{
+  "tag": "panel",
+  "name": "colors_panel",
+  "attributes": {
+    "label": {
+      "source": "Colors",
+      "translation": "颜色"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Color Prefs",
+          "translation": "颜色首选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "tab-chat",
+          "attributes": {
+            "label": {
+              "source": "Chat Color",
+              "translation": "聊天颜色"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "font_colors",
+              "body": [
+                {
+                  "source": "\n       Chat Message Colors:\n     ",
+                  "translation": "聊天消息颜色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "user_label",
+              "body": [
+                {
+                  "source": "\n       My text\n     ",
+                  "translation": "我的文字"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "others_label",
+              "body": [
+                {
+                  "source": "\n       Others\n     ",
+                  "translation": "其他"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text_box3",
+              "body": [
+                {
+                  "source": "\n       Objects\n     ",
+                  "translation": "物体"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "friends_label",
+              "body": [
+                {
+                  "source": "\n       Friends\n     ",
+                  "translation": "好友"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "linden_label",
+              "body": [
+                {
+                  "source": "\n       Linden\n     ",
+                  "translation": "Linden 员工"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "muted_label",
+              "body": [
+                {
+                  "source": "\n       Blocked\n     ",
+                  "translation": "已屏蔽"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "system_label",
+              "body": [
+                {
+                  "source": "\n       System\n     ",
+                  "translation": "系统"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "script_error_label",
+              "body": [
+                {
+                  "source": "\n       Errors\n     ",
+                  "translation": "错误"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "object_im_label",
+              "body": [
+                {
+                  "source": "\n       Object IMs\n     ",
+                  "translation": "物件即时消息"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "llownersay_label",
+              "body": [
+                {
+                  "source": "\n       Owner\n     ",
+                  "translation": "所有者"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "htmllink_label",
+              "body": [
+                {
+                  "source": "\n       URLs\n     ",
+                  "translation": "网址"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "uriquerypart_label",
+              "body": [
+                {
+                  "source": "\n       URL Query Part\n     ",
+                  "translation": "网址查询部分"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "direct_label",
+              "body": [
+                {
+                  "source": "\n       Direct\n     ",
+                  "translation": "直接"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "server_chat_history_label",
+              "body": [
+                {
+                  "source": "\n       Group chat history from server\n     ",
+                  "translation": "来自服务器的群聊记录"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "header_colors",
+              "body": [
+                {
+                  "source": "\n     Chat headers:\n    ",
+                  "translation": "聊天标头："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "chat_name_label",
+              "body": [
+                {
+                  "source": "\n     Avatars\n    ",
+                  "translation": "角色"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "object_name_header_label",
+              "body": [
+                {
+                  "source": "\n     Objects\n    ",
+                  "translation": "物体"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "mention_colors",
+              "body": [
+                {
+                  "source": "\n     Chat mentions:\n    ",
+                  "translation": "聊天提及："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "font_mention_label",
+              "body": [
+                {
+                  "source": "\n     Font\n    ",
+                  "translation": "字体"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "resident_mention_label",
+              "body": [
+                {
+                  "source": "\n     Residents\n    ",
+                  "translation": "居民"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "self_mention_label",
+              "body": [
+                {
+                  "source": "\n     Self\n    ",
+                  "translation": "自己"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "FSBeyondNearbyChatColorDiminishFactor",
+              "attributes": {
+                "label": {
+                  "source": "Beyond chat range diminish factor:",
+                  "translation": "超出聊天范围的衰减系数："
+                },
+                "tool_tip": {
+                  "source": "The factor used to diminish the actual chat color if the sender is beyond normal chat range (0 = dim, 1 = bright)",
+                  "translation": "当发送者超出常规聊天范围时，用于衰减实际聊天颜色的系数（0 = 暗，1 = 亮）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSColorIMsDistinctly",
+              "attributes": {
+                "label": {
+                  "source": "Color IM/Group chat distinctly in console:",
+                  "translation": "在控制台中区分即时消息/群聊颜色："
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "im_color_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "console_im_label",
+                  "body": [
+                    {
+                      "source": "\n         IMs/Group\n       ",
+                      "translation": "即时消息/群组"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-nametag",
+          "attributes": {
+            "label": {
+              "source": "Name Tags",
+              "translation": "名牌"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "nametag_colors",
+              "body": [
+                {
+                  "source": "\n       Name tag Colors:\n     ",
+                  "translation": "名牌颜色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "self_tag_label",
+              "body": [
+                {
+                  "source": "\n       My tag\n     ",
+                  "translation": "我的名牌"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "friend_tag_label",
+              "body": [
+                {
+                  "source": "\n       Friends\n     ",
+                  "translation": "好友"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "muted_tag_label",
+              "body": [
+                {
+                  "source": "\n       Blocked\n     ",
+                  "translation": "已屏蔽"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "linden_tag_label",
+              "body": [
+                {
+                  "source": "\n       Linden Lab\n     ",
+                  "translation": "Linden 实验室"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "match_tag_label",
+              "body": [
+                {
+                  "source": "\n       Match\n     ",
+                  "translation": "匹配"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "mismatch_tag_label",
+              "body": [
+                {
+                  "source": "\n       Mismatch\n     ",
+                  "translation": "不匹配"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSColorUsername",
+              "attributes": {
+                "label": {
+                  "source": "Color usernames distinctly",
+                  "translation": "用户名使用不同颜色"
+                },
+                "tool_tip": {
+                  "source": "Displays usernames in a different color",
+                  "translation": "以不同颜色显示用户名"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "NameTagShowFriends",
+              "attributes": {
+                "label": {
+                  "source": "Color friend name tags distinctly",
+                  "translation": "好友名牌使用不同颜色"
+                },
+                "tool_tip": {
+                  "source": "Displays friend name tags in a different color",
+                  "translation": "以不同颜色显示好友名牌"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "username_tag_label",
+              "body": [
+                {
+                  "source": "\n       Username\n     ",
+                  "translation": "用户名"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "bubble_chat",
+              "body": [
+                {
+                  "source": "\n       Name Tag / Bubble Chat:\n     ",
+                  "translation": "名牌/聊天气泡："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "background",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose name tag color",
+                  "translation": "选择名牌颜色"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "bubble_chat_opacity",
+              "attributes": {
+                "label": {
+                  "source": "Name Tag Opacity:",
+                  "translation": "名牌不透明度："
+                },
+                "tool_tip": {
+                  "source": "Choose name tag opacity",
+                  "translation": "选择名牌不透明度"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSNameTagZOffsetCorrection",
+              "attributes": {
+                "label": {
+                  "source": "Name tag Z-Offset:",
+                  "translation": "名牌 Z 偏移："
+                },
+                "tool_tip": {
+                  "source": "Changes the Z-offset for avatar name tags. Default 0",
+                  "translation": "调整角色名牌的 Z 偏移。默认为 0"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSTagShowDistance",
+              "attributes": {
+                "label": {
+                  "source": "Show distance in name tag",
+                  "translation": "在名牌中显示距离"
+                },
+                "tool_tip": {
+                  "source": "Show distance from an avatar in their name tag",
+                  "translation": "在角色名牌中显示与该角色的距离"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSTagShowDistanceColors",
+              "attributes": {
+                "label": {
+                  "source": "Color name tags based on distance:",
+                  "translation": "根据距离为名牌着色："
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "distance_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "chat_distance_tag_label",
+                  "body": [
+                    {
+                      "source": "\n       Chat range\n     ",
+                      "translation": "聊天范围"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "whisper_distance_tag_label",
+                  "body": [
+                    {
+                      "source": "\n       Whisper Range\n     ",
+                      "translation": "低语范围"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "shout_tag_label",
+                  "body": [
+                    {
+                      "source": "\n       Shout\n     ",
+                      "translation": "大喊"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "beyond_shout_distance_tag_label",
+                  "body": [
+                    {
+                      "source": "\n         Beyond Shout Range\n       ",
+                      "translation": "超出大喊范围"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "client_tags_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "client_tags_colors",
+                  "body": [
+                    {
+                      "source": "\n        Client tag Colors: (OpenSim/AuroraSim only)\n      ",
+                      "translation": "客户端标签颜色：（仅限 OpenSim/AuroraSim）"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "whattagstoshow",
+                  "body": [
+                    {
+                      "source": "\n        What tags would you want to see?\n      ",
+                      "translation": "要显示哪些标签？"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "ClientTagsVisibility",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "No Viewertags",
+                      "attributes": {
+                        "label": {
+                          "source": "No Viewertags",
+                          "translation": "不显示查看器标签"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "TPVD Viewer",
+                      "attributes": {
+                        "label": {
+                          "source": "TPVD Viewers (using a list)",
+                          "translation": "TPVD 查看器（使用列表）"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "All known Viewers",
+                      "attributes": {
+                        "label": {
+                          "source": "All known Viewers (using a list)",
+                          "translation": "所有已知查看器（使用列表）"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "All Viewers",
+                      "attributes": {
+                        "label": {
+                          "source": "All Viewers",
+                          "translation": "所有查看器"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "colorbasedonviewer",
+                  "body": [
+                    {
+                      "source": "\n        Tag Color based on Viewer?\n      ",
+                      "translation": "标签颜色是否取决于查看器？"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "ColorClienttags",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Color not based on Viewer",
+                      "attributes": {
+                        "label": {
+                          "source": "Color not based on Viewer",
+                          "translation": "颜色不取决于查看器"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Single color per Viewer",
+                      "attributes": {
+                        "label": {
+                          "source": "Single color per Viewer",
+                          "translation": "每个查看器一种颜色"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Multiple colors per Viewer",
+                      "attributes": {
+                        "label": {
+                          "source": "Multiple colors per Viewer",
+                          "translation": "每个查看器多种颜色"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Userdefined color",
+                      "attributes": {
+                        "label": {
+                          "source": "Userdefined Color",
+                          "translation": "自定义颜色"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "listtodisplayviewertags_txt",
+                  "body": [
+                    {
+                      "source": "\n        Use a list to display Viewertags?\n      ",
+                      "translation": "用列表显示查看器标签？"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "UseLegacyClienttags",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Don't use a list",
+                      "attributes": {
+                        "label": {
+                          "source": "Don't use a list",
+                          "translation": "不使用列表"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Local Clienttags",
+                      "attributes": {
+                        "label": {
+                          "source": "Local Tag List",
+                          "translation": "本地标签列表"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Download Clienttags",
+                      "attributes": {
+                        "label": {
+                          "source": "Download Tag List at Viewer Start",
+                          "translation": "查看器启动时下载标签列表"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-minimap",
+          "attributes": {
+            "label": {
+              "source": "Minimap",
+              "translation": "小地图"
+            }
+          },
+          "children": [
+            {
+              "tag": "slider",
+              "name": "FSMiniMapOpacity",
+              "attributes": {
+                "label": {
+                  "source": "Background opacity:",
+                  "translation": "背景不透明度："
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "netmap_pickradius_color_textbox",
+              "body": [
+                {
+                  "source": "\n       Pick radius color:\n     ",
+                  "translation": "拾取范围颜色："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "MapPickRadiusColor",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Controls the color of the pick range on the minimap. The size of the pick range can be adjusted with the Pick radius setting.",
+                  "translation": "控制小地图上拾取范围的颜色。可在“拾取半径”设置中调整拾取范围的大小。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "netmap_pickradius_opacity_textbox",
+              "body": [
+                {
+                  "source": "\n       Opacity:\n     ",
+                  "translation": "不透明度："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "MapPickRadiusTransparency",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Controls the opacity of the pick range on the minimap. The size of the pick range can be adjusted with the Pick radius setting.",
+                  "translation": "控制小地图上拾取范围的不透明度。可在“拾取半径”设置中调整拾取范围的大小。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "netmap_dots_textbox",
+              "body": [
+                {
+                  "source": "\n       Minimap dots:\n     ",
+                  "translation": "小地图圆点："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "MapAvatarSelfColor_label",
+              "body": [
+                {
+                  "source": "\n       Me\n     ",
+                  "translation": "自己"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "MapAvatarColor_label",
+              "body": [
+                {
+                  "source": "\n       Others\n     ",
+                  "translation": "其他角色"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "MapAvatarFriendColor_label",
+              "body": [
+                {
+                  "source": "\n       Friends\n     ",
+                  "translation": "好友"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "MapAvatarLindenColor_label",
+              "body": [
+                {
+                  "source": "\n       Linden Lab\n     ",
+                  "translation": "Linden Lab"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "MapAvatarMutedColor_label",
+              "body": [
+                {
+                  "source": "\n       Blocked\n     ",
+                  "translation": "已屏蔽"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "MiniMapChatRing",
+              "attributes": {
+                "label": {
+                  "source": "Display rings on the mini map indicating the whisper, say and shout chat ranges:",
+                  "translation": "在小地图上显示表示耳语、说话和喊话聊天范围的圆环："
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "netmap_whisperring_color_label",
+              "body": [
+                {
+                  "source": "\n       Whisper range\n     ",
+                  "translation": "耳语范围"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "netmap_chatring_color_label",
+              "body": [
+                {
+                  "source": "\n       Chat range\n     ",
+                  "translation": "说话范围"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "netmap_shoutring_color_label",
+              "body": [
+                {
+                  "source": "\n       Shout range\n     ",
+                  "translation": "喊话范围"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-misc",
+          "attributes": {
+            "label": {
+              "source": "Miscellaneous",
+              "translation": "其他"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "effects_color_textbox",
+              "body": [
+                {
+                  "source": "\n       Selection Effects (Particle Beam):\n     ",
+                  "translation": "选择效果（粒子光束）："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ScriptDialogFgLabel",
+              "body": [
+                {
+                  "source": "\n       Script Dialog F/B:\n     ",
+                  "translation": "脚本对话框前景色/背景色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "floater_opacity",
+              "body": [
+                {
+                  "source": "\n       Floating Window Opacity:\n     ",
+                  "translation": "浮动窗口不透明度："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "active",
+              "attributes": {
+                "label": {
+                  "source": "Active:",
+                  "translation": "活动时："
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "inactive",
+              "attributes": {
+                "label": {
+                  "source": "Inactive:",
+                  "translation": "非活动时："
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "camera_movement",
+              "attributes": {
+                "label": {
+                  "source": "Camera / Movement:",
+                  "translation": "相机/移动："
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "conversations",
+              "attributes": {
+                "label": {
+                  "source": "Conversations:",
+                  "translation": "会话："
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "override_im_active_opacity_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Use Active Opacity value when the Conversations window is focused",
+                  "translation": "当“会话”窗口获得焦点时使用活动不透明度值"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "console_opacity",
+              "body": [
+                {
+                  "source": "\n       Console Opacity:\n     ",
+                  "translation": "控制台不透明度："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "console_background",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose console color",
+                  "translation": "选择控制台颜色"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "console_background_opacity",
+              "attributes": {
+                "label": {
+                  "source": "Opacity:",
+                  "translation": "不透明度："
+                },
+                "tool_tip": {
+                  "source": "Choose console background opacity",
+                  "translation": "选择控制台背景不透明度"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSHudTextBackgroundOpacity",
+              "attributes": {
+                "label": {
+                  "source": "Floating text background opacity:",
+                  "translation": "浮动文字背景不透明度："
+                },
+                "tool_tip": {
+                  "source": "Choose floating text background opacity",
+                  "translation": "选择浮动文字背景不透明度"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "menu_background_alpha",
+              "attributes": {
+                "label": {
+                  "source": "Menus background opacity:",
+                  "translation": "菜单背景不透明度："
+                },
+                "tool_tip": {
+                  "source": "Opacity of context menus and top menu bar background (0.0 = fully transparent, 1.0 = fully opaque)",
+                  "translation": "右键菜单和顶部菜单栏背景的不透明度（0.0 = 完全透明，1.0 = 完全不透明）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "preferences_search_label",
+              "body": [
+                {
+                  "source": "\n       Preferences Search Highlight Colors:\n     ",
+                  "translation": "首选项搜索高亮颜色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "preferences_search_bg_label",
+              "body": [
+                {
+                  "source": "\n       Background:\n     ",
+                  "translation": "背景："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "preferences_search_bg_color",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose preferences search highlight Background Color",
+                  "translation": "选择首选项搜索高亮的背景色"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "preferences_search_font_label",
+              "body": [
+                {
+                  "source": "\n       Font:\n     ",
+                  "translation": "字体："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "preferences_search_font_color",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose preferences search highlight Font Color",
+                  "translation": "选择首选项搜索高亮的字体颜色"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "area_search_beacon_color_label",
+              "body": [
+                {
+                  "source": "\n       Area search beacon Color:\n     ",
+                  "translation": "区域搜索标记颜色："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "area_search_beacon_color",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose area search beacon color",
+                  "translation": "选择区域搜索标记颜色"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "notecard_editor_color_label",
+              "body": [
+                {
+                  "source": "\n       Notecard Colors:\n     ",
+                  "translation": "记事卡颜色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "notecard_editor_writable_text_color_label",
+              "body": [
+                {
+                  "source": "\n       Text:\n     ",
+                  "translation": "文字："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "notecard_editor_writable_text_color",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Notecard Text Color",
+                  "translation": "记事卡文字颜色"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "notecard_editor_writable_bg_color_label",
+              "body": [
+                {
+                  "source": "\n       Background:\n     ",
+                  "translation": "背景："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "notecard_editor_writable_bg_color",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Notecard Background Color",
+                  "translation": "记事卡背景颜色"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "notecard_editor_writable_cursor_color_label",
+              "body": [
+                {
+                  "source": "\n       Cursor:\n     ",
+                  "translation": "光标："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "notecard_editor_writable_cursor_color",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Notecard Cursor Color",
+                  "translation": "记事卡光标颜色"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "notecard_editor_writable_selection_color_label",
+              "body": [
+                {
+                  "source": "\n       Selection:\n     ",
+                  "translation": "选区："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "notecard_editor_writable_selection_color",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Notecard Selected Text Color",
+                  "translation": "记事卡所选文字颜色"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSScriptDialogNoTransparency",
+              "attributes": {
+                "label": {
+                  "source": "Always show script dialogs on an opaque background",
+                  "translation": "始终在不透明背景上显示脚本对话框"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSGroupNotifyNoTransparency",
+              "attributes": {
+                "label": {
+                  "source": "Always show group notices on an opaque background",
+                  "translation": "始终在不透明背景上显示群组通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "override_pie_color_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Override pie menu background color and opacity:",
+                  "translation": "覆盖圆形菜单的背景颜色和不透明度："
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "tab-colorize",
+              "children": [
+                {
+                  "tag": "color_swatch",
+                  "name": "pie_bg_color_override",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Choose pie menu background color",
+                      "translation": "选择圆形菜单背景颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "pie_selected_color_override",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Choose pie menu selection color",
+                      "translation": "选择圆形菜单选中项颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "pie_menu_opacity",
+                  "attributes": {
+                    "label": {
+                      "source": "Opacity:",
+                      "translation": "不透明度："
+                    },
+                    "tool_tip": {
+                      "source": "Choose pie menu opacity",
+                      "translation": "选择圆形菜单透明度"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "pie_menu_fade_out",
+                  "attributes": {
+                    "label": {
+                      "source": "Fade out:",
+                      "translation": "渐隐："
+                    },
+                    "tool_tip": {
+                      "source": "Choose the amount of fade out to the pie edges",
+                      "translation": "选择圆形菜单边缘的渐隐程度"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

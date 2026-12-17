@@ -1,0 +1,82 @@
+{
+  "tag": "floater",
+  "name": "inspect_avatar",
+  "children": [
+    {
+      "tag": "text",
+      "name": "user_details",
+      "body": [
+        {
+          "source": "This is my second life description and I really think it is great. But for some reason my description is super extra long because I like to talk a whole lot\n    ",
+          "translation": "这是我的第二人生描述，我真心觉得它很棒。但由于我喜欢说个不停，所以我的描述特别长。"
+        }
+      ]
+    },
+    {
+      "tag": "slider",
+      "name": "volume_slider",
+      "attributes": {
+        "tool_tip": {
+          "source": "Voice volume",
+          "translation": "语音音量"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "add_friend_btn",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "im_btn",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "即时消息"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "view_profile_btn",
+      "attributes": {
+        "label": {
+          "source": "Profile",
+          "translation": "个人资料"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "moderator_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "disable_voice",
+          "attributes": {
+            "label": {
+              "source": "Disable Voice",
+              "translation": "禁用语音"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "enable_voice",
+          "attributes": {
+            "label": {
+              "source": "Enable Voice",
+              "translation": "启用语音"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

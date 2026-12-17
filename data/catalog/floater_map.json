@@ -1,0 +1,204 @@
+{
+  "tag": "floater",
+  "name": "Map",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "ParcelSalePriceMsg",
+      "body": [
+        {
+          "source": "\n        Price: L$[PRICE] (L$[PRICE_PER_SQM]/m²)\n    ",
+          "translation": "价格：L$[PRICE]（L$[PRICE_PER_SQM]/m²）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ParcelSaleAreaMsg",
+      "body": [
+        {
+          "source": "\n        Area: [AREA]m²\n    ",
+          "translation": "面积：[AREA]m²"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ParcelOwnerMsg",
+      "body": [
+        {
+          "source": "\n        Owner: [PARCEL_OWNER]\n    ",
+          "translation": "所有者：[PARCEL_OWNER]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "RegionNameMsg",
+      "body": [
+        {
+          "source": "\n        Region: [REGION_NAME]\n    ",
+          "translation": "区域：[REGION_NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ToolTipHintMsg",
+      "body": [
+        {
+          "source": "\n        Double-click to open map\n    ",
+          "translation": "双击打开地图"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "AltToolTipHintMsg",
+      "body": [
+        {
+          "source": "\n        Double-click to teleport\n    ",
+          "translation": "双击传送"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "mini_map_caption",
+      "body": [
+        {
+          "source": "\n        Mini-map\n    ",
+          "translation": "小地图"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_north",
+      "attributes": {
+        "label": {
+          "source": "N",
+          "translation": "北"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        N\n    ",
+          "translation": "北"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_east",
+      "attributes": {
+        "label": {
+          "source": "E",
+          "translation": "东"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        E\n    ",
+          "translation": "东"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_west",
+      "attributes": {
+        "label": {
+          "source": "W",
+          "translation": "西"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        W\n    ",
+          "translation": "西"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_south",
+      "attributes": {
+        "label": {
+          "source": "S",
+          "translation": "南"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        S\n    ",
+          "translation": "南"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_southeast",
+      "attributes": {
+        "label": {
+          "source": "SE",
+          "translation": "东南"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        SE\n    ",
+          "translation": "东南"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_northeast",
+      "attributes": {
+        "label": {
+          "source": "NE",
+          "translation": "东北"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        NE\n    ",
+          "translation": "东北"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_southwest",
+      "attributes": {
+        "label": {
+          "source": "SW",
+          "translation": "西南"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        SW\n    ",
+          "translation": "西南"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_northwest",
+      "attributes": {
+        "label": {
+          "source": "NW",
+          "translation": "西北"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        NW\n    ",
+          "translation": "西北"
+        }
+      ]
+    }
+  ]
+}

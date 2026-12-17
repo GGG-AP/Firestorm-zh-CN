@@ -1,0 +1,104 @@
+{
+  "tag": "panel",
+  "name": "landmark_info",
+  "children": [
+    {
+      "tag": "string",
+      "name": "server_update_text",
+      "body": [
+        {
+          "source": "\n        Place information not available without server update.\n    ",
+          "translation": "服务器未更新，无法获取地点信息。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "server_error_text",
+      "body": [
+        {
+          "source": "\n        Information about this location is unavailable at this time, please try again later.\n    ",
+          "translation": "暂时无法获取此位置的信息，请稍后再试。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "server_forbidden_text",
+      "body": [
+        {
+          "source": "\n        Information about this location is unavailable due to access restrictions.  Please check your permissions with the parcel owner.\n    ",
+          "translation": "由于访问限制，无法获取此位置的信息。请与地块所有者核实您的权限。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "information_text",
+      "body": [
+        {
+          "source": "\n        Traffic: [TRAFFIC] Area: [AREA] m²\n    ",
+          "translation": "流量：[TRAFFIC] 面积：[AREA] m²"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "place_info_sidetray_main",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "header_container",
+          "children": [
+            {
+              "tag": "button",
+              "name": "back_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Back",
+                  "translation": "返回"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "place_info_content",
+          "children": [
+            {
+              "tag": "text",
+              "name": "region_title",
+              "body": [
+                {
+                  "source": "\n      Region: [REGIONAMEPOS]\n    ",
+                  "translation": "区域：[REGIONAMEPOS]"
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "landmark_edit_panel",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "edit_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Edit",
+                      "translation": "编辑"
+                    },
+                    "tool_tip": {
+                      "source": "Edit landmark information",
+                      "translation": "编辑地标信息"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

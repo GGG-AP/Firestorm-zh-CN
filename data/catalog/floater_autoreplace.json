@@ -1,0 +1,210 @@
+{
+  "tag": "floater",
+  "name": "autoreplace_floater",
+  "attributes": {
+    "title": {
+      "source": "Auto-Replace Settings",
+      "translation": "自动替换设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "autoreplace_enable",
+      "attributes": {
+        "label": {
+          "source": "Enable Auto-Replace",
+          "translation": "启用自动替换"
+        },
+        "tool_tip": {
+          "source": "As you enter chat text, replace any of the keywords entered with the corresponding replacement",
+          "translation": "输入聊天内容时，将输入的任意关键词替换为对应的替换文本"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_import_list",
+      "attributes": {
+        "label": {
+          "source": "Import List...",
+          "translation": "导入列表…"
+        },
+        "tool_tip": {
+          "source": "Load a previously exported list from a file.",
+          "translation": "从文件加载之前导出的列表。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_export_list",
+      "attributes": {
+        "label": {
+          "source": "Export List...",
+          "translation": "导出列表…"
+        },
+        "tool_tip": {
+          "source": "Save the selected list to a file so you can share it.",
+          "translation": "将所选列表保存到文件，以便分享。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_new_list",
+      "attributes": {
+        "label": {
+          "source": "New List...",
+          "translation": "新建列表…"
+        },
+        "tool_tip": {
+          "source": "Create a new list.",
+          "translation": "创建一个新列表。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_delete_list",
+      "attributes": {
+        "label": {
+          "source": "Delete List",
+          "translation": "删除列表"
+        },
+        "tool_tip": {
+          "source": "Delete the selected list.",
+          "translation": "删除所选列表。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_list_up",
+      "attributes": {
+        "tool_tip": {
+          "source": "Move this list up in priority.",
+          "translation": "提高此列表的优先级。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_list_down",
+      "attributes": {
+        "tool_tip": {
+          "source": "Move this list down in priority.",
+          "translation": "降低此列表的优先级。"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "autoreplace_list_replacements",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "keyword",
+          "attributes": {
+            "label": {
+              "source": "Keyword",
+              "translation": "关键词"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "replacement",
+          "attributes": {
+            "label": {
+              "source": "Replacement",
+              "translation": "替换文本"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_add_entry",
+      "attributes": {
+        "label": {
+          "source": "Add...",
+          "translation": "添加…"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_delete_entry",
+      "attributes": {
+        "label": {
+          "source": "Remove",
+          "translation": "移除"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "autoreplace_keyword_txt",
+      "body": [
+        {
+          "source": "\n   Keyword:\n  ",
+          "translation": "关键词："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "autoreplace_replacement_txt",
+      "body": [
+        {
+          "source": "\n   Replacement:\n  ",
+          "translation": "替换文本："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_save_entry",
+      "attributes": {
+        "label": {
+          "source": "Save Entry",
+          "translation": "保存条目"
+        },
+        "tool_tip": {
+          "source": "Save this entry.",
+          "translation": "保存此条目。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_save_changes",
+      "attributes": {
+        "label": {
+          "source": "Save Changes",
+          "translation": "保存更改"
+        },
+        "tool_tip": {
+          "source": "Save all changes.",
+          "translation": "保存所有更改。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "autoreplace_cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "tool_tip": {
+          "source": "Discard all changes.",
+          "translation": "放弃所有更改。"
+        }
+      }
+    }
+  ]
+}

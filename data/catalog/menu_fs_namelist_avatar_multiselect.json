@@ -1,0 +1,46 @@
+{
+  "tag": "context_menu",
+  "name": "Namelist Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "send_im",
+      "attributes": {
+        "label": {
+          "source": "Send IM...",
+          "translation": "发送即时消息..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set...",
+          "translation": "添加到联系人分组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "offer_teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friend",
+      "attributes": {
+        "label": {
+          "source": "Remove Friends...",
+          "translation": "移除好友..."
+        }
+      }
+    }
+  ]
+}

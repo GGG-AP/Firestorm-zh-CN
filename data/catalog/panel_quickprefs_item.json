@@ -1,0 +1,82 @@
+{
+  "tag": "layout_panel",
+  "name": "option_layout_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "option_ordering_panel",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "option_inner_stack",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "option_panel_updown",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "remove_button",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Remove this control",
+                      "translation": "移除此控件"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "text_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "option_label",
+                  "body": [
+                    {
+                      "source": "\nControl Label:\n",
+                      "translation": "控件标签："
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "option_panel",
+              "children": [
+                {
+                  "tag": "radio_group",
+                  "name": "option_radio_control",
+                  "children": [
+                    {
+                      "tag": "radio_item",
+                      "name": "on",
+                      "attributes": {
+                        "label": {
+                          "source": "On",
+                          "translation": "开"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "radio_item",
+                      "name": "off",
+                      "attributes": {
+                        "label": {
+                          "source": "Off",
+                          "translation": "关"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "tag": "panel",
+  "name": "panel_fs_settings_sky_hbodies",
+  "attributes": {
+    "label": {
+      "source": "Sun & Moon",
+      "translation": "太阳 & 月亮"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "P_SM_Color",
+      "children": [
+        {
+          "tag": "text",
+          "name": "color_label",
+          "body": [
+            {
+              "source": "\n\t\t\t\tSun & Moon Color:\n\t\t\t",
+              "translation": "太阳 & 月亮颜色："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Sun_Setting",
+      "children": [
+        {
+          "tag": "text",
+          "name": "image_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage:\n\t\t\t",
+              "translation": "图像："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "sunbeacon",
+          "attributes": {
+            "label": {
+              "source": "Show Beacon",
+              "translation": "显示信标"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "glow_focus_label",
+          "body": [
+            {
+              "source": "\n\t\t\tGlow Focus:\n\t\t\t",
+              "translation": "光晕焦点："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "glow_size_label",
+          "body": [
+            {
+              "source": "\n\t\t\tGlow Size:\n\t\t\t",
+              "translation": "光晕大小："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "star_brightness_label",
+          "body": [
+            {
+              "source": "\n\t\t\tStar Brightness:\n\t\t\t",
+              "translation": "星星亮度："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "sun_scale_label",
+          "body": [
+            {
+              "source": "\n\t\t\tScale:\n\t\t\t",
+              "translation": "比例："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "sun_azimuth_label",
+          "body": [
+            {
+              "source": "\n\t\t\tAzimuth:\n\t\t\t",
+              "translation": "方位角："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "sun_elevation_label",
+          "body": [
+            {
+              "source": "\n\t\t\tElevation:\n\t\t\t",
+              "translation": "高度角："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Moon_Setting",
+      "children": [
+        {
+          "tag": "text",
+          "name": "moon_image_label",
+          "body": [
+            {
+              "source": "\n\t\t\tImage:\n\t\t\t",
+              "translation": "图像："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "moonbeacon",
+          "attributes": {
+            "label": {
+              "source": "Show Beacon",
+              "translation": "显示信标"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "moon_scale_label",
+          "body": [
+            {
+              "source": "\n\t\t\tScale:\n\t\t\t",
+              "translation": "缩放："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "brightness_label",
+          "body": [
+            {
+              "source": "\n\t\t\tBrightness:\n\t\t\t",
+              "translation": "亮度："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "moon_azimuth_label",
+          "body": [
+            {
+              "source": "\n\t\t\tAzimuth:\n\t\t\t",
+              "translation": "方位角："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "moon_elevation_label",
+          "body": [
+            {
+              "source": "\n\t\t\tElevation:\n\t\t\t",
+              "translation": "高度角："
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

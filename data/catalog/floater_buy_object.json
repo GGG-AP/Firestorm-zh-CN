@@ -1,0 +1,120 @@
+{
+  "tag": "floater",
+  "name": "contents",
+  "attributes": {
+    "title": {
+      "source": "Buy Copy of Object",
+      "translation": "购买物件副本"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "title_buy_text",
+      "body": [
+        {
+          "source": "\n        Buy\n    ",
+          "translation": "购买"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_buy_copy_text",
+      "body": [
+        {
+          "source": "\n        Buy a copy of\n    ",
+          "translation": "购买一份副本："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_copy_text",
+      "body": [
+        {
+          "source": "\n        (no copy)\n    ",
+          "translation": "（不可复制）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_modify_text",
+      "body": [
+        {
+          "source": "\n        (no modify)\n    ",
+          "translation": "（不可修改）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_transfer_text",
+      "body": [
+        {
+          "source": "\n        (no transfer)\n    ",
+          "translation": "（不可转让）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "multiple_selected",
+      "body": [
+        {
+          "source": "\n        Multiple selection\n    ",
+          "translation": "多选"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "contents_text",
+      "body": [
+        {
+          "source": "\n     Contains:\n    ",
+          "translation": "包含："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "buy_text",
+      "body": [
+        {
+          "source": "\nBuy for L$[AMOUNT] from:\n    ",
+          "translation": "购买价格 L$[AMOUNT]，卖方："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "buy_btn",
+      "attributes": {
+        "label": {
+          "source": "Buy",
+          "translation": "购买"
+        },
+        "label_selected": {
+          "source": "Buy",
+          "translation": "购买"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

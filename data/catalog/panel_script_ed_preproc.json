@@ -1,0 +1,450 @@
+{
+  "tag": "panel",
+  "name": "script panel",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "loading",
+      "body": [
+        {
+          "source": "\n    Loading...\n  ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "can_not_view",
+      "body": [
+        {
+          "source": "\n    You can not view or edit this script, since it has been set with restricted permissions. You need full permissions to view or edit a script inside an object.\n  ",
+          "translation": "此脚本被设置为受限权限，因此无法查看或编辑。要查看或编辑对象内的脚本，需要完整权限。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "public_objects_can_not_run",
+      "body": [
+        {
+          "source": "\n    Public Objects cannot run scripts\n  ",
+          "translation": "公共对象无法运行脚本"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "script_running",
+      "body": [
+        {
+          "source": "\n    Running\n  ",
+          "translation": "运行中"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n    Script: [NAME]\n  ",
+          "translation": "脚本：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "menu_bar",
+      "name": "script_menu",
+      "children": [
+        {
+          "tag": "menu",
+          "name": "File",
+          "attributes": {
+            "label": {
+              "source": "File",
+              "translation": "文件"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Save",
+              "attributes": {
+                "label": {
+                  "source": "Save",
+                  "translation": "保存"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Revert All Changes",
+              "attributes": {
+                "label": {
+                  "source": "Revert All Changes",
+                  "translation": "还原全部更改"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "LoadFromFile",
+              "attributes": {
+                "label": {
+                  "source": "Load from file...",
+                  "translation": "从文件加载..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "SaveToFile",
+              "attributes": {
+                "label": {
+                  "source": "Save to file...",
+                  "translation": "保存到文件..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "ScriptPrefs",
+              "attributes": {
+                "label": {
+                  "source": "Script Editor Preferences...",
+                  "translation": "脚本编辑器首选项..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Edit",
+          "attributes": {
+            "label": {
+              "source": "Edit",
+              "translation": "编辑"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Undo",
+              "attributes": {
+                "label": {
+                  "source": "Undo",
+                  "translation": "撤销"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Redo",
+              "attributes": {
+                "label": {
+                  "source": "Redo",
+                  "translation": "重做"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Cut",
+              "attributes": {
+                "label": {
+                  "source": "Cut",
+                  "translation": "剪切"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Copy",
+              "attributes": {
+                "label": {
+                  "source": "Copy",
+                  "translation": "复制"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Paste",
+              "attributes": {
+                "label": {
+                  "source": "Paste",
+                  "translation": "粘贴"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Select All",
+              "attributes": {
+                "label": {
+                  "source": "Select All",
+                  "translation": "全选"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Deselect",
+              "attributes": {
+                "label": {
+                  "source": "Deselect",
+                  "translation": "取消选择"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Search / Replace...",
+              "attributes": {
+                "label": {
+                  "source": "Search / Replace...",
+                  "translation": "查找 / 替换..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Go to line...",
+              "attributes": {
+                "label": {
+                  "source": "Go to line...",
+                  "translation": "转到行..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Help",
+          "attributes": {
+            "label": {
+              "source": "Help",
+              "translation": "帮助"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Help...",
+              "attributes": {
+                "label": {
+                  "source": "Help...",
+                  "translation": "帮助..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Keyword Help...",
+              "attributes": {
+                "label": {
+                  "source": "Keyword Help...",
+                  "translation": "关键字帮助..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Script Library",
+              "attributes": {
+                "label": {
+                  "source": "Script Library...",
+                  "translation": "脚本库..."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "script_editor_button_bar",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "script_editor_buttons_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "save_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Save script",
+                  "translation": "保存脚本"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Edit_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "External Script Editor",
+                  "translation": "外部脚本编辑器"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "load_disk_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Load a Script from your Hard Disk",
+                  "translation": "从硬盘加载脚本"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "save_disk_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Save a Script to your Hard Disk",
+                  "translation": "将脚本保存到硬盘"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "cut_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Cut",
+                  "translation": "剪切"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "copy_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Copy",
+                  "translation": "复制"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "paste_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Paste",
+                  "translation": "粘贴"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "undo_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Undo",
+                  "translation": "撤销"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "redo_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Redo",
+                  "translation": "重做"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "search_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Search/Replace",
+                  "translation": "查找/替换"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "prefs_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Script Editor Preferences",
+                  "translation": "脚本编辑器首选项"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "Tabset",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "Script",
+          "attributes": {
+            "label": {
+              "source": "Script",
+              "translation": "脚本"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "Preprocessed",
+          "attributes": {
+            "label": {
+              "source": "Preprocessed",
+              "translation": "预处理"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "Insert...",
+      "attributes": {
+        "label": {
+          "source": "Insert...",
+          "translation": "插入..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "edit_btn_2",
+      "attributes": {
+        "label": {
+          "source": "Edit...",
+          "translation": "编辑..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "save_btn_2",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        },
+        "label_selected": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    }
+  ]
+}

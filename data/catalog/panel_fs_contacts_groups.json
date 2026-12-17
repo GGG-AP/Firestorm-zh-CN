@@ -1,0 +1,114 @@
+{
+  "tag": "panel",
+  "name": "groups",
+  "children": [
+    {
+      "tag": "filter_editor",
+      "name": "group_filter_input",
+      "attributes": {
+        "label": {
+          "source": "Filter Groups",
+          "translation": "筛选群组"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "chat_btn",
+      "attributes": {
+        "label": {
+          "source": "IM/Call",
+          "translation": "私聊/通话"
+        },
+        "tool_tip": {
+          "source": "Open Instant Message session",
+          "translation": "打开即时消息会话"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "info_btn",
+      "attributes": {
+        "label": {
+          "source": "Profile",
+          "translation": "个人资料"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "titles_btn",
+      "attributes": {
+        "label": {
+          "source": "Group Titles",
+          "translation": "群组头衔"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "activate_btn",
+      "attributes": {
+        "label": {
+          "source": "Activate",
+          "translation": "启用"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "favorite_btn",
+      "attributes": {
+        "label": {
+          "source": "Pin",
+          "translation": "固定"
+        },
+        "tool_tip": {
+          "source": "Add or remove group from favorites",
+          "translation": "将群组加入收藏或从收藏中移除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "leave_btn",
+      "attributes": {
+        "label": {
+          "source": "Leave",
+          "translation": "退出"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "create_btn",
+      "attributes": {
+        "label": {
+          "source": "Create...",
+          "translation": "创建..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "search_btn",
+      "attributes": {
+        "label": {
+          "source": "Search...",
+          "translation": "搜索..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "invite_btn",
+      "attributes": {
+        "label": {
+          "source": "Invite...",
+          "translation": "邀请..."
+        }
+      }
+    }
+  ]
+}

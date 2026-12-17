@@ -1,0 +1,30 @@
+{
+  "tag": "panel",
+  "name": "presets_camera_pulldown",
+  "children": [
+    {
+      "tag": "text",
+      "name": "Camera Presets",
+      "body": [
+        {
+          "source": "\n      Camera Presets\n  ",
+          "translation": "相机预设"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "open_prefs_btn",
+      "attributes": {
+        "label": {
+          "source": "Open Camera Controls",
+          "translation": "打开相机控件"
+        },
+        "tool_tip": {
+          "source": "Bring up Camera Controls window",
+          "translation": "显示相机控件窗口"
+        }
+      }
+    }
+  ]
+}

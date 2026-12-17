@@ -1,0 +1,186 @@
+{
+  "tag": "floater",
+  "name": "gltf asset editor",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "main_layout",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "transforms_panel",
+          "children": [
+            {
+              "tag": "menu_button",
+              "name": "clipboard_pos_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Paste options",
+                  "translation": "粘贴选项"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label position",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Position (meters)",
+                  "translation": "位置（米）"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n                Position (m)\n            ",
+                  "translation": "位置 (m)"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Pos X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Pos Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Pos Z",
+              "attributes": {
+                "label": {
+                  "source": "Z",
+                  "translation": "Z"
+                }
+              }
+            },
+            {
+              "tag": "menu_button",
+              "name": "clipboard_size_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Paste options",
+                  "translation": "粘贴选项"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label size",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Size (meters)",
+                  "translation": "大小（米）"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n                Size (m)\n            ",
+                  "translation": "大小 (m)"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Scale X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Scale Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Scale Z",
+              "attributes": {
+                "label": {
+                  "source": "Z",
+                  "translation": "Z"
+                }
+              }
+            },
+            {
+              "tag": "menu_button",
+              "name": "clipboard_rot_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Paste options",
+                  "translation": "粘贴选项"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label rotation",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Rotation (degrees)",
+                  "translation": "旋转（度）"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n                Rotation (°)\n            ",
+                  "translation": "旋转 (°)"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Rot X",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Rot Y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Rot Z",
+              "attributes": {
+                "label": {
+                  "source": "Z",
+                  "translation": "Z"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

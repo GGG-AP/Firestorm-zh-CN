@@ -1,0 +1,26 @@
+{
+  "tag": "panel",
+  "name": "LLScrollingPanelParam",
+  "children": [
+    {
+      "tag": "text",
+      "name": "Loading...",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Loading...2",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    }
+  ]
+}

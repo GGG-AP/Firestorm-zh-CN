@@ -1,0 +1,10 @@
+{
+  "tag": "multi_floater",
+  "name": "script debug floater",
+  "attributes": {
+    "title": {
+      "source": "Script Warning/Error/Debug",
+      "translation": "脚本警告/错误/调试"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "tag": "panel",
+  "name": "panel_event_info",
+  "attributes": {
+    "title": {
+      "source": "Event",
+      "translation": "活动"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "none",
+      "body": [
+        {
+          "source": "\n        none\n    ",
+          "translation": "无"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "notify",
+      "body": [
+        {
+          "source": "\n        Notify\n    ",
+          "translation": "通知"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "dont_notify",
+      "body": [
+        {
+          "source": "\n        Don't Notify\n    ",
+          "translation": "不通知"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_name",
+      "body": [
+        {
+          "source": "\n        (none)\n    ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_category_label",
+      "body": [
+        {
+          "source": "\n        Type:\n    ",
+          "translation": "类型："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_category",
+      "body": [
+        {
+          "source": "\n        (none)\n    ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_mature_label",
+      "body": [
+        {
+          "source": "\n        Mature Content:\n    ",
+          "translation": "成人内容："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_mature_yes",
+      "body": [
+        {
+          "source": "\n        Yes\n    ",
+          "translation": "是"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_mature_no",
+      "body": [
+        {
+          "source": "\n        No\n    ",
+          "translation": "否"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_date_label",
+      "body": [
+        {
+          "source": "\n        Date:\n    ",
+          "translation": "日期："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_date",
+      "body": [
+        {
+          "source": "\n        (none)\n    ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_duration_label",
+      "body": [
+        {
+          "source": "\n        Event Duration:\n    ",
+          "translation": "活动时长："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_duration",
+      "body": [
+        {
+          "source": "\n        (none)\n    ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_runby_label",
+      "body": [
+        {
+          "source": "\n        Run By:\n    ",
+          "translation": "主办方："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_runby",
+      "body": [
+        {
+          "source": "\n        (none)\n    ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_location_label",
+      "body": [
+        {
+          "source": "\n        Location:\n    ",
+          "translation": "地点："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_location",
+      "body": [
+        {
+          "source": "\n        (none)\n    ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_cover_label",
+      "body": [
+        {
+          "source": "\n        Cover Charge:\n    ",
+          "translation": "入场费："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_cover",
+      "body": [
+        {
+          "source": "\n        (none)\n    ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "event_desc_label",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "teleport_btn",
+      "attributes": {
+        "label": {
+          "source": "Teleport",
+          "translation": "传送"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "map_btn",
+      "attributes": {
+        "label": {
+          "source": "Show on Map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "notify_btn",
+      "attributes": {
+        "label": {
+          "source": "Notify",
+          "translation": "通知"
+        }
+      }
+    }
+  ]
+}

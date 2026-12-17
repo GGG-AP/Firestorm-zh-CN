@@ -1,0 +1,56 @@
+{
+  "tag": "toolbar_view",
+  "name": "toolbar view",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "bottom_toolbar_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "bottom_toolbar_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "chat_bar_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "chat_bar_stand_fly_container_panel",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "chat_bar_stand_fly_stack",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "chat_bar_layout_panel",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "local_chat_button",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Shows/hides nearby chat window (CTRL+H)",
+                                  "translation": "显示/隐藏附近聊天窗口（CTRL+H）"
+                                },
+                                "label": {
+                                  "source": "Nearby Chat",
+                                  "translation": "附近聊天"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

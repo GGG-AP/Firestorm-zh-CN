@@ -1,0 +1,84 @@
+{
+  "tag": "panel",
+  "name": "Marketplace Panel",
+  "attributes": {
+    "label": {
+      "source": "Marketplace",
+      "translation": "市场"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "tool_panel",
+      "children": [
+        {
+          "tag": "menu_button",
+          "name": "sort_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "View/sort options",
+              "translation": "查看/排序选项"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "add_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Create a new listing folder",
+              "translation": "新建刊登文件夹"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "audit_btn",
+          "attributes": {
+            "label": {
+              "source": "Check for Errors",
+              "translation": "检查错误"
+            },
+            "tool_tip": {
+              "source": "Check your marketplace listings",
+              "translation": "检查市场刊登"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "tab_container_panel",
+      "children": [
+        {
+          "tag": "filter_editor",
+          "name": "filter_editor",
+          "attributes": {
+            "label": {
+              "source": "Filter Marketplace Listings",
+              "translation": "过滤市场刊登"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "marketplace_drop_zone",
+      "children": [
+        {
+          "tag": "text",
+          "name": "drop_zone_label",
+          "body": [
+            {
+              "source": "\n          Drop folders here to create new listings\n      ",
+              "translation": "将文件夹拖放到此处以创建新刊登"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

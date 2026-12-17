@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "radar",
+  "attributes": {
+    "title": {
+      "source": "Radar",
+      "translation": "雷达"
+    }
+  }
+}

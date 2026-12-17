@@ -1,0 +1,154 @@
+{
+  "tag": "panel",
+  "name": "edit_shape_panel",
+  "children": [
+    {
+      "tag": "string",
+      "name": "meters",
+      "body": [
+        {
+          "source": "Meters",
+          "translation": "米"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "feet",
+      "body": [
+        {
+          "source": "Feet",
+          "translation": "英尺"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "height",
+      "body": [
+        {
+          "source": "Height:",
+          "translation": "身高："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "height_value_label_color",
+      "body": [
+        {
+          "source": "White",
+          "translation": "白色"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "accordion_panel",
+      "attributes": {
+        "label": {
+          "source": "Shirt",
+          "translation": "衬衫"
+        }
+      },
+      "children": [
+        {
+          "tag": "accordion",
+          "name": "wearable_accordion",
+          "children": [
+            {
+              "tag": "accordion_tab",
+              "name": "shape_body_tab",
+              "attributes": {
+                "title": {
+                  "source": "Body",
+                  "translation": "身体"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "shape_head_tab",
+              "attributes": {
+                "title": {
+                  "source": "Head",
+                  "translation": "头部"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "shape_eyes_tab",
+              "attributes": {
+                "title": {
+                  "source": "Eyes",
+                  "translation": "眼睛"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "shape_ears_tab",
+              "attributes": {
+                "title": {
+                  "source": "Ears",
+                  "translation": "耳朵"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "shape_nose_tab",
+              "attributes": {
+                "title": {
+                  "source": "Nose",
+                  "translation": "鼻子"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "shape_mouth_tab",
+              "attributes": {
+                "title": {
+                  "source": "Mouth",
+                  "translation": "嘴巴"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "shape_chin_tab",
+              "attributes": {
+                "title": {
+                  "source": "Chin",
+                  "translation": "下巴"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "shape_torso_tab",
+              "attributes": {
+                "title": {
+                  "source": "Torso",
+                  "translation": "躯干"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "shape_legs_tab",
+              "attributes": {
+                "title": {
+                  "source": "Legs",
+                  "translation": "腿部"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

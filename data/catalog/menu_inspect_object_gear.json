@@ -1,0 +1,166 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Gear Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "touch",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "sit",
+      "attributes": {
+        "label": {
+          "source": "Sit",
+          "translation": "坐下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "buy",
+      "attributes": {
+        "label": {
+          "source": "Buy",
+          "translation": "购买"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "take",
+      "attributes": {
+        "label": {
+          "source": "Take",
+          "translation": "收回"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "take_copy",
+      "attributes": {
+        "label": {
+          "source": "Take Copy",
+          "translation": "收回副本"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "open",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "wear",
+      "attributes": {
+        "label": {
+          "source": "Wear",
+          "translation": "穿上"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add",
+      "attributes": {
+        "label": {
+          "source": "Add",
+          "translation": "添加"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "report",
+      "attributes": {
+        "label": {
+          "source": "Report",
+          "translation": "举报"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "block",
+      "attributes": {
+        "label": {
+          "source": "Block",
+          "translation": "屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "unblock",
+      "attributes": {
+        "label": {
+          "source": "Unblock",
+          "translation": "取消屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove",
+      "attributes": {
+        "label": {
+          "source": "Remove",
+          "translation": "移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "more_info",
+      "attributes": {
+        "label": {
+          "source": "More Info",
+          "translation": "更多信息"
+        }
+      }
+    }
+  ]
+}

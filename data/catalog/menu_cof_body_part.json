@@ -1,0 +1,36 @@
+{
+  "tag": "context_menu",
+  "name": "COF Body",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "replace",
+      "attributes": {
+        "label": {
+          "source": "Replace",
+          "translation": "替换"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "create_new",
+      "attributes": {
+        "label": {
+          "source": "Create New",
+          "translation": "新建"
+        }
+      }
+    }
+  ]
+}

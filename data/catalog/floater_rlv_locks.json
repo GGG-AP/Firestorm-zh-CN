@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "rlvLocks",
+  "attributes": {
+    "title": {
+      "source": "Active RLV Locks",
+      "translation": "活动的 RLV 锁定"
+    }
+  }
+}

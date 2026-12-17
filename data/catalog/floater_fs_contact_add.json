@@ -1,0 +1,102 @@
+{
+  "tag": "floater",
+  "name": "floater_fs_add_contact",
+  "attributes": {
+    "title": {
+      "source": "Add to Contact Set...",
+      "translation": "添加到联系人分组..."
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "no_sets",
+      "body": [
+        {
+          "source": "\n\t\tNo contact sets available.\n\t",
+          "translation": "没有可用的联系人分组。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "text_add_single",
+      "body": [
+        {
+          "source": "\n\t\tPlease select which contact set to add [NAME] to:\n\t",
+          "translation": "请选择要将 [NAME] 添加到哪个联系人分组："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "text_add_multiple",
+      "body": [
+        {
+          "source": "\n\t\tPlease select which contact set to add [COUNT] avatars to:\n\t",
+          "translation": "请选择要将 [COUNT] 个角色添加到哪个联系人分组："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_add",
+      "body": [
+        {
+          "source": "\n\t\tAdd to Contact Set...\n\t",
+          "translation": "添加到联系人分组..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "button_add",
+      "body": [
+        {
+          "source": "\n\t\tAdd to set\n\t",
+          "translation": "添加到分组"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_move",
+      "body": [
+        {
+          "source": "\n\t\tMove to Contact Set...\n\t",
+          "translation": "移动到联系人分组..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "button_move",
+      "body": [
+        {
+          "source": "\n\t\tMove to Set\n\t",
+          "translation": "移动到分组"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "add_btn",
+      "attributes": {
+        "label": {
+          "source": "Add to set",
+          "translation": "添加到分组"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

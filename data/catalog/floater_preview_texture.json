@@ -1,0 +1,164 @@
+{
+  "tag": "floater",
+  "name": "preview_texture",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n        Texture: [NAME]\n    ",
+          "translation": "纹理：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Copy",
+      "body": [
+        {
+          "source": "\n        Copy To Inventory\n    ",
+          "translation": "复制到物品栏"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "UploaderDateTime",
+      "body": [
+        {
+          "source": "\n        Uploaded by [UPLOADER] on [DATE_TIME]\n    ",
+          "translation": "由 [UPLOADER] 于 [DATE_TIME] 上传"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "desc txt",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "openprofile",
+      "attributes": {
+        "label": {
+          "source": "Profile",
+          "translation": "个人资料"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "dimensions_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "dimensions",
+          "body": [
+            {
+              "source": "\n\t\t\t[WIDTH]px x [HEIGHT]px\n\t\t",
+              "translation": "[WIDTH]像素 x [HEIGHT]像素"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "copyuuid",
+          "attributes": {
+            "label": {
+              "source": "UUID",
+              "translation": "UUID"
+            },
+            "tool_tip": {
+              "source": "Copy the UUID to the clipboard",
+              "translation": "将 UUID 复制到剪贴板"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "aspect_ratio",
+          "body": [
+            {
+              "source": "\n\t\t\tPreview aspect ratio\n\t\t",
+              "translation": "预览宽高比"
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "combo_aspect_ratio",
+          "attributes": {
+            "tool_tip": {
+              "source": "Preview at a fixed aspect ratio",
+              "translation": "以固定的宽高比预览"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "button_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "Keep",
+          "attributes": {
+            "label": {
+              "source": "OK",
+              "translation": "确定"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "Discard",
+          "attributes": {
+            "label": {
+              "source": "Discard",
+              "translation": "丢弃"
+            }
+          }
+        },
+        {
+          "tag": "flyout_button",
+          "name": "save_tex_btn",
+          "attributes": {
+            "label": {
+              "source": "Save...",
+              "translation": "保存..."
+            }
+          },
+          "children": [
+            {
+              "tag": "flyout_button.item",
+              "name": "save_item_tga",
+              "attributes": {
+                "label": {
+                  "source": "Save As TGA",
+                  "translation": "保存为 TGA"
+                }
+              }
+            },
+            {
+              "tag": "flyout_button.item",
+              "name": "save_item_png",
+              "attributes": {
+                "label": {
+                  "source": "Save As PNG",
+                  "translation": "保存为 PNG"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

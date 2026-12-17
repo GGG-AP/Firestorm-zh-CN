@@ -1,0 +1,234 @@
+{
+  "tag": "floater",
+  "name": "floater_placedetails",
+  "attributes": {
+    "title": {
+      "source": "Landmark",
+      "translation": "地标"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "title_place",
+      "body": [
+        {
+          "source": "\n\t\tPlace Details\n\t",
+          "translation": "位置详情"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_remote_place",
+      "body": [
+        {
+          "source": "\n\t\tPlace Details\n\t",
+          "translation": "位置详情"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_remote_place_detail",
+      "body": [
+        {
+          "source": "\n\t\tPlace Details: [NAME]\n\t",
+          "translation": "位置详情：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_landmark",
+      "body": [
+        {
+          "source": "\n\t\tLandmark\n\t",
+          "translation": "地标"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_landmark_detail",
+      "body": [
+        {
+          "source": "\n\t\tLandmark: [NAME]\n\t",
+          "translation": "地标：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_create_landmark",
+      "body": [
+        {
+          "source": "\n\t\tCreate Landmark\n\t",
+          "translation": "创建地标"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_teleport_history_item",
+      "body": [
+        {
+          "source": "\n\t\tTeleport History Details: [NAME]\n\t",
+          "translation": "传送历史详情：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "button_panel",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "bottom_bar_ls0",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "lp1",
+              "children": [
+                {
+                  "tag": "layout_stack",
+                  "name": "bottom_bar_ls1",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "teleport_btn_lp",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "teleport_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Teleport",
+                              "translation": "传送"
+                            },
+                            "tool_tip": {
+                              "source": "Teleport to the selected area",
+                              "translation": "传送到所选区域"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "map_btn_lp",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "map_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Map",
+                              "translation": "地图"
+                            },
+                            "tool_tip": {
+                              "source": "Show the corresponding area on the World Map",
+                              "translation": "在世界地图上显示相应区域"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "overflow_btn_lp",
+                      "children": [
+                        {
+                          "tag": "menu_button",
+                          "name": "overflow_btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Show additional options",
+                              "translation": "显示更多选项"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_stack",
+          "name": "bottom_bar_ls1",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "lp2",
+              "children": [
+                {
+                  "tag": "layout_stack",
+                  "name": "bottom_bar_close_ls3",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "close_btn_lp",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "close_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Close",
+                              "translation": "关闭"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_stack",
+          "name": "bottom_bar_ls2",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "save_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "save_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Save",
+                      "translation": "保存"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "cancel_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "cancel_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Cancel",
+                      "translation": "取消"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Sort Outfit",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "expand",
+      "attributes": {
+        "label": {
+          "source": "Expand all folders",
+          "translation": "展开所有文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "collapse",
+      "attributes": {
+        "label": {
+          "source": "Collapse all folders",
+          "translation": "收起所有文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_alphabetical",
+      "attributes": {
+        "label": {
+          "source": "Sort alphabetically",
+          "translation": "按字母顺序排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_newest_first",
+      "attributes": {
+        "label": {
+          "source": "Sort newest first",
+          "translation": "最新优先"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_favorites_to_top",
+      "attributes": {
+        "label": {
+          "source": "Sort favorites to top",
+          "translation": "收藏置顶"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_entire_outfit_in_search",
+      "attributes": {
+        "label": {
+          "source": "Show entire outfit in search",
+          "translation": "在搜索中显示完整装束"
+        }
+      }
+    }
+  ]
+}

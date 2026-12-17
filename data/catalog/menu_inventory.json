@@ -1,0 +1,1398 @@
+{
+  "tag": "menu",
+  "name": "Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Task Open",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Task Play",
+      "attributes": {
+        "label": {
+          "source": "Play",
+          "translation": "播放"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Task Properties",
+      "attributes": {
+        "label": {
+          "source": "Properties",
+          "translation": "属性"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Task Rename",
+      "attributes": {
+        "label": {
+          "source": "Rename",
+          "translation": "重命名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Task Remove",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Empty Trash",
+      "attributes": {
+        "label": {
+          "source": "Empty Trash",
+          "translation": "清空回收站"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Empty Lost And Found",
+      "attributes": {
+        "label": {
+          "source": "Empty Lost And Found",
+          "translation": "清空失物招领"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Folder",
+      "attributes": {
+        "label": {
+          "source": "New Folder",
+          "translation": "新建文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Listing Folder",
+      "attributes": {
+        "label": {
+          "source": "New Folder",
+          "translation": "新建文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Outfit Folder",
+      "attributes": {
+        "label": {
+          "source": "New Folder",
+          "translation": "新建文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Outfit",
+      "attributes": {
+        "label": {
+          "source": "New Outfit",
+          "translation": "新装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Script",
+      "attributes": {
+        "label": {
+          "source": "New Script",
+          "translation": "新建脚本"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Note",
+      "attributes": {
+        "label": {
+          "source": "New Notecard",
+          "translation": "新建记事卡"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Gesture",
+      "attributes": {
+        "label": {
+          "source": "New Gesture",
+          "translation": "新建手势"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Material",
+      "attributes": {
+        "label": {
+          "source": "New Material",
+          "translation": "新建材质"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "New Clothes",
+      "attributes": {
+        "label": {
+          "source": "New Clothes",
+          "translation": "新建服装"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "New Shirt",
+          "attributes": {
+            "label": {
+              "source": "New Shirt",
+              "translation": "新建衬衫"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Pants",
+          "attributes": {
+            "label": {
+              "source": "New Pants",
+              "translation": "新建裤子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Shoes",
+          "attributes": {
+            "label": {
+              "source": "New Shoes",
+              "translation": "新建鞋子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Socks",
+          "attributes": {
+            "label": {
+              "source": "New Socks",
+              "translation": "新建袜子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Jacket",
+          "attributes": {
+            "label": {
+              "source": "New Jacket",
+              "translation": "新建夹克"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Skirt",
+          "attributes": {
+            "label": {
+              "source": "New Skirt",
+              "translation": "新建裙子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Gloves",
+          "attributes": {
+            "label": {
+              "source": "New Gloves",
+              "translation": "新手套"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Undershirt",
+          "attributes": {
+            "label": {
+              "source": "New Undershirt",
+              "translation": "新内衣"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Underpants",
+          "attributes": {
+            "label": {
+              "source": "New Underpants",
+              "translation": "新内裤"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Alpha Mask",
+          "attributes": {
+            "label": {
+              "source": "New Alpha Mask",
+              "translation": "新 Alpha 遮罩"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Tattoo",
+          "attributes": {
+            "label": {
+              "source": "New Tattoo",
+              "translation": "新纹身"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Universal",
+          "attributes": {
+            "label": {
+              "source": "New Universal",
+              "translation": "新通用"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Physics",
+          "attributes": {
+            "label": {
+              "source": "New Physics",
+              "translation": "新物理"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "New Body Parts",
+      "attributes": {
+        "label": {
+          "source": "New Body Parts",
+          "translation": "新身体部位"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "New Shape",
+          "attributes": {
+            "label": {
+              "source": "New Shape",
+              "translation": "新身形"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Skin",
+          "attributes": {
+            "label": {
+              "source": "New Skin",
+              "translation": "新皮肤"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Hair",
+          "attributes": {
+            "label": {
+              "source": "New Hair",
+              "translation": "新头发"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Eyes",
+          "attributes": {
+            "label": {
+              "source": "New Eyes",
+              "translation": "新眼睛"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "New Settings",
+      "attributes": {
+        "label": {
+          "source": "New Settings",
+          "translation": "新设置"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "New Sky",
+          "attributes": {
+            "label": {
+              "source": "New Sky",
+              "translation": "新天空"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Water",
+          "attributes": {
+            "label": {
+              "source": "New Water",
+              "translation": "新水面"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Day Cycle",
+          "attributes": {
+            "label": {
+              "source": "New Day Cycle",
+              "translation": "新昼夜循环"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "upload_def",
+      "attributes": {
+        "label": {
+          "source": "Use as default for",
+          "translation": "设为以下内容的默认项"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "Image uploads",
+          "attributes": {
+            "label": {
+              "source": "Image uploads",
+              "translation": "图像上传"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Sound uploads",
+          "attributes": {
+            "label": {
+              "source": "Sound uploads",
+              "translation": "声音上传"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Animation uploads",
+          "attributes": {
+            "label": {
+              "source": "Animation uploads",
+              "translation": "动画上传"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Model uploads",
+          "attributes": {
+            "label": {
+              "source": "Model uploads",
+              "translation": "模型上传"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "PBR uploads",
+          "attributes": {
+            "label": {
+              "source": "PBR material uploads",
+              "translation": "PBR 材质上传"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Change Type",
+      "attributes": {
+        "label": {
+          "source": "Change Type",
+          "translation": "更改类型"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Default",
+          "attributes": {
+            "label": {
+              "source": "Default",
+              "translation": "默认"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Gloves",
+          "attributes": {
+            "label": {
+              "source": "Gloves",
+              "translation": "手套"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Jacket",
+          "attributes": {
+            "label": {
+              "source": "Jacket",
+              "translation": "夹克"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Pants",
+          "attributes": {
+            "label": {
+              "source": "Pants",
+              "translation": "裤子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Shape",
+          "attributes": {
+            "label": {
+              "source": "Shape",
+              "translation": "身形"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Shoes",
+          "attributes": {
+            "label": {
+              "source": "Shoes",
+              "translation": "鞋子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Shirt",
+          "attributes": {
+            "label": {
+              "source": "Shirt",
+              "translation": "衬衫"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Skirt",
+          "attributes": {
+            "label": {
+              "source": "Skirt",
+              "translation": "裙子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Underpants",
+          "attributes": {
+            "label": {
+              "source": "Underpants",
+              "translation": "内裤"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Undershirt",
+          "attributes": {
+            "label": {
+              "source": "Undershirt",
+              "translation": "内衣"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Landmark Open",
+      "attributes": {
+        "label": {
+          "source": "Teleport",
+          "translation": "传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Animation Open",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Sound Open",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Replace Outfit",
+      "attributes": {
+        "label": {
+          "source": "Replace Current Outfit",
+          "translation": "替换当前装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add To Outfit",
+      "attributes": {
+        "label": {
+          "source": "Add To Current Outfit",
+          "translation": "添加到当前装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Wear Items",
+      "attributes": {
+        "label": {
+          "source": "Wear Items",
+          "translation": "穿上物品"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Remove From Outfit",
+      "attributes": {
+        "label": {
+          "source": "Remove From Current Outfit",
+          "translation": "从当前装扮中移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy outfit list to clipboard",
+      "attributes": {
+        "label": {
+          "source": "Copy outfit list to clipboard",
+          "translation": "复制装扮列表到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Find Original",
+      "attributes": {
+        "label": {
+          "source": "Find Original",
+          "translation": "查找原件"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Purge Item",
+      "attributes": {
+        "label": {
+          "source": "Purge Item",
+          "translation": "清除物品"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Restore Item",
+      "attributes": {
+        "label": {
+          "source": "Restore Item",
+          "translation": "恢复物品"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Open",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Open Original",
+      "attributes": {
+        "label": {
+          "source": "Open Original",
+          "translation": "打开原件"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Properties",
+      "attributes": {
+        "label": {
+          "source": "Properties",
+          "translation": "属性"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Rename",
+      "attributes": {
+        "label": {
+          "source": "Rename",
+          "translation": "重命名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "thumbnail",
+      "attributes": {
+        "label": {
+          "source": "Image...",
+          "translation": "图像..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "ProtectFolder",
+      "attributes": {
+        "label": {
+          "source": "Protect",
+          "translation": "保护"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "UnprotectFolder",
+      "attributes": {
+        "label": {
+          "source": "Unprotect",
+          "translation": "取消保护"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "ReloadFolder",
+      "attributes": {
+        "label": {
+          "source": "Reload Folder",
+          "translation": "重新加载文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy Asset UUID",
+      "attributes": {
+        "label": {
+          "source": "Copy Asset UUID",
+          "translation": "复制资源 UUID"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy UUID",
+      "attributes": {
+        "label": {
+          "source": "Copy UUID",
+          "translation": "复制 UUID"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Restore to Last Position",
+      "attributes": {
+        "label": {
+          "source": "Restore to Last Position",
+          "translation": "恢复到最后位置"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Show in Main Panel",
+      "attributes": {
+        "label": {
+          "source": "Show in Main View",
+          "translation": "在主视图中显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Show in new Window",
+      "attributes": {
+        "label": {
+          "source": "Show in new Window",
+          "translation": "在新窗口中显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "open_in_current_window",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "open_in_new_window",
+      "attributes": {
+        "label": {
+          "source": "Open in new window",
+          "translation": "在新窗口中打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy Name",
+      "attributes": {
+        "label": {
+          "source": "Copy Name",
+          "translation": "复制名称"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Cut",
+      "attributes": {
+        "label": {
+          "source": "Cut",
+          "translation": "剪切"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Paste As Link",
+      "attributes": {
+        "label": {
+          "source": "Paste As Link",
+          "translation": "粘贴为链接"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Find Links",
+      "attributes": {
+        "label": {
+          "source": "Find All Links",
+          "translation": "查找所有链接"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Replace Links",
+      "attributes": {
+        "label": {
+          "source": "Replace Links",
+          "translation": "替换链接"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Cleanup broken Links",
+      "attributes": {
+        "label": {
+          "source": "Cleanup broken Links",
+          "translation": "清理失效链接"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Move to Default Folder",
+      "attributes": {
+        "label": {
+          "source": "Move to Default Folder",
+          "translation": "移至默认文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Move to Lost And Found",
+      "attributes": {
+        "label": {
+          "source": "Move to Lost And Found",
+          "translation": "移至“失物招领”"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Delete System Folder",
+      "attributes": {
+        "label": {
+          "source": "Delete System Folder",
+          "translation": "删除系统文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New folder from selected",
+      "attributes": {
+        "label": {
+          "source": "Create Folder From Selected",
+          "translation": "从所选项创建文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Ungroup folder items",
+      "attributes": {
+        "label": {
+          "source": "Ungroup Folder Items",
+          "translation": "取消文件夹项分组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Favorites",
+      "attributes": {
+        "label": {
+          "source": "Add to Favorites",
+          "translation": "添加到收藏夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Remove from Favorites",
+      "attributes": {
+        "label": {
+          "source": "Remove from Favorites",
+          "translation": "从收藏夹中移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Conference Chat Folder",
+      "attributes": {
+        "label": {
+          "source": "Start Conference Chat",
+          "translation": "发起会议聊天"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Sound Play",
+      "attributes": {
+        "label": {
+          "source": "Play",
+          "translation": "播放"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl",
+          "translation": "复制 SLurl"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "About Landmark",
+      "attributes": {
+        "label": {
+          "source": "About Landmark",
+          "translation": "地标信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_on_map",
+      "attributes": {
+        "label": {
+          "source": "Show on Map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Animation Play",
+      "attributes": {
+        "label": {
+          "source": "Play Inworld",
+          "translation": "在虚拟世界中播放"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Animation Audition",
+      "attributes": {
+        "label": {
+          "source": "Play Locally",
+          "translation": "在本地播放"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Send Instant Message",
+      "attributes": {
+        "label": {
+          "source": "Send Instant Message",
+          "translation": "发送即时消息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Offer Teleport...",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport...",
+          "translation": "发送传送邀请..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Request Teleport...",
+      "attributes": {
+        "label": {
+          "source": "Request Teleport...",
+          "translation": "请求传送..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Conference Chat",
+      "attributes": {
+        "label": {
+          "source": "Start Conference Chat",
+          "translation": "发起会议聊天"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "PlayGesture",
+      "attributes": {
+        "label": {
+          "source": "Play",
+          "translation": "播放"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Activate",
+      "attributes": {
+        "label": {
+          "source": "Activate",
+          "translation": "激活"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Deactivate",
+      "attributes": {
+        "label": {
+          "source": "Deactivate",
+          "translation": "停用"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Save As",
+      "attributes": {
+        "label": {
+          "source": "Save As",
+          "translation": "另存为"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Save Selected As",
+      "attributes": {
+        "label": {
+          "source": "Save to",
+          "translation": "保存到"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Wearable And Object Wear",
+      "attributes": {
+        "label": {
+          "source": "Wear",
+          "translation": "穿上"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Wearable Add",
+      "attributes": {
+        "label": {
+          "source": "Add",
+          "translation": "添加"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "Attach To",
+      "attributes": {
+        "label": {
+          "source": "Attach To",
+          "translation": "附加到"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "Attach To HUD",
+      "attributes": {
+        "label": {
+          "source": "Attach To HUD",
+          "translation": "附加到 HUD"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Attachment Touch",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Wearable Edit",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Texture Refresh Attachment",
+      "attributes": {
+        "label": {
+          "source": "Texture Refresh",
+          "translation": "刷新纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Detach From Yourself",
+      "attributes": {
+        "label": {
+          "source": "Detach From Yourself",
+          "translation": "从自身卸下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Take Off",
+      "attributes": {
+        "label": {
+          "source": "Take Off",
+          "translation": "脱下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Settings Apply Local",
+      "attributes": {
+        "label": {
+          "source": "Apply Only To Myself",
+          "translation": "仅应用到我自己"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Settings Apply Parcel",
+      "attributes": {
+        "label": {
+          "source": "Apply To Parcel",
+          "translation": "应用到地块"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "Marketplace",
+      "attributes": {
+        "label": {
+          "source": "Marketplace",
+          "translation": "Marketplace"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Create Listing",
+          "attributes": {
+            "label": {
+              "source": "Create listing",
+              "translation": "创建商品刊登"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Associate Listing",
+          "attributes": {
+            "label": {
+              "source": "Associate listing",
+              "translation": "关联商品刊登"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Get Listing",
+          "attributes": {
+            "label": {
+              "source": "Get (Refresh) listing",
+              "translation": "获取（刷新）商品刊登"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Check Listing",
+          "attributes": {
+            "label": {
+              "source": "Check for errors",
+              "translation": "检查错误"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Edit Listing",
+          "attributes": {
+            "label": {
+              "source": "Edit listing",
+              "translation": "编辑商品刊登"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace List",
+          "attributes": {
+            "label": {
+              "source": "List",
+              "translation": "上架"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Unlist",
+          "attributes": {
+            "label": {
+              "source": "Unlist",
+              "translation": "下架"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Activate",
+          "attributes": {
+            "label": {
+              "source": "Activate",
+              "translation": "启用"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Deactivate",
+          "attributes": {
+            "label": {
+              "source": "Deactivate",
+              "translation": "停用"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Copy",
+          "attributes": {
+            "label": {
+              "source": "Copy to Marketplace Listings",
+              "translation": "复制到 Marketplace 商品刊登"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Marketplace Move",
+          "attributes": {
+            "label": {
+              "source": "Move to Marketplace Listings",
+              "translation": "移动到 Marketplace 商品刊登"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "--no options--",
+      "attributes": {
+        "label": {
+          "source": "--no options--",
+          "translation": "--无选项--"
+        }
+      }
+    }
+  ]
+}

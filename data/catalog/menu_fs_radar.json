@@ -1,0 +1,400 @@
+{
+  "tag": "context_menu",
+  "name": "Avatar Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "View Profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add Friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set",
+          "translation": "添加到联系人分组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Remove Friend",
+      "attributes": {
+        "label": {
+          "source": "Remove Friend",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "IM",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "私聊"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Call",
+      "attributes": {
+        "label": {
+          "source": "Call",
+          "translation": "呼叫"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Track",
+      "attributes": {
+        "label": {
+          "source": "Track",
+          "translation": "追踪"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "FaceTowards",
+      "attributes": {
+        "label": {
+          "source": "Face towards avatar",
+          "translation": "面向该角色"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "MarkAvatar",
+      "attributes": {
+        "label": {
+          "source": "Mark...",
+          "translation": "标记..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "MarkRed",
+          "attributes": {
+            "label": {
+              "source": "Red",
+              "translation": "红色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkGreen",
+          "attributes": {
+            "label": {
+              "source": "Green",
+              "translation": "绿色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkBlue",
+          "attributes": {
+            "label": {
+              "source": "Blue",
+              "translation": "蓝色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkPurple",
+          "attributes": {
+            "label": {
+              "source": "Purple",
+              "translation": "紫色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkYellow",
+          "attributes": {
+            "label": {
+              "source": "Yellow",
+              "translation": "黄色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Clear Mark",
+          "attributes": {
+            "label": {
+              "source": "Clear Mark(s)",
+              "translation": "清除标记"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Clear Marks",
+          "attributes": {
+            "label": {
+              "source": "Clear all Marks",
+              "translation": "清除所有标记"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "付款"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "request_teleport",
+      "attributes": {
+        "label": {
+          "source": "Request Teleport",
+          "translation": "请求传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport_to",
+      "attributes": {
+        "label": {
+          "source": "Teleport To",
+          "translation": "传送到对方位置"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "GroupInvite",
+      "attributes": {
+        "label": {
+          "source": "Invite To Group",
+          "translation": "邀请加入群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "ScriptInfo",
+      "attributes": {
+        "label": {
+          "source": "Get Script Info",
+          "translation": "获取脚本信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "chat_history",
+      "attributes": {
+        "label": {
+          "source": "View chat transcripts...",
+          "translation": "查看聊天记录..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Block/Unblock",
+      "attributes": {
+        "label": {
+          "source": "Block/Unblock",
+          "translation": "屏蔽/取消屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "report",
+      "attributes": {
+        "label": {
+          "source": "Report",
+          "translation": "举报"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "freeze",
+      "attributes": {
+        "label": {
+          "source": "Freeze",
+          "translation": "冻结"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "eject",
+      "attributes": {
+        "label": {
+          "source": "Parcel Eject",
+          "translation": "从地块逐出"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "kick",
+      "attributes": {
+        "label": {
+          "source": "Estate Kick",
+          "translation": "从区域逐出"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport_home",
+      "attributes": {
+        "label": {
+          "source": "Estate Teleport Home",
+          "translation": "送回区域主页"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "estate_ban",
+      "attributes": {
+        "label": {
+          "source": "Estate Ban",
+          "translation": "禁止进入区域"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "derender",
+      "attributes": {
+        "label": {
+          "source": "Derender",
+          "translation": "不渲染"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "derender_permanent",
+      "attributes": {
+        "label": {
+          "source": "Derender & Blacklist",
+          "translation": "不渲染并加入 & 黑名单"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "render_settings",
+      "attributes": {
+        "label": {
+          "source": "Render Settings",
+          "translation": "渲染设置"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "av_render_normal",
+          "attributes": {
+            "label": {
+              "source": "Render Normally",
+              "translation": "正常渲染"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "av_render_never",
+          "attributes": {
+            "label": {
+              "source": "Do Not Render",
+              "translation": "不渲染"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "av_render_always",
+          "attributes": {
+            "label": {
+              "source": "Render Fully",
+              "translation": "完全渲染"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

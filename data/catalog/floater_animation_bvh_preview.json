@@ -1,0 +1,1014 @@
+{
+  "tag": "floater",
+  "name": "Animation Preview",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "failed_to_initialize",
+      "body": [
+        {
+          "source": "\n        Failed to initialize motion\n    ",
+          "translation": "动作初始化失败"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "anim_too_long",
+      "body": [
+        {
+          "source": "\n        Animation file is [LENGTH] seconds in length.\nMaximum animation length is [MAX_LENGTH] seconds.\n    ",
+          "translation": "动画文件长度为 [LENGTH] 秒。\n动画最大长度为 [MAX_LENGTH] 秒。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "failed_file_read",
+      "body": [
+        {
+          "source": "\n        Unable to read animation file.\n[STATUS]\n    ",
+          "translation": "无法读取动画文件。\n[STATUS]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_OK",
+      "body": [
+        {
+          "source": "\n        Ok\n    ",
+          "translation": "确定"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_EOF",
+      "body": [
+        {
+          "source": "\n        Premature end of file.\n    ",
+          "translation": "文件意外结束。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_CONSTRAINT",
+      "body": [
+        {
+          "source": "\n        Cannot read constraint definition.\n    ",
+          "translation": "无法读取约束定义。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_FILE",
+      "body": [
+        {
+          "source": "\n        Cannot open BVH file.\n    ",
+          "translation": "无法打开 BVH 文件。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_HIER",
+      "body": [
+        {
+          "source": "\n        Invalid HIERARCHY header.\n    ",
+          "translation": "HIERARCHY 标头无效。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_JOINT",
+      "body": [
+        {
+          "source": "\n        Cannot find ROOT or JOINT.\n    ",
+          "translation": "找不到 ROOT 或 JOINT。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_NAME",
+      "body": [
+        {
+          "source": "\n        Cannot get JOINT name.\n    ",
+          "translation": "无法获取 JOINT 名称。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_OFFSET",
+      "body": [
+        {
+          "source": "\n        Cannot find OFFSET.\n    ",
+          "translation": "找不到 OFFSET。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_CHANNELS",
+      "body": [
+        {
+          "source": "\n        Cannot find CHANNELS.\n    ",
+          "translation": "找不到 CHANNELS。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_ROTATION",
+      "body": [
+        {
+          "source": "\n        Cannot get rotation order.\n    ",
+          "translation": "无法获取旋转顺序。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_AXIS",
+      "body": [
+        {
+          "source": "\n        Cannot get rotation axis.\n    ",
+          "translation": "无法获取旋转轴。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_MOTION",
+      "body": [
+        {
+          "source": "\n        Cannot find MOTION.\n    ",
+          "translation": "找不到 MOTION。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_FRAMES",
+      "body": [
+        {
+          "source": "\n        Cannot get number of frames.\n    ",
+          "translation": "无法获取帧数。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_FRAME_TIME",
+      "body": [
+        {
+          "source": "\n        Cannot get frame time.\n    ",
+          "translation": "无法获取帧时间。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_POS",
+      "body": [
+        {
+          "source": "\n        Cannot get position values.\n    ",
+          "translation": "无法获取位置值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_ROT",
+      "body": [
+        {
+          "source": "\n        Cannot get rotation values.\n    ",
+          "translation": "无法获取旋转值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_FILE",
+      "body": [
+        {
+          "source": "\n        Cannot open translation file.\n    ",
+          "translation": "无法打开转换文件。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_HEADER",
+      "body": [
+        {
+          "source": "\n        Cannot read translation header.\n    ",
+          "translation": "无法读取转换标头。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_NAME",
+      "body": [
+        {
+          "source": "\n        Cannot read translation names.\n    ",
+          "translation": "无法读取转换名称。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_IGNORE",
+      "body": [
+        {
+          "source": "\n        Cannot read translation ignore value.\n    ",
+          "translation": "无法读取转换忽略值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_RELATIVE",
+      "body": [
+        {
+          "source": "\n        Cannot read translation relative value.\n    ",
+          "translation": "无法读取转换相对值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_OUTNAME",
+      "body": [
+        {
+          "source": "\n        Cannot read translation outname value.\n    ",
+          "translation": "无法读取转换输出名称值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_MATRIX",
+      "body": [
+        {
+          "source": "\n        Cannot read translation matrix.\n    ",
+          "translation": "无法读取转换矩阵。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_MERGECHILD",
+      "body": [
+        {
+          "source": "\n        Cannot get mergechild name.\n    ",
+          "translation": "无法获取合并子项名称。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_MERGEPARENT",
+      "body": [
+        {
+          "source": "\n        Cannot get mergeparent name.\n    ",
+          "translation": "无法获取合并父项名称。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_PRIORITY",
+      "body": [
+        {
+          "source": "\n        Cannot get priority value.\n    ",
+          "translation": "无法获取优先级。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_LOOP",
+      "body": [
+        {
+          "source": "\n        Cannot get loop value.\n    ",
+          "translation": "无法获取循环值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_EASEIN",
+      "body": [
+        {
+          "source": "\n        Cannot get easeIn values.\n    ",
+          "translation": "无法获取缓入值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_EASEOUT",
+      "body": [
+        {
+          "source": "\n        Cannot get easeOut values.\n    ",
+          "translation": "无法获取缓出值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_HAND",
+      "body": [
+        {
+          "source": "\n        Cannot get hand morph value.\n    ",
+          "translation": "无法获取手部形态值。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_NO_XLT_EMOTE",
+      "body": [
+        {
+          "source": "\n        Cannot read emote name.\n    ",
+          "translation": "无法读取表情名称。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "E_ST_BAD_ROOT",
+      "body": [
+        {
+          "source": "\n        Incorrect root joint name, use \"hip\".\n    ",
+          "translation": "根关节名称不正确，请使用“hip”。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "FS_report_frames",
+      "body": [
+        {
+          "source": "\n        [F] frm.  [S] s. [FPS] FPS\n    ",
+          "translation": "[F] 帧  [S] 秒  [FPS] FPS"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "name_label",
+      "body": [
+        {
+          "source": "\n        Name:\n    ",
+          "translation": "名称："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "description_label",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "priority",
+      "attributes": {
+        "label": {
+          "source": "Priority",
+          "translation": "优先级"
+        },
+        "tool_tip": {
+          "source": "Controls which other animations can be overridden by this animation",
+          "translation": "控制此动画可覆盖哪些其他动画"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "loop_check",
+      "attributes": {
+        "label": {
+          "source": "Loop",
+          "translation": "循环"
+        },
+        "tool_tip": {
+          "source": "Makes this animation loop",
+          "translation": "使此动画循环播放"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "frames_label",
+      "body": [
+        {
+          "source": "\n       300 frm. 30 s. 10 FPS\n    ",
+          "translation": "300 帧 30 秒 10 FPS"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "loop_in_point",
+      "attributes": {
+        "label": {
+          "source": "In (%)",
+          "translation": "入 (%)"
+        },
+        "tool_tip": {
+          "source": "Sets point in animation that looping returns to",
+          "translation": "设置循环返回的动画位置"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "loop_out_point",
+      "attributes": {
+        "label": {
+          "source": "Out (%)",
+          "translation": "出 (%)"
+        },
+        "tool_tip": {
+          "source": "Sets point in animation that ends a loop",
+          "translation": "设置循环结束的动画位置"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "loop_in_frames",
+      "attributes": {
+        "label": {
+          "source": "In (frm)",
+          "translation": "入（帧）"
+        },
+        "tool_tip": {
+          "source": "Sets point in animation that looping returns to, in frames",
+          "translation": "设置循环返回的动画位置（以帧为单位）"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "loop_out_frames",
+      "attributes": {
+        "label": {
+          "source": "Out (frm)",
+          "translation": "出（帧）"
+        },
+        "tool_tip": {
+          "source": "Sets point in animation that ends a loop, in frames",
+          "translation": "设置循环结束的动画位置（以帧为单位）"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "hand_label",
+      "body": [
+        {
+          "source": "\n        Hand Pose\n    ",
+          "translation": "手部姿势"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "hand_pose_combo",
+      "attributes": {
+        "tool_tip": {
+          "source": "Controls what hands do during animation",
+          "translation": "控制动画播放时手部的姿势"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "Spread",
+          "attributes": {
+            "label": {
+              "source": "Spread",
+              "translation": "张开"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Relaxed",
+          "attributes": {
+            "label": {
+              "source": "Relaxed",
+              "translation": "放松"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "PointBoth",
+          "attributes": {
+            "label": {
+              "source": "Point Both",
+              "translation": "双手伸出指头"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Fist",
+          "attributes": {
+            "label": {
+              "source": "Fist",
+              "translation": "拳头"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "RelaxedLeft",
+          "attributes": {
+            "label": {
+              "source": "Relaxed Left",
+              "translation": "左手放松"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "PointLeft",
+          "attributes": {
+            "label": {
+              "source": "Point Left",
+              "translation": "左手食指"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "FistLeft",
+          "attributes": {
+            "label": {
+              "source": "Fist Left",
+              "translation": "左手握拳"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "RelaxedRight",
+          "attributes": {
+            "label": {
+              "source": "Relaxed Right",
+              "translation": "右手放松"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "PointRight",
+          "attributes": {
+            "label": {
+              "source": "Point Right",
+              "translation": "右手食指"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "FistRight",
+          "attributes": {
+            "label": {
+              "source": "Fist Right",
+              "translation": "右手握拳"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "SaluteRight",
+          "attributes": {
+            "label": {
+              "source": "Salute Right",
+              "translation": "右手敬礼"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Typing",
+          "attributes": {
+            "label": {
+              "source": "Typing",
+              "translation": "打字"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "PeaceRight",
+          "attributes": {
+            "label": {
+              "source": "Peace Right",
+              "translation": "右手比出胜利手势"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "emote_label",
+      "body": [
+        {
+          "source": "\n        Expression\n    ",
+          "translation": "表情"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "emote_combo",
+      "attributes": {
+        "tool_tip": {
+          "source": "Controls what face does during animation",
+          "translation": "控制动画播放时的面部表情"
+        }
+      },
+      "children": [
+        {
+          "tag": "item",
+          "name": "[None]",
+          "attributes": {
+            "label": {
+              "source": "(None)",
+              "translation": "（无）"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Aaaaah",
+          "attributes": {
+            "label": {
+              "source": "Aaaaah",
+              "translation": "啊——"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Afraid",
+          "attributes": {
+            "label": {
+              "source": "Afraid",
+              "translation": "害怕"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Angry",
+          "attributes": {
+            "label": {
+              "source": "Angry",
+              "translation": "生气"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "BigSmile",
+          "attributes": {
+            "label": {
+              "source": "Big Smile",
+              "translation": "大笑"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Bored",
+          "attributes": {
+            "label": {
+              "source": "Bored",
+              "translation": "无聊"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Cry",
+          "attributes": {
+            "label": {
+              "source": "Cry",
+              "translation": "哭泣"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Disdain",
+          "attributes": {
+            "label": {
+              "source": "Disdain",
+              "translation": "轻蔑"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Embarrassed",
+          "attributes": {
+            "label": {
+              "source": "Embarrassed",
+              "translation": "尴尬"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Frown",
+          "attributes": {
+            "label": {
+              "source": "Frown",
+              "translation": "皱眉"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Kiss",
+          "attributes": {
+            "label": {
+              "source": "Kiss",
+              "translation": "亲吻"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Laugh",
+          "attributes": {
+            "label": {
+              "source": "Laugh",
+              "translation": "笑"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Plllppt",
+          "attributes": {
+            "label": {
+              "source": "Plllppt",
+              "translation": "吐舌"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Repulsed",
+          "attributes": {
+            "label": {
+              "source": "Repulsed",
+              "translation": "厌恶"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Sad",
+          "attributes": {
+            "label": {
+              "source": "Sad",
+              "translation": "伤心"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Shrug",
+          "attributes": {
+            "label": {
+              "source": "Shrug",
+              "translation": "耸肩"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Smile",
+          "attributes": {
+            "label": {
+              "source": "Smile",
+              "translation": "微笑"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Surprise",
+          "attributes": {
+            "label": {
+              "source": "Surprise",
+              "translation": "惊讶"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Wink",
+          "attributes": {
+            "label": {
+              "source": "Wink",
+              "translation": "眨眼"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Worry",
+          "attributes": {
+            "label": {
+              "source": "Worry",
+              "translation": "担心"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "preview_label",
+      "body": [
+        {
+          "source": "\n        Preview while\n    ",
+          "translation": "预览期间"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "preview_base_anim",
+      "attributes": {
+        "tool_tip": {
+          "source": "Use this to test your animation behavior while your avatar performs common actions.",
+          "translation": "用此项测试你的动画在角色执行常见动作时的表现。"
+        }
+      },
+      "children": [
+        {
+          "tag": "item",
+          "name": "Standing",
+          "attributes": {
+            "label": {
+              "source": "Standing",
+              "translation": "站立"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Walking",
+          "attributes": {
+            "label": {
+              "source": "Walking",
+              "translation": "行走"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Sitting",
+          "attributes": {
+            "label": {
+              "source": "Sitting",
+              "translation": "坐着"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Flying",
+          "attributes": {
+            "label": {
+              "source": "Flying",
+              "translation": "飞行"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "ease_in_time",
+      "attributes": {
+        "label": {
+          "source": "Ease In (sec)",
+          "translation": "缓入（秒）"
+        },
+        "tool_tip": {
+          "source": "Amount of time (in seconds) over which animations blends in",
+          "translation": "动画混合缓入的时间长度（秒）"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "ease_out_time",
+      "attributes": {
+        "label": {
+          "source": "Ease Out (sec)",
+          "translation": "缓出（秒）"
+        },
+        "tool_tip": {
+          "source": "Amount of time (in seconds) over which animations blends out",
+          "translation": "动画混合缓出的时间长度（秒）"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "play_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Play your animation",
+          "translation": "播放动画"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "pause_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Pause your animation",
+          "translation": "暂停动画"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "stop_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Stop animation playback",
+          "translation": "停止播放动画"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "bad_animation_text",
+      "body": [
+        {
+          "source": "\n        Unable to read animation file. We recommend BVH files exported from Poser 4.\n    ",
+          "translation": "无法读取动画文件。建议使用由 Poser 4 导出的 BVH 文件。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "reload_btn",
+      "attributes": {
+        "label": {
+          "source": "Reload file",
+          "translation": "重新加载文件"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "Upload (L$[AMOUNT])",
+          "translation": "上传（L$[AMOUNT]）"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

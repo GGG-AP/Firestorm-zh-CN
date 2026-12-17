@@ -1,0 +1,294 @@
+{
+  "tag": "panel",
+  "name": "notices_tab",
+  "attributes": {
+    "label": {
+      "source": "Notices",
+      "translation": "通知"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "help_text",
+      "body": [
+        {
+          "source": "\n        Notices let you send a message and an optionally attached item.\nNotices only go to group members in Roles with the ability to receive Notices.\nYou can turn off Notices on the General tab.\n    ",
+          "translation": "通知可让你发送消息，并可选择附带一个物品。\n只有具备接收通知权限的群组角色成员才会收到通知。\n你可以在“常规”选项卡中关闭通知。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "no_notices_text",
+      "body": [
+        {
+          "source": "\n        There are no past notices\n    ",
+          "translation": "没有历史通知"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "lbl2",
+      "body": [
+        {
+          "source": "\n     Notices are kept for 14 days.\nMaximum 200 per group daily\n    ",
+          "translation": "通知保留 14 天。\n每个群组每天最多发送 200 条"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "notice_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "subject",
+          "attributes": {
+            "label": {
+              "source": "Subject",
+              "translation": "主题"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "from",
+          "attributes": {
+            "label": {
+              "source": "From",
+              "translation": "发件人"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "date",
+          "attributes": {
+            "label": {
+              "source": "Date",
+              "translation": "日期"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "create_new_notice",
+      "attributes": {
+        "label": {
+          "source": "New Notice",
+          "translation": "新建通知"
+        },
+        "tool_tip": {
+          "source": "Create a new notice",
+          "translation": "创建新通知"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "refresh_notices",
+      "attributes": {
+        "tool_tip": {
+          "source": "Refresh list of notices",
+          "translation": "刷新通知列表"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "notice_list_none_found",
+      "body": [
+        {
+          "source": "\n    None found\n    ",
+          "translation": "未找到"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_create_new_notice",
+      "attributes": {
+        "label": {
+          "source": "Create New Notice",
+          "translation": "创建新通知"
+        }
+      },
+      "children": [
+        {
+          "tag": "text",
+          "name": "lbl",
+          "body": [
+            {
+              "source": "\n        Create a Notice\n        ",
+              "translation": "创建通知"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "lbl3",
+          "body": [
+            {
+              "source": "\n        Subject:\n        ",
+              "translation": "主题："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "lbl4",
+          "body": [
+            {
+              "source": "\n        Message:\n        ",
+              "translation": "消息："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "lbl5",
+          "body": [
+            {
+              "source": "\n        Attach:\n        ",
+              "translation": "附件："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "drag_and_drop_help",
+          "body": [
+            {
+              "source": "\n        Drag and drop item here to attach it:\n        ",
+              "translation": "将物品拖放到此处以添加附件："
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "remove_attachment",
+          "attributes": {
+            "tool_tip": {
+              "source": "Remove attachment from your notification",
+              "translation": "从通知中移除附件"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "open_inventory",
+          "attributes": {
+            "label": {
+              "source": "Inventory",
+              "translation": "物品栏"
+            },
+            "tool_tip": {
+              "source": "Open Inventory",
+              "translation": "打开物品栏"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "send_notice",
+          "attributes": {
+            "label_selected": {
+              "source": "Send",
+              "translation": "发送"
+            },
+            "label": {
+              "source": "Send",
+              "translation": "发送"
+            }
+          }
+        },
+        {
+          "tag": "group_drop_target",
+          "name": "drop_target",
+          "attributes": {
+            "tool_tip": {
+              "source": "Drag an inventory item onto this target box to send it with this notice. You must have permission to copy and transfer the item in order to attach it.",
+              "translation": "将物品栏中的物品拖到此目标框，即可随本通知一起发送。你必须拥有该物品的复制和转移权限才能将其作为附件添加。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_view_past_notice",
+      "attributes": {
+        "label": {
+          "source": "View Past Notice",
+          "translation": "查看历史通知"
+        }
+      },
+      "children": [
+        {
+          "tag": "text",
+          "name": "lbl6",
+          "body": [
+            {
+              "source": "\n        Archived Notice\n        ",
+              "translation": "已归档的通知"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "lbl7",
+          "body": [
+            {
+              "source": "\n        To send a new notice, click the + button\n        ",
+              "translation": "要发送新通知，请点击 + 按钮"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "lbl8",
+          "body": [
+            {
+              "source": "\n        Subject:\n        ",
+              "translation": "主题："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "lbl9",
+          "body": [
+            {
+              "source": "\n        Message:\n        ",
+              "translation": "消息："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "lbl10",
+          "body": [
+            {
+              "source": "\n        Attachment:\n        ",
+              "translation": "附件："
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "open_attachment",
+          "attributes": {
+            "label": {
+              "source": "Open Attachment",
+              "translation": "打开附件"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

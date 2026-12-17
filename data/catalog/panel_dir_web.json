@@ -1,0 +1,42 @@
+{
+  "tag": "panel",
+  "name": "panel_dir_web",
+  "attributes": {
+    "label": {
+      "source": "Web",
+      "translation": "网页"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "back_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Navigate back",
+          "translation": "后退"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "forward_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Navigate forward",
+          "translation": "前进"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "home_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Search page",
+          "translation": "搜索页面"
+        }
+      }
+    }
+  ]
+}

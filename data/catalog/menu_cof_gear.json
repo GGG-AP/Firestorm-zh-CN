@@ -1,0 +1,26 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Gear COF",
+  "children": [
+    {
+      "tag": "menu",
+      "name": "COF.Gear.New_Clothes",
+      "attributes": {
+        "label": {
+          "source": "New Clothes",
+          "translation": "新建服装"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "COF.Gear.New_Body_Parts",
+      "attributes": {
+        "label": {
+          "source": "New Body Parts",
+          "translation": "新建身体部件"
+        }
+      }
+    }
+  ]
+}

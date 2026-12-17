@@ -1,0 +1,16 @@
+{
+  "tag": "pie_menu",
+  "name": "Mute Particle Pie",
+  "children": [
+    {
+      "tag": "pie_slice",
+      "name": "Mute Particle",
+      "attributes": {
+        "label": {
+          "source": "Mute Part. Own.",
+          "translation": "屏蔽粒子所有者"
+        }
+      }
+    }
+  ]
+}

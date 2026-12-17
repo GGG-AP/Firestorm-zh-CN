@@ -1,0 +1,334 @@
+{
+  "tag": "floater",
+  "name": "floater_fs_contact_set_configure",
+  "attributes": {
+    "title": {
+      "source": "Contact set settings",
+      "translation": "联系人分组设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n    [NAME] settings\n    ",
+          "translation": "[NAME] 设置"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "top_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "set_label",
+          "body": [
+            {
+              "source": "\nContact Set Settings:\n    ",
+              "translation": "联系人分组设置："
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "rename_btn",
+          "attributes": {
+            "label": {
+              "source": "Rename",
+              "translation": "重命名"
+            }
+          }
+        },
+        {
+          "tag": "color_swatch",
+          "name": "set_swatch",
+          "attributes": {
+            "label": {
+              "source": "Set Color",
+              "translation": "设置颜色"
+            },
+            "tool_tip": {
+              "source": "Click to open Color Picker",
+              "translation": "点击打开颜色选择器"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "show_set_notifications",
+          "attributes": {
+            "label": {
+              "source": "Show notifications",
+              "translation": "显示通知"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "sort_by_online_status",
+          "attributes": {
+            "label": {
+              "source": "Sort by online status",
+              "translation": "按在线状态排序"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "global_label",
+          "body": [
+            {
+              "source": "\n        Global Settings:\n    ",
+              "translation": "全局设置："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "FSContactSetsProfilePlacement_label",
+          "body": [
+            {
+              "source": "\n        Contact Sets in profile:\n    ",
+              "translation": "个人资料中的联系人分组："
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "FSContactSetsProfilePlacement",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "below",
+              "attributes": {
+                "label": {
+                  "source": "Below groups list",
+                  "translation": "位于群组列表下方"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "above",
+              "attributes": {
+                "label": {
+                  "source": "Above groups list",
+                  "translation": "位于群组列表上方"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "hidden",
+              "attributes": {
+                "label": {
+                  "source": "Hidden",
+                  "translation": "隐藏"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsListShowIcons",
+          "attributes": {
+            "label": {
+              "source": "Show profile icons in Contact Sets lists",
+              "translation": "在联系人分组列表中显示个人资料图标"
+            }
+          }
+        },
+        {
+          "tag": "color_swatch",
+          "name": "global_swatch",
+          "attributes": {
+            "label": {
+              "source": "Default Set Color",
+              "translation": "默认分组颜色"
+            },
+            "tool_tip": {
+              "source": "Click to open Color Picker",
+              "translation": "点击打开颜色选择器"
+            }
+          }
+        },
+        {
+          "tag": "color_swatch",
+          "name": "offline_swatch",
+          "attributes": {
+            "tool_tip": {
+              "source": "Color used for offline contacts in Contact Sets lists that do not belong to any Contact Set. A custom Contact Set color takes precedence.",
+              "translation": "未归属任何联系人分组的联系人，在联系人分组列表中使用的离线颜色。自定义联系人分组颜色优先。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsListColorizeOffline",
+          "attributes": {
+            "label": {
+              "source": "Custom offline contact color",
+              "translation": "自定义离线联系人颜色"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "label_online",
+          "body": [
+            {
+              "source": "\nOnline notifications:\n    ",
+              "translation": "在线通知："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "ChatOnlineNotification",
+          "attributes": {
+            "label": {
+              "source": "Show Online Notices for ALL friends as toasts",
+              "translation": "以弹出提示显示所有好友的在线通知"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "OnlineOfflinetoNearbyChat",
+          "attributes": {
+            "label": {
+              "source": "Show Online Notices for ALL friends in nearby chat",
+              "translation": "在附近聊天气泡中显示所有好友的在线通知"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsNotificationToast",
+          "attributes": {
+            "label": {
+              "source": "Show Online Notices for certain Sets as toast",
+              "translation": "以弹出提示显示特定分组的在线通知"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsNotificationNearbyChat",
+          "attributes": {
+            "label": {
+              "source": "Show Online Notices for certain Sets in nearby chat",
+              "translation": "在附近聊天气泡中显示特定分组的在线通知"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "label_colors",
+          "body": [
+            {
+              "source": "\nCustom Colors:\n    ",
+              "translation": "自定义颜色："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsColorizeMiniMap",
+          "attributes": {
+            "label": {
+              "source": "Color mini map icon based on their Contact Set",
+              "translation": "根据联系人分组为小地图图标着色"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsColorizeNameTag",
+          "attributes": {
+            "label": {
+              "source": "Color name tag based on their Contact Set",
+              "translation": "根据联系人分组为名称标签着色"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsColorizeRadar",
+          "attributes": {
+            "label": {
+              "source": "Color radar and nearby people lists based on their Contact Set",
+              "translation": "根据联系人分组为雷达和附近的人列表着色"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsColorizeChat",
+          "attributes": {
+            "label": {
+              "source": "Color chat based on their Contact Set",
+              "translation": "根据联系人分组为聊天着色"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSContactSetsColorizeFriends",
+          "attributes": {
+            "label": {
+              "source": "Color friends list entry based on their Contact Set",
+              "translation": "根据联系人分组为好友列表条目着色"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "side_panel",
+      "children": [
+        {
+          "tag": "check_box",
+          "name": "set_autoresponse_busy_enabled",
+          "attributes": {
+            "label": {
+              "source": "Use custom Busy-mode autoresponse for this set",
+              "translation": "为此分组使用自定义忙碌模式自动回复"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "set_autoresponse_mode_enabled",
+          "attributes": {
+            "label": {
+              "source": "Use custom Autoresponse-mode message for this set",
+              "translation": "为此分组使用自定义自动回复模式消息"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "set_autoresponse_nonfriends_enabled",
+          "attributes": {
+            "label": {
+              "source": "Use custom Non-friends autoresponse for this set",
+              "translation": "为此分组的非好友使用自定义自动回复"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

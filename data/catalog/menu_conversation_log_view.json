@@ -1,0 +1,56 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_conversation_view",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_date",
+      "attributes": {
+        "label": {
+          "source": "Sort by date",
+          "translation": "按日期排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_friends",
+      "attributes": {
+        "label": {
+          "source": "Sort friends on top",
+          "translation": "好友置顶"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_muted",
+      "attributes": {
+        "label": {
+          "source": "Show blocked",
+          "translation": "显示已屏蔽的联系人"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "view_nearby_chat_history",
+      "attributes": {
+        "label": {
+          "source": "View Nearby chat transcript...",
+          "translation": "查看附近聊天记录…"
+        }
+      }
+    }
+  ]
+}

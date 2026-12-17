@@ -1,0 +1,46 @@
+{
+  "tag": "context_menu",
+  "name": "Url Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "show_place",
+      "attributes": {
+        "label": {
+          "source": "Show Place Information",
+          "translation": "显示地点信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_on_map",
+      "attributes": {
+        "label": {
+          "source": "Show on Map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport_to_location",
+      "attributes": {
+        "label": {
+          "source": "Teleport to Location",
+          "translation": "传送到此位置"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl to clipboard",
+          "translation": "复制 SLurl 到剪贴板"
+        }
+      }
+    }
+  ]
+}

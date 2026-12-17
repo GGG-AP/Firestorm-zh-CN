@@ -1,0 +1,620 @@
+{
+  "tag": "panel",
+  "name": "general_panel",
+  "attributes": {
+    "label": {
+      "source": "General",
+      "translation": "常规"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "language_textbox",
+      "body": [
+        {
+          "source": "\n        Language:\n    ",
+          "translation": "语言："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "language_textbox2",
+      "body": [
+        {
+          "source": "\n        (Requires restart)\n    ",
+          "translation": "（需要重启）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "maturity_desired_prompt",
+      "body": [
+        {
+          "source": "\n        I want to access content rated:\n    ",
+          "translation": "我要访问的内容分级："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "maturity_desired_combobox",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "Desired_Adult",
+          "attributes": {
+            "label": {
+              "source": "General, Moderate, Adult",
+              "translation": "普通、中度、成人"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Desired_Mature",
+          "attributes": {
+            "label": {
+              "source": "General and Moderate",
+              "translation": "普通和中度"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Desired_PG",
+          "attributes": {
+            "label": {
+              "source": "General",
+              "translation": "普通"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "use_ime",
+      "attributes": {
+        "label": {
+          "source": "Show IME Text Input",
+          "translation": "显示 IME 文本输入"
+        },
+        "tool_tip": {
+          "source": "Use the international input method editor, only needed for specific languages like Japanese, Chinese, etc.",
+          "translation": "使用国际输入法编辑器，仅日语、中文等特定语言需要。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "start_location_textbox",
+      "body": [
+        {
+          "source": "\n        Start location:\n    ",
+          "translation": "起始位置："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "start_location_combo",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "MyLastLocation",
+          "attributes": {
+            "label": {
+              "source": "My Last Location",
+              "translation": "上次位置"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "MyHome",
+          "attributes": {
+            "label": {
+              "source": "My Home",
+              "translation": "我的家"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "show_location_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Show on login",
+          "translation": "登录时显示"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "name_tags_textbox",
+      "body": [
+        {
+          "source": "\n       Name tags:\n    ",
+          "translation": "名称标签："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "Name_Tag_Preference",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "radio",
+          "attributes": {
+            "label": {
+              "source": "Off",
+              "translation": "关闭"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio2",
+          "attributes": {
+            "label": {
+              "source": "On",
+              "translation": "显示"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio3",
+          "attributes": {
+            "label": {
+              "source": "Show briefly",
+              "translation": "短暂显示"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "RenderNameShowTime_LabelSuffix",
+      "body": [
+        {
+          "source": "\n       seconds)\n    ",
+          "translation": "秒)"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "show_my_name_checkbox1",
+      "attributes": {
+        "label": {
+          "source": "My name",
+          "translation": "我的名字"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "show_slids",
+      "attributes": {
+        "label": {
+          "source": "Usernames",
+          "translation": "用户名"
+        },
+        "tool_tip": {
+          "source": "Show username, like bobsmith123",
+          "translation": "显示用户名，例如 bobsmith123"
+        }
+      }
+    },
+    {
+      "tag": "combo_box",
+      "name": "group_title",
+      "attributes": {
+        "tool_tip": {
+          "source": "Show group titles, like Officer or Member",
+          "translation": "显示群组头衔，例如 Officer 或 Member"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "no_tags",
+          "attributes": {
+            "label": {
+              "source": "No group tags",
+              "translation": "不显示群组头衔"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "my_tag",
+          "attributes": {
+            "label": {
+              "source": "Only my group tag",
+              "translation": "仅显示我的群组头衔"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "all_tags",
+          "attributes": {
+            "label": {
+              "source": "All group tags",
+              "translation": "显示所有群组头衔"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "RenderHideGroupTitle",
+      "attributes": {
+        "label": {
+          "source": "Hide own group title",
+          "translation": "隐藏自己的群组头衔"
+        },
+        "tool_tip": {
+          "source": "Shows or hides your own group title for yourself and everyone else.",
+          "translation": "为你自己和其他所有人显示或隐藏你自己的群组头衔。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "display_names_check",
+      "attributes": {
+        "label": {
+          "source": "View Display Names",
+          "translation": "查看显示名称"
+        },
+        "tool_tip": {
+          "source": "Check to use display names in chat, IM, name tags, etc.",
+          "translation": "勾选后在聊天、即时消息、名称标签等处使用显示名称。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSshow_legacyun",
+      "attributes": {
+        "label": {
+          "source": "Legacy names instead of usernames",
+          "translation": "使用旧版名称而非用户名"
+        },
+        "tool_tip": {
+          "source": "Show legacy name (Firstname Lastname) instead of username (firstname.lastname)",
+          "translation": "显示旧版名称（名字 姓氏），而非用户名（名字.姓氏）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "show_friends",
+      "attributes": {
+        "label": {
+          "source": "Highlight friends",
+          "translation": "突出显示好友"
+        },
+        "tool_tip": {
+          "source": "Highlight the name tags of your friends.",
+          "translation": "突出显示好友的名称标签。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "legacy_trim_check",
+      "attributes": {
+        "label": {
+          "source": "Trim 'Resident' from legacy names",
+          "translation": "从旧版名称中删除“Resident”"
+        },
+        "tool_tip": {
+          "source": "Trim 'Resident' from legacy names",
+          "translation": "从旧版名称中删除“Resident”"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSLegacyNametagPosition",
+      "attributes": {
+        "label": {
+          "source": "Legacy nametag positioning",
+          "translation": "使用旧版名称标签定位"
+        },
+        "tool_tip": {
+          "source": "If enabled, the nametag will stay fixed at the avatar position and not follow the avatar head if it moves because of animations.",
+          "translation": "启用后，名称标签将固定在角色位置，不会随角色因动画而移动的头部一起移动。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSShowAutorespondInNameTag",
+      "attributes": {
+        "label": {
+          "source": "Show autorespond mode in nametag",
+          "translation": "在名称标签中显示自动回复模式"
+        },
+        "tool_tip": {
+          "source": "This will show whether you have autoresponse enabled in your own nametag.",
+          "translation": "你自己的名称标签中会显示是否启用了自动回复。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSTagShowARW",
+      "attributes": {
+        "label": {
+          "source": "Show avatar complexity",
+          "translation": "显示角色复杂度"
+        },
+        "tool_tip": {
+          "source": "If enabled, the nametag will show the current avatar complexity.",
+          "translation": "启用后，名称标签将显示当前角色复杂度。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSTagShowTooComplexOnlyARW",
+      "attributes": {
+        "label": {
+          "source": "Only if too complex",
+          "translation": "仅在过于复杂时"
+        },
+        "tool_tip": {
+          "source": "If enabled, the nametag will show the current avatar complexity only if the avatar is too complex and shown as a JellyDoll.",
+          "translation": "启用后，仅当角色过于复杂并显示为简化角色时，名称标签才显示当前角色复杂度。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSTagShowOwnARW",
+      "attributes": {
+        "label": {
+          "source": "Show own complexity",
+          "translation": "显示自身复杂度"
+        },
+        "tool_tip": {
+          "source": "If enabled, your own nametag will your current avatar complexity.",
+          "translation": "启用后，您自己的名称标签将显示当前角色复杂度。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "time_format_textbox",
+      "body": [
+        {
+          "source": "\n       Time Format:\n   ",
+          "translation": "时间格式："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "time_format_combobox",
+      "attributes": {
+        "tool_tip": {
+          "source": "This setting controls nearby chat, poser, conversation logs, IMs, inspect floater, land floater, region restart scheduler, notifications, environment panel, group notices, landmarks, teleport history and group notifications.",
+          "translation": "此设置控制附近聊天、姿势编辑器、对话记录、即时消息、检查窗口、土地窗口、区域重启计划、通知、环境面板、群组公告、地标、传送历史和群组通知。"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "12H",
+          "attributes": {
+            "label": {
+              "source": "1:00 PM",
+              "translation": "下午 1:00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "time_format_textbox2",
+      "body": [
+        {
+          "source": "\n       (Requires restart)\n   ",
+          "translation": "（需要重启）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "time_format_clock_note",
+      "body": [
+        {
+          "source": "\n      Clock format for the top bar is in [secondlife:///app/openfloater/preferences?tab=ui&subtab=UI-interface-top-bars Interface - Top Bars].\n   ",
+          "translation": "顶部栏的时钟格式在[secondlife:///app/openfloater/preferences?tab=ui&subtab=UI-interface-top-bars Interface - Top Bars]中设置。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_afk_text",
+      "body": [
+        {
+          "source": "\n        Away timeout:\n    ",
+          "translation": "离开超时："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_afk_quit_text",
+      "body": [
+        {
+          "source": "\n        Log out after being marked away:\n    ",
+          "translation": "标记为离开后注销："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "afk",
+      "attributes": {
+        "label": {
+          "source": "Away timeout:",
+          "translation": "离开超时："
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "item0",
+          "attributes": {
+            "label": {
+              "source": "2 minutes",
+              "translation": "2 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item1",
+          "attributes": {
+            "label": {
+              "source": "5 minutes",
+              "translation": "5 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item2",
+          "attributes": {
+            "label": {
+              "source": "10 minutes",
+              "translation": "10 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item3",
+          "attributes": {
+            "label": {
+              "source": "30 minutes",
+              "translation": "30 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item4",
+          "attributes": {
+            "label": {
+              "source": "60 minutes",
+              "translation": "60 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item5",
+          "attributes": {
+            "label": {
+              "source": "never",
+              "translation": "永不"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "AvatarSitOnAway",
+      "attributes": {
+        "label": {
+          "source": "Sit when away",
+          "translation": "离开时坐下"
+        }
+      }
+    },
+    {
+      "tag": "combo_box",
+      "name": "quitafk",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "item0",
+          "attributes": {
+            "label": {
+              "source": "2 minutes",
+              "translation": "2 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item1",
+          "attributes": {
+            "label": {
+              "source": "5 minutes",
+              "translation": "5 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item2",
+          "attributes": {
+            "label": {
+              "source": "10 minutes",
+              "translation": "10 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item3",
+          "attributes": {
+            "label": {
+              "source": "30 minutes",
+              "translation": "30 分钟"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item4",
+          "attributes": {
+            "label": {
+              "source": "never",
+              "translation": "永不"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "text_box3",
+      "body": [
+        {
+          "source": "\n       Unavailable and Autoresponse messages can be found under [secondlife:///app/openfloater/preferences?tab=im&subtab=tab-autoresponse-1 Privacy / Autoresponse].\n    ",
+          "translation": "离开和自动回复消息可在[secondlife:///app/openfloater/preferences?tab=im&subtab=tab-autoresponse-1 Privacy / Autoresponse]中找到。"
+        }
+      ]
+    }
+  ]
+}

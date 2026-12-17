@@ -1,0 +1,140 @@
+{
+  "tag": "floater",
+  "name": "Give Money",
+  "children": [
+    {
+      "tag": "string",
+      "name": "payee_group",
+      "body": [
+        {
+          "source": "\n        Pay Group\n   ",
+          "translation": "向群组付款"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "payee_resident",
+      "body": [
+        {
+          "source": "\n        Pay Resident\n   ",
+          "translation": "向居民付款"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "payee_name",
+      "body": [
+        {
+          "source": "\n        Test Name That Is Extremely Long To Check Clipping\n    ",
+          "translation": "测试一个特别长的名称以检查是否被截断"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "fastpay 1",
+      "attributes": {
+        "label": {
+          "source": "L$1",
+          "translation": "L$1"
+        },
+        "label_selected": {
+          "source": "L$1",
+          "translation": "L$1"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "fastpay 5",
+      "attributes": {
+        "label": {
+          "source": "L$5",
+          "translation": "L$5"
+        },
+        "label_selected": {
+          "source": "L$5",
+          "translation": "L$5"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "fastpay 10",
+      "attributes": {
+        "label": {
+          "source": "L$10",
+          "translation": "L$10"
+        },
+        "label_selected": {
+          "source": "L$10",
+          "translation": "L$10"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "fastpay 20",
+      "attributes": {
+        "label": {
+          "source": "L$20",
+          "translation": "L$20"
+        },
+        "label_selected": {
+          "source": "L$20",
+          "translation": "L$20"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "amount text",
+      "body": [
+        {
+          "source": "\n        Or, choose amount:\n    ",
+          "translation": "或者选择金额："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "payment_message_label",
+      "body": [
+        {
+          "source": "\n\t\tPayment message (optional):\n\t",
+          "translation": "付款留言（可选）："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "pay btn",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "付款"
+        },
+        "label_selected": {
+          "source": "Pay",
+          "translation": "付款"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

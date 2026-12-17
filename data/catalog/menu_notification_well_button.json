@@ -1,0 +1,16 @@
+{
+  "tag": "context_menu",
+  "name": "Notification Well Button Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Close All",
+      "attributes": {
+        "label": {
+          "source": "Close All",
+          "translation": "全部关闭"
+        }
+      }
+    }
+  ]
+}

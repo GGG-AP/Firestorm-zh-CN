@@ -1,0 +1,166 @@
+{
+  "tag": "floater",
+  "name": "inspect_object",
+  "children": [
+    {
+      "tag": "string",
+      "name": "Creator",
+      "body": [
+        {
+          "source": "By [CREATOR]",
+          "translation": "创建者：[CREATOR]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "CreatorAndOwner",
+      "body": [
+        {
+          "source": "\nBy [CREATOR]\nOwner [OWNER]\n  ",
+          "translation": "创建者：[CREATOR]\n所有者：[OWNER]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "Price",
+      "body": [
+        {
+          "source": "L$[AMOUNT]",
+          "translation": "L$[AMOUNT]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "PriceFree",
+      "body": [
+        {
+          "source": "Free!",
+          "translation": "免费！"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "Touch",
+      "body": [
+        {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "Sit",
+      "body": [
+        {
+          "source": "Sit",
+          "translation": "坐下"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "object_creator",
+      "body": [
+        {
+          "source": "\n    by secondlife:///app/agent/0e346d8b-4433-4d66-a6b0-fd37083abc4c/about\nowner secondlife:///app/agent/0e346d8b-4433-4d66-a6b0-fd37083abc4c/about\n  ",
+          "translation": "创建者：secondlife:///app/agent/0e346d8b-4433-4d66-a6b0-fd37083abc4c/about\n所有者：secondlife:///app/agent/0e346d8b-4433-4d66-a6b0-fd37083abc4c/about"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "price_text",
+      "body": [
+        {
+          "source": "\nL$30,000\n  ",
+          "translation": "L$30,000"
+        }
+      ]
+    },
+    {
+      "tag": "icon",
+      "name": "secure_browsing",
+      "attributes": {
+        "tool_tip": {
+          "source": "Secure Browsing",
+          "translation": "安全浏览"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "buy_btn",
+      "attributes": {
+        "label": {
+          "source": "Buy",
+          "translation": "购买"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "pay_btn",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "take_free_copy_btn",
+      "attributes": {
+        "label": {
+          "source": "Take Copy",
+          "translation": "获取副本"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "touch_btn",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "sit_btn",
+      "attributes": {
+        "label": {
+          "source": "Sit",
+          "translation": "坐下"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "open_btn",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "more_info_btn",
+      "attributes": {
+        "label": {
+          "source": "More",
+          "translation": "更多"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "tag": "panel",
+  "name": "panel_snapshot_inventory",
+  "children": [
+    {
+      "tag": "text",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n        Inventory\n    ",
+          "translation": "物品栏"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "texture_size_combo",
+      "attributes": {
+        "label": {
+          "source": "Resolution",
+          "translation": "分辨率"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "Small(128x128)",
+          "attributes": {
+            "label": {
+              "source": "Small (128x128)",
+              "translation": "小 (128x128)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Medium(256x256)",
+          "attributes": {
+            "label": {
+              "source": "Medium (256x256)",
+              "translation": "中 (256x256)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Large(512x512)",
+          "attributes": {
+            "label": {
+              "source": "Large (512x512)",
+              "translation": "大 (512x512)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Very Large(1024x1024)",
+          "attributes": {
+            "label": {
+              "source": "Very Large (1024x1024)",
+              "translation": "非常大 (1024x1024)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Huge(2048x2048)",
+          "attributes": {
+            "label": {
+              "source": "Huge (2048x2048)",
+              "translation": "巨大 (2048x2048)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "CurrentWindow",
+          "attributes": {
+            "label": {
+              "source": "Current Window",
+              "translation": "当前窗口"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Custom",
+          "attributes": {
+            "label": {
+              "source": "Custom",
+              "translation": "自定义"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "inventory_snapshot_width",
+      "attributes": {
+        "label": {
+          "source": "Width x Height",
+          "translation": "宽度 x 高度"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "inventory_keep_aspect_check",
+      "attributes": {
+        "label": {
+          "source": "Constrain proportions",
+          "translation": "锁定比例"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "inventory_temp_upload",
+      "attributes": {
+        "label": {
+          "source": "Temp upload",
+          "translation": "临时上传"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "hint_lbl",
+      "body": [
+        {
+          "source": "\n        To save your image as a texture select one of the square formats.\n\nUpload cost: L$ [UPLOAD_COST]\n    ",
+          "translation": "要将图像保存为纹理，请选择一种方形格式。\n\n上传费用：L$ [UPLOAD_COST]"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "▶ Selection",
+          "translation": "▶ 选择"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "save_btn",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    }
+  ]
+}

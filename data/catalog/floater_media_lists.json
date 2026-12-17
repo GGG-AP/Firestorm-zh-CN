@@ -1,0 +1,194 @@
+{
+  "tag": "floater",
+  "name": "floatermedialists",
+  "attributes": {
+    "title": {
+      "source": "Media Lists",
+      "translation": "媒体列表"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "EnterUrlAllow",
+      "body": [
+        {
+          "source": "\n\t\tEnter domain or URL to always allow:\n\t",
+          "translation": "输入始终允许的域名或 URL："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "EnterUrlDeny",
+      "body": [
+        {
+          "source": "\n\t\tEnter domain or URL to never allow:\n\t",
+          "translation": "输入永不允许的域名或 URL："
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "lists_layout_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "whitelist_layout_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "whitelist_text",
+              "body": [
+                {
+                  "source": "\n\t\tAllowed Domains:\n\t",
+                  "translation": "允许的域名："
+                }
+              ]
+            },
+            {
+              "tag": "scroll_list",
+              "name": "whitelist",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "list",
+                  "attributes": {
+                    "label": {
+                      "source": "Whitelist",
+                      "translation": "白名单"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_stack",
+              "name": "whitelist_buttons_layout_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "whitelist_buttons_panel_add",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "add_whitelist",
+                      "attributes": {
+                        "label": {
+                          "source": "Add...",
+                          "translation": "添加…"
+                        },
+                        "label_selected": {
+                          "source": "Add...",
+                          "translation": "添加…"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "whitelist_buttons_panel_remove",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "remove_whitelist",
+                      "attributes": {
+                        "label": {
+                          "source": "Remove",
+                          "translation": "移除"
+                        },
+                        "label_selected": {
+                          "source": "Remove",
+                          "translation": "移除"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "blacklist_layout_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "blacklist_text",
+              "body": [
+                {
+                  "source": "\n\t\tBlocked Domains:\n\t",
+                  "translation": "阻止的域名："
+                }
+              ]
+            },
+            {
+              "tag": "scroll_list",
+              "name": "blacklist",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "list",
+                  "attributes": {
+                    "label": {
+                      "source": "Blacklist",
+                      "translation": "黑名单"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_stack",
+              "name": "blacklist_buttons_layout_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "blacklist_buttons_panel_add",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "add_blacklist",
+                      "attributes": {
+                        "label": {
+                          "source": "Add...",
+                          "translation": "添加…"
+                        },
+                        "label_selected": {
+                          "source": "Add...",
+                          "translation": "添加…"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "blacklist_buttons_panel_remove",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "remove_blacklist",
+                      "attributes": {
+                        "label": {
+                          "source": "Remove",
+                          "translation": "移除"
+                        },
+                        "label_selected": {
+                          "source": "Remove",
+                          "translation": "移除"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

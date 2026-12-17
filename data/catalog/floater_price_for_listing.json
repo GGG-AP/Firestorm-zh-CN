@@ -1,0 +1,62 @@
+{
+  "tag": "floater",
+  "name": "price_for_listing",
+  "attributes": {
+    "title": {
+      "source": "Publish Classified Ad",
+      "translation": "发布分类广告"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "explanation_text",
+      "body": [
+        {
+          "source": "\n        Your classified ad will run for one week from the day it is published.\n\nYour ad's position in the classified listings is determined by how much you choose to pay.\n\nThe highest paid ads go to the top of the list, and appear higher in searches.\n    ",
+          "translation": "你的分类广告将从发布之日起持续一周。\n\n广告在分类广告中的位置取决于你选择的付费金额。\n\n付费最高的广告排在最前面，在搜索结果中也会显示得更靠前。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "price_text",
+      "body": [
+        {
+          "source": "\n        Price for Ad:\n    ",
+          "translation": "广告价格："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "price_symbol",
+      "body": [
+        {
+          "source": "\n        L$\n    ",
+          "translation": "L$"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "set_price_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

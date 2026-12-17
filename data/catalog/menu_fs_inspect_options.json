@@ -1,0 +1,96 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_group_plus",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "description",
+      "attributes": {
+        "label": {
+          "source": "Description",
+          "translation": "描述"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "owner_name",
+      "attributes": {
+        "label": {
+          "source": "Owner Name",
+          "translation": "所有者姓名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "creator_name",
+      "attributes": {
+        "label": {
+          "source": "Creator Name",
+          "translation": "创建者姓名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "facecount",
+      "attributes": {
+        "label": {
+          "source": "Faces",
+          "translation": "面数"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "vertexcount",
+      "attributes": {
+        "label": {
+          "source": "Vertices",
+          "translation": "顶点数"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "trianglecount",
+      "attributes": {
+        "label": {
+          "source": "Triangles",
+          "translation": "三角形数"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "tramcount",
+      "attributes": {
+        "label": {
+          "source": "TMem",
+          "translation": "纹理内存"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "vramcount",
+      "attributes": {
+        "label": {
+          "source": "VRAM",
+          "translation": "显存"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "creation_date",
+      "attributes": {
+        "label": {
+          "source": "Creation Date",
+          "translation": "创建日期"
+        }
+      }
+    }
+  ]
+}

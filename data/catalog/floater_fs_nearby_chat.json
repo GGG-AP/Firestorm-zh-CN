@@ -1,0 +1,258 @@
+{
+  "tag": "floater",
+  "name": "nearby_chat",
+  "attributes": {
+    "title": {
+      "source": "Nearby Chat",
+      "translation": "附近聊天"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "chatbox_label",
+      "body": [
+        {
+          "source": "To nearby chat",
+          "translation": "发送至附近聊天"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "ls_control_panel",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "lp_chat_history_btn",
+          "children": [
+            {
+              "tag": "button",
+              "name": "chat_history_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Open the nearby chat transcript.",
+                  "translation": "打开附近聊天记录。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_chat_history_muted_btn",
+          "children": [
+            {
+              "tag": "button",
+              "name": "chat_history_muted_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Shows the muted chat in nearby chat transcript.",
+                  "translation": "在附近聊天记录中显示已屏蔽的聊天。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_options_btn",
+          "children": [
+            {
+              "tag": "menu_button",
+              "name": "chat_options_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Chat Options",
+                  "translation": "聊天选项"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_chat_search_btn",
+          "children": [
+            {
+              "tag": "button",
+              "name": "chat_search_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Search nearby chat",
+                  "translation": "搜索附近聊天"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "ls_chat",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "panel_im_control_lp",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "im_panels",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "unread_messages_holder",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "unread_messages_text",
+                      "body": [
+                        {
+                          "source": "\n            Unread Messages: [NUM]\n          ",
+                          "translation": "未读消息：[NUM]"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "chat_layout_panel",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "input_panels",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "emoji_button_layout_panel",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "emoji_picker_toggle_btn",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Show emoji panel",
+                                  "translation": "显示表情符号面板"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "emoji_recent_panel_toggle_btn",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Shows/hides recent emojis",
+                                  "translation": "显示/隐藏最近使用的表情符号"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "input_button_layout_panel",
+                          "children": [
+                            {
+                              "tag": "spinner",
+                              "name": "ChatChannel",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Channel to send chat on. Enabled in Preferences -> Chat -> Firestorm -> Show channel selection in chat bar.",
+                                  "translation": "用于发送聊天的频道。可在 首选项 -> 聊天 -> Firestorm -> 在聊天栏中显示频道选择 中启用。"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "chat_type_layout_panel",
+                          "children": [
+                            {
+                              "tag": "combo_box",
+                              "name": "chat_type",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Whisper = 10m, Say = 20m, Shout = 100m",
+                                  "translation": "耳语 = 10 米，说话 = 20 米，喊叫 = 100 米"
+                                }
+                              },
+                              "children": [
+                                {
+                                  "tag": "combo_box.item",
+                                  "name": "chat_type_whisper",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Whisper",
+                                      "translation": "耳语"
+                                    }
+                                  }
+                                },
+                                {
+                                  "tag": "combo_box.item",
+                                  "name": "chat_type_say",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Say",
+                                      "translation": "说话"
+                                    }
+                                  }
+                                },
+                                {
+                                  "tag": "combo_box.item",
+                                  "name": "chat_type_shout",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Shout",
+                                      "translation": "喊叫"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "send_chat",
+                              "attributes": {
+                                "label": {
+                                  "source": "Say",
+                                  "translation": "发送"
+                                },
+                                "tool_tip": {
+                                  "source": "Whisper = 10m, Say = 20m, Shout = 100m",
+                                  "translation": "耳语 = 10 米，普通说话 = 20 米，喊叫 = 100 米"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "emoji_recent_layout_panel",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "emoji_recent_empty_text",
+                      "body": [
+                        {
+                          "source": "Recently used emojis will appear here",
+                          "translation": "最近使用的表情符号将显示在此处"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

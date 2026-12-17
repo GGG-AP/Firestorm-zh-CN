@@ -1,0 +1,552 @@
+{
+  "tag": "pie_menu",
+  "name": "Self Pie",
+  "children": [
+    {
+      "tag": "pie_slice",
+      "name": "Profile...",
+      "attributes": {
+        "label": {
+          "source": "Profile",
+          "translation": "个人资料"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Groups...",
+      "attributes": {
+        "label": {
+          "source": "Groups",
+          "translation": "群组"
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "Take Off >",
+      "attributes": {
+        "label": {
+          "source": "Take Off >",
+          "translation": "脱下 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_menu",
+          "name": "Clothes >",
+          "attributes": {
+            "label": {
+              "source": "Clothes >",
+              "translation": "服装 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_slice",
+              "name": "Shirt",
+              "attributes": {
+                "label": {
+                  "source": "Shirt",
+                  "translation": "衬衫"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Pants",
+              "attributes": {
+                "label": {
+                  "source": "Pants",
+                  "translation": "裤子"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Shoes",
+              "attributes": {
+                "label": {
+                  "source": "Shoes",
+                  "translation": "鞋子"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Socks",
+              "attributes": {
+                "label": {
+                  "source": "Socks",
+                  "translation": "袜子"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Jacket",
+              "attributes": {
+                "label": {
+                  "source": "Jacket",
+                  "translation": "夹克"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Gloves",
+              "attributes": {
+                "label": {
+                  "source": "Gloves",
+                  "translation": "手套"
+                }
+              }
+            },
+            {
+              "tag": "pie_menu",
+              "name": "Clothes More",
+              "attributes": {
+                "label": {
+                  "source": "More >",
+                  "translation": "更多 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "Self Undershirt",
+                  "attributes": {
+                    "label": {
+                      "source": "Undershirt",
+                      "translation": "汗衫"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "All Clothes",
+                  "attributes": {
+                    "label": {
+                      "source": "All Clothes",
+                      "translation": "全部服装"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Self Underpants",
+                  "attributes": {
+                    "label": {
+                      "source": "Underpants",
+                      "translation": "内裤"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Self Tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Tattoo",
+                      "translation": "纹身"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Self Physics",
+                  "attributes": {
+                    "label": {
+                      "source": "Physics",
+                      "translation": "物理"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Self Alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Alpha",
+                      "translation": "Alpha"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Skirt",
+              "attributes": {
+                "label": {
+                  "source": "Skirt",
+                  "translation": "裙子"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "pie_menu",
+          "name": "Pie Object Detach HUD",
+          "attributes": {
+            "label": {
+              "source": "HUD >",
+              "translation": "HUD >"
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "Pie Object Detach",
+          "attributes": {
+            "label": {
+              "source": "Detach >",
+              "translation": "卸下 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_menu",
+              "name": "Enhanced Skeleton",
+              "attributes": {
+                "label": {
+                  "source": "Ext. Skeleton >",
+                  "translation": "扩展骨架 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "Right Wing",
+                  "attributes": {
+                    "label": {
+                      "source": "Right Wing",
+                      "translation": "右翼"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Groin",
+                  "attributes": {
+                    "label": {
+                      "source": "Groin",
+                      "translation": "腹股沟"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Tail Base",
+                  "attributes": {
+                    "label": {
+                      "source": "Tail Base",
+                      "translation": "尾根"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Tail Tip",
+                  "attributes": {
+                    "label": {
+                      "source": "Tail Tip",
+                      "translation": "尾尖"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Left Wing",
+                  "attributes": {
+                    "label": {
+                      "source": "Left Wing",
+                      "translation": "左翼"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Left Hind Foot",
+                  "attributes": {
+                    "label": {
+                      "source": "L Hind Foot",
+                      "translation": "左后足"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_menu",
+                  "name": "Enhanced Skeleton More",
+                  "attributes": {
+                    "label": {
+                      "source": "More >",
+                      "translation": "更多 >"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "pie_slice",
+                      "name": "Alt Right Ear",
+                      "attributes": {
+                        "label": {
+                          "source": "Alt R Ear",
+                          "translation": "备用右耳"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Alt Right Eye",
+                      "attributes": {
+                        "label": {
+                          "source": "Alt R Eye",
+                          "translation": "备用右眼"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Tongue",
+                      "attributes": {
+                        "label": {
+                          "source": "Tongue",
+                          "translation": "舌头"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Alt Left Eye",
+                      "attributes": {
+                        "label": {
+                          "source": "Alt L Eye",
+                          "translation": "备用左眼"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Alt Left Ear",
+                      "attributes": {
+                        "label": {
+                          "source": "Alt L Ear",
+                          "translation": "备用左耳"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Left Ring Finger",
+                      "attributes": {
+                        "label": {
+                          "source": "L Ring Finger",
+                          "translation": "左无名指"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Jaw",
+                      "attributes": {
+                        "label": {
+                          "source": "Jaw",
+                          "translation": "下颌"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Right Ring Finger",
+                      "attributes": {
+                        "label": {
+                          "source": "R Ring Finger",
+                          "translation": "右无名指"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Right Hind Foot",
+                  "attributes": {
+                    "label": {
+                      "source": "R Hind Foot",
+                      "translation": "右后足"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Detach All",
+          "attributes": {
+            "label": {
+              "source": "Detach All",
+              "translation": "全部卸下"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Sit Down Here",
+      "attributes": {
+        "label": {
+          "source": "Sit Down",
+          "translation": "坐下"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Stand Up",
+      "attributes": {
+        "label": {
+          "source": "Stand Up",
+          "translation": "站起"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "ScriptInfo",
+      "attributes": {
+        "label": {
+          "source": "Script Info",
+          "translation": "脚本信息"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Gestures",
+      "attributes": {
+        "label": {
+          "source": "Gestures...",
+          "translation": "手势..."
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "Appearance >",
+      "attributes": {
+        "label": {
+          "source": "Appearance >",
+          "translation": "外观 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_slice",
+          "name": "Edit My Shape",
+          "attributes": {
+            "label": {
+              "source": "Edit Shape",
+              "translation": "编辑体型"
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "ResetMenu",
+          "attributes": {
+            "label": {
+              "source": "Reset >",
+              "translation": "重置 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_slice",
+              "name": "Reset Skeleton And Animations",
+              "attributes": {
+                "label": {
+                  "source": "Skel. & Anim.",
+                  "translation": "骨架&动画"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Reset Skeleton",
+              "attributes": {
+                "label": {
+                  "source": "Skeleton",
+                  "translation": "骨架"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Reset Mesh LOD",
+              "attributes": {
+                "label": {
+                  "source": "Mesh LOD",
+                  "translation": "网格 LOD"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Texture Refresh",
+          "attributes": {
+            "label": {
+              "source": "Tex Refresh",
+              "translation": "刷新纹理"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Edit My Outfit",
+          "attributes": {
+            "label": {
+              "source": "Edit Outfit",
+              "translation": "编辑装扮"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Dump XML",
+          "attributes": {
+            "label": {
+              "source": "Dump XML",
+              "translation": "转储 XML"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Hover Height",
+          "attributes": {
+            "label": {
+              "source": "Hover Height",
+              "translation": "悬浮高度"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Debug...",
+      "attributes": {
+        "label": {
+          "source": "Textures",
+          "translation": "纹理"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "tag": "panel",
+  "name": "panel_dir_people",
+  "attributes": {
+    "label": {
+      "source": "People",
+      "translation": "人物"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "searching_text",
+      "body": [
+        {
+          "source": "\n        Searching...\n    ",
+          "translation": "正在搜索..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "not_found_text",
+      "body": [
+        {
+          "source": "\n        None found.\n    ",
+          "translation": "未找到结果。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "found_text",
+      "body": [
+        {
+          "source": "\n        [COUNT] found.\n    ",
+          "translation": "找到 [COUNT] 条结果。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "find",
+      "body": [
+        {
+          "source": "\n        Enter search terms:\n    ",
+          "translation": "输入搜索词："
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "results",
+      "children": [
+        {
+          "tag": "column",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "prev_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Previous page",
+          "translation": "上一页"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "next_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Next page",
+          "translation": "下一页"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "tag": "floater",
+  "name": "objectcontents",
+  "attributes": {
+    "title": {
+      "source": "Object Contents",
+      "translation": "物体内容"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "button_bar_ls",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "copy_btn_lp",
+          "children": [
+            {
+              "tag": "flyout_button",
+              "name": "copy_flyout",
+              "attributes": {
+                "label": {
+                  "source": "Copy To Inventory",
+                  "translation": "复制到物品栏"
+                }
+              },
+              "children": [
+                {
+                  "tag": "flyout_button.item",
+                  "name": "replace",
+                  "attributes": {
+                    "label": {
+                      "source": "Replace outfit with contents",
+                      "translation": "用内容替换当前装扮"
+                    }
+                  }
+                },
+                {
+                  "tag": "flyout_button.item",
+                  "name": "add",
+                  "attributes": {
+                    "label": {
+                      "source": "Add contents to outfit",
+                      "translation": "将内容添加到装扮"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "cancel_btn_lp",
+          "children": [
+            {
+              "tag": "button",
+              "name": "cancel_button",
+              "attributes": {
+                "label": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                },
+                "label_selected": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

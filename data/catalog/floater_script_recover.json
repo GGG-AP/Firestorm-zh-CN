@@ -1,0 +1,58 @@
+{
+  "tag": "floater",
+  "name": "script_recover",
+  "attributes": {
+    "title": {
+      "source": "Script Recovery",
+      "translation": "脚本恢复"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "txt2",
+      "body": [
+        {
+          "source": "\n      [APP_NAME] has detected recoverable scripts that may have been left over from a recent viewer crash. If you choose to recover these scripts they will be placed in the 'Lost and Found' folder of your inventory.\n  ",
+          "translation": "[APP_NAME] 检测到可恢复的脚本，这些脚本可能是最近查看器崩溃时遗留的。如果选择恢复，它们将被放入物品栏的“失物招领”文件夹。"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "script_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "script_name",
+          "attributes": {
+            "label": {
+              "source": "Script Name",
+              "translation": "脚本名称"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "recover_btn",
+      "attributes": {
+        "label": {
+          "source": "Recover",
+          "translation": "恢复"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "tag": "floater",
+  "name": "gesture_preview",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "step_anim",
+      "body": [
+        {
+          "source": "\n        Animation to play:\n    ",
+          "translation": "要播放的动画："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "step_sound",
+      "body": [
+        {
+          "source": "\n        Sound to play:\n    ",
+          "translation": "要播放的声音："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "step_chat",
+      "body": [
+        {
+          "source": "\n        Chat to say:\n    ",
+          "translation": "要说的聊天内容："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "step_wait",
+      "body": [
+        {
+          "source": "\n        Wait:\n    ",
+          "translation": "等待："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "stop_txt",
+      "body": [
+        {
+          "source": "\n        Stop\n    ",
+          "translation": "停止"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "preview_txt",
+      "body": [
+        {
+          "source": "\n        Preview\n    ",
+          "translation": "预览"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "none_text",
+      "body": [
+        {
+          "source": "\n        -- None --\n    ",
+          "translation": "-- 无 --"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n        Gesture: [NAME]\n    ",
+          "translation": "手势：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "desc_label",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "trigger_label",
+      "body": [
+        {
+          "source": "\n        Trigger:\n    ",
+          "translation": "触发："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "replace_text",
+      "attributes": {
+        "tool_tip": {
+          "source": "Replace the trigger word(s) with these words. For example, trigger 'hello' replace with 'howdy' will turn the chat 'I wanted to say hello' into 'I wanted to say howdy' as well as playing the gesture!",
+          "translation": "用这些文字替换触发词。例如，触发词为“hello”、替换为“howdy”时，聊天内容“I wanted to say hello”会变成“I wanted to say howdy”，同时还会播放该手势！"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        Replace with:\n    ",
+          "translation": "替换为："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "replace_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "Replace the trigger word(s) with these words. For example, trigger 'hello' replace with 'howdy' will turn the chat 'I wanted to say hello' into 'I wanted to say howdy' as well as playing the gesture",
+          "translation": "用这些文字替换触发词。例如，触发词为“hello”、替换为“howdy”时，聊天内容“I wanted to say hello”会变成“I wanted to say howdy”，同时还会播放该手势"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "key_label",
+      "body": [
+        {
+          "source": "\n        Shortcut Key:\n    ",
+          "translation": "快捷键："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "modifier_combo",
+      "attributes": {
+        "label": {
+          "source": "None",
+          "translation": "无"
+        }
+      }
+    },
+    {
+      "tag": "combo_box",
+      "name": "key_combo",
+      "attributes": {
+        "label": {
+          "source": "None",
+          "translation": "无"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "library_label",
+      "body": [
+        {
+          "source": "\n        Library:\n    ",
+          "translation": "资源库："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "add_btn",
+      "attributes": {
+        "label": {
+          "source": "Add >>",
+          "translation": "添加 >>"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "steps_label",
+      "body": [
+        {
+          "source": "\n        Steps:\n    ",
+          "translation": "步骤："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "up_btn",
+      "attributes": {
+        "label": {
+          "source": "Up",
+          "translation": "上移"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "down_btn",
+      "attributes": {
+        "label": {
+          "source": "Down",
+          "translation": "下移"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "delete_btn",
+      "attributes": {
+        "label": {
+          "source": "Remove",
+          "translation": "移除"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "options_text",
+      "body": [
+        {
+          "source": "\n\t (options)\n\t ",
+          "translation": "（选项）"
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "animation_trigger_type",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "start",
+          "attributes": {
+            "label": {
+              "source": "Start",
+              "translation": "开始"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "stop",
+          "attributes": {
+            "label": {
+              "source": "Stop",
+              "translation": "停止"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "wait_key_release_check",
+      "attributes": {
+        "label": {
+          "source": "until key is released",
+          "translation": "直到按键释放"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "wait_anim_check",
+      "attributes": {
+        "label": {
+          "source": "until animations are done",
+          "translation": "直到动画结束"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "wait_time_check",
+      "attributes": {
+        "label": {
+          "source": "time in seconds:",
+          "translation": "时间（秒）："
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "help_label",
+      "body": [
+        {
+          "source": "\n        All steps happen simultaneously, unless you add wait steps.\n    ",
+          "translation": "所有步骤同时进行，除非添加等待步骤。"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "active_check",
+      "attributes": {
+        "label": {
+          "source": "Active",
+          "translation": "启用"
+        },
+        "tool_tip": {
+          "source": "Active gestures can be triggered by chatting their trigger phrases or pressing their hot keys.  Gestures usually become inactive when there is a key binding conflict.",
+          "translation": "启用的手势可通过在聊天中输入触发短语或按快捷键来触发。快捷键冲突时，手势通常会被停用。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "preview_btn",
+      "attributes": {
+        "label": {
+          "source": "Preview",
+          "translation": "预览"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "save_btn",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    }
+  ]
+}

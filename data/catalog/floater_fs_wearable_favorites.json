@@ -1,0 +1,108 @@
+{
+  "tag": "floater",
+  "name": "floater_fs_wearable_favorites",
+  "attributes": {
+    "title": {
+      "source": "Favorite Wearables",
+      "translation": "收藏的装扮"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "empty_list",
+      "body": [
+        {
+          "source": "\n                Drag wearable items here to add to list.\n        ",
+          "translation": "将可穿戴物品拖到此处以添加到列表。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "search_no_items",
+      "body": [
+        {
+          "source": "\n                No matching items found.\n        ",
+          "translation": "未找到匹配的物品。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "root_folder_label",
+      "body": [
+        {
+          "source": "\n                All Favorites\n        ",
+          "translation": "所有收藏"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "buttons_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "new_folder_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Create new favorites folder",
+              "translation": "创建新的收藏文件夹"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "rename_folder_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Rename selected favorites folder",
+              "translation": "重命名选中的收藏文件夹"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "delete_folder_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Delete selected favorites folder",
+              "translation": "删除选中的收藏文件夹"
+            }
+          }
+        },
+        {
+          "tag": "filter_editor",
+          "name": "wearable_filter_input",
+          "attributes": {
+            "label": {
+              "source": "Filter Wearables",
+              "translation": "筛选可穿戴物品"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "options_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Wearable favorites options",
+              "translation": "收藏的装扮选项"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "remove_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Remove wearable from favorites list",
+              "translation": "从收藏列表中移除可穿戴物品"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

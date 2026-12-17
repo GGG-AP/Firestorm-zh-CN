@@ -1,0 +1,273 @@
+{
+  "tag": "floater",
+  "name": "contents",
+  "attributes": {
+    "title": {
+      "source": "Font Fest",
+      "translation": "字体测试"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerifSmall\n    ",
+          "translation": "SansSerifSmall"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerifMedium\n    ",
+          "translation": "SansSerifMedium"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerif, no size or style (should be same as medium)\n    ",
+          "translation": "SansSerif，无字号或样式（应与 medium 相同）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerifLarge\n    ",
+          "translation": "SansSerifLarge"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerifHuge\n    ",
+          "translation": "SansSerifHuge"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerifHuge style=BOLD\n    ",
+          "translation": "SansSerifHuge style=BOLD"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerifBold size=Huge\n    ",
+          "translation": "SansSerifBold size=Huge"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Monospace\n    ",
+          "translation": "Monospace"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Monospace size=Large\n    ",
+          "translation": "Monospace size=Large"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerifLarge style=BOLD\n    ",
+          "translation": "SansSerifLarge style=BOLD"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerifBold\n    ",
+          "translation": "SansSerifBold"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerif style=BOLD (should be same as SansSerifBold)\n    ",
+          "translation": "SansSerif style=BOLD（应与 SansSerifBold 相同）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerif style=ITALIC\n    ",
+          "translation": "SansSerif style=ITALIC"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerif style=BOLD|ITALIC\n    ",
+          "translation": "SansSerif style=BOLD|ITALIC"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerif style=BOLD|ITALIC shadow=soft\n    ",
+          "translation": "SansSerif style=BOLD|ITALIC shadow=soft"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerif style=UNDERLINE\n    ",
+          "translation": "SansSerif style=UNDERLINE"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerif style=hard\n    ",
+          "translation": "SansSerif style=hard"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        SansSerif shadow=soft\n    ",
+          "translation": "SansSerif shadow=soft"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        DejaVu\n    ",
+          "translation": "DejaVu"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        DejaVu style=BOLD\n    ",
+          "translation": "DejaVu style=BOLD"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        DejaVu style=ITALIC\n    ",
+          "translation": "DejaVu style=ITALIC"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        DejaVu style=BOLD|ITALIC\n    ",
+          "translation": "DejaVu style=BOLD|ITALIC"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        DejaVu size=Large style=BOLD|ITALIC\n    ",
+          "translation": "DejaVu size=Large style=BOLD|ITALIC"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Helvetica\n    ",
+          "translation": "Helvetica"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Helvetica style=BOLD\n    ",
+          "translation": "Helvetica style=BOLD"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Helvetica style=ITALIC\n    ",
+          "translation": "Helvetica style=ITALIC"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Helvetica style=BOLD|ITALIC\n    ",
+          "translation": "Helvetica style=BOLD|ITALIC"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Helvetica size=Large style=BOLD|ITALIC\n    ",
+          "translation": "Helvetica size=Large style=BOLD|ITALIC"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Script\n    ",
+          "translation": "Script"
+        }
+      ]
+    }
+  ]
+}

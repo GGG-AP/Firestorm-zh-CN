@@ -1,0 +1,254 @@
+{
+  "tag": "panel",
+  "name": "world_map",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "Loading",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "InvalidLocation",
+      "body": [
+        {
+          "source": "\n        Invalid Location\n    ",
+          "translation": "无效的位置"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_north",
+      "body": [
+        {
+          "source": "\n        N\n    ",
+          "translation": "北"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_east",
+      "body": [
+        {
+          "source": "\n        E\n    ",
+          "translation": "东"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_west",
+      "body": [
+        {
+          "source": "\n        W\n    ",
+          "translation": "西"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_south",
+      "body": [
+        {
+          "source": "\n        S\n    ",
+          "translation": "南"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_southeast",
+      "body": [
+        {
+          "source": "\n        SE\n    ",
+          "translation": "东南"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_northeast",
+      "body": [
+        {
+          "source": "\n        NE\n    ",
+          "translation": "东北"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_southwest",
+      "body": [
+        {
+          "source": "\n        SW\n    ",
+          "translation": "西南"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_northwest",
+      "body": [
+        {
+          "source": "\n        NW\n    ",
+          "translation": "西北"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_person",
+      "body": [
+        {
+          "source": "\n        1 person\n    ",
+          "translation": "1 人"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "world_map_people",
+      "body": [
+        {
+          "source": "\n        [NUMBER] people\n    ",
+          "translation": "[NUMBER] 人"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_north",
+      "attributes": {
+        "label": {
+          "source": "N",
+          "translation": "北"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        N\n    ",
+          "translation": "北"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_east",
+      "attributes": {
+        "label": {
+          "source": "E",
+          "translation": "东"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        E\n    ",
+          "translation": "东"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_west",
+      "attributes": {
+        "label": {
+          "source": "W",
+          "translation": "西"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        W\n    ",
+          "translation": "西"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_south",
+      "attributes": {
+        "label": {
+          "source": "S",
+          "translation": "南"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        S\n    ",
+          "translation": "南"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_southeast",
+      "attributes": {
+        "label": {
+          "source": "SE",
+          "translation": "东南"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        SE\n    ",
+          "translation": "东南"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_northeast",
+      "attributes": {
+        "label": {
+          "source": "NE",
+          "translation": "东北"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        NE\n    ",
+          "translation": "东北"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_southwest",
+      "attributes": {
+        "label": {
+          "source": "SW",
+          "translation": "西南"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        SW\n    ",
+          "translation": "西南"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "floater_map_northwest",
+      "attributes": {
+        "label": {
+          "source": "NW",
+          "translation": "西北"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        NW\n    ",
+          "translation": "西北"
+        }
+      ]
+    }
+  ]
+}

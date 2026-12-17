@@ -1,0 +1,138 @@
+{
+  "tag": "panel",
+  "name": "Outfits",
+  "attributes": {
+    "label": {
+      "source": "Things",
+      "translation": "装扮"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "wear_outfit_tooltip",
+      "body": [
+        {
+          "source": "\n     Wear selected outfit\n   ",
+          "translation": "穿上所选装扮"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "wear_items_tooltip",
+      "body": [
+        {
+          "source": "\n     Wear selected items\n   ",
+          "translation": "穿戴所选物品"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "cof_tab_label",
+      "body": [
+        {
+          "source": "\n     Wearing ([COUNT]/[MAX] Att.)\n   ",
+          "translation": "当前穿戴（[COUNT]/[MAX] 附件）"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "appearance_tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "outfit_gallery_tab",
+          "attributes": {
+            "label": {
+              "source": "Outfit Gallery",
+              "translation": "装扮图库"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "outfitslist_tab",
+          "attributes": {
+            "label": {
+              "source": "Outfits",
+              "translation": "我的装扮"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "cof_tab",
+          "attributes": {
+            "label": {
+              "source": "Wearing",
+              "translation": "当前穿戴"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "bottom_panel_ls",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "save_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "save_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Save",
+                      "translation": "保存"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "save_as_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "save_as_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Save as...",
+                      "translation": "另存为…"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "wear_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "wear_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Wear",
+                      "translation": "穿上"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

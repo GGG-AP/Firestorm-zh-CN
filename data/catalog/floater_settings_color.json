@@ -1,0 +1,78 @@
+{
+  "tag": "floater",
+  "name": "settings_color",
+  "attributes": {
+    "title": {
+      "source": "Color Settings",
+      "translation": "颜色设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "filter_editor",
+      "name": "filter_input",
+      "attributes": {
+        "label": {
+          "source": "Enter search text",
+          "translation": "输入搜索文本"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "setting_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "color",
+          "attributes": {
+            "label": {
+              "source": "Color",
+              "translation": "颜色"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "color_name_txt",
+      "body": [
+        {
+          "source": "\n        Color name\n    ",
+          "translation": "颜色名称"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "alpha_spinner",
+      "attributes": {
+        "label": {
+          "source": "Alpha",
+          "translation": "Alpha"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "default_btn",
+      "attributes": {
+        "label": {
+          "source": "Reset to default",
+          "translation": "恢复默认"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "hide_default",
+      "attributes": {
+        "label": {
+          "source": "Show changed colors only",
+          "translation": "仅显示更改的颜色"
+        }
+      }
+    }
+  ]
+}

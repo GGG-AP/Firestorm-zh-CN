@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_marketplace_sort",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_recent",
+      "attributes": {
+        "label": {
+          "source": "Sort by most recent",
+          "translation": "按最近时间排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_stock_amount",
+      "attributes": {
+        "label": {
+          "source": "Sort by stock amount (low to high)",
+          "translation": "按库存数量排序（从少到多）"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "show_only_listing_folders",
+      "attributes": {
+        "label": {
+          "source": "Show only listing folders",
+          "translation": "仅显示出售文件夹"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "tag": "contents",
+  "children": [
+    {
+      "tag": "rows",
+      "name": "editing_actions",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "label": {
+              "source": "Editing",
+              "translation": "编辑"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "edit_avatar_spin_ccw",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera spin around avatar counterclockwise",
+              "translation": "镜头围绕角色逆时针旋转"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "edit_avatar_spin_cw",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera spin around avatar clockwise",
+              "translation": "镜头围绕角色顺时针旋转"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "edit_avatar_spin_over",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera spin over avatar",
+              "translation": "镜头向角色上方旋转"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "edit_avatar_spin_under",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera spin under avatar",
+              "translation": "镜头向角色下方旋转"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

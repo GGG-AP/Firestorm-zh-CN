@@ -1,0 +1,98 @@
+{
+  "tag": "floater",
+  "name": "directory",
+  "attributes": {
+    "title": {
+      "source": "Search",
+      "translation": "搜索"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "Directory Tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "panel_dir_people",
+          "attributes": {
+            "label": {
+              "source": "People",
+              "translation": "人物"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_dir_groups",
+          "attributes": {
+            "label": {
+              "source": "Groups",
+              "translation": "群组"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_dir_places",
+          "attributes": {
+            "label": {
+              "source": "Places",
+              "translation": "地点"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_dir_land",
+          "attributes": {
+            "label": {
+              "source": "Land Sales",
+              "translation": "土地出售"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_dir_events",
+          "attributes": {
+            "label": {
+              "source": "Events",
+              "translation": "活动"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_dir_classified",
+          "attributes": {
+            "label": {
+              "source": "Classifieds",
+              "translation": "分类广告"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_dir_web",
+          "attributes": {
+            "label": {
+              "source": "Web",
+              "translation": "网页"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "open_profile_btn",
+      "attributes": {
+        "label": {
+          "source": "Open Profile",
+          "translation": "打开个人资料"
+        }
+      }
+    }
+  ]
+}

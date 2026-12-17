@@ -1,0 +1,32 @@
+{
+  "tag": "panel",
+  "name": "Outfits",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "OutfitcountText",
+          "body": [
+            {
+              "source": "\n          [COUNT] Outfits\n      ",
+              "translation": "[COUNT] 套装扮"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "avatar_complexity_label",
+          "body": [
+            {
+              "source": "\n          Complexity: [WEIGHT]\n      ",
+              "translation": "复杂度：[WEIGHT]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

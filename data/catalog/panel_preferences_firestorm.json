@@ -1,0 +1,2090 @@
+{
+  "tag": "panel",
+  "name": "firestorm",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "BeamsOffLabel",
+      "body": [
+        {
+          "source": "\n    === OFF ===\n",
+          "translation": "=== 关闭 ==="
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "EmbeddedItemNotSet",
+      "body": [
+        {
+          "source": "\n        Not set\n    ",
+          "translation": "未设置"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "EmbeddedItemNotAvailable",
+      "body": [
+        {
+          "source": "\n        Not available\n    ",
+          "translation": "不可用"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "EmbeddedItemNotLoggedIn",
+      "body": [
+        {
+          "source": "\n        Not logged in\n    ",
+          "translation": "未登录"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Firestorm Prefs",
+          "translation": "Firestorm 首选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "tab-extras",
+          "attributes": {
+            "label": {
+              "source": "Extras",
+              "translation": "附加功能"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "checkMiscRLVa",
+              "attributes": {
+                "label": {
+                  "source": "Allow Remote Scripted Viewer Controls  (RLVa)",
+                  "translation": "允许远程脚本控制查看器（RLVa）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "textMiscRLVaRestart",
+              "body": [
+                {
+                  "source": "\n            (requires restart)\n        ",
+                  "translation": "（需要重启）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "grouplandrez",
+              "attributes": {
+                "label": {
+                  "source": "Always rez objects under the land group if possible",
+                  "translation": "尽可能始终将创建的物体归属到地块群组"
+                },
+                "tool_tip": {
+                  "source": "Attempts to rez objects under the land group if you're in the land group regardless of which current group tag you're wearing.",
+                  "translation": "如果您属于地块群组，会尝试将创建的物体归属到该群组，无论当前佩戴的群组头衔是哪一个。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "EffectScriptChatParticles",
+              "attributes": {
+                "label": {
+                  "source": "Create particle effects when scripts communicate",
+                  "translation": "脚本通信时创建粒子效果"
+                },
+                "tool_tip": {
+                  "source": "If enabled scripted objects display swirling particle lights when the scripts communicate",
+                  "translation": "启用后，脚本通信时脚本化物件会显示旋转的粒子灯光"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableAvatarTrackerAtCloseIn",
+              "attributes": {
+                "label": {
+                  "source": "Deactivate tracking beacon when reaching the targeted avatar (<= 3m)",
+                  "translation": "接近目标角色时停用追踪信标 (<= 3m)"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the tracking beacon will be disabled automatically, if the distance to the targeted avatar is less than 3m. (Default)",
+                  "translation": "启用后，如果与目标角色的距离小于 3m，将自动停用追踪信标。（默认）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "play_default_bento_idle_animation_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Fix Bento Idle Animation",
+                  "translation": "修复 Bento 待机动画"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the viewer will run a default, priority 0 bento animation that poses hands, wings, mouth and tail in a natural position when no other bento animation is running.",
+                  "translation": "启用后，当没有其他 Bento 动画运行时，查看器将运行一个优先级为 0 的默认 Bento 动画，将手、翅膀、嘴和尾巴摆放到自然位置。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSResetSkeletonOnStandUp",
+              "attributes": {
+                "label": {
+                  "source": "Reset avatar skeleton after standing up",
+                  "translation": "站立后重置角色骨骼"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the viewer will automatically reset your avatar's skeleton after standing up. The reset is also sent to surrounding avatars to update your appearance on the viewer of their users.",
+                  "translation": "启用后，查看器会在你站起后自动重置角色骨骼。重置信息也会发送给周围的角色，以便更新其用户查看器中显示的外观。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "login_screen_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Disable Login Progress Screen",
+                  "translation": "禁用登录进度屏幕"
+                },
+                "tool_tip": {
+                  "source": "Disables the black login progress Screen",
+                  "translation": "禁用黑色登录进度屏幕"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "logout_screen_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Disable Logout Progress Screen",
+                  "translation": "禁用登出进度屏幕"
+                },
+                "tool_tip": {
+                  "source": "Disables the black Logout progress screen.",
+                  "translation": "禁用黑色登出进度屏幕。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSRenderFarClipStepping",
+              "attributes": {
+                "label": {
+                  "source": "Enable progressive draw distance stepping",
+                  "translation": "启用渐进式绘制距离步进"
+                },
+                "tool_tip": {
+                  "source": "If enabled, Firestorm will use a progressive draw distance stepping after teleporting.",
+                  "translation": "启用后，Firestorm 将在传送后使用渐进式绘制距离步进。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "progressive_draw_distance_interval",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Interval in seconds between each draw distance increment",
+                  "translation": "每次增加绘制距离的间隔秒数"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "UseLSLBridge",
+              "attributes": {
+                "label": {
+                  "source": "Enable LSL-Client Bridge",
+                  "translation": "启用 LSL-客户端桥接"
+                },
+                "tool_tip": {
+                  "source": "Allows the Viewer to use a scripted attachment (Bridge) to extend its features",
+                  "translation": "允许查看器使用脚本化附件（桥接器）来扩展功能"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "UseLSLFlightAssist",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Enables the script that assists flying and hovering at extended altitudes",
+                  "translation": "启用辅助飞行及高空悬停的脚本"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "flight_disabled",
+                  "attributes": {
+                    "label": {
+                      "source": "Flight Assist: Disabled",
+                      "translation": "飞行辅助：已禁用"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "flight_mild",
+                  "attributes": {
+                    "label": {
+                      "source": "Flight Assist: Mild boost",
+                      "translation": "飞行辅助：轻微增强"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "flight_moderate",
+                  "attributes": {
+                    "label": {
+                      "source": "Flight Assist: Moderate boost",
+                      "translation": "飞行辅助：中度增强"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "flight_strong",
+                  "attributes": {
+                    "label": {
+                      "source": "Flight Assist: Strong boost",
+                      "translation": "飞行辅助：强力增强"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "flight_extreme",
+                  "attributes": {
+                    "label": {
+                      "source": "Flight Assist: Extreme boost",
+                      "translation": "飞行辅助：极度增强"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "manual_environment_change_transition_period",
+              "attributes": {
+                "label": {
+                  "source": "Environment Transition Time:",
+                  "translation": "环境过渡时间："
+                },
+                "tool_tip": {
+                  "source": "Interval in seconds over which manual environment changes will blend. Zero is instant.",
+                  "translation": "手动更改环境时的混合过渡间隔秒数。0 表示立即生效。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "EnvironmentPersistAcrossLogin",
+              "attributes": {
+                "label": {
+                  "source": "Persist Environment settings throughout sessions",
+                  "translation": "在多次会话间保留环境设置"
+                },
+                "tool_tip": {
+                  "source": "Restores the current environment settings after next login.",
+                  "translation": "下次登录时恢复当前环境设置。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSRepeatedEnvTogglesShared",
+              "attributes": {
+                "label": {
+                  "source": "Repeated environment keybinds revert to shared environment",
+                  "translation": "重复按环境快捷键可切换回共享环境"
+                },
+                "tool_tip": {
+                  "source": "Causes repeated keybinds (e.g. ctrl+shift+y) to alternate between the requested preset & shared environment",
+                  "translation": "使重复按键绑定（例如 ctrl+shift+y）在所选预设&共享环境之间交替切换"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSCloudColorLabel",
+              "body": [
+                {
+                  "source": "\n            Avatar loading/bakefail cloud color:\n        ",
+                  "translation": "角色加载中／烘焙失败时的粒子云颜色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCloudColorStartLabel",
+              "body": [
+                {
+                  "source": "\n            Start:\n        ",
+                  "translation": "起始："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSCloudColorEndLabel",
+              "body": [
+                {
+                  "source": "\n            End:\n        ",
+                  "translation": "结束："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "FSCloudColorStart",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Start color of the particle \"cloud\" shown while an avatar is loading or its bake has failed. Applies immediately, no restart needed.",
+                  "translation": "角色加载中或烘焙失败时，显示的粒子“云”起始颜色。立即生效，无需重启。"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "FSCloudColorEnd",
+              "attributes": {
+                "tool_tip": {
+                  "source": "End color of the particle \"cloud\" shown while an avatar is loading or its bake has failed. Applies immediately, no restart needed.",
+                  "translation": "角色加载中或烘焙失败时，显示的粒子“云”结束颜色。立即生效，无需重启。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "ProtectionTab",
+          "attributes": {
+            "label": {
+              "source": "Protection",
+              "translation": "保护"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSBlockClickSit",
+              "attributes": {
+                "label": {
+                  "source": "Block left-click sitting on objects",
+                  "translation": "禁止左键单击坐于物体上"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableLabeledChatLinks",
+              "attributes": {
+                "label": {
+                  "source": "Preview real URL of bracket links in IMs and group chat (on hover)",
+                  "translation": "在私聊和群组聊天中悬停预览方括号链接的真实 URL"
+                },
+                "tool_tip": {
+                  "source": "When enabled, square-bracket (labeled) links in IMs, group chat, ad-hoc conferences and group notices keep their text, but hovering instantly shows the real destination URL in a large hint. Helps spot phishing where the label hides a different target. Nearby chat uses the option below. Built-in viewer text is not affected.",
+                  "translation": "启用后，私聊、群组聊天、临时会议和群组通知中的方括号（带标签）链接会保留其文本，但悬停时会立即以大号提示显示真实目标 URL。有助于识别标签隐藏其他目标的钓鱼链接。附近聊天使用下方选项。查看器内置文本不受影响。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableLabeledChatLinksNearbyChat",
+              "attributes": {
+                "label": {
+                  "source": "Preview real URL of bracket links in nearby and object chat (on hover)",
+                  "translation": "在附近聊天和物体聊天中悬停预览方括号链接的真实 URL"
+                },
+                "tool_tip": {
+                  "source": "When enabled, square-bracket (labeled) links in nearby (local) chat and object text keep their text, but hovering instantly shows the real destination URL in a large hint. Disabled by default.",
+                  "translation": "启用后，附近（本地）聊天和物体文本中的方括号（带标签）链接会保留其文本，但悬停时会立即以大号提示显示真实目标 URL。默认禁用。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ScriptsCanShowUI",
+              "attributes": {
+                "label": {
+                  "source": "Allow scripts to show map UI (llMapDestination)",
+                  "translation": "允许脚本显示地图界面（llMapDestination）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "revokepermissions_txt",
+              "body": [
+                {
+                  "source": "\n         Revoke Permissions:\n         ",
+                  "translation": "撤销权限："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "FSRevokePerms",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "never_radio",
+                  "attributes": {
+                    "label": {
+                      "source": "Never (Original behaviour)",
+                      "translation": "从不（原始行为）"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "sit_radio",
+                  "attributes": {
+                    "label": {
+                      "source": "Revoke on SIT",
+                      "translation": "坐下时撤销"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "stand_radio",
+                  "attributes": {
+                    "label": {
+                      "source": "Revoke on STAND",
+                      "translation": "站立时撤销"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "sitnstand_radio",
+                  "attributes": {
+                    "label": {
+                      "source": "Revoke on SIT and STAND",
+                      "translation": "坐下和站立时撤销"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "SurfaceAreaThreshholdLabel",
+              "body": [
+                {
+                  "source": "\n         Texture Lag Protection (may break some objects):\n         ",
+                  "translation": "贴图卡顿防护（可能导致部分物体无法正常显示）："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "RenderVolumeSAProtection",
+              "attributes": {
+                "label": {
+                  "source": "Automatically hide large objects with high texture area. Threshold: ",
+                  "translation": "自动隐藏贴图面积过大的物体。阈值："
+                },
+                "tool_tip": {
+                  "source": "This protects you from objects with very large textures over large surface areas often designed to crash the viewer. Default is 5000 square meters, but if you find that some objects are not rendering and this option is enabled you may need to increase it.",
+                  "translation": "此功能可防止你因贴图覆盖面积过大的物体而导致查看器崩溃，这类物体通常被设计用来使查看器崩溃。默认值为 5000 平方米，但如果启用了此选项后发现某些物体未正常渲染，可能需要调高该值。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "UseAntiSpam",
+              "attributes": {
+                "label": {
+                  "source": "Enable Spam Protection",
+                  "translation": "启用垃圾信息防护"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseAntiSpamMine",
+              "attributes": {
+                "label": {
+                  "source": "Enable Spam Protection even for objects owned by you",
+                  "translation": "对你拥有的物体也启用垃圾信息防护"
+                },
+                "tool_tip": {
+                  "source": "This will apply antispam protection even to objects you own.",
+                  "translation": "即使物体归你所有，也会对其应用垃圾信息防护。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "AntiSpamText1",
+              "body": [
+                {
+                  "source": "\n           Max lines in a single message:\n        ",
+                  "translation": "单条消息的最大行数："
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "_NACL_AntiSpamNewlines",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Maximum number of lines to accept in a single text message [Default: 70]",
+                  "translation": "单条文本消息中允许的最大行数 [Default: 70]"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "AntiSpamText2",
+              "body": [
+                {
+                  "source": "\n           Max events from same source:\n        ",
+                  "translation": "同一来源的最大事件数："
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "_NACL_AntiSpamAmount",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Maximum number of similar events to accept within 2 seconds from the same source [Default: 10]",
+                  "translation": "2 秒内允许来自同一来源的相似事件最大数量 [Default: 10]"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "AntiSpamText3",
+              "body": [
+                {
+                  "source": "\n           Sound play requests multiplier:\n        ",
+                  "translation": "声音播放请求倍率："
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "_NACL_AntiSpamSoundMulti",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Event multiplier for sound play requests [Default: 10]",
+                  "translation": "声音播放请求的事件倍率 [Default: 10]"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "AntiSpamText4",
+              "body": [
+                {
+                  "source": "\n           Sound preload requests multiplier:\n        ",
+                  "translation": "声音预加载请求倍率："
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "_NACL_AntiSpamSoundPreloadMulti",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Event multiplier for sound preload requests [Default: 4]",
+                  "translation": "声音预加载请求的事件倍率 [Default: 4]"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "AntiSpamUnblock",
+              "attributes": {
+                "label": {
+                  "source": "Unblock all spam sources",
+                  "translation": "解除所有垃圾来源的屏蔽"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSConfirmPayments",
+              "attributes": {
+                "label": {
+                  "source": "Confirm before paying. Threshold:",
+                  "translation": "付款前确认，阈值："
+                },
+                "tool_tip": {
+                  "source": "Show a confirmation dialog before paying sums greater than the threshold. To always show a confirmation, set the threshold to 0.",
+                  "translation": "付款金额超过阈值时显示确认对话框。要始终确认，请将阈值设为 0。"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FSPaymentConfirmationThreshold",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show a confirmation dialog before paying sums greater than the threshold. To always show a confirmation, set the threshold to 0.",
+                  "translation": "付款金额超过阈值时显示确认对话框。要始终确认，请将阈值设为 0。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "firestorm_avatar",
+          "attributes": {
+            "label": {
+              "source": "Avatar",
+              "translation": "角色"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "HeadMovement",
+              "body": [
+                {
+                  "source": "\n            Amount that Avatar's head Follows Mouse (set to '0' for no movement):\n        ",
+                  "translation": "角色头部跟随鼠标的幅度（设为“0”则不移动）："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "PitchFromMousePositionSlider",
+              "attributes": {
+                "label": {
+                  "source": "Vertical range that avatar's head follows mouse:",
+                  "translation": "角色头部跟随鼠标的垂直范围："
+                },
+                "tool_tip": {
+                  "source": "Vertical range that avatar's head follows mouse (pitch) in degrees",
+                  "translation": "角色头部跟随鼠标的垂直范围（俯仰角），单位为度"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "PitchFromMousePositionText",
+              "body": [
+                {
+                  "source": "\n            degrees\n        ",
+                  "translation": "度"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "YawFromMousePositionSlider",
+              "attributes": {
+                "label": {
+                  "source": "Horizontal range that avatar's head follows mouse:",
+                  "translation": "角色头部跟随鼠标的水平范围："
+                },
+                "tool_tip": {
+                  "source": "Horizontal range that avatar's head follows mouse (yaw) in degrees",
+                  "translation": "角色头部跟随鼠标的水平范围（偏航角），单位为度"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "YawFromMousePositionText",
+              "body": [
+                {
+                  "source": "\n            degrees\n        ",
+                  "translation": "度"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "note_lookat",
+              "body": [
+                {
+                  "source": "\n             (Avatar look at target settings are on the Privacy tab.)\n        ",
+                  "translation": "（角色的注视目标设置位于“隐私”选项卡。）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSStaticEyes",
+              "attributes": {
+                "label": {
+                  "source": "Disable random avatar eye movements",
+                  "translation": "禁用角色眼睛的随机移动"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "BeamPrefs",
+              "body": [
+                {
+                  "source": "\n            Selection beam particle effects\n        ",
+                  "translation": "选择光束粒子效果"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "BeamColor_delete",
+              "attributes": {
+                "label": {
+                  "source": "Delete",
+                  "translation": "删除"
+                },
+                "tool_tip": {
+                  "source": "Remove this preset",
+                  "translation": "移除此预设"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "BeamColor_combo",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Select the color preset for the selection beam",
+                  "translation": "选择选择光束的颜色预设"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "BeamColor_new",
+              "attributes": {
+                "label": {
+                  "source": "Create New",
+                  "translation": "新建"
+                },
+                "tool_tip": {
+                  "source": "Create a new color preset",
+                  "translation": "创建新的颜色预设"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "BeamColor_refresh",
+              "attributes": {
+                "label": {
+                  "source": "Refresh List",
+                  "translation": "刷新列表"
+                },
+                "tool_tip": {
+                  "source": "Refresh the preset list",
+                  "translation": "刷新预设列表"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSMaxBeamsPerSecond",
+              "attributes": {
+                "label": {
+                  "source": "Beam updates/sec:",
+                  "translation": "光束更新次数/秒："
+                },
+                "tool_tip": {
+                  "source": "How many beam updates to send in a second. Default 40",
+                  "translation": "每秒发送的光束更新次数。默认 40"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "SLPartBeam",
+              "attributes": {
+                "label": {
+                  "source": "Enable selection beam",
+                  "translation": "启用选择光束"
+                },
+                "tool_tip": {
+                  "source": "Disabling this setting will prevent selection beams from being rendered locally. It does not prevent selection beams being sent to other avatars. If you do not wish to show your selection, you can disable that via Preferences -> Privacy -> LookAt -> Don't send my selection target hints.",
+                  "translation": "禁用此设置将阻止在本机渲染选择光束，但不会阻止向其他角色发送选择光束。如果不想展示你的选择，可通过“首选项”->“隐私”->“注视目标”->“不发送我的选择目标提示”来禁用。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSParticleChat",
+              "attributes": {
+                "label": {
+                  "source": "Send selection data to chat",
+                  "translation": "将所选数据发送到聊天"
+                },
+                "tool_tip": {
+                  "source": "Sends selection data (selection start/stop and global position) to chat channel 9000.",
+                  "translation": "将所选数据（选择的起点/终点和全局位置）发送到聊天频道 9000。"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSBeamShape_combo",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Select the shape for the particle beam",
+                  "translation": "选择粒子光束的形状"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "delete_beam",
+              "attributes": {
+                "label": {
+                  "source": "Delete",
+                  "translation": "删除"
+                },
+                "tool_tip": {
+                  "source": "Remove this beam",
+                  "translation": "删除此形状"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "custom_beam_btn",
+              "attributes": {
+                "label": {
+                  "source": "Create New",
+                  "translation": "新建"
+                },
+                "tool_tip": {
+                  "source": "Customize the beam shape",
+                  "translation": "自定义光束形状"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "refresh_beams",
+              "attributes": {
+                "label": {
+                  "source": "Refresh List",
+                  "translation": "刷新列表"
+                },
+                "tool_tip": {
+                  "source": "Refresh the beam list",
+                  "translation": "刷新形状列表"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSBeamShapeScale",
+              "attributes": {
+                "label": {
+                  "source": "Scale:",
+                  "translation": "缩放："
+                },
+                "tool_tip": {
+                  "source": "Change the scale of the shape used for the Phoenix Shaped Beam",
+                  "translation": "更改 Phoenix 形状光束所用形状的缩放比例"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "BridgeProtocols",
+              "body": [
+                {
+                  "source": "\n            LSL-Client Bridge external protocols integration:\n        ",
+                  "translation": "LSL 客户端桥接外部协议集成："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "BridgeIntegrationOC",
+              "attributes": {
+                "label": {
+                  "source": "Allow OpenCollar protocol to enable or disable built in AO",
+                  "translation": "允许 OpenCollar 协议启用或禁用内置动画覆盖"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "BridgeIntegrationLM",
+              "attributes": {
+                "label": {
+                  "source": "Allow LockMeister protocol to enable or disable built in AO",
+                  "translation": "允许 LockMeister 协议启用或禁用内置动画覆盖"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "BuildTab",
+          "attributes": {
+            "label": {
+              "source": "Build 1",
+              "translation": "建造 1"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "text_box_objprams",
+              "body": [
+                {
+                  "source": "\n         Default Object Size\n        ",
+                  "translation": "默认对象大小"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text_box_objprams2",
+              "body": [
+                {
+                  "source": "\n         Settings\n        ",
+                  "translation": "设置"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text_box_objprams3",
+              "body": [
+                {
+                  "source": "\n         Texture\n        ",
+                  "translation": "纹理"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "X size",
+              "attributes": {
+                "label": {
+                  "source": "X size",
+                  "translation": "X 大小"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Y size",
+              "attributes": {
+                "label": {
+                  "source": "Y size",
+                  "translation": "Y 大小"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Z size",
+              "attributes": {
+                "label": {
+                  "source": "Z size",
+                  "translation": "Z 大小"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBuildPrefs_PhantomToggle",
+              "attributes": {
+                "label": {
+                  "source": "Phantom",
+                  "translation": "幻影"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBuildPrefs_PhysicalToggle",
+              "attributes": {
+                "label": {
+                  "source": "Physical",
+                  "translation": "物理"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBuildPrefs_TemporaryToggle",
+              "attributes": {
+                "label": {
+                  "source": "Temporary",
+                  "translation": "临时"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "material",
+              "children": [
+                {
+                  "tag": "combo_item",
+                  "name": "Stone",
+                  "attributes": {
+                    "label": {
+                      "source": "Stone",
+                      "translation": "石头"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Metal",
+                  "attributes": {
+                    "label": {
+                      "source": "Metal",
+                      "translation": "金属"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Glass",
+                  "attributes": {
+                    "label": {
+                      "source": "Glass",
+                      "translation": "玻璃"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Wood",
+                  "attributes": {
+                    "label": {
+                      "source": "Wood",
+                      "translation": "木头"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Flesh",
+                  "attributes": {
+                    "label": {
+                      "source": "Flesh",
+                      "translation": "肌肤"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Plastic",
+                  "attributes": {
+                    "label": {
+                      "source": "Plastic",
+                      "translation": "塑料"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Rubber",
+                  "attributes": {
+                    "label": {
+                      "source": "Rubber",
+                      "translation": "橡胶"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "texture_picker",
+              "name": "texture control",
+              "attributes": {
+                "label": {
+                  "source": "Texture",
+                  "translation": "纹理"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "colorswatch",
+              "attributes": {
+                "label": {
+                  "source": "Color",
+                  "translation": "颜色"
+                },
+                "tool_tip": {
+                  "source": "Click to open Color Picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "alpha",
+              "attributes": {
+                "label": {
+                  "source": "Alpha",
+                  "translation": "透明度"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "glow",
+              "attributes": {
+                "label": {
+                  "source": "Glow",
+                  "translation": "辉光"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "EmFBToggle",
+              "attributes": {
+                "label": {
+                  "source": "Full Bright",
+                  "translation": "全亮"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "combobox shininess",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Set the amount of shine for the object",
+                  "translation": "设置物体的光泽度"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_item",
+                  "name": "None",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Low",
+                  "attributes": {
+                    "label": {
+                      "source": "Low",
+                      "translation": "低"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Medium",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "High",
+                  "attributes": {
+                    "label": {
+                      "source": "High",
+                      "translation": "高"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBuildPrefs_EmbedItem",
+              "attributes": {
+                "label": {
+                  "source": "Embed an item into new prims",
+                  "translation": "将物品嵌入新的基本体"
+                }
+              }
+            },
+            {
+              "tag": "fs_embedded_item_drop_target",
+              "name": "embed_item",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Drop an inventory item here.",
+                  "translation": "将物品栏中的物品拖放到此处。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "build_item_add_disp_rect_txt",
+              "body": [
+                {
+                  "source": "\n         Currently set to: [ITEM]\n        ",
+                  "translation": "当前设置为：[ITEM]"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBuildPrefs_UseCustomScript",
+              "attributes": {
+                "label": {
+                  "source": "Use custom script for New Script button",
+                  "translation": "“新建脚本”按钮使用自定义脚本"
+                }
+              }
+            },
+            {
+              "tag": "fs_embedded_item_drop_target",
+              "name": "custom_script",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Drop a script from your inventory here.",
+                  "translation": "将物品栏中的脚本拖放到此处。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "custom_script_disp_rect_txt",
+              "body": [
+                {
+                  "source": "\n         Currently set to: [SCRIPT]\n        ",
+                  "translation": "当前设置为：[SCRIPT]"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "fs_default_creation_permissions",
+              "attributes": {
+                "label": {
+                  "source": "Default Creation Permissions",
+                  "translation": "默认创建权限"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBuildPrefsRenderHighlight_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Enable highlighting of selected prims",
+                  "translation": "高亮显示选中的基本体"
+                },
+                "tool_tip": {
+                  "source": "When unchecked, the yellow/blue outline effects are not rendered, improving performance when large numbers of prims are selected.",
+                  "translation": "取消勾选后，不渲染黄色/蓝色轮廓效果；选中大量基本体时可提高性能。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RenderParcelSelection",
+              "attributes": {
+                "label": {
+                  "source": "Highlight boundary of currently selected parcel",
+                  "translation": "高亮显示当前所选地块的边界"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSRenderParcelSelectionToMaxBuildHeight",
+              "attributes": {
+                "label": {
+                  "source": "Show boundary up to maximum build height",
+                  "translation": "显示边界直至最大建造高度"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "LimitSelectDistance",
+              "attributes": {
+                "label": {
+                  "source": "Limit select distance (meters):",
+                  "translation": "限制选择距离（米）："
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "MaxSelectDistance",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Maximum allowed selection distance (meters from avatar) [Default: 128.000]",
+                  "translation": "允许的最大选择距离（距离角色多少米）[Default: 128.000]"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "LimitDragDistance",
+              "attributes": {
+                "label": {
+                  "source": "Limit drag distance (meters):",
+                  "translation": "限制拖动距离（米）："
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "MaxDragDistance",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Maximum allowed distance in a single operation of move tool (meters from start point) [Default: 48.000]",
+                  "translation": "移动工具单次操作允许的最大距离（距起始点多少米）[Default: 48.000]"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "RotationStepText1",
+              "body": [
+                {
+                  "source": "\n          Constrain rotations to multiples of\n        ",
+                  "translation": "将旋转限制为以下值的倍数"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "RotationStep",
+              "attributes": {
+                "tool_tip": {
+                  "source": "All rotations via rotation tool are constrained to multiples of this unit [Default: 1.0]",
+                  "translation": "通过旋转工具进行的所有旋转均限制为该单位的倍数[Default: 1.0]"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "RotationStepText2",
+              "body": [
+                {
+                  "source": "\n          degrees, when not using 'snap to grid'\n        ",
+                  "translation": "度，未使用“对齐到网格”时"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUnlinkConfirmEnabled",
+              "attributes": {
+                "label": {
+                  "source": "Show unlink confirmation dialog if linkset has minimum",
+                  "translation": "联动对象数量达到下限时显示取消联动确认对话框"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "MinObjectsForUnlinkConfirmText2",
+              "body": [
+                {
+                  "source": "\n          objects\n        ",
+                  "translation": "个对象"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSCommitForSaleOnChange_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Use old \"Set Object For Sale\" behavior",
+                  "translation": "使用旧的“设置对象出售”行为"
+                },
+                "tool_tip": {
+                  "source": "When checked, object for sale info is saved on change instead of requiring a confirm.",
+                  "translation": "勾选后，对象的出售信息会在修改时直接保存，无需确认。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSTextureDefaultSaveAsFormat",
+              "attributes": {
+                "label": {
+                  "source": "Save textures from inventory to disk as PNG instead of TGA by default",
+                  "translation": "从物品栏保存纹理到磁盘时默认使用 PNG 格式而非 TGA"
+                },
+                "tool_tip": {
+                  "source": "Used in the texture preview floater and context menu in inventory.",
+                  "translation": "用于纹理预览窗口和物品栏右键菜单。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "text_box_pivotpoint",
+              "body": [
+                {
+                  "source": "\n          Pivot Point\n        ",
+                  "translation": "轴心点"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSBuildPrefsActualRoot_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Axis on root prim",
+                  "translation": "轴显示在根图元上"
+                },
+                "tool_tip": {
+                  "source": "Default behaviour is to show the axis on the center of mass of a linkset. If enabled, the axis will be shown on the root prim of the linkset instead.",
+                  "translation": "默认情况下，轴显示在联动对象的重心位置。启用后，轴将改为显示在联动对象的根图元上。"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "X pos",
+              "attributes": {
+                "label": {
+                  "source": "X pos",
+                  "translation": "X 位置"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Y pos",
+              "attributes": {
+                "label": {
+                  "source": "Y pos",
+                  "translation": "Y 位置"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "Z pos",
+              "attributes": {
+                "label": {
+                  "source": "Z pos",
+                  "translation": "Z 位置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSPivotPercToggle",
+              "attributes": {
+                "label": {
+                  "source": "Values are percent",
+                  "translation": "数值为百分比"
+                },
+                "tool_tip": {
+                  "source": "Default settings are Percentages and every axis set at 50",
+                  "translation": "默认设置为百分比，且各轴均为 50"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "BuildTab2",
+          "attributes": {
+            "label": {
+              "source": "Build 2",
+              "translation": "建造 2"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSEnableGrab",
+              "attributes": {
+                "label": {
+                  "source": "Use Ctrl+mouse to grab and manipulate objects",
+                  "translation": "使用 Ctrl+mouse 抓取和操作对象"
+                },
+                "tool_tip": {
+                  "source": "When checked, you will be able to grab and move objects with your mouse and CTRL key.",
+                  "translation": "勾选后，可使用鼠标和 Ctrl 键抓取和移动对象。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSExperimentalDragTexture",
+              "attributes": {
+                "label": {
+                  "source": "Allow click-drag or click-scale (together with caps lock) of a texture face in build mode",
+                  "translation": "允许在建造模式下点击拖动或按住大写锁定点击缩放纹理面"
+                },
+                "tool_tip": {
+                  "source": "If enabled, allows to click-drag or click-scale (together with caps lock) a texture face in build mode. This feature is still experimental and should be used with caution.",
+                  "translation": "启用后，可在建造模式下点击拖动或按住大写锁定点击缩放纹理面。此功能仍为实验性功能，请谨慎使用。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUploadAnimationOnOwnAvatar",
+              "attributes": {
+                "label": {
+                  "source": "Preview animations on own avatar during upload",
+                  "translation": "上传时在自己的角色上预览动画"
+                },
+                "tool_tip": {
+                  "source": "If enabled, you can preview animations during the upload process on your own avatar",
+                  "translation": "启用后，可在上传过程中在自己的角色上预览动画。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAnimationPreviewExpanded",
+              "attributes": {
+                "label": {
+                  "source": "Always expand animation preview advanced information",
+                  "translation": "始终展开动画预览的高级信息"
+                },
+                "tool_tip": {
+                  "source": "Expand the advanced animation information in the animation preview floater by default",
+                  "translation": "默认在动画预览窗口中展开动画的高级信息。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSScriptInfoExtended",
+              "attributes": {
+                "label": {
+                  "source": "Enable extended script info details",
+                  "translation": "启用扩展脚本信息详情"
+                },
+                "tool_tip": {
+                  "source": "If enabled, extend basic script info feature with various details useful for builders",
+                  "translation": "启用后，在基本脚本信息中增加对建造者有用的各类详情。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSSortAttachmentSpotsAlphabetically",
+              "attributes": {
+                "label": {
+                  "source": "Sort attachment spots in \"Attach to\" menus alphabetically (requires restart)",
+                  "translation": "在“附加到”菜单中按字母顺序排列附着点（需要重启）"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the list of attachments spots in the &Attach to& menus will be sorted alphabetically",
+                  "translation": "启用后，&附加到&菜单中的附着点列表将按字母顺序排序。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseNewTexturePanel",
+              "attributes": {
+                "label": {
+                  "source": "Use the new [APP_NAME] texture panel in the tools floater (requires restart)",
+                  "translation": "在工具窗口中使用新的 [APP_NAME] 纹理面板（需要重启）"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the texture editing tools will use the refined [APP_NAME] workflow and allow editing of both Blinn-Phong and PBR textures.",
+                  "translation": "启用后，纹理编辑工具将使用改进的[APP_NAME]工作流，并可编辑 Blinn-Phong 和 PBR 纹理。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "buildaxiscolors_label",
+              "body": [
+                {
+                  "source": "\n         Build X/Y/Z axis appearance:\n        ",
+                  "translation": "建造工具 X/Y/Z 轴外观："
+                }
+              ]
+            },
+            {
+              "tag": "color_swatch",
+              "name": "colorswatchXaxis",
+              "attributes": {
+                "label": {
+                  "source": "X-Axis",
+                  "translation": "X 轴"
+                },
+                "tool_tip": {
+                  "source": "Click to open Color Picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "colorswatchYaxis",
+              "attributes": {
+                "label": {
+                  "source": "Y-Axis",
+                  "translation": "Y 轴"
+                },
+                "tool_tip": {
+                  "source": "Click to open Color Picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "colorswatchZaxis",
+              "attributes": {
+                "label": {
+                  "source": "Z-Axis",
+                  "translation": "Z 轴"
+                },
+                "tool_tip": {
+                  "source": "Click to open Color Picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "colorswatchEditTextBackgroundColor",
+              "attributes": {
+                "label": {
+                  "source": "Text Backgr.",
+                  "translation": "文字背景"
+                },
+                "tool_tip": {
+                  "source": "Click to open Color Picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "editWidgetScaling",
+              "attributes": {
+                "label": {
+                  "source": "Scale",
+                  "translation": "缩放"
+                },
+                "tool_tip": {
+                  "source": "Scales the size of the controls used for editing rotation/scale/position.",
+                  "translation": "调整用于编辑旋转/缩放/位置控件的大小。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "editTextDropShadow",
+              "attributes": {
+                "label": {
+                  "source": "Text Shadow",
+                  "translation": "文字阴影"
+                },
+                "tool_tip": {
+                  "source": "If enabled, hint text while editing has a drop-shadow.",
+                  "translation": "启用后，编辑时的提示文字会显示阴影。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "BuildTabScriptEditor",
+          "attributes": {
+            "label": {
+              "source": "Script Editor",
+              "translation": "脚本编辑器"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "text_box_scripting_font",
+              "body": [
+                {
+                  "source": "\n          Script Editor Font:\n        ",
+                  "translation": "脚本编辑器字体："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSScriptingFontName",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Name of the font used in the LSL script editor",
+                  "translation": "LSL 脚本编辑器中使用的字体名称"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_item",
+                  "name": "Monospace",
+                  "attributes": {
+                    "label": {
+                      "source": "Monospace",
+                      "translation": "等宽"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Scripting",
+                  "attributes": {
+                    "label": {
+                      "source": "Scripting",
+                      "translation": "脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Cascadia",
+                  "attributes": {
+                    "label": {
+                      "source": "Cascadia Code",
+                      "translation": "Cascadia Code"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSScriptingFontSize",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Size of the font used in the LSL script editor",
+                  "translation": "LSL 脚本编辑器中使用的字体大小"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_item",
+                  "name": "Monospace",
+                  "attributes": {
+                    "label": {
+                      "source": "Monospace",
+                      "translation": "等宽"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Scripting",
+                  "attributes": {
+                    "label": {
+                      "source": "Scripting",
+                      "translation": "脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Cascadia",
+                  "attributes": {
+                    "label": {
+                      "source": "Cascadia Code",
+                      "translation": "Cascadia Code"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Small",
+                  "attributes": {
+                    "label": {
+                      "source": "Small",
+                      "translation": "小"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Medium",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Large",
+                  "attributes": {
+                    "label": {
+                      "source": "Large",
+                      "translation": "大"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSSaveInventoryScriptsAsMono_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Save scripts edited from inventory as Mono",
+                  "translation": "将从物品栏编辑的脚本保存为 Mono"
+                },
+                "tool_tip": {
+                  "source": "When checked, editing a script directly from inventory and then saving it saves as Mono instead of LSL.",
+                  "translation": "勾选后，直接从物品栏编辑脚本并保存时，将保存为 Mono 而不是 LSL。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "preproc_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Enable LSL preprocessor",
+                  "translation": "启用 LSL 预处理器"
+                },
+                "tool_tip": {
+                  "source": "When checked, the LSL preprocessor is enabled.",
+                  "translation": "勾选后，启用 LSL 预处理器。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "preprocoptimizer_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Script optimizer",
+                  "translation": "脚本优化器"
+                },
+                "tool_tip": {
+                  "source": "When checked, the LSL preprocessor will optimize space used by scripts.",
+                  "translation": "勾选后，LSL 预处理器将优化脚本占用的空间。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "preprocswitch_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "switch() statement",
+                  "translation": "switch() 语句"
+                },
+                "tool_tip": {
+                  "source": "When checked, the LSL preprocessor will allow the use of the switch() statement for script flow control.",
+                  "translation": "勾选后，LSL 预处理器将允许使用 switch() 语句进行脚本流程控制。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "preproclazy_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Lazy lists",
+                  "translation": "惰性列表"
+                },
+                "tool_tip": {
+                  "source": "When checked, the LSL preprocessor will allow the use of syntax extensions for list handling.",
+                  "translation": "勾选后，LSL 预处理器将允许使用列表处理的语法扩展。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "preprocinclude_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "#includes from local disk",
+                  "translation": "从本地磁盘 #include"
+                },
+                "tool_tip": {
+                  "source": "When checked, the LSL preprocessor will allow #include statements to reference files on your local disk.",
+                  "translation": "勾选后，LSL 预处理器将允许 #include 语句引用本地磁盘上的文件。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "lslpreprocinclude_textbox",
+              "body": [
+                {
+                  "source": "\n          Preprocessor include path:\n        ",
+                  "translation": "预处理器包含路径："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "SetPreprocInclude",
+              "attributes": {
+                "label": {
+                  "source": "Browse",
+                  "translation": "浏览"
+                },
+                "label_selected": {
+                  "source": "Browse",
+                  "translation": "浏览"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "externaleditor_textbox",
+              "body": [
+                {
+                  "source": "\n          External Editor:\n        ",
+                  "translation": "外部编辑器："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "SetExternalEditor",
+              "attributes": {
+                "label": {
+                  "source": "Browse",
+                  "translation": "浏览"
+                },
+                "label_selected": {
+                  "source": "Browse",
+                  "translation": "浏览"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "UploadsTab",
+          "attributes": {
+            "label": {
+              "source": "Uploads",
+              "translation": "上传"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "title",
+              "body": [
+                {
+                  "source": "\n        Current destination folders for uploads:\n      ",
+                  "translation": "当前上传目标文件夹："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "title_images",
+              "body": [
+                {
+                  "source": "\n        Images\n      ",
+                  "translation": "图像"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "title_sounds",
+              "body": [
+                {
+                  "source": "\n        Sounds\n      ",
+                  "translation": "声音"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "title_animations",
+              "body": [
+                {
+                  "source": "\n        Animations\n      ",
+                  "translation": "动画"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "title_models",
+              "body": [
+                {
+                  "source": "\n        Models\n      ",
+                  "translation": "模型"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "title_pbr",
+              "body": [
+                {
+                  "source": "\n        PBR Materials\n      ",
+                  "translation": "PBR 材质"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "upload_help",
+              "body": [
+                {
+                  "source": "\n        To change a destination folder, right click on it in inventory and choose\n     \"Use as default for\"\n      ",
+                  "translation": "要更改目标文件夹，请在物品栏中右键单击该文件夹并选择\n     \"Use as default for\""
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "reset_default_folders",
+              "attributes": {
+                "label": {
+                  "source": "Reset default folders",
+                  "translation": "重置默认文件夹"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

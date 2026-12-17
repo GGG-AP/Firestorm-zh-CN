@@ -1,0 +1,94 @@
+{
+  "tag": "floater",
+  "name": "Search",
+  "attributes": {
+    "title": {
+      "source": "Search",
+      "translation": "搜索"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "stack1",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "nav_controls",
+          "children": [
+            {
+              "tag": "button",
+              "name": "back",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Navigate back",
+                  "translation": "后退"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "forward",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Navigate forward",
+                  "translation": "前进"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "stop",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Stop navigation",
+                  "translation": "停止导航"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "reload",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Reload page",
+                  "translation": "刷新页面"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "address",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Enter URL here",
+                  "translation": "在此输入网址"
+                }
+              }
+            },
+            {
+              "tag": "icon",
+              "name": "media_secure_lock_flag",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Secured Browsing",
+                  "translation": "安全浏览"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "popexternal",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Open current URL in your desktop browser",
+                  "translation": "在系统浏览器中打开当前网址"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

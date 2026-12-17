@@ -1,0 +1,74 @@
+{
+  "tag": "panel",
+  "name": "edit_tattoo_panel",
+  "children": [
+    {
+      "tag": "scroll_container",
+      "name": "avatar_tattoo_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "avatar_tattoo_color_panel",
+          "children": [
+            {
+              "tag": "texture_picker",
+              "name": "Head Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Head Tattoo",
+                  "translation": "头部纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Upper Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Upper Tattoo",
+                  "translation": "上半身纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Lower Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Lower Tattoo",
+                  "translation": "下半身纹身"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "Color/Tint",
+              "attributes": {
+                "label": {
+                  "source": "Color/Tint",
+                  "translation": "颜色/色调"
+                },
+                "tool_tip": {
+                  "source": "Click to open color picker",
+                  "translation": "点击打开颜色选择器"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

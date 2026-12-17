@@ -1,0 +1,162 @@
+{
+  "tag": "floater",
+  "name": "settings_debug",
+  "attributes": {
+    "title": {
+      "source": "Debug Settings",
+      "translation": "调试设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "debug_settings_search_panel",
+      "children": [
+        {
+          "tag": "search_editor",
+          "name": "search_settings_input",
+          "attributes": {
+            "label": {
+              "source": "Search Here",
+              "translation": "在此搜索"
+            },
+            "tool_tip": {
+              "source": "Type the search term you are interested in here. Results will be displayed for partial fulltext matches within the setting's name or comment.",
+              "translation": "在此输入要搜索的词语。将显示设置名称或注释中全文匹配的结果。"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list",
+          "name": "settings_scroll_list",
+          "children": [
+            {
+              "tag": "scroll_list.columns",
+              "name": "setting",
+              "attributes": {
+                "label": {
+                  "source": "Setting",
+                  "translation": "设置"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "hide_default",
+          "attributes": {
+            "label": {
+              "source": "Show changed settings only",
+              "translation": "仅显示已更改的设置"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "debug_settings_values_panel",
+      "children": [
+        {
+          "tag": "text_editor",
+          "name": "comment_text",
+          "attributes": {
+            "tool_tip": {
+              "source": "Debug setting comment. Often gives helpful information on the setting you have selected.",
+              "translation": "调试设置注释。通常会提供有关所选设置的有用信息。"
+            }
+          }
+        },
+        {
+          "tag": "color_swatch",
+          "name": "val_color_swatch",
+          "attributes": {
+            "label": {
+              "source": "Color",
+              "translation": "颜色"
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "val_spinner_1",
+          "attributes": {
+            "label": {
+              "source": "Spin 1",
+              "translation": "数值 1"
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "val_spinner_2",
+          "attributes": {
+            "label": {
+              "source": "Spin 2",
+              "translation": "数值 2"
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "val_spinner_3",
+          "attributes": {
+            "label": {
+              "source": "Spin 3",
+              "translation": "数值 3"
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "val_spinner_4",
+          "attributes": {
+            "label": {
+              "source": "Spin 4",
+              "translation": "数值 4"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "sanity_warning_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "This debug setting failed the sanity check; its value lies outside the recommended range.",
+              "translation": "此调试设置未通过合理性检查：其值超出推荐范围。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "copy_btn",
+          "attributes": {
+            "label": {
+              "source": "Copy",
+              "translation": "复制"
+            },
+            "tool_tip": {
+              "source": "Copies the setting's name to the clipboard.",
+              "translation": "将设置名称复制到剪贴板。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "default_btn",
+          "attributes": {
+            "label": {
+              "source": "Reset to default",
+              "translation": "恢复默认"
+            },
+            "tool_tip": {
+              "source": "Reset this debug setting to its default value.",
+              "translation": "将此调试设置重置为默认值。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

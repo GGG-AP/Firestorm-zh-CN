@@ -1,0 +1,110 @@
+{
+  "tag": "floater",
+  "name": "Marketplace",
+  "attributes": {
+    "title": {
+      "source": "Marketplace",
+      "translation": "Marketplace"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "stack1",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "nav_controls",
+          "children": [
+            {
+              "tag": "button",
+              "name": "back",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Navigate back",
+                  "translation": "后退"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "forward",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Navigate forward",
+                  "translation": "前进"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "stop",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Stop navigation",
+                  "translation": "停止导航"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "reload",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Reload page",
+                  "translation": "重新加载页面"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "address",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Enter URL here",
+                  "translation": "在此输入网址"
+                }
+              }
+            },
+            {
+              "tag": "icon",
+              "name": "media_secure_lock_flag",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Secured Browsing",
+                  "translation": "安全浏览"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "popexternal",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Open current URL in your desktop browser",
+                  "translation": "在桌面浏览器中打开当前网址"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "external_controls",
+          "children": [
+            {
+              "tag": "text",
+              "name": "plugin_fail_text",
+              "body": [
+                {
+                  "source": "\nThe web browser plugin seems to be taking a while to open.\nIf the plugin never loads, please visit:\n\nhttps://wiki.firestormviewer.org/fs_search_issues\n\nand\n\nhttps://wiki.firestormviewer.org/fs_media\n\nfor possible steps to resolve this issue.\n      ",
+                  "translation": "网页浏览器插件似乎加载耗时较长。\n如果插件始终无法加载，请访问：\n\nhttps://wiki.firestormviewer.org/fs_search_issues\n\n以及\n\nhttps://wiki.firestormviewer.org/fs_media\n\n查看解决此问题的可能步骤。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "tag": "panel",
+  "name": "panel_performance_preferences",
+  "children": [
+    {
+      "tag": "text",
+      "name": "back_lbl",
+      "body": [
+        {
+          "source": "\n    Back\n  ",
+          "translation": "返回"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "settings_title",
+      "body": [
+        {
+          "source": "\n   Graphics settings\n  ",
+          "translation": "图形设置"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "quality_lbl",
+      "body": [
+        {
+          "source": "\n  Quality vs speed\n",
+          "translation": "质量与速度"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "FasterText",
+      "body": [
+        {
+          "source": "\nFaster\n",
+          "translation": "更快"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "BetterText",
+      "body": [
+        {
+          "source": "\n   Better Quality\n ",
+          "translation": "更佳质量"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ShadersPrefText",
+      "body": [
+        {
+          "source": "\n   Low\n ",
+          "translation": "低"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ShadersPrefText2",
+      "body": [
+        {
+          "source": "\n   Mid\n ",
+          "translation": "中"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ShadersPrefText3",
+      "body": [
+        {
+          "source": "\n   High\n ",
+          "translation": "高"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ShadersPrefText4",
+      "body": [
+        {
+          "source": "\n   Ultra\n ",
+          "translation": "极高"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "quality_desc",
+      "body": [
+        {
+          "source": "\n    Choosing a preset will reset all manual changes you have made.\n  ",
+          "translation": "选择预设将重置您所做的所有手动更改。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "distance_lbl",
+      "body": [
+        {
+          "source": "\n    Visibility distance\n  ",
+          "translation": "可见距离"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "faster_lbl",
+      "body": [
+        {
+          "source": "\n    Faster\n  ",
+          "translation": "更近"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "draw_distance_m",
+      "body": [
+        {
+          "source": "\n    m\n  ",
+          "translation": "米"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "farther_lbl",
+      "body": [
+        {
+          "source": "\n    Farther\n  ",
+          "translation": "更远"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "distance_desc1",
+      "body": [
+        {
+          "source": "\n     Keep this low for better performance, increase it to see further afield.\n  ",
+          "translation": "保持较低值可提高性能，增大该值可看到更远处的景物。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "environment_lbl",
+      "body": [
+        {
+          "source": "\n    Environment\n  ",
+          "translation": "环境"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "enhancements_desc",
+      "body": [
+        {
+          "source": "\nReducing / eliminating shadows can be a boost to FPS but impacts\nthe ambience and appearance of the scene.\n  ",
+          "translation": "减少/消除阴影可以提高帧率，但会影响\n场景的氛围和外观。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "RenderShadowDetailText",
+      "body": [
+        {
+          "source": "\n    Shadow sources:\n  ",
+          "translation": "阴影来源："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "ShadowDetail",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "0",
+          "attributes": {
+            "label": {
+              "source": "None",
+              "translation": "无"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1",
+          "attributes": {
+            "label": {
+              "source": "Sun/Moon",
+              "translation": "太阳/月亮"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "2",
+          "attributes": {
+            "label": {
+              "source": "Sun/Moon + Projectors",
+              "translation": "太阳/月亮 + 投影仪"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "water_lbl",
+      "body": [
+        {
+          "source": "\n    Water\n  ",
+          "translation": "水体"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "water_desc",
+      "body": [
+        {
+          "source": "\n    Reducing water effects quality can greatly improve frame rate.\n  ",
+          "translation": "降低水体效果质量可显著提高帧率。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ReflectionsText",
+      "body": [
+        {
+          "source": "\n    Water Reflections:\n  ",
+          "translation": "水面反射："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "Reflections",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "-2",
+          "attributes": {
+            "label": {
+              "source": "None; opaque",
+              "translation": "无（不透明）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "-1",
+          "attributes": {
+            "label": {
+              "source": "None; transparent",
+              "translation": "无（透明）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "0",
+          "attributes": {
+            "label": {
+              "source": "Minimal",
+              "translation": "最小"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1",
+          "attributes": {
+            "label": {
+              "source": "Terrain and trees",
+              "translation": "地形和树木"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "2",
+          "attributes": {
+            "label": {
+              "source": "All static objects",
+              "translation": "所有静态物体"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "3",
+          "attributes": {
+            "label": {
+              "source": "All avatars and objects",
+              "translation": "所有角色和物体"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "4",
+          "attributes": {
+            "label": {
+              "source": "Everything",
+              "translation": "全部"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "photo_lbl",
+      "body": [
+        {
+          "source": "\n    Photography\n  ",
+          "translation": "摄影"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "photo_desc",
+      "body": [
+        {
+          "source": "\nPhotographers need high quality, but this is often\nat the cost of frame rate. [APP_NAME] phototools can\nhelp you find the right balance.\n  ",
+          "translation": "摄影师需要高质量，但这往往\n以帧率为代价。[APP_NAME] 摄影工具可\n帮助你找到合适的平衡。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "open_phototools",
+      "attributes": {
+        "label": {
+          "source": "Phototools",
+          "translation": "摄影工具"
+        },
+        "tool_tip": {
+          "source": "Open the dedicated photo tools for advanced photo settings.",
+          "translation": "打开专用的摄影工具，进行高级摄影设置。"
+        }
+      }
+    }
+  ]
+}

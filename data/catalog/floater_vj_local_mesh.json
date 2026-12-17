@@ -1,0 +1,400 @@
+{
+  "tag": "floater",
+  "name": "Local Mesh",
+  "attributes": {
+    "title": {
+      "source": "Local Mesh",
+      "translation": "本地网格"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "local_mesh_tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "local_mesh_assets_panel",
+          "attributes": {
+            "label": {
+              "source": "Local Mesh Assets",
+              "translation": "本地网格资源"
+            },
+            "title": {
+              "source": "Local Mesh Assets",
+              "translation": "本地网格资源"
+            }
+          },
+          "children": [
+            {
+              "tag": "fs_scroll_list",
+              "name": "l_name_list",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "unit_status",
+                  "attributes": {
+                    "label": {
+                      "source": "Status",
+                      "translation": "状态"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "unit_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "unit_lods",
+                  "attributes": {
+                    "label": {
+                      "source": "LODs",
+                      "translation": "LOD"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "unit_objects",
+                  "attributes": {
+                    "label": {
+                      "source": "Objects",
+                      "translation": "物体"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "unit_id_HIDDEN",
+                  "attributes": {
+                    "label": {
+                      "source": "ID",
+                      "translation": "ID"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "logs_panel",
+          "attributes": {
+            "label": {
+              "source": "Log",
+              "translation": "日志"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "local_mesh_settings_panel",
+          "attributes": {
+            "label": {
+              "source": "Settings",
+              "translation": "设置"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "local_mesh_scale_use_meters",
+              "attributes": {
+                "label": {
+                  "source": "Assume scale is in meters.",
+                  "translation": "假定比例单位为米。"
+                },
+                "tool_tip": {
+                  "source": "Ignore the cm scale units used by tools such as Maya",
+                  "translation": "忽略 Maya 等工具使用的厘米比例单位"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "checkbox_apply_joint_offsets",
+              "attributes": {
+                "label": {
+                  "source": "Apply joint offsets.",
+                  "translation": "应用关节偏移。"
+                },
+                "tool_tip": {
+                  "source": "Apply any joint offsets in the mesh, by default these are ignored.",
+                  "translation": "应用网格模型中的关节偏移，默认情况下会忽略这些偏移。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "checkbox_auto_reload",
+              "attributes": {
+                "label": {
+                  "source": "Auto-reload changed files.",
+                  "translation": "自动重新加载已更改的文件。"
+                },
+                "tool_tip": {
+                  "source": "Watch local mesh files on disk and reload them automatically when they change.",
+                  "translation": "监视磁盘上的本地网格文件，并在发生更改时自动重新加载。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "auto_reload_period_label",
+              "body": [
+                {
+                  "source": "\n          Scan period (sec):\n      ",
+                  "translation": "扫描间隔（秒）："
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "auto_reload_period",
+              "attributes": {
+                "tool_tip": {
+                  "source": "How often to scan watched local mesh files for changes.",
+                  "translation": "检查受监视的本地网格文件是否发生更改的时间间隔。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "lod_suffix_label",
+              "body": [
+                {
+                  "source": "\n          LOD Suffixes:\n      ",
+                  "translation": "LOD 后缀："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "lod_suffix_combo",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose a standard or manually edit... || SL default - (Lowest is LOD0, High has no suffix). || Game Engine - Unity/UE5, etc. (Lowest=LOD3, High=LOD0). || LOD Names - English LOD names, (Lowest='LOWEST', High='HIGH').",
+                  "translation": "选择标准后缀或手动编辑... || SL 标准 - 最低为 LOD0，最高无后缀。 || 游戏引擎 - Unity/UE5 等（最低=LOD3，最高=LOD0）。 || LOD 名称 - 英文 LOD 名称（最低='LOWEST'，最高='HIGH'）。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_item",
+                  "name": "choose_one",
+                  "body": [
+                    {
+                      "source": "Current",
+                      "translation": "当前"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "suff_sl",
+                  "body": [
+                    {
+                      "source": "SL Standard",
+                      "translation": "SL 标准"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "suff_unity",
+                  "body": [
+                    {
+                      "source": "Games Engine Standard",
+                      "translation": "游戏引擎标准"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "suff_descriptive",
+                  "body": [
+                    {
+                      "source": "LOD Names",
+                      "translation": "LOD 名称"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "suf_lowest_lab",
+              "body": [
+                {
+                  "source": "\n          Lowest:\n      ",
+                  "translation": "最低："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "suf_lowest",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The Suffix used to identify the Lowest LOD file on disk and models within a file.",
+                  "translation": "用于标识磁盘上的最低 LOD 文件以及文件中模型的 LOD 级别的后缀。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "suf_low_lab",
+              "body": [
+                {
+                  "source": "\n        Low:\n      ",
+                  "translation": "低："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "suf_low",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The Suffix used to identify the Low LOD file on disk and models within a file.",
+                  "translation": "用于标识磁盘上的低 LOD 文件以及文件中模型的 LOD 级别的后缀。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "suf_medium_lab",
+              "body": [
+                {
+                  "source": "\n        Medium:\n      ",
+                  "translation": "中："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "suf_medium",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The Suffix used to identify the Medium LOD file on disk and models within a file.",
+                  "translation": "用于标识磁盘上的中 LOD 文件以及文件中模型的 LOD 级别的后缀。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "suf_high_lab",
+              "body": [
+                {
+                  "source": "\n      High:\n      ",
+                  "translation": "高："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "suf_high",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The Suffix used to identify the High LOD file on disk and models within a file.",
+                  "translation": "用于标识磁盘上的高 LOD 文件以及文件中模型的 LOD 级别的后缀。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "suf_physics_lab",
+              "body": [
+                {
+                  "source": "\n        Physics:\n      ",
+                  "translation": "物理："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "suf_physics",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The Suffix used to identify the Physics file on disk and models within a file.",
+                  "translation": "用于标识磁盘上的物理文件以及文件中模型的物理网格的后缀。"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "btn_apply",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_add",
+      "attributes": {
+        "label": {
+          "source": "Add",
+          "translation": "添加"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_remove",
+      "attributes": {
+        "label": {
+          "source": "Remove",
+          "translation": "移除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_reload",
+      "attributes": {
+        "label": {
+          "source": "Reload",
+          "translation": "重新加载"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_clear",
+      "attributes": {
+        "label": {
+          "source": "Clear",
+          "translation": "清除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_rez",
+      "attributes": {
+        "label": {
+          "source": "Rez Selected",
+          "translation": "放置所选"
+        },
+        "tool_tip": {
+          "source": "Create a donor mesh inworld and populate with selected local mesh. This creates an empty object in-world.",
+          "translation": "在世界中创建一个供体网格，并用所选的本地网格填充。这会在世界中创建一个空对象。"
+        }
+      }
+    }
+  ]
+}

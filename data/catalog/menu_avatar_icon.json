@@ -1,0 +1,298 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Avatar Icon Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Show Profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Send IM",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "发起即时消息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Teleport to",
+      "attributes": {
+        "label": {
+          "source": "Teleport to resident",
+          "translation": "传送到此居民"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Offer Teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Request Teleport",
+      "attributes": {
+        "label": {
+          "source": "Request Teleport",
+          "translation": "请求传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Voice Call",
+      "attributes": {
+        "label": {
+          "source": "Voice call",
+          "translation": "语音通话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Chat History",
+      "attributes": {
+        "label": {
+          "source": "Chat history...",
+          "translation": "聊天记录..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add Friend",
+      "attributes": {
+        "label": {
+          "source": "Add friend",
+          "translation": "加为好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Remove Friend",
+      "attributes": {
+        "label": {
+          "source": "Remove friend",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add Contact Set",
+      "attributes": {
+        "label": {
+          "source": "Add to set",
+          "translation": "添加到分组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Invite Group",
+      "attributes": {
+        "label": {
+          "source": "Invite to group...",
+          "translation": "邀请加入群组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Zoom In",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "track",
+      "attributes": {
+        "label": {
+          "source": "Track",
+          "translation": "追踪"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "共享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy name",
+      "attributes": {
+        "label": {
+          "source": "Copy Name to clipboard",
+          "translation": "将名称复制到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy url",
+      "attributes": {
+        "label": {
+          "source": "Copy Url to clipboard",
+          "translation": "将网址复制到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "mention_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Mention URI to clipboard",
+          "translation": "将提及 URI 复制到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Report Abuse",
+      "attributes": {
+        "label": {
+          "source": "Report Abuse",
+          "translation": "举报违规行为"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Block Unblock",
+      "attributes": {
+        "label": {
+          "source": "Block Voice",
+          "translation": "屏蔽语音"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Mute Text",
+      "attributes": {
+        "label": {
+          "source": "Block Text",
+          "translation": "屏蔽文字"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Moderator Options",
+      "attributes": {
+        "label": {
+          "source": "Moderator Options",
+          "translation": "管理人员选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "AllowTextChat",
+          "attributes": {
+            "label": {
+              "source": "Allow text chat",
+              "translation": "允许文字聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ForbidTextChat",
+          "attributes": {
+            "label": {
+              "source": "Forbid text chat",
+              "translation": "禁止文字聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceMuteSelected",
+          "attributes": {
+            "label": {
+              "source": "Mute this participant",
+              "translation": "静音此参与者"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceUnMuteSelected",
+          "attributes": {
+            "label": {
+              "source": "Unmute this participant",
+              "translation": "取消静音此参与者"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "BanMember",
+      "attributes": {
+        "label": {
+          "source": "Ban member",
+          "translation": "封禁成员"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "mention_in_chat",
+      "attributes": {
+        "label": {
+          "source": "Mention User in Chat",
+          "translation": "在聊天中提及用户"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "tag": "panel",
+  "name": "device_settings_panel",
+  "attributes": {
+    "label": {
+      "source": "Device Settings",
+      "translation": "设备设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "default_text",
+      "body": [
+        {
+          "source": "\n        Default\n    ",
+          "translation": "默认"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "name_no_device",
+      "body": [
+        {
+          "source": "\n        No Device\n    ",
+          "translation": "无设备"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "name_no_device",
+      "body": [
+        {
+          "source": "\n        No Device\n    ",
+          "translation": "无设备"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "name_default_system_device",
+      "body": [
+        {
+          "source": "\n        Default System Device\n    ",
+          "translation": "默认系统设备"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "device_not_loaded",
+      "body": [
+        {
+          "source": "\n        Device not loaded\n    ",
+          "translation": "设备未加载"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Input",
+      "body": [
+        {
+          "source": "\n        Input\n    ",
+          "translation": "输入"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Output",
+      "body": [
+        {
+          "source": "\n        Output\n    ",
+          "translation": "输出"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "My volume label",
+      "body": [
+        {
+          "source": "\n        Mic volume:\n    ",
+          "translation": "麦克风音量："
+        }
+      ]
+    },
+    {
+      "tag": "slider_bar",
+      "name": "mic_volume_slider",
+      "attributes": {
+        "tool_tip": {
+          "source": "Change the mic level using this slider",
+          "translation": "使用此滑块调整麦克风音量"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "wait_text",
+      "body": [
+        {
+          "source": "\n        Please wait\n    ",
+          "translation": "请稍候"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "disabled_text",
+      "body": [
+        {
+          "source": "\n        Disabled\n    ",
+          "translation": "已禁用"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "unmute_btn",
+      "attributes": {
+        "label": {
+          "source": "Unmute",
+          "translation": "取消静音"
+        }
+      }
+    }
+  ]
+}

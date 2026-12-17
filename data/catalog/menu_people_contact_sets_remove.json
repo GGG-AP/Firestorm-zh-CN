@@ -1,0 +1,56 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_people_contact_sets_remove",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "remove_set",
+      "attributes": {
+        "label": {
+          "source": "Remove Set...",
+          "translation": "移除分组..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_contact",
+      "attributes": {
+        "label": {
+          "source": "Remove Contact...",
+          "translation": "移除联系人..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_alias",
+      "attributes": {
+        "label": {
+          "source": "Remove Alias...",
+          "translation": "移除别名..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_display_name",
+      "attributes": {
+        "label": {
+          "source": "Remove Display Name...",
+          "translation": "移除显示名称..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "move_contact",
+      "attributes": {
+        "label": {
+          "source": "Move Contact...",
+          "translation": "移动联系人..."
+        }
+      }
+    }
+  ]
+}

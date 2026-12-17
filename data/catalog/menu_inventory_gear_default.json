@@ -1,0 +1,468 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_gear_default",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "new_window",
+      "attributes": {
+        "label": {
+          "source": "New Inventory Window",
+          "translation": "新物品栏窗口"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Protected Folders",
+      "attributes": {
+        "label": {
+          "source": "Protected Folders",
+          "translation": "受保护的文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "inv_settings",
+      "attributes": {
+        "label": {
+          "source": "Inventory settings...",
+          "translation": "物品栏设置..."
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "tabs_and_views_menu",
+      "attributes": {
+        "label": {
+          "source": "Tabs & Views",
+          "translation": "标签页 & 视图"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "list_view",
+          "attributes": {
+            "label": {
+              "source": "List view",
+              "translation": "列表视图"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "gallery_view",
+          "attributes": {
+            "label": {
+              "source": "Gallery view",
+              "translation": "图库视图"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "combination_view",
+          "attributes": {
+            "label": {
+              "source": "Combination view",
+              "translation": "组合视图"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "recent_tab",
+          "attributes": {
+            "label": {
+              "source": "Show Recent tab",
+              "translation": "显示最近标签页"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "worn_tab",
+          "attributes": {
+            "label": {
+              "source": "Show Worn tab",
+              "translation": "显示已穿戴标签页"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "favorites_tab",
+          "attributes": {
+            "label": {
+              "source": "Show Favorites tab",
+              "translation": "显示收藏标签页"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "library",
+          "attributes": {
+            "label": {
+              "source": "Show Library",
+              "translation": "显示资源库"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "context_menu",
+      "name": "sorting_menu",
+      "attributes": {
+        "label": {
+          "source": "Sorting",
+          "translation": "排序"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "sort_by_name",
+          "attributes": {
+            "label": {
+              "source": "Sort by Name",
+              "translation": "按名称排序"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "sort_by_recent",
+          "attributes": {
+            "label": {
+              "source": "Sort by Most Recent",
+              "translation": "按最近使用排序"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "sort_folders_by_name",
+          "attributes": {
+            "label": {
+              "source": "Sort Folders Always by Name",
+              "translation": "文件夹始终按名称排序"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "sort_system_folders_to_top",
+          "attributes": {
+            "label": {
+              "source": "Sort System Folders to Top",
+              "translation": "系统文件夹置顶"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "context_menu",
+      "name": "inventory_search_menu",
+      "attributes": {
+        "label": {
+          "source": "Search By...",
+          "translation": "搜索方式..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_search_by_name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_search_by_creator",
+          "attributes": {
+            "label": {
+              "source": "Creator",
+              "translation": "创建者"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_search_by_description",
+          "attributes": {
+            "label": {
+              "source": "Description",
+              "translation": "描述"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_search_by_uuid",
+          "attributes": {
+            "label": {
+              "source": "UUID",
+              "translation": "UUID"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_search_by_all",
+          "attributes": {
+            "label": {
+              "source": "All",
+              "translation": "全部"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "context_menu",
+      "name": "filters_and_permissions_menu",
+      "attributes": {
+        "label": {
+          "source": "Filters & Permissions",
+          "translation": "过滤器 & 权限"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "show_filters",
+          "attributes": {
+            "label": {
+              "source": "Show Filters...",
+              "translation": "显示过滤器..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "reset_filters",
+          "attributes": {
+            "label": {
+              "source": "Reset Filters",
+              "translation": "重置筛选"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_filter_only_modify",
+          "attributes": {
+            "label": {
+              "source": "Only Modifiable",
+              "translation": "仅可修改"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_filter_only_copy",
+          "attributes": {
+            "label": {
+              "source": "Only Copyable",
+              "translation": "仅可复制"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_filter_only_transfer",
+          "attributes": {
+            "label": {
+              "source": "Show Transferable",
+              "translation": "显示可转让"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_filter_coalesced_objects_only",
+          "attributes": {
+            "label": {
+              "source": "Only Coalesced",
+              "translation": "仅合并项"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "context_menu",
+      "name": "links_management_menu",
+      "attributes": {
+        "label": {
+          "source": "Links Management",
+          "translation": "链接管理"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Find All Links",
+          "attributes": {
+            "label": {
+              "source": "Find All Links",
+              "translation": "查找所有链接"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Replace Links",
+          "attributes": {
+            "label": {
+              "source": "Replace Links",
+              "translation": "替换链接"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_filter_show_links",
+          "attributes": {
+            "label": {
+              "source": "Show Links",
+              "translation": "显示链接"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_filter_only_links",
+          "attributes": {
+            "label": {
+              "source": "Show Only Links",
+              "translation": "仅显示链接"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "inventory_filter_hide_links",
+          "attributes": {
+            "label": {
+              "source": "Hide Links",
+              "translation": "隐藏链接"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "context_menu",
+      "name": "double_click_menu",
+      "attributes": {
+        "label": {
+          "source": "Double-click Options",
+          "translation": "双击选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "add_inv_toggle",
+          "attributes": {
+            "label": {
+              "source": "Add objects on double click",
+              "translation": "双击时添加物件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "add_invclothing_toggle",
+          "attributes": {
+            "label": {
+              "source": "Add clothes on double click",
+              "translation": "双击时添加服装"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "close_folders",
+      "attributes": {
+        "label": {
+          "source": "Collapse All Folders",
+          "translation": "折叠所有文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "close_windows",
+      "attributes": {
+        "label": {
+          "source": "Close All Windows",
+          "translation": "关闭所有窗口"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Save Texture As",
+      "attributes": {
+        "label": {
+          "source": "Save Texture As",
+          "translation": "纹理另存为"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Find Original",
+      "attributes": {
+        "label": {
+          "source": "Find Original",
+          "translation": "查找原件"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "empty_lostnfound",
+      "attributes": {
+        "label": {
+          "source": "Empty Lost and Found",
+          "translation": "清空遗失物品"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "empty_trash",
+      "attributes": {
+        "label": {
+          "source": "Empty Trash",
+          "translation": "清空垃圾桶"
+        }
+      }
+    }
+  ]
+}

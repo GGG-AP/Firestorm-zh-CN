@@ -1,0 +1,200 @@
+{
+  "tag": "floater",
+  "name": "land holdings floater",
+  "attributes": {
+    "title": {
+      "source": "Owned Land",
+      "translation": "拥有的土地"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "area_string",
+      "body": [
+        {
+          "source": "\n        [AREA] m²\n    ",
+          "translation": "[AREA] m²"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "parcel list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Parcel",
+              "translation": "地块"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "location",
+          "attributes": {
+            "label": {
+              "source": "Region",
+              "translation": "区域"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "type",
+          "attributes": {
+            "label": {
+              "source": "Type",
+              "translation": "类型"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "area",
+          "attributes": {
+            "label": {
+              "source": "Area",
+              "translation": "面积"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Teleport",
+      "attributes": {
+        "label": {
+          "source": "Teleport",
+          "translation": "传送"
+        },
+        "label_selected": {
+          "source": "Teleport",
+          "translation": "传送"
+        },
+        "tool_tip": {
+          "source": "Teleport to the center of this land.",
+          "translation": "传送到这块土地的中心。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Show on Map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        },
+        "label_selected": {
+          "source": "Map",
+          "translation": "地图"
+        },
+        "tool_tip": {
+          "source": "Show this land on the world map",
+          "translation": "在世界地图上显示这块土地"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "contrib_label",
+      "body": [
+        {
+          "source": "\n        Contributions to your groups:\n    ",
+          "translation": "对群组的贡献："
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "grant list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "group",
+          "attributes": {
+            "label": {
+              "source": "Group",
+              "translation": "群组"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "area",
+          "attributes": {
+            "label": {
+              "source": "Area",
+              "translation": "面积"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "allowed_label",
+      "body": [
+        {
+          "source": "\n        Allowed land holdings at current payment plan:\n    ",
+          "translation": "当前付费计划允许的土地持有量："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "allowed_text",
+      "body": [
+        {
+          "source": "\n        [AREA] m²\n    ",
+          "translation": "[AREA] m²"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "current_label",
+      "body": [
+        {
+          "source": "\n        Current land holdings:\n    ",
+          "translation": "当前土地持有量："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "current_text",
+      "body": [
+        {
+          "source": "\n        [AREA] m²\n    ",
+          "translation": "[AREA] m²"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "available_label",
+      "body": [
+        {
+          "source": "\n        Available for land purchases:\n    ",
+          "translation": "可用于购买的土地："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "available_text",
+      "body": [
+        {
+          "source": "\n        [AREA] m²\n    ",
+          "translation": "[AREA] m²"
+        }
+      ]
+    }
+  ]
+}

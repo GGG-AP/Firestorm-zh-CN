@@ -1,0 +1,212 @@
+{
+  "tag": "panel",
+  "name": "outfit_edit",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "not_available",
+      "body": [
+        {
+          "source": "\n        (N\\A)\n    ",
+          "translation": "（不适用）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "unknown",
+      "body": [
+        {
+          "source": "\n        (unknown)\n    ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "im_panels",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "outfit_wearables_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "filter_panels",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "add_button_and_combobox",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "show_add_wearables_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Add More...",
+                          "translation": "添加更多..."
+                        },
+                        "tool_tip": {
+                          "source": "Open/Close",
+                          "translation": "打开/关闭"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "filter_panel",
+                  "children": [
+                    {
+                      "tag": "filter_editor",
+                      "name": "look_item_filter",
+                      "attributes": {
+                        "label": {
+                          "source": "Filter Inventory Wearables",
+                          "translation": "筛选物品栏中的可穿戴物品"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "add_wearables_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "plus_btn",
+              "attributes": {
+                "label": {
+                  "source": "Wear Item",
+                  "translation": "穿戴物品"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "no_add_wearables_button_bar",
+      "children": [
+        {
+          "tag": "text",
+          "name": "avatar_complexity_label",
+          "body": [
+            {
+              "source": "\n                    Complexity: [WEIGHT]\n        ",
+              "translation": "复杂度：[WEIGHT]"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "shop_btn_1",
+          "attributes": {
+            "tool_tip": {
+              "source": "Visit the SL Marketplace. You can also select something you are wearing, then click here to see more things like it",
+              "translation": "访问 SL Marketplace。你也可以选中正在穿戴的物品，然后点击此处查看类似物品"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "add_wearables_button_bar",
+      "children": [
+        {
+          "tag": "text",
+          "name": "avatar_complexity_adding_label",
+          "body": [
+            {
+              "source": "\n                    Complexity: [WEIGHT]\n        ",
+              "translation": "复杂度：[WEIGHT]"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "shop_btn_2",
+          "attributes": {
+            "tool_tip": {
+              "source": "Visit the SL Marketplace. You can also select something you are wearing, then click here to see more things like it",
+              "translation": "前往 Second Life Marketplace。也可以选择你正在穿戴的物件，再点击这里查看其同类物品"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "save_revert_button_bar",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "button_bar_ls",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "save_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "save_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Save",
+                      "translation": "保存"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "save_as_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "save_as_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Save as...",
+                      "translation": "另存为…"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "revert_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "revert_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Undo Changes",
+                      "translation": "撤销更改"
+                    },
+                    "tool_tip": {
+                      "source": "Revert to last saved version",
+                      "translation": "恢复为上次保存的版本"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

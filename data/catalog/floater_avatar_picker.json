@@ -1,0 +1,378 @@
+{
+  "tag": "floater",
+  "name": "avatarpicker",
+  "attributes": {
+    "title": {
+      "source": "Choose Resident",
+      "translation": "选择居民"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "not_found",
+      "body": [
+        {
+          "source": "\n        '[TEXT]' not found\n    ",
+          "translation": "未找到“[TEXT]”"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "not_found_text",
+      "body": [
+        {
+          "source": "\n        Resident wasn't found.\n    ",
+          "translation": "未找到居民。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_one_near",
+      "body": [
+        {
+          "source": "\n        No one near\n    ",
+          "translation": "附近无人"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_results",
+      "body": [
+        {
+          "source": "\n        No results\n    ",
+          "translation": "无结果"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "searching",
+      "body": [
+        {
+          "source": "\n        Searching...\n    ",
+          "translation": "正在搜索..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "Select",
+      "body": [
+        {
+          "source": "Select",
+          "translation": "选择"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "Close",
+      "body": [
+        {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "ResidentChooserTabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "SearchPanel",
+          "attributes": {
+            "label": {
+              "source": "Search",
+              "translation": "搜索"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "InstructSearchResidentName",
+              "body": [
+                {
+                  "source": "\n                Type part of a person's name:\n            ",
+                  "translation": "输入居民姓名的一部分："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Find",
+              "attributes": {
+                "label": {
+                  "source": "Go",
+                  "translation": "开始"
+                },
+                "label_selected": {
+                  "source": "Go",
+                  "translation": "开始"
+                }
+              }
+            },
+            {
+              "tag": "fs_scroll_list",
+              "name": "SearchResults",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "姓名"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "username",
+                  "attributes": {
+                    "label": {
+                      "source": "Username",
+                      "translation": "用户名"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "FriendsPanel",
+          "attributes": {
+            "label": {
+              "source": "Friends",
+              "translation": "好友"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "InstructSelectFriend",
+              "body": [
+                {
+                  "source": "\n                Select a person:\n            ",
+                  "translation": "选择一个人："
+                }
+              ]
+            },
+            {
+              "tag": "fs_scroll_list",
+              "name": "Friends",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "姓名"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "username",
+                  "attributes": {
+                    "label": {
+                      "source": "Username",
+                      "translation": "用户名"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "NearMePanel",
+          "attributes": {
+            "label": {
+              "source": "Near Me",
+              "translation": "附近的人"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "InstructSelectResident",
+              "body": [
+                {
+                  "source": "\n                Select a person nearby:\n            ",
+                  "translation": "选择附近的人："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "near_me_range",
+              "attributes": {
+                "label": {
+                  "source": "Range",
+                  "translation": "范围"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "meters",
+              "body": [
+                {
+                  "source": "\n                Meters\n            ",
+                  "translation": "米"
+                }
+              ]
+            },
+            {
+              "tag": "fs_scroll_list",
+              "name": "NearMe",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "姓名"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "username",
+                  "attributes": {
+                    "label": {
+                      "source": "Username",
+                      "translation": "用户名"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "SearchPanelUUID",
+          "attributes": {
+            "label": {
+              "source": "Search by UUID",
+              "translation": "按 UUID 搜索"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "SearchByUUIDLabel",
+              "body": [
+                {
+                  "source": "\n                Enter a person's UUID:\n            ",
+                  "translation": "输入某人的 UUID："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "FindUUID",
+              "attributes": {
+                "label": {
+                  "source": "Go",
+                  "translation": "查找"
+                },
+                "label_selected": {
+                  "source": "Go",
+                  "translation": "查找"
+                }
+              }
+            },
+            {
+              "tag": "fs_scroll_list",
+              "name": "SearchResultsUUID",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "nameUUID",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "姓名"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "usernameUUID",
+                  "attributes": {
+                    "label": {
+                      "source": "Username",
+                      "translation": "用户名"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "ContactSetsPanel",
+          "attributes": {
+            "label": {
+              "source": "Contact Sets",
+              "translation": "联系人分组"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "SelectContactSetLabel",
+              "body": [
+                {
+                  "source": "\n                Select a contact set:\n            ",
+                  "translation": "选择联系人分组："
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

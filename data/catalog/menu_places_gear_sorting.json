@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_sorter_gear",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "expand_all",
+      "attributes": {
+        "label": {
+          "source": "Expand all folders",
+          "translation": "展开所有文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "collapse_all",
+      "attributes": {
+        "label": {
+          "source": "Collapse all folders",
+          "translation": "折叠所有文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_date",
+      "attributes": {
+        "label": {
+          "source": "Sort by Date",
+          "translation": "按日期排序"
+        }
+      }
+    }
+  ]
+}

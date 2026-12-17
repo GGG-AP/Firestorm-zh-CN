@@ -1,0 +1,22 @@
+{
+  "tag": "panel",
+  "name": "panel_experience_list_item",
+  "attributes": {
+    "label": {
+      "source": "Experiences",
+      "translation": "体验"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "experience_name",
+      "body": [
+        {
+          "source": "\n    Dummy Name\n  ",
+          "translation": "虚拟名称"
+        }
+      ]
+    }
+  ]
+}

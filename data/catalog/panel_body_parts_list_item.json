@@ -1,0 +1,32 @@
+{
+  "tag": "panel",
+  "name": "wearable_item",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "btn_lock",
+      "attributes": {
+        "tool_tip": {
+          "source": "You don't have permission to edit",
+          "translation": "没有编辑权限"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "btn_edit_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "btn_edit",
+          "attributes": {
+            "tool_tip": {
+              "source": "Edit this shape",
+              "translation": "编辑此体型"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

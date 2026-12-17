@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_activeim",
+  "attributes": {
+    "title": {
+      "source": "Active IM",
+      "translation": "当前私聊"
+    }
+  }
+}

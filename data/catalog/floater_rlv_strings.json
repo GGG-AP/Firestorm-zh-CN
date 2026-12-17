@@ -1,0 +1,28 @@
+{
+  "tag": "floater",
+  "name": "rlva_strings",
+  "attributes": {
+    "title": {
+      "source": "RLVa Strings",
+      "translation": "RLVa 字符串"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "default_btn",
+          "attributes": {
+            "label": {
+              "source": "Reset to default",
+              "translation": "恢复默认值"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

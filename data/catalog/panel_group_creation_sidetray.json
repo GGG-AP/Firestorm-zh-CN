@@ -1,0 +1,256 @@
+{
+  "tag": "panel",
+  "name": "GroupCreation",
+  "attributes": {
+    "label": {
+      "source": "Group Creation",
+      "translation": "创建群组"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "current_membership",
+      "body": [
+        {
+          "source": "\n(your membership)\n  ",
+          "translation": "（你的成员身份）"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "group_info_top",
+      "children": [
+        {
+          "tag": "text",
+          "name": "group_name_label",
+          "body": [
+            {
+              "source": "\n    Group Name:\n    ",
+              "translation": "群组名称："
+            }
+          ]
+        },
+        {
+          "tag": "line_editor",
+          "name": "group_name_editor",
+          "attributes": {
+            "label": {
+              "source": "Type your new group name here",
+              "translation": "在此输入新群组名称"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "scroll_container",
+      "name": "content_scroll_container",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "content_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "layout",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "group_info",
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "group_info_top2",
+                      "children": [
+                        {
+                          "tag": "texture_picker",
+                          "name": "insignia",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Click to choose a picture",
+                              "translation": "点击选择图片"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text_editor",
+                          "name": "charter",
+                          "body": [
+                            {
+                              "source": "\n          Group Charter\n        ",
+                              "translation": "群组章程"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "preferences_container",
+                      "children": [
+                        {
+                          "tag": "check_box",
+                          "name": "open_enrollement",
+                          "attributes": {
+                            "label": {
+                              "source": "Anyone can join",
+                              "translation": "任何人都可以加入"
+                            },
+                            "tool_tip": {
+                              "source": "Sets whether this group allows new members to join without being invited.",
+                              "translation": "设置本群组是否允许新成员无需邀请即可加入。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "check_box",
+                          "name": "check_enrollment_fee",
+                          "attributes": {
+                            "label": {
+                              "source": "Cost to join",
+                              "translation": "加入费用"
+                            },
+                            "tool_tip": {
+                              "source": "Sets whether to require an enrollment fee to join the group",
+                              "translation": "设置加入群组是否需要支付入会费"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "spinner",
+                          "name": "spin_enrollment_fee",
+                          "attributes": {
+                            "label": {
+                              "source": "L$",
+                              "translation": "L$"
+                            },
+                            "tool_tip": {
+                              "source": "New members must pay this fee to join the group when Enrollment Fee is checked.",
+                              "translation": "勾选“加入费用”后，新成员必须支付此费用才能加入群组。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box",
+                          "name": "group_mature_check",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Maturity ratings designate the type of content and behavior allowed in a group",
+                              "translation": "内容分级决定群组允许的内容和行为类型"
+                            }
+                          },
+                          "children": [
+                            {
+                              "tag": "combo_item",
+                              "name": "select_mature",
+                              "body": [
+                                {
+                                  "source": "\n            - Select maturity rating -\n          ",
+                                  "translation": "- 选择内容分级 -"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "combo_box.item",
+                              "name": "mature",
+                              "attributes": {
+                                "label": {
+                                  "source": "Moderate Content",
+                                  "translation": "中度内容"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "combo_box.item",
+                              "name": "pg",
+                              "attributes": {
+                                "label": {
+                                  "source": "General Content",
+                                  "translation": "普通内容"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "create_info",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "fee_information",
+                      "body": [
+                        {
+                          "source": "\n        The fee to create a group is based on your membership level. [https://secondlife.com/my/account/membership.php More info]\n      ",
+                          "translation": "创建群组的费用取决于您的会员等级。[https://secondlife.com/my/account/membership.php More info]"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "create_actions",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "button_row_ls",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "layout_crt",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "btn_create",
+                              "attributes": {
+                                "label": {
+                                  "source": "Create group for L$ [COST]",
+                                  "translation": "支付 L$ [COST] 创建群组"
+                                },
+                                "tool_tip": {
+                                  "source": "Create a new Group",
+                                  "translation": "创建新群组"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "back",
+                              "attributes": {
+                                "label": {
+                                  "source": "Cancel",
+                                  "translation": "取消"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "info_deletion",
+                      "body": [
+                        {
+                          "source": "\n        Note: Any group that has less than two members for 48 hours is automatically disbanded!\n      ",
+                          "translation": "注意：成员少于两人的群组将在 48 小时后自动解散！"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "tag": "floater",
+  "name": "incoming call",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "localchat",
+      "body": [
+        {
+          "source": "\n        Nearby Voice Chat\n    ",
+          "translation": "附近的语音聊天"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "anonymous",
+      "body": [
+        {
+          "source": "\n        anonymous\n    ",
+          "translation": "匿名"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "VoiceInviteP2P",
+      "body": [
+        {
+          "source": "\n        is calling you.\n    ",
+          "translation": "正在呼叫你。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "VoiceInviteAdHoc",
+      "body": [
+        {
+          "source": "\n        has joined a Voice Chat call with a conference chat.\n    ",
+          "translation": "已加入带会议聊天的语音通话。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "VoiceInviteGroup",
+      "body": [
+        {
+          "source": "\n      just joined '[GROUP]' voice channel.\n    ",
+          "translation": "刚加入“[GROUP]”语音频道。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "VoiceInviteQuestionGroup",
+      "body": [
+        {
+          "source": "\n      Would you like to leave [CURRENT_CHAT] and join the call with '[GROUP]'?\n    ",
+          "translation": "是否离开 [CURRENT_CHAT] 并加入“[GROUP]”的通话？"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "VoiceInviteQuestionDefault",
+      "body": [
+        {
+          "source": "\n      Do you want to leave [CURRENT_CHAT] and join this voice chat?\n    ",
+          "translation": "是否离开 [CURRENT_CHAT] 并加入此语音聊天？"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Accept",
+      "attributes": {
+        "label": {
+          "source": "Answer",
+          "translation": "接听"
+        },
+        "label_selected": {
+          "source": "Answer",
+          "translation": "接听"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Reject",
+      "attributes": {
+        "label": {
+          "source": "Ignore",
+          "translation": "忽略"
+        },
+        "label_selected": {
+          "source": "Ignore",
+          "translation": "忽略"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Start IM",
+      "attributes": {
+        "label": {
+          "source": "Open IM instead",
+          "translation": "改为打开私聊"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "question",
+      "body": [
+        {
+          "source": "\n     If you answer, you will be disconnected from your current voice conversation.\n    ",
+          "translation": "接听后，你将与当前语音通话断开连接。"
+        }
+      ]
+    }
+  ]
+}

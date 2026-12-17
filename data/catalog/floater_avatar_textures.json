@@ -1,0 +1,524 @@
+{
+  "tag": "floater",
+  "name": "avatar_texture_debug",
+  "attributes": {
+    "title": {
+      "source": "Avatar Textures",
+      "translation": "角色纹理"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "InvalidAvatar",
+      "body": [
+        {
+          "source": "\n        Invalid Avatar\n    ",
+          "translation": "无效角色"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_container",
+      "name": "profile_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "scroll_content_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "label",
+              "body": [
+                {
+                  "source": "\n        Baked\nTextures\n    ",
+                  "translation": "烘焙\n纹理"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "composite_label",
+              "body": [
+                {
+                  "source": "\n        Composite\nTextures\n    ",
+                  "translation": "合成\n纹理"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Dump",
+              "attributes": {
+                "label": {
+                  "source": "Dump IDs to Console",
+                  "translation": "将 ID 输出到控制台"
+                },
+                "label_selected": {
+                  "source": "Dump",
+                  "translation": "转储"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "scroll_content_panel2",
+              "children": [
+                {
+                  "tag": "texture_picker",
+                  "name": "hair-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "Hair",
+                      "translation": "头发"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "hair_grain",
+                  "attributes": {
+                    "label": {
+                      "source": "Hair",
+                      "translation": "头发"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "hair_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Hair Alpha",
+                      "translation": "头发 Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "hair_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Hair Tattoo",
+                      "translation": "头发纹身"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "head-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "Head",
+                      "translation": "头部"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "head_bodypaint",
+                  "attributes": {
+                    "label": {
+                      "source": "Makeup",
+                      "translation": "妆容"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "head_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Head Alpha",
+                      "translation": "头部 Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "head_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Head Tattoo",
+                      "translation": "头部纹身"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "head_universal_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Head Unv Tattoo",
+                      "translation": "头部通用纹身"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "eyes-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "Eyes",
+                      "translation": "眼睛"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "eyes_iris",
+                  "attributes": {
+                    "label": {
+                      "source": "Eye",
+                      "translation": "眼睛"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "eyes_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Eyes Alpha",
+                      "translation": "眼睛 Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "eyes_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Eyes Tattoo",
+                      "translation": "眼睛纹身"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "Upper Body",
+                      "translation": "上半身"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper_bodypaint",
+                  "attributes": {
+                    "label": {
+                      "source": "Upper BodyPaint",
+                      "translation": "上半身彩绘"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper_undershirt",
+                  "attributes": {
+                    "label": {
+                      "source": "Undershirt",
+                      "translation": "贴身内衣"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper_gloves",
+                  "attributes": {
+                    "label": {
+                      "source": "Gloves",
+                      "translation": "手套"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper_shirt",
+                  "attributes": {
+                    "label": {
+                      "source": "Shirt",
+                      "translation": "衬衫"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper_jacket",
+                  "attributes": {
+                    "label": {
+                      "source": "Upper Jacket",
+                      "translation": "上半身外套"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Upper Alpha",
+                      "translation": "上半身 Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Upper Tattoo",
+                      "translation": "上半身纹身"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "upper_universal_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Upper Unv Tattoo",
+                      "translation": "上半身通用纹身"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "Lower Body",
+                      "translation": "下半身"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_bodypaint",
+                  "attributes": {
+                    "label": {
+                      "source": "Lower BodyPaint",
+                      "translation": "下半身彩绘"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_underpants",
+                  "attributes": {
+                    "label": {
+                      "source": "Underpants",
+                      "translation": "内裤"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_socks",
+                  "attributes": {
+                    "label": {
+                      "source": "Socks",
+                      "translation": "袜子"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_shoes",
+                  "attributes": {
+                    "label": {
+                      "source": "Shoes",
+                      "translation": "鞋子"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_pants",
+                  "attributes": {
+                    "label": {
+                      "source": "Pants",
+                      "translation": "裤子"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_jacket",
+                  "attributes": {
+                    "label": {
+                      "source": "Jacket",
+                      "translation": "外套"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Lower Alpha",
+                      "translation": "下半身 Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Lower Tattoo",
+                      "translation": "下半身刺青"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "lower_universal_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Lower Unv Tattoo",
+                      "translation": "下半身通用刺青"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "skirt-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "Skirt",
+                      "translation": "裙子"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "skirt",
+                  "attributes": {
+                    "label": {
+                      "source": "Skirt",
+                      "translation": "裙子"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "skirt_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Skirt Tattoo",
+                      "translation": "裙子刺青"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "leftarm-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "Left Arm",
+                      "translation": "左臂"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "leftarm_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Left Arm Tattoo",
+                      "translation": "左臂刺青"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "leftleg-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "Left Leg",
+                      "translation": "左腿"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "leftleg_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Left Leg Tattoo",
+                      "translation": "左腿刺青"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "aux1-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "AUX 1",
+                      "translation": "辅助 1"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "aux1_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "AUX 1 Tattoo",
+                      "translation": "辅助 1 刺青"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "aux2-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "AUX 2",
+                      "translation": "辅助 2"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "aux2_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "AUX 2 Tattoo",
+                      "translation": "辅助 2 刺青"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "aux3-baked",
+                  "attributes": {
+                    "label": {
+                      "source": "AUX 3",
+                      "translation": "辅助 3"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "aux3_tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "AUX 3 Tattoo",
+                      "translation": "辅助 3 刺青"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

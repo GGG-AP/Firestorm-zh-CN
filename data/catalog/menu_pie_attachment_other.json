@@ -1,0 +1,412 @@
+{
+  "tag": "pie_menu",
+  "name": "Avatar Pie",
+  "children": [
+    {
+      "tag": "pie_slice",
+      "name": "Profile...",
+      "attributes": {
+        "label": {
+          "source": "Profile...",
+          "translation": "个人资料…"
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "mute_menu",
+      "attributes": {
+        "label": {
+          "source": "Mute >",
+          "translation": "屏蔽 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_slice",
+          "name": "Avatar Mute",
+          "attributes": {
+            "label": {
+              "source": "Mute",
+              "translation": "屏蔽"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Mute Particle",
+          "attributes": {
+            "label": {
+              "source": "Part. Owner",
+              "translation": "粒子所有者"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Go to",
+      "attributes": {
+        "label": {
+          "source": "Go to",
+          "translation": "前往"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "abuse",
+      "attributes": {
+        "label": {
+          "source": "Report...",
+          "translation": "举报…"
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "add_avatar",
+      "attributes": {
+        "label": {
+          "source": "Add >",
+          "translation": "添加 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_slice",
+          "name": "Add Friend",
+          "attributes": {
+            "label": {
+              "source": "As Friend...",
+              "translation": "加为好友..."
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Add to set",
+          "attributes": {
+            "label": {
+              "source": "To Set...",
+              "translation": "添加到分组..."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Pay...",
+      "attributes": {
+        "label": {
+          "source": "Pay...",
+          "translation": "支付..."
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "Avatar Pie More 1",
+      "attributes": {
+        "label": {
+          "source": "More >",
+          "translation": "更多 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_slice",
+          "name": "Freeze...",
+          "attributes": {
+            "label": {
+              "source": "Freeze",
+              "translation": "冻结"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Give Calling Card",
+          "attributes": {
+            "label": {
+              "source": "Give Card",
+              "translation": "赠送名片"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Group Invite...",
+          "attributes": {
+            "label": {
+              "source": "Invite to Group",
+              "translation": "邀请加入群组"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Face towards",
+          "attributes": {
+            "label": {
+              "source": "Face towards",
+              "translation": "面向"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Eject...",
+          "attributes": {
+            "label": {
+              "source": "Eject...",
+              "translation": "踢出..."
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "Avatar Pie More 2",
+          "attributes": {
+            "label": {
+              "source": "More >",
+              "translation": "更多 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_slice",
+              "name": "Debug...",
+              "attributes": {
+                "label": {
+                  "source": "Textures",
+                  "translation": "纹理"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "ScriptInfo",
+              "attributes": {
+                "label": {
+                  "source": "Script Info",
+                  "translation": "脚本信息"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Call",
+              "attributes": {
+                "label": {
+                  "source": "Call",
+                  "translation": "呼叫"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Zoom In",
+              "attributes": {
+                "label": {
+                  "source": "Zoom In",
+                  "translation": "放大"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Texture Refresh",
+              "attributes": {
+                "label": {
+                  "source": "Tex Refresh",
+                  "translation": "刷新纹理"
+                }
+              }
+            },
+            {
+              "tag": "pie_menu",
+              "name": "ResetMenu",
+              "attributes": {
+                "label": {
+                  "source": "Reset >",
+                  "translation": "重置 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "Reset Skeleton And Animations",
+                  "attributes": {
+                    "label": {
+                      "source": "Skel. & Anim.",
+                      "translation": "骨架&动画"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Reset Skeleton",
+                  "attributes": {
+                    "label": {
+                      "source": "Skeleton",
+                      "translation": "骨架"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Reset Mesh LOD",
+                  "attributes": {
+                    "label": {
+                      "source": "Mesh LOD",
+                      "translation": "网格 LOD"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_menu",
+              "name": "ExportMenu",
+              "attributes": {
+                "label": {
+                  "source": "Save as >",
+                  "translation": "另存为 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "Backup",
+                  "attributes": {
+                    "label": {
+                      "source": "Backup",
+                      "translation": "备份"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Collada",
+                  "attributes": {
+                    "label": {
+                      "source": "Collada",
+                      "translation": "Collada"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Dump XML",
+                  "attributes": {
+                    "label": {
+                      "source": "Dump XML",
+                      "translation": "导出 XML"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_menu",
+              "name": "RenderMenu",
+              "attributes": {
+                "label": {
+                  "source": "Display >",
+                  "translation": "显示 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "RenderNormally",
+                  "attributes": {
+                    "label": {
+                      "source": "Normally",
+                      "translation": "正常"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "DoNotRender",
+                  "attributes": {
+                    "label": {
+                      "source": "Never",
+                      "translation": "从不"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "AlwaysRenderFully",
+                  "attributes": {
+                    "label": {
+                      "source": "Fully",
+                      "translation": "完全"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Avatar Inspect",
+          "attributes": {
+            "label": {
+              "source": "Inspect",
+              "translation": "查看"
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "DerenderMenu",
+          "attributes": {
+            "label": {
+              "source": "Derender >",
+              "translation": "移除渲染 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_slice",
+              "name": "DerenderPermanent",
+              "attributes": {
+                "label": {
+                  "source": "Blacklist",
+                  "translation": "加入黑名单"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Derender",
+              "attributes": {
+                "label": {
+                  "source": "Temporary",
+                  "translation": "临时"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Send IM...",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "私聊"
+        }
+      }
+    }
+  ]
+}

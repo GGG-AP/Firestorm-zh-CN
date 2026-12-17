@@ -1,0 +1,1740 @@
+{
+  "tag": "panel",
+  "name": "Display panel",
+  "attributes": {
+    "label": {
+      "source": "Graphics",
+      "translation": "图形"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Graphics Prefs",
+          "translation": "图形首选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "General",
+          "attributes": {
+            "label": {
+              "source": "General",
+              "translation": "常规"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "preset_label",
+              "body": [
+                {
+                  "source": "\n      Preset in use:\n  ",
+                  "translation": "正在使用的预设："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "preset_text",
+              "body": [
+                {
+                  "source": "\n      (None)\n  ",
+                  "translation": "（无）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "QualitySpeed",
+              "body": [
+                {
+                  "source": "\n        Quality and speed:\n      ",
+                  "translation": "画质与速度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FasterText",
+              "body": [
+                {
+                  "source": "\n        Performance\n      ",
+                  "translation": "性能"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "BetterText",
+              "body": [
+                {
+                  "source": "\n        Quality\n      ",
+                  "translation": "画质"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Defaults",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Reload default graphics settings.",
+                  "translation": "重新加载默认图形设置。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ShadersPrefText",
+              "body": [
+                {
+                  "source": "\n        Low\n      ",
+                  "translation": "低"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ShadersPrefText2",
+              "body": [
+                {
+                  "source": "\n        Mid\n      ",
+                  "translation": "中"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ShadersPrefText3",
+              "body": [
+                {
+                  "source": "\n        High\n      ",
+                  "translation": "高"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ShadersPrefText4",
+              "body": [
+                {
+                  "source": "\n        Ultra\n      ",
+                  "translation": "超高"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ShadersText",
+              "body": [
+                {
+                  "source": "\n          Shaders:\n        ",
+                  "translation": "着色器："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "TransparentWater",
+              "attributes": {
+                "label": {
+                  "source": "Transparent Water",
+                  "translation": "水面透明"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "UseSSAO",
+              "attributes": {
+                "label": {
+                  "source": "Ambient Occlusion",
+                  "translation": "环境光遮蔽"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ScreenSpaceReflections",
+              "attributes": {
+                "label": {
+                  "source": "Screen Space Reflections",
+                  "translation": "屏幕空间反射"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Mirrors",
+              "attributes": {
+                "label": {
+                  "source": "Mirrors",
+                  "translation": "镜面"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "shadows_label",
+              "body": [
+                {
+                  "source": "\n          Shadows:\n        ",
+                  "translation": "阴影："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "ShadowDetail",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Sun/Moon",
+                      "translation": "太阳/月亮"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Sun/Moon + Projectors",
+                      "translation": "太阳/月亮 + 投影"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ReflectionDetailText",
+              "body": [
+                {
+                  "source": "\n          Reflection Detail:\n        ",
+                  "translation": "反射细节："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "ReflectionDetail",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Static Only",
+                      "translation": "仅静态"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Static & Dynamic",
+                      "translation": "静态 & 动态"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Realtime",
+                      "translation": "实时"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ReflectionProbeText",
+              "body": [
+                {
+                  "source": "\n          Reflection Coverage:\n        ",
+                  "translation": "反射覆盖范围："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "ReflectionLevel",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Manual only",
+                      "translation": "仅手动"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Manual & terrain",
+                      "translation": "手动 & 地形"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "3",
+                  "attributes": {
+                    "label": {
+                      "source": "Full scene",
+                      "translation": "全场景"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "local lights_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Affects the number of rendered light sources. A restart is required to change mode.",
+                  "translation": "影响渲染的光源数量。更改模式需要重启。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n          Point Lighting (restart required)\n        ",
+                  "translation": "点光源（需要重启）"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "LocalLightsDetail",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "3",
+                  "attributes": {
+                    "label": {
+                      "source": "Full (default)",
+                      "translation": "全部（默认）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Reduced",
+                      "translation": "减少"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Sun/Moon Only",
+                      "translation": "仅太阳/月亮"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "MirrorResolutionText",
+              "body": [
+                {
+                  "source": "\n          Mirror Resolution:\n        ",
+                  "translation": "镜面分辨率："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "HeroProbeUpdateText",
+              "body": [
+                {
+                  "source": "\n          Mirror Update Rate:\n        ",
+                  "translation": "镜面更新频率："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "HeroProbeUpdateRate",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "6",
+                  "attributes": {
+                    "label": {
+                      "source": "Low",
+                      "translation": "低"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "3",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "High",
+                      "translation": "高"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Ultra",
+                      "translation": "超高"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "Fullscreen Mode",
+              "attributes": {
+                "label": {
+                  "source": "Fullscreen Mode",
+                  "translation": "全屏模式"
+                },
+                "tool_tip": {
+                  "source": "Run Firestorm in Fullscreen mode. A restart is required to change mode.",
+                  "translation": "以全屏模式运行 Firestorm。更改模式需要重新启动。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "DrawDistance",
+              "attributes": {
+                "label": {
+                  "source": "Draw distance",
+                  "translation": "绘制距离"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "DrawDistanceMeterText2",
+              "body": [
+                {
+                  "source": "\n          m\n        ",
+                  "translation": "米"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "MaxParticleCount",
+              "attributes": {
+                "label": {
+                  "source": "Max. particle count",
+                  "translation": "最大粒子数"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "AvatarComplexityModeLabel",
+              "body": [
+                {
+                  "source": "\n            Avatar display\n        ",
+                  "translation": "角色显示"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "AvatarComplexityMode",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Limit by Complexity",
+                      "translation": "按复杂度限制"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Always show Friends",
+                      "translation": "始终显示好友"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Only show Friends",
+                      "translation": "仅显示好友"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "IndirectMaxComplexity",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Controls at what point a visually complex avatar is drawn as a JellyDoll",
+                  "translation": "控制在什么情况下将视觉复杂的角色绘制为果冻娃娃（JellyDoll）"
+                },
+                "label": {
+                  "source": "Avatar maximum complexity",
+                  "translation": "角色最大复杂度"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "IndirectMaxNonImpostors",
+              "attributes": {
+                "label": {
+                  "source": "Max. # of non-impostor avatars",
+                  "translation": "最大非替身角色数"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "RenderPostProcess",
+              "attributes": {
+                "label": {
+                  "source": "Post process quality",
+                  "translation": "后期处理质量"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "PostProcessText",
+              "body": [
+                {
+                  "source": "\n          Low\n        ",
+                  "translation": "低"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "MaxLights",
+              "attributes": {
+                "label": {
+                  "source": "Max. nearby lights",
+                  "translation": "附近最大光源数"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "AvatarPhysicsDetail",
+              "attributes": {
+                "label": {
+                  "source": "Avatar Physics",
+                  "translation": "角色物理特性"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "RenderExposure",
+              "attributes": {
+                "label": {
+                  "source": "Exposure",
+                  "translation": "曝光"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "MeshDetailText",
+              "body": [
+                {
+                  "source": "\n          Level of Detail (LOD) Distance Factors:\n        ",
+                  "translation": "细节层次（LOD）距离系数："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ObjectMeshDetail",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Controls when lower-detail objects can be used to reduce rendering cost. Higher values cause lag, use with care.",
+                  "translation": "控制在什么情况下使用低细节物体以降低渲染开销。数值越高越容易卡顿，请谨慎使用。"
+                },
+                "label": {
+                  "source": "  Objects & Sculpts LOD",
+                  "translation": "物体 & 雕刻 LOD"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FlexibleMeshDetail",
+              "attributes": {
+                "label": {
+                  "source": "  Flexiprims",
+                  "translation": "弹性物体"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "TreeMeshDetail",
+              "attributes": {
+                "label": {
+                  "source": "  Trees",
+                  "translation": "树木"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "AvatarMeshDetail",
+              "attributes": {
+                "label": {
+                  "source": "  Avatars",
+                  "translation": "角色"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "TerrainMeshDetail",
+              "attributes": {
+                "label": {
+                  "source": "  Terrain",
+                  "translation": "地形"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "SkyMeshDetail",
+              "attributes": {
+                "label": {
+                  "source": "  Sky",
+                  "translation": "天空"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Presets_Label",
+              "body": [
+                {
+                  "source": "\n          Presets:\n        ",
+                  "translation": "预设："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "PrefSaveButton",
+              "attributes": {
+                "label": {
+                  "source": "Save",
+                  "translation": "保存"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "PrefLoadButton",
+              "attributes": {
+                "label": {
+                  "source": "Load",
+                  "translation": "加载"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "PrefDeleteButton",
+              "attributes": {
+                "label": {
+                  "source": "Delete",
+                  "translation": "删除"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Hardware Settings",
+          "attributes": {
+            "label": {
+              "source": "Hardware Settings",
+              "translation": "硬件设置"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "ani",
+              "attributes": {
+                "label": {
+                  "source": "Anisotropic Filtering (slower when enabled)",
+                  "translation": "各向异性过滤（启用后速度变慢）"
+                },
+                "tool_tip": {
+                  "source": "This checkbox enables anisotropic filtering, which is a method to enhance the quality of textures when they are viewed at relatively large angles in relation to your camera position. Usually makes them look less blurry at greater distances.",
+                  "translation": "启用各向异性过滤。该功能可在纹理与相机呈较大夹角时提升纹理质量，通常能让远处纹理看起来不那么模糊。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "texture compression",
+              "attributes": {
+                "label": {
+                  "source": "Enable Lossy Texture Compression (requires restart)",
+                  "translation": "启用有损纹理压缩（需要重启）"
+                },
+                "tool_tip": {
+                  "source": "Compresses textures in video memory, allowing for higher resolution textures and/or more textures to be loaded at the cost of some color quality.",
+                  "translation": "在显存中压缩纹理，以牺牲部分色彩质量为代价，允许加载更高分辨率的纹理和/或更多纹理。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "use HiDPI",
+              "attributes": {
+                "label": {
+                  "source": "Enable support for HiDPI displays (macOS only; requires restart)",
+                  "translation": "启用 HiDPI 显示器支持（仅限 macOS；需要重启）"
+                },
+                "tool_tip": {
+                  "source": "Enable OpenGL for High-Resolution Drawing.",
+                  "translation": "启用 OpenGL 高分辨率绘制。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "antialiasing label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Changes to this setting may require a restart on some hardware.",
+                  "translation": "在某些硬件上更改此设置可能需要重启。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n          Antialiasing (restart recommended):\n        ",
+                  "translation": "抗锯齿（建议重启）："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "antialiasing quality label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Changes to this setting may require a restart on some hardware.",
+                  "translation": "在某些硬件上更改此设置可能需要重启。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n          Antialiasing Quality:\n        ",
+                  "translation": "抗锯齿质量："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "fsaa",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "FSAADisabled",
+                  "attributes": {
+                    "label": {
+                      "source": "Disabled",
+                      "translation": "禁用"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "FXAA",
+                  "attributes": {
+                    "label": {
+                      "source": "FXAA",
+                      "translation": "FXAA"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "SMAA",
+                  "attributes": {
+                    "label": {
+                      "source": "SMAA",
+                      "translation": "SMAA"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "fsaa quality",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Low",
+                  "attributes": {
+                    "label": {
+                      "source": "Low",
+                      "translation": "低"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Medium",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "High",
+                  "attributes": {
+                    "label": {
+                      "source": "High",
+                      "translation": "高"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Ultra",
+                  "attributes": {
+                    "label": {
+                      "source": "Ultra",
+                      "translation": "超高"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLimitTextureVRAMUsage",
+              "attributes": {
+                "label": {
+                  "source": "Limit VRAM texture usage (MB)",
+                  "translation": "限制显存纹理使用量（MB）"
+                },
+                "tool_tip": {
+                  "source": "Limits the amount of VRAM used for textures. Overall usage may still be higher because other elements also use VRAM.",
+                  "translation": "限制用于纹理的显存数量。由于其他元素也会占用显存，总使用量可能仍然更高。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "RenderMaxVRAMBudget",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The maximum amount of VRAM in Megabytes used for textures.",
+                  "translation": "用于纹理的最大显存数量（MB）。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "advanced_settings",
+              "body": [
+                {
+                  "source": "\n            Advanced Settings (restart required):\n        ",
+                  "translation": "高级设置（需要重启）："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSOverrideVRAMDetection",
+              "attributes": {
+                "label": {
+                  "source": "Override VRAM detection",
+                  "translation": "手动指定显存检测结果"
+                },
+                "tool_tip": {
+                  "source": "Enable the user to override VRAM detection (use with extreme caution)",
+                  "translation": "允许用户手动指定显存检测结果（请务必谨慎使用）"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSForcedVideoMemory",
+              "attributes": {
+                "label": {
+                  "source": "Override GPU Dedicated VRAM (GB):",
+                  "translation": "手动指定 GPU 专用显存（GB）："
+                },
+                "tool_tip": {
+                  "source": "Important: Use with extreme caution. Override the detected VRAM on your GPU. This must not include 'shared' VRAM which is part of the system RAM. If you do not understand the distinction then leave this control alone.",
+                  "translation": "重要：请务必谨慎使用。手动指定 GPU 的检测显存，不得包含属于系统内存的“共享”显存。如果不清楚二者的区别，请不要修改此选项。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "automatic_texture_downscale_settings",
+              "body": [
+                {
+                  "source": "\n            Automatic Texture Downscaling:\n        ",
+                  "translation": "自动降低纹理分辨率："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "TextureDiscardBackgroundedTime_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Downscales textures after selected amount of seconds when not the active window.",
+                  "translation": "当窗口不在前台达到指定秒数后，降低纹理分辨率。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n            In Background (0 to disable)\n        ",
+                  "translation": "后台运行时（0 为禁用）"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "TextureDiscardBackgroundedTime",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Downscales textures after selected amount of seconds when not the active window.",
+                  "translation": "当窗口不处于活动状态时，在所选秒数后降低纹理分辨率。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "TextureDiscardBackgroundedTime_seconds",
+              "body": [
+                {
+                  "source": "\n            Second(s)\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "TextureDiscardMinimizedTime_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Downscales textures after selected amount of seconds when minimized.",
+                  "translation": "窗口最小化时，在所选秒数后降低纹理分辨率。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n            Minimized (0 to disable)\n        ",
+                  "translation": "最小化时（0 为禁用）"
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "TextureDiscardMinimizedTime",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Downscales textures after selected amount of seconds when minimized.",
+                  "translation": "窗口最小化时，在所选秒数后降低纹理分辨率。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "TextureDiscardMinimizedTime_seconds",
+              "body": [
+                {
+                  "source": "\n            Second(s)\n        ",
+                  "translation": "秒"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Rendering",
+          "attributes": {
+            "label": {
+              "source": "Rendering",
+              "translation": "渲染"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "World Updating",
+              "body": [
+                {
+                  "source": "\n            World Updating:\n        ",
+                  "translation": "世界更新："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "WorldPause",
+              "attributes": {
+                "label": {
+                  "source": "Freeze updates to World (pause everything)",
+                  "translation": "冻结世界更新（暂停一切）"
+                },
+                "tool_tip": {
+                  "source": "Set this to freeze all updates from the server - stops all actions in-world but does not affect chat, IMs or voice",
+                  "translation": "勾选此项可冻结来自服务器的所有更新——停止世界中的所有动作，但不影响聊天、即时消息或语音"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLimitFramerate",
+              "attributes": {
+                "label": {
+                  "source": "Limit Framerate",
+                  "translation": "限制帧率"
+                },
+                "tool_tip": {
+                  "source": "Limits the framerate to a user defined value. Can reduce GPU/CPU power consumption and heat.",
+                  "translation": "将帧率限制为用户定义的值。可降低 GPU/CPU 功耗和发热。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "MaxFPS",
+              "attributes": {
+                "label": {
+                  "source": "FPS:",
+                  "translation": "FPS："
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "vsync",
+              "attributes": {
+                "label": {
+                  "source": "Limit Framerate to monitor frequency (VSync)",
+                  "translation": "将帧率限制为显示器刷新频率（垂直同步）"
+                },
+                "tool_tip": {
+                  "source": "Synchronizes the frame rate to the refresh rate of the monitor, can result in increased stutter and input lag.",
+                  "translation": "将帧率与显示器刷新率同步，可能导致卡顿和输入延迟增加。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Texture Rendering",
+              "body": [
+                {
+                  "source": "\n            Texture Rendering:\n        ",
+                  "translation": "纹理渲染："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSRestrictMaxTextureSize",
+              "body": [
+                {
+                  "source": "\n            Restrict maximum texture resolution to:\n        ",
+                  "translation": "限制最大纹理分辨率："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSRestrictMaxTexturePixels",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Sets the maximum display resolution for inworld textures. This allows displaying more textures before exceeding the available texture memory and observing blurry textures.",
+                  "translation": "设置世界内纹理的最大显示分辨率。这样可以在超出可用纹理内存并出现纹理模糊之前显示更多纹理。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "512",
+                  "attributes": {
+                    "label": {
+                      "source": "512 pixels",
+                      "translation": "512 像素"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1024",
+                  "attributes": {
+                    "label": {
+                      "source": "1024 pixels",
+                      "translation": "1024 像素"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2048",
+                  "attributes": {
+                    "label": {
+                      "source": "2048 pixels",
+                      "translation": "2048 像素"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "TextureDetailLabel",
+              "body": [
+                {
+                  "source": "\n            Max Texture Quality Level:\n        ",
+                  "translation": "最大纹理质量级别："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "TextureDetail",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Quality to load textures to, affects the setting TextureDiscardLevel",
+                  "translation": "加载纹理的质量，影响 TextureDiscardLevel 设置"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Normal (0) quality",
+                      "translation": "普通 (0) 质量"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "3",
+                  "attributes": {
+                    "label": {
+                      "source": "Mid (3) quality",
+                      "translation": "中等 (3) 质量"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "4",
+                  "attributes": {
+                    "label": {
+                      "source": "Low (4) quality",
+                      "translation": "低 (4) 质量"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "5",
+                  "attributes": {
+                    "label": {
+                      "source": "No (5) textures",
+                      "translation": "无 (5) 纹理"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Miscellaneous Rendering",
+              "body": [
+                {
+                  "source": "\n            Miscellaneous Rendering:\n        ",
+                  "translation": "其他渲染："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "VintageMode",
+              "attributes": {
+                "label": {
+                  "source": "HDR and Emissive",
+                  "translation": "HDR 与自发光"
+                },
+                "tool_tip": {
+                  "source": "Enables additional rendering pipeline features on newer machines such as HDR and emissive textures on PBR content.",
+                  "translation": "在较新的设备上启用额外渲染管线功能，例如 HDR 和 PBR 内容上的自发光纹理。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RenderAutoMaskAlphaDeferred",
+              "attributes": {
+                "label": {
+                  "source": "Render alpha masks",
+                  "translation": "渲染 Alpha 蒙版"
+                },
+                "tool_tip": {
+                  "source": "When ticked this makes the Alpha masks (see-thru bits) render correctly",
+                  "translation": "勾选后可使 Alpha 蒙版（透明部分）正确渲染"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RenderGlow",
+              "attributes": {
+                "label": {
+                  "source": "Render glow",
+                  "translation": "渲染光晕"
+                },
+                "tool_tip": {
+                  "source": "Render glow. Note that strength needs to be set to zero to disable glow when shadows are enabled.",
+                  "translation": "渲染光晕。注意：启用阴影时，需要将强度设为 0 才能禁用光晕。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "glow_strength",
+              "attributes": {
+                "label": {
+                  "source": "Strength:",
+                  "translation": "强度："
+                },
+                "tool_tip": {
+                  "source": "Glow strength. Higher = wider and smoother (default is 2) ",
+                  "translation": "光晕强度。值越高，光晕越宽且越平滑（默认为 2）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RenderUnloadedAvatars",
+              "attributes": {
+                "label": {
+                  "source": "Show avatars that haven't finished loading",
+                  "translation": "显示尚未加载完成的角色"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Wireframe",
+              "attributes": {
+                "label": {
+                  "source": "Show the Scene as Wireframe",
+                  "translation": "以线框模式显示场景"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Render Attached Lights",
+              "attributes": {
+                "label": {
+                  "source": "Enable Attached Lights (Face Lights)",
+                  "translation": "启用附加光源（面部光源）"
+                },
+                "tool_tip": {
+                  "source": "This will enable any lights, such as face lights, avatars have attached to them. Useful for turning off facelights when necessary.",
+                  "translation": "启用角色附加的任何光源，例如面部光源。必要时可关闭面部光源。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Render Attached Particles",
+              "attributes": {
+                "label": {
+                  "source": "Render Attached Particles",
+                  "translation": "渲染附加粒子"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Reduce Draw Distance when VRAM is full",
+              "attributes": {
+                "label": {
+                  "source": "Reduce Draw Distance when VRAM is full",
+                  "translation": "显存已满时缩短绘制距离"
+                },
+                "tool_tip": {
+                  "source": "Enables a feature that reduces your draw distance when VRAM becomes full",
+                  "translation": "启用一项功能，在显存用满时缩短绘制距离"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ExcludeAnimeshImposterLabel",
+              "body": [
+                {
+                  "source": "\n            Exclude Animesh Impostor Avatar:\n        ",
+                  "translation": "精简角色时排除 Animesh："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSImpostorAvatarExclude",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Allows for Animesh User or Control Avatars to be excluded from using impostor rendering.",
+                  "translation": "允许将 Animesh 用户或被操控的角色排除在精简渲染之外。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "User",
+                      "translation": "用户"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Control",
+                      "translation": "被操控"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "3",
+                  "attributes": {
+                    "label": {
+                      "source": "Both",
+                      "translation": "两者"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "PrecachingDelay",
+              "attributes": {
+                "label": {
+                  "source": "Time to delay while pre-caching before showing world",
+                  "translation": "显示世界前的预缓存延迟时间"
+                },
+                "tool_tip": {
+                  "source": "How long to delay before showing world to you after you show as being online to others (default is 6 seconds)",
+                  "translation": "在其他人看到你在线之前，显示世界前需延迟的时间（默认为 6 秒）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "PrecachingDelayText",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ShadowResolution",
+              "attributes": {
+                "label": {
+                  "source": "Quality of the Shadows",
+                  "translation": "阴影质量"
+                },
+                "tool_tip": {
+                  "source": "What is the quality of the Shadows (default is 1)",
+                  "translation": "阴影的质量（默认为 1）"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "RenderTerrainScale",
+              "attributes": {
+                "label": {
+                  "source": "Scale of Terrain Texture Rendering (requires restart)",
+                  "translation": "地形纹理渲染比例（需重启）"
+                },
+                "tool_tip": {
+                  "source": "Determines scale of terrain textures - lower is more compressed (requires viewer restart)",
+                  "translation": "决定地形纹理的缩放比例：值越低，纹理越压缩（需重启查看器）"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "RenderSharpness",
+              "attributes": {
+                "label": {
+                  "source": "Sharpening:",
+                  "translation": "锐化："
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ReflectionProbeCount",
+              "body": [
+                {
+                  "source": "\n            Max. Reflection Probes:\n        ",
+                  "translation": "最大反射探针数："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "ProbeCount",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "32",
+                  "attributes": {
+                    "label": {
+                      "source": "Low",
+                      "translation": "低"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "64",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "128",
+                  "attributes": {
+                    "label": {
+                      "source": "High",
+                      "translation": "高"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "256",
+                  "attributes": {
+                    "label": {
+                      "source": "Ultra",
+                      "translation": "极高"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "TonemapTypeText",
+              "body": [
+                {
+                  "source": "\n            Tone Mapper:\n        ",
+                  "translation": "色调映射器："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "TonemapType",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Khronos Neutral",
+                      "translation": "Khronos Neutral"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "ACES",
+                      "translation": "ACES"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "TonemapMix",
+              "attributes": {
+                "label": {
+                  "source": "Tone Mapping Mix:",
+                  "translation": "色调映射混合："
+                },
+                "tool_tip": {
+                  "source": "Mix between linear and tone mapped colors",
+                  "translation": "在线性颜色与色调映射颜色之间混合"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "DOF panel",
+          "attributes": {
+            "label": {
+              "source": "Depth of Field",
+              "translation": "景深"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "UseDoF",
+              "attributes": {
+                "label": {
+                  "source": "Enable Depth of Field (This will blur the view except where the camera focus is at.)",
+                  "translation": "启用景深（除相机焦点处外，其余视图将模糊）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RenderDepthOfFieldInEditMode",
+              "attributes": {
+                "label": {
+                  "source": "Enable while in edit mode",
+                  "translation": "编辑模式下启用"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFocusPointFollowsPointer",
+              "attributes": {
+                "label": {
+                  "source": "Depth of Field focus follows pointer",
+                  "translation": "景深焦点跟随指针"
+                },
+                "tool_tip": {
+                  "source": "Depth of Field (DoF) focus will follow your mouse, this behaviour matches that seen when using flycam. Use in conjunction with DoF focus lock",
+                  "translation": "景深焦点将跟随鼠标移动，行为与使用 flycam 时相同。可与景深焦点锁定配合使用"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "CameraFNum",
+              "attributes": {
+                "label": {
+                  "source": "Camera F Number:",
+                  "translation": "相机光圈值："
+                },
+                "tool_tip": {
+                  "source": "Camera f-number value for DoF effect",
+                  "translation": "用于景深效果的相机 f 值"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "CameraFocal",
+              "attributes": {
+                "label": {
+                  "source": "Camera Focal Length mm:",
+                  "translation": "相机焦距（毫米）："
+                },
+                "tool_tip": {
+                  "source": "Camera focal length for DoF effect (in millimeters)",
+                  "translation": "用于景深效果的相机焦距（以毫米为单位）"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "Camera FOV",
+              "attributes": {
+                "label": {
+                  "source": "Camera FOV degs:",
+                  "translation": "相机视场角（度）："
+                },
+                "tool_tip": {
+                  "source": "Vertical camera field of view for DoF effect (in degrees)",
+                  "translation": "用于景深效果的相机垂直视场角（以度为单位）"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "CameraFocusTrans",
+              "attributes": {
+                "label": {
+                  "source": "DOF Focus Transition Time:",
+                  "translation": "景深焦点过渡时间："
+                },
+                "tool_tip": {
+                  "source": "Time taken to alter focus from one place to the next",
+                  "translation": "焦点从一个位置转移到下一个位置所需的时间"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "CameraDoFResScale",
+              "attributes": {
+                "label": {
+                  "source": "DOF Rendering Quality:",
+                  "translation": "景深渲染质量："
+                },
+                "tool_tip": {
+                  "source": "Affects the quality of the blurring and the performance of rendering.  (higher = better quality, lower = better perforamce)",
+                  "translation": "影响模糊效果的质量和渲染性能。（值越高效果越好，值越低性能越好）"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "RenderAvatarMaxNonImpostors",
+      "attributes": {
+        "label": {
+          "source": "RenderAvatarMaxComplexity",
+          "translation": "RenderAvatarMaxComplexity"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "RenderAvatarMaxNonImpostors",
+      "attributes": {
+        "label": {
+          "source": "RenderAvatarMaxNonImpostors",
+          "translation": "RenderAvatarMaxNonImpostors"
+        }
+      }
+    }
+  ]
+}

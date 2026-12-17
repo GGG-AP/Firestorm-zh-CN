@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "volume_controls",
+  "attributes": {
+    "title": {
+      "source": "Volume Controls",
+      "translation": "音量控制"
+    }
+  }
+}

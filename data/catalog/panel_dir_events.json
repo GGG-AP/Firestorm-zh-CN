@@ -1,0 +1,320 @@
+{
+  "tag": "panel",
+  "name": "panel_dir_events",
+  "attributes": {
+    "label": {
+      "source": "Events",
+      "translation": "活动"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "searching_text",
+      "body": [
+        {
+          "source": "\n        Searching...\n    ",
+          "translation": "正在搜索..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "not_found_text",
+      "body": [
+        {
+          "source": "\n        None found.\n    ",
+          "translation": "未找到。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "found_text",
+      "body": [
+        {
+          "source": "\n        [COUNT] found.\n    ",
+          "translation": "找到 [COUNT] 条。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "find",
+      "body": [
+        {
+          "source": "\n        Enter search terms:\n    ",
+          "translation": "输入搜索词："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "category_combo",
+      "children": [
+        {
+          "tag": "combo_item",
+          "name": "All",
+          "attributes": {
+            "label": {
+              "source": "Any Category",
+              "translation": "所有类别"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Discussion",
+          "attributes": {
+            "label": {
+              "source": "Discussion",
+              "translation": "讨论"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Sports",
+          "attributes": {
+            "label": {
+              "source": "Sports",
+              "translation": "体育"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "LiveMusic",
+          "attributes": {
+            "label": {
+              "source": "Live Music",
+              "translation": "现场音乐"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "LiveDJ",
+          "attributes": {
+            "label": {
+              "source": "Live DJ",
+              "translation": "现场 DJ"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Commercial",
+          "attributes": {
+            "label": {
+              "source": "Commercial",
+              "translation": "商业"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Nightlife/Entertainment",
+          "attributes": {
+            "label": {
+              "source": "Nightlife/Entertainment",
+              "translation": "夜生活/娱乐"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Games/Contests",
+          "attributes": {
+            "label": {
+              "source": "Games/Contests",
+              "translation": "游戏/比赛"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Pageants",
+          "attributes": {
+            "label": {
+              "source": "Pageants",
+              "translation": "选美"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Education",
+          "attributes": {
+            "label": {
+              "source": "Education",
+              "translation": "教育"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "ArtsandCulture",
+          "attributes": {
+            "label": {
+              "source": "Arts and Culture",
+              "translation": "艺术与文化"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Charity/SupportGroups",
+          "attributes": {
+            "label": {
+              "source": "Charity/Support Groups",
+              "translation": "慈善/互助群组"
+            }
+          }
+        },
+        {
+          "tag": "combo_item",
+          "name": "Miscellaneous",
+          "attributes": {
+            "label": {
+              "source": "Miscellaneous",
+              "translation": "其他"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_general",
+      "attributes": {
+        "tool_tip": {
+          "source": "General",
+          "translation": "普通"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_moderate",
+      "attributes": {
+        "tool_tip": {
+          "source": "Moderate",
+          "translation": "中度"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "rating_icon_adult",
+      "attributes": {
+        "tool_tip": {
+          "source": "Adult",
+          "translation": "成人"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "results",
+      "children": [
+        {
+          "tag": "column",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "date",
+          "attributes": {
+            "label": {
+              "source": "Time (PT)",
+              "translation": "时间 (PT)"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "time",
+          "attributes": {
+            "label": {
+              "source": "Time",
+              "translation": "时间"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "prev_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Previous page",
+          "translation": "上一页"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "next_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Next page",
+          "translation": "下一页"
+        }
+      }
+    },
+    {
+      "tag": "radio_group",
+      "name": "date_mode",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "current",
+          "attributes": {
+            "label": {
+              "source": "In-Progress & Upcoming",
+              "translation": "进行中 & 即将开始"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "date",
+          "attributes": {
+            "label": {
+              "source": "Date",
+              "translation": "日期"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "back_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Go back a day",
+          "translation": "后退一天"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "forward_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Go forward a day",
+          "translation": "前进一天"
+        }
+      }
+    }
+  ]
+}

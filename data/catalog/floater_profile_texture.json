@@ -1,0 +1,40 @@
+{
+  "tag": "floater",
+  "name": "profile_texture",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "preview_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "buttons_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "buttons_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "close_panel",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "close_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Close",
+                          "translation": "关闭"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "tag": "floater",
+  "name": "my_environments",
+  "attributes": {
+    "title": {
+      "source": "My Environments",
+      "translation": "我的环境"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "main_layout",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "filter_panel",
+          "attributes": {
+            "label": {
+              "source": "Filters",
+              "translation": "筛选"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "chk_days",
+              "attributes": {
+                "label": {
+                  "source": "Days",
+                  "translation": "昼夜循环"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "chk_skies",
+              "attributes": {
+                "label": {
+                  "source": "Skies",
+                  "translation": "天空"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "chk_water",
+              "attributes": {
+                "label": {
+                  "source": "Water",
+                  "translation": "水体"
+                }
+              }
+            },
+            {
+              "tag": "filter_editor",
+              "name": "flt_search",
+              "attributes": {
+                "label": {
+                  "source": "Filter Environments",
+                  "translation": "筛选环境"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "list_panel",
+          "attributes": {
+            "label": {
+              "source": "Environments",
+              "translation": "环境"
+            }
+          }
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_showfolders",
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "chk_showfolders",
+              "attributes": {
+                "label": {
+                  "source": "Show All Folders",
+                  "translation": "显示所有文件夹"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "pnl_control",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "pnl_bottom",
+              "children": [
+                {
+                  "tag": "menu_button",
+                  "name": "btn_gear",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "More options",
+                      "translation": "更多选项"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_button",
+                  "name": "btn_newsettings",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Make new setting",
+                      "translation": "创建新设置"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "btn_del",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Remove selected item",
+                      "translation": "移除所选项目"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

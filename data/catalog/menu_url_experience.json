@@ -1,0 +1,16 @@
+{
+  "tag": "context_menu",
+  "name": "Url Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl to clipboard",
+          "translation": "复制 SLurl 到剪贴板"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "inventory_panel",
+  "name": "Inactive Items",
+  "attributes": {
+    "label": {
+      "source": "Unlisted",
+      "translation": "未刊登"
+    }
+  }
+}

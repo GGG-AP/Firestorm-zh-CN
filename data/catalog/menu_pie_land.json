@@ -1,0 +1,86 @@
+{
+  "tag": "pie_menu",
+  "name": "Land Pie",
+  "children": [
+    {
+      "tag": "pie_slice",
+      "name": "Place Information...",
+      "attributes": {
+        "label": {
+          "source": "About Land...",
+          "translation": "土地信息..."
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Create",
+      "attributes": {
+        "label": {
+          "source": "Create",
+          "translation": "创建"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Go Here",
+      "attributes": {
+        "label": {
+          "source": "Go Here",
+          "translation": "前往此处"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Sit Here",
+      "attributes": {
+        "label": {
+          "source": "Sit Here",
+          "translation": "坐在这里"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Mute Particle",
+      "attributes": {
+        "label": {
+          "source": "Mute Part. Own.",
+          "translation": "屏蔽粒子所有者"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Land Buy Pass Pie",
+      "attributes": {
+        "label": {
+          "source": "Buy Pass",
+          "translation": "购买通行权"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Edit Terrain",
+      "attributes": {
+        "label": {
+          "source": "Edit Terrain",
+          "translation": "编辑地形"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Land Buy Pie",
+      "attributes": {
+        "label": {
+          "source": "Buy This Land",
+          "translation": "购买这块土地"
+        }
+      }
+    }
+  ]
+}

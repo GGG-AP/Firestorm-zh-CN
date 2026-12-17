@@ -1,0 +1,82 @@
+{
+  "tag": "panel",
+  "name": "block_list_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "blocked_buttons_panel",
+      "children": [
+        {
+          "tag": "filter_editor",
+          "name": "blocked_filter_input",
+          "attributes": {
+            "label": {
+              "source": "Filter",
+              "translation": "筛选"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "blocked_gear_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Actions on selected person or object",
+              "translation": "对所选角色或物件执行操作"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "view_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Sort options",
+              "translation": "排序选项"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "plus_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Pick a Resident or an object to block",
+              "translation": "选择要屏蔽的居民或物件"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "unblock_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Remove Resident or object from blocked list",
+              "translation": "从屏蔽列表中移除居民或物件"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "block_limit",
+      "body": [
+        {
+          "source": "\n          [COUNT] entries in your block list, and the limit is [LIMIT].\n      ",
+          "translation": "屏蔽列表中有 [COUNT] 个条目，上限为 [LIMIT]。"
+        }
+      ]
+    },
+    {
+      "tag": "block_list",
+      "name": "blocked",
+      "attributes": {
+        "tool_tip": {
+          "source": "List of currently blocked Residents",
+          "translation": "当前已屏蔽的居民列表"
+        }
+      }
+    }
+  ]
+}

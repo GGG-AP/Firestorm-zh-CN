@@ -1,0 +1,22 @@
+{
+  "tag": "floater",
+  "name": "floater_voice_volume",
+  "attributes": {
+    "title": {
+      "source": "Voice Chat Volume",
+      "translation": "语音聊天音量"
+    }
+  },
+  "children": [
+    {
+      "tag": "slider",
+      "name": "chat_voice_volume",
+      "attributes": {
+        "label": {
+          "source": "Voice Chat",
+          "translation": "语音聊天"
+        }
+      }
+    }
+  ]
+}

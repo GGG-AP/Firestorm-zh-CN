@@ -1,0 +1,288 @@
+{
+  "tag": "panel",
+  "name": "RegionSettings",
+  "attributes": {
+    "label": {
+      "source": "Region Settings",
+      "translation": "区域设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "spinner",
+      "name": "draw_distance",
+      "attributes": {
+        "label": {
+          "source": "Default Draw Distance",
+          "translation": "默认绘制距离"
+        },
+        "tool_tip": {
+          "source": "Default regional draw distance",
+          "translation": "区域的默认绘制距离"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "force_draw_distance",
+      "attributes": {
+        "label": {
+          "source": "Force Draw Distance",
+          "translation": "强制绘制距离"
+        },
+        "tool_tip": {
+          "source": "Enables locking draw distance for all agents in this region. NOTE: This may lag users with lower-performance computers. (Default: Off)",
+          "translation": "为区域内的所有角色强制锁定绘制距离。注意：这可能会导致使用低性能电脑的用户卡顿。（默认：关闭）"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_drag_distance",
+      "attributes": {
+        "label": {
+          "source": "Max Drag Distance",
+          "translation": "最大拖动距离"
+        },
+        "tool_tip": {
+          "source": "Maximum distance a prim can be dragged in this region",
+          "translation": "区域内图元可被拖动的最大距离"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_prim_scale",
+      "attributes": {
+        "label": {
+          "source": "Max Prim Scale",
+          "translation": "最大图元尺寸"
+        },
+        "tool_tip": {
+          "source": "Maximum size a prim can be made in this region",
+          "translation": "区域内图元可设置的最大尺寸"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "min_prim_scale",
+      "attributes": {
+        "label": {
+          "source": "Min Prim Scale",
+          "translation": "最小图元尺寸"
+        },
+        "tool_tip": {
+          "source": "Minimum size a prim can be made in this region",
+          "translation": "区域内图元可设置的最小尺寸"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_phys_prim_scale",
+      "attributes": {
+        "label": {
+          "source": "Max Physical Prim Scale",
+          "translation": "最大物理图元尺寸"
+        },
+        "tool_tip": {
+          "source": "Maximum size a physical prim can be made in this region",
+          "translation": "区域内物理图元可设置的最大尺寸"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_hollow_size",
+      "attributes": {
+        "label": {
+          "source": "Max Hollow Size",
+          "translation": "最大空心尺寸"
+        },
+        "tool_tip": {
+          "source": "Maximum size a hole can be made in a prim created in this region",
+          "translation": "区域内创建的图元可设置的最大空心尺寸"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "min_hole_size",
+      "attributes": {
+        "label": {
+          "source": "Min Hole Size",
+          "translation": "最小空心尺寸"
+        },
+        "tool_tip": {
+          "source": "Minimum size a hole can be made in a prim created in this region",
+          "translation": "区域内创建的图元可设置的最小空心尺寸"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_link_count",
+      "attributes": {
+        "label": {
+          "source": "Max Link Count",
+          "translation": "最大链接数"
+        },
+        "tool_tip": {
+          "source": "Maximum amount of objects that can be linked in a non-physical linkset for this region",
+          "translation": "该区域中非物理链接集可链接的最大对象数"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_link_count_phys",
+      "attributes": {
+        "label": {
+          "source": "Max Link Count Phys",
+          "translation": "最大物理链接数"
+        },
+        "tool_tip": {
+          "source": "Maximum amount of objects that can be linked in a physical linkset for this region",
+          "translation": "该区域中物理链接集可链接的最大对象数"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_inventory_items_transfer",
+      "attributes": {
+        "label": {
+          "source": "Max Inventory Items To Transfer",
+          "translation": "可传输的最大物品栏物品数"
+        },
+        "tool_tip": {
+          "source": "Number of objects that may be transfered between clients at once. -1 sets unlimited number of objects. (Default: -1)",
+          "translation": "允许在客户端间一次传输的对象数。-1 表示对象数不限。（默认：-1）"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain_detail_scale",
+      "attributes": {
+        "label": {
+          "source": "Terrain Detail Scale",
+          "translation": "地形细节缩放"
+        },
+        "tool_tip": {
+          "source": "Region terrain detail scale",
+          "translation": "区域地形细节缩放"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "show_tags",
+      "attributes": {
+        "label": {
+          "source": "Show Tags",
+          "translation": "显示标签"
+        },
+        "tool_tip": {
+          "source": "Nametag mode for this region. (Show nametags = 2, Show nametags briefly = 1, Blocks nametags = 0)",
+          "translation": "此区域的名称标签模式。（始终显示名称标签 = 2，短暂显示名称标签 = 1，屏蔽名称标签 = 0）"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "max_groups",
+      "attributes": {
+        "label": {
+          "source": "Max Groups",
+          "translation": "最大群组数"
+        },
+        "tool_tip": {
+          "source": "Number of groups an agent can join. -1 sets unlimited number of groups. (Default: -1)",
+          "translation": "角色可加入的群组数量。-1 表示群组数量不限。（默认值：-1）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "render_water",
+      "attributes": {
+        "label": {
+          "source": "Render Water",
+          "translation": "渲染水面"
+        },
+        "tool_tip": {
+          "source": "Enable water rendering in the region. (Default: On)",
+          "translation": "在此区域启用水面渲染。（默认值：启用）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "allow_minimap",
+      "attributes": {
+        "label": {
+          "source": "Allow Minimap",
+          "translation": "允许小地图"
+        },
+        "tool_tip": {
+          "source": "Allow the minimap in this region. (Default: On)",
+          "translation": "允许在此区域使用小地图。（默认值：启用）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "allow_physical_prims",
+      "attributes": {
+        "label": {
+          "source": "Allow Physical Prims",
+          "translation": "允许物理对象"
+        },
+        "tool_tip": {
+          "source": "Allow physical prims to be created in this region. (Default: On)",
+          "translation": "允许在此区域创建物理对象。（默认值：启用）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "enforce_max_build",
+      "attributes": {
+        "label": {
+          "source": "Enforce Max Build Constraints",
+          "translation": "强制执行最大建造限制"
+        },
+        "tool_tip": {
+          "source": "Enforce maximum build constraints in this region. (Default: On)",
+          "translation": "在此区域强制执行最大建造限制。（默认值：启用）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "allow_parcel_windlight",
+      "attributes": {
+        "label": {
+          "source": "Allow Parcel WindLight",
+          "translation": "允许地块 WindLight"
+        },
+        "tool_tip": {
+          "source": "Enable WindLight for parcels in this region. (Default: On)",
+          "translation": "为此区域中的地块启用 WindLight。（默认值：启用）"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "apply_ors_btn",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        }
+      }
+    }
+  ]
+}

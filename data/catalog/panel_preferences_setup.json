@@ -1,0 +1,560 @@
+{
+  "tag": "panel",
+  "name": "Input panel",
+  "attributes": {
+    "label": {
+      "source": "Setup",
+      "translation": "设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Setup",
+          "translation": "设置"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "tab-conn",
+          "attributes": {
+            "label": {
+              "source": "Connection",
+              "translation": "连接"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "Maximum bandwidth",
+              "body": [
+                {
+                  "source": "\n\t\t\tMaximum bandwidth ([https://wiki.firestormviewer.org/fs_speedtest need a suggestion?]):\n\t\t",
+                  "translation": "最大带宽（[https://wiki.firestormviewer.org/fs_speedtest need a suggestion?]）："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text_box2",
+              "body": [
+                {
+                  "source": "\n\t\t\tKbps\n\t\t",
+                  "translation": "Kbps"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "NetworkPrefText1",
+              "body": [
+                {
+                  "source": "\n\t\t\tWi-Fi\n\t\t",
+                  "translation": "Wi-Fi"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "NetworkPrefText2",
+              "body": [
+                {
+                  "source": "\n\t\t\tDSL\n\t\t",
+                  "translation": "DSL"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "NetworkPrefText3",
+              "body": [
+                {
+                  "source": "\n\t\t\tCable\n\t\t",
+                  "translation": "有线宽带"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "NetworkPrefText4",
+              "body": [
+                {
+                  "source": "\n\t\t\tMay cause issues\n\t\t",
+                  "translation": "可能引发问题"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "connection_port_enabled",
+              "attributes": {
+                "label": {
+                  "source": "Custom port",
+                  "translation": "自定义端口"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "connection_port",
+              "attributes": {
+                "label": {
+                  "source": "Port number:",
+                  "translation": "端口号："
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Web:",
+              "body": [
+                {
+                  "source": "\n\t\t\tWeb browser:\n\t\t",
+                  "translation": "网页浏览器："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "preferred_browser_behavior",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "new_external",
+                  "attributes": {
+                    "label": {
+                      "source": "Use the default system browser for all links",
+                      "translation": "所有链接都使用系统默认浏览器"
+                    },
+                    "tool_tip": {
+                      "source": "Use the default system web browser for help, web links, etc. Not recommended if running fullscreen.",
+                      "translation": "帮助、网页链接等均使用系统默认网页浏览器。全屏运行时不建议使用此选项。"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "new_internal",
+                  "attributes": {
+                    "label": {
+                      "source": "Use the built-in browser for Second Life links only",
+                      "translation": "仅 Second Life 链接使用内置浏览器"
+                    },
+                    "tool_tip": {
+                      "source": "Use the default system web browser for help, web links, etc. The built-in browser will be used only for LindenLab/SecondLife links.",
+                      "translation": "帮助、网页链接等均使用系统默认网页浏览器。只有 LindenLab/SecondLife 链接使用内置浏览器。"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "new_internal_all",
+                  "attributes": {
+                    "label": {
+                      "source": "Use the built-in browser for all links",
+                      "translation": "所有链接都使用内置浏览器"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "numberwebfloaters_label",
+              "body": [
+                {
+                  "source": "\n\t\t\tMaximum number of web browser windows:\n\t\t",
+                  "translation": "网页浏览器窗口数量上限："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "web_number_combobox",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Maximum number of web brower windows that can be open at once in the Web content floater",
+                  "translation": "网页内容浮动窗口中可同时打开的网页浏览器窗口数量上限"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "web_unlimited",
+                  "attributes": {
+                    "label": {
+                      "source": "Unlimited windows",
+                      "translation": "不限制窗口数量"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "web_1",
+                  "attributes": {
+                    "label": {
+                      "source": "One window",
+                      "translation": "一个窗口"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "web_5",
+                  "attributes": {
+                    "label": {
+                      "source": "Five windows",
+                      "translation": "五个窗口"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "web_10",
+                  "attributes": {
+                    "label": {
+                      "source": "Ten windows",
+                      "translation": "十个窗口"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "ClearWebBrowserCache",
+              "attributes": {
+                "label": {
+                  "source": "Clear Browser Cache",
+                  "translation": "清除浏览器缓存"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "browser_javascript_enabled",
+              "attributes": {
+                "label": {
+                  "source": "Enable Javascript",
+                  "translation": "启用 JavaScript"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_popup_enabled",
+              "attributes": {
+                "label": {
+                  "source": "Enable media browser pop-ups",
+                  "translation": "启用媒体浏览器弹出窗口"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "set_proxy",
+              "attributes": {
+                "label": {
+                  "source": "Adjust proxy settings",
+                  "translation": "调整代理设置"
+                },
+                "label_selected": {
+                  "source": "Adjust proxy settings",
+                  "translation": "调整代理设置"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "home_page_label_l",
+              "body": [
+                {
+                  "source": "\n\t\t   Browser home page:\n\t\t",
+                  "translation": "浏览器主页："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-dir",
+          "attributes": {
+            "label": {
+              "source": "Directories",
+              "translation": "目录"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "cache_size_label_l",
+              "body": [
+                {
+                  "source": "\n\t\t   Texture Cache Size ([https://wiki.firestormviewer.org/cache need a suggestion?]):\n\t\t",
+                  "translation": "纹理缓存大小（[https://wiki.firestormviewer.org/cache need a suggestion?]）："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text_box5",
+              "body": [
+                {
+                  "source": "\n\t\t\tMB\n\t\t",
+                  "translation": "MB"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "asset_cache_size_label_l",
+              "body": [
+                {
+                  "source": "\n\t\t   Asset Cache Size:\n\t\t",
+                  "translation": "资源缓存大小："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "asset_text_box5",
+              "body": [
+                {
+                  "source": "\n\t\t\tMB\n\t\t",
+                  "translation": "MB"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "ClearInventoryCache",
+              "attributes": {
+                "label": {
+                  "source": "Clear Inventory Cache",
+                  "translation": "清除物品栏缓存"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Cache location",
+              "body": [
+                {
+                  "source": "\n\t\t\tCache location:\n\t\t",
+                  "translation": "缓存位置："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "open_cache",
+              "attributes": {
+                "label": {
+                  "source": "Open",
+                  "translation": "打开"
+                },
+                "label_selected": {
+                  "source": "Open",
+                  "translation": "打开"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "set_cache",
+              "attributes": {
+                "label": {
+                  "source": "Set",
+                  "translation": "设置"
+                },
+                "label_selected": {
+                  "source": "Set",
+                  "translation": "设置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "reset_cache",
+              "attributes": {
+                "label": {
+                  "source": "Reset",
+                  "translation": "重置"
+                },
+                "label_selected": {
+                  "source": "Reset",
+                  "translation": "重置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "clear_cache",
+              "attributes": {
+                "label": {
+                  "source": "Clear Cache",
+                  "translation": "清除缓存"
+                },
+                "label_selected": {
+                  "source": "Clear Cache",
+                  "translation": "清除缓存"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Sound Cache location",
+              "body": [
+                {
+                  "source": "\n\t\t\tSound Cache location:\n\t\t",
+                  "translation": "声音缓存位置："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "open_sound_cache",
+              "attributes": {
+                "label": {
+                  "source": "Open",
+                  "translation": "打开"
+                },
+                "label_selected": {
+                  "source": "Open",
+                  "translation": "打开"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "set_sound_cache",
+              "attributes": {
+                "label": {
+                  "source": "Set",
+                  "translation": "设置"
+                },
+                "label_selected": {
+                  "source": "Set",
+                  "translation": "设置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "reset_sound_cache",
+              "attributes": {
+                "label": {
+                  "source": "Reset",
+                  "translation": "重置"
+                },
+                "label_selected": {
+                  "source": "Reset",
+                  "translation": "重置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "keep_unpacked_cache",
+              "attributes": {
+                "label": {
+                  "source": "Don't delete unpacked DSF (sound) cache files when logging out",
+                  "translation": "退出时不删除已解压的 DSF（声音）缓存文件"
+                },
+                "tool_tip": {
+                  "source": "If checked, the viewer won't delete unpacked sound files from the cache when logging out, which may improve experience with playing inworld sounds. Please note: Enabling this will likely fill your cache directory very quickly, and does not adhere to the max cache setting. This may result in excessive disk space usage. Disabled by default.",
+                  "translation": "如果勾选，查看器在退出时不会删除缓存中已解压的声音文件，可能改善播放场景内声音的体验。请注意：启用此选项很可能会迅速占满缓存目录，且不受最大缓存设置的限制。这可能导致占用过多磁盘空间。默认禁用。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "log_path_desc",
+              "body": [
+                {
+                  "source": "\n\t\t\tConversation logs and transcripts location:\n\t\t",
+                  "translation": "对话记录和记录文本位置："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "open_log_path_button-panelsetup",
+              "attributes": {
+                "label": {
+                  "source": "Open",
+                  "translation": "打开"
+                },
+                "label_selected": {
+                  "source": "Open",
+                  "translation": "打开"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "log_path_button-panelsetup",
+              "attributes": {
+                "label": {
+                  "source": "Set",
+                  "translation": "设置"
+                },
+                "label_selected": {
+                  "source": "Set",
+                  "translation": "设置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "reset_logpath",
+              "attributes": {
+                "label": {
+                  "source": "Reset",
+                  "translation": "重置"
+                },
+                "label_selected": {
+                  "source": "Reset",
+                  "translation": "重置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "browse_crashlogs",
+              "attributes": {
+                "label": {
+                  "source": "Open Viewer Logs",
+                  "translation": "打开查看器日志"
+                },
+                "label_selected": {
+                  "source": "Open Viewer Logs",
+                  "translation": "打开查看器日志"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "browse_settingsdir",
+              "attributes": {
+                "label": {
+                  "source": "Open Settings folder",
+                  "translation": "打开设置文件夹"
+                },
+                "label_selected": {
+                  "source": "Open Settings folder",
+                  "translation": "打开设置文件夹"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

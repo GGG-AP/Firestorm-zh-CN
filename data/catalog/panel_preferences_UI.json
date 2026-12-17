@@ -1,0 +1,2072 @@
+{
+  "tag": "panel",
+  "name": "Display panel",
+  "attributes": {
+    "label": {
+      "source": "UI-Pref",
+      "translation": "界面首选项"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Firestorm Prefs",
+          "translation": "Firestorm 首选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "UI Prefs Panel",
+          "attributes": {
+            "label": {
+              "source": "3D World",
+              "translation": "3D 世界"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "HoverTipText",
+              "body": [
+                {
+                  "source": "\n            Hover Tips:\n        ",
+                  "translation": "悬停提示："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowHoverTips",
+              "attributes": {
+                "label": {
+                  "source": "Show Hover Tips",
+                  "translation": "显示悬停提示"
+                },
+                "tool_tip": {
+                  "source": "Set this to show hover tips on avatars and some other things - set this one first (CTRL+SHIFT+T)",
+                  "translation": "启用后，在角色及其他部分对象上显示悬停提示 - 请先启用此项 (CTRL+SHIFT+T)"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowAllHoverTips",
+              "attributes": {
+                "label": {
+                  "source": "on All Objects",
+                  "translation": "所有对象"
+                },
+                "tool_tip": {
+                  "source": "Set this to show hover tips on in-world objects",
+                  "translation": "启用后，在虚拟世界中的对象上显示悬停提示"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowLandHoverTips",
+              "attributes": {
+                "label": {
+                  "source": "on Land",
+                  "translation": "土地"
+                },
+                "tool_tip": {
+                  "source": "Set this to show hover tips on land",
+                  "translation": "启用后，在土地上显示悬停提示"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAdvancedTooltips",
+              "attributes": {
+                "label": {
+                  "source": "Show extended information in hovertips",
+                  "translation": "在悬停提示中显示扩展信息"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowGroupTitleInTooltip",
+              "attributes": {
+                "label": {
+                  "source": "Show avatar group titles in hovertips",
+                  "translation": "在悬停提示中显示角色的群组头衔"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "tooltip_textbox",
+              "body": [
+                {
+                  "source": "\n           Hovertip Trigger Delays:\n        ",
+                  "translation": "悬停提示触发延迟："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ToolTipDelay_slider",
+              "attributes": {
+                "label": {
+                  "source": "Tooltips:",
+                  "translation": "工具提示："
+                },
+                "tool_tip": {
+                  "source": "Delay after that tooltips for user interface elements such as buttons are shown. (Default: 0.7)",
+                  "translation": "用户界面元素（如按钮）的工具提示显示延迟。（默认值：0.7）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ToolTipDelay_text",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "AvatarInspectorTooltipDelay_slider",
+              "attributes": {
+                "label": {
+                  "source": "Avatars:",
+                  "translation": "角色："
+                },
+                "tool_tip": {
+                  "source": "Delay after that hovertips for avatars are shown. (Default: 0.35)",
+                  "translation": "鼠标悬停在角色上后显示悬停提示的延迟时间。（默认值：0.35）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "AvatarInspectorTooltipDelay_text",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ObjectInspectorTooltipDelay_slider",
+              "attributes": {
+                "label": {
+                  "source": "Objects:",
+                  "translation": "物体："
+                },
+                "tool_tip": {
+                  "source": "Delay after that hovertips for objects are shown. (Default: 0.35)",
+                  "translation": "鼠标悬停在物体上后显示悬停提示的延迟时间。（默认值：0.35）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ObjectInspectorTooltipDelay_text",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FSHudTextLabel",
+              "body": [
+                {
+                  "source": "\n            Floating Text Options:\n        ",
+                  "translation": "浮动文字选项："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "FSHudTextFadeDistance",
+              "attributes": {
+                "label": {
+                  "source": "Floating text fade distance (in m):",
+                  "translation": "浮动文字淡出距离（米）："
+                },
+                "tool_tip": {
+                  "source": "Sets the distance where floating text (hovertext) starts to fade",
+                  "translation": "设置浮动文字（悬停文字）开始淡出的距离"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSHudTextFadeRange",
+              "attributes": {
+                "label": {
+                  "source": "Floating text fade range (in m):",
+                  "translation": "浮动文字淡出范围（米）："
+                },
+                "tool_tip": {
+                  "source": "Sets the range it takes for a floating text (hovertext) to fade from fully visible to completely invisible",
+                  "translation": "设置浮动文字（悬停文字）从完全可见淡出至完全不可见所需的距离"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSHudTextUseHoverHighlight",
+              "attributes": {
+                "label": {
+                  "source": "Hover over object to highlight floating text:",
+                  "translation": "悬停在物体上时突出显示浮动文字："
+                },
+                "tool_tip": {
+                  "source": "When an object is being hovered over, highlight the floating text (hovertext) by moving the text to the foreground and disable its alpha",
+                  "translation": "当鼠标悬停在物体上时，突出显示其浮动文字（悬停文字），将文字移至前景并禁用其透明度"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSHudTextShowBackgroundLabel",
+              "body": [
+                {
+                  "source": "\n            Show floating text background:\n        ",
+                  "translation": "显示浮动文字背景："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSHudTextShowBackgroundDropdown",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Displays a black/white background behind the floating text (hovertext) to make it more readable. The opacity can be changed under Colors > Miscellaneous",
+                  "translation": "在浮动文字（悬停文字）后显示黑色或白色背景，以提高可读性。不透明度可在“颜色”>“其他”中更改"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_0",
+                  "attributes": {
+                    "label": {
+                      "source": "Off",
+                      "translation": "关闭"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_1",
+                  "attributes": {
+                    "label": {
+                      "source": "Only Highlighted Object",
+                      "translation": "仅突出显示的物体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_2",
+                  "attributes": {
+                    "label": {
+                      "source": "All Objects",
+                      "translation": "所有物体"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "ui-2d-overlay",
+          "attributes": {
+            "label": {
+              "source": "2D Overlay",
+              "translation": "2D 叠加层"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "UI Size:",
+              "body": [
+                {
+                  "source": "\n            UI Scaling:\n        ",
+                  "translation": "界面缩放："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "HUD Size:",
+              "body": [
+                {
+                  "source": "\n            HUD Scaling:\n        ",
+                  "translation": "HUD 缩放："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ScriptDialogsPerObjectLabel",
+              "body": [
+                {
+                  "source": "\n        Script Dialogs per Object:\n      ",
+                  "translation": "每个物体的脚本对话框："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "ScriptDialogPerObjectDropdown",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_0",
+                  "attributes": {
+                    "label": {
+                      "source": "One per Object",
+                      "translation": "每个物体一个"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_1",
+                  "attributes": {
+                    "label": {
+                      "source": "One per Channel",
+                      "translation": "每个频道一个"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_2",
+                  "attributes": {
+                    "label": {
+                      "source": "One per Channel for Attachments",
+                      "translation": "每个附件频道一个"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_3",
+                  "attributes": {
+                    "label": {
+                      "source": "One per Channel for HUDs",
+                      "translation": "每个 HUD 频道一个"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_4",
+                  "attributes": {
+                    "label": {
+                      "source": "Unconstrained for HUDs",
+                      "translation": "HUD 不受限制"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogOption_5",
+                  "attributes": {
+                    "label": {
+                      "source": "Unconstrained",
+                      "translation": "不受限制"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSRemoveScriptBlockButton",
+              "attributes": {
+                "label": {
+                  "source": "Remove \"Block\" button",
+                  "translation": "移除“屏蔽”按钮"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ScriptDialogsPositionLabel",
+              "body": [
+                {
+                  "source": "\n        Script Dialogs Position:\n      ",
+                  "translation": "脚本对话框位置："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "ScriptDialogsPositionDropdown",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose where script dialogs (menus) come up on your screen.",
+                  "translation": "选择脚本对话框（菜单）在屏幕上的弹出位置。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogPositionOption_1",
+                  "attributes": {
+                    "label": {
+                      "source": "Docked to Chiclet",
+                      "translation": "停靠在 chiclet 标签"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogPositionOption_2",
+                  "attributes": {
+                    "label": {
+                      "source": "Top Left",
+                      "translation": "左上角"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogPositionOption_3",
+                  "attributes": {
+                    "label": {
+                      "source": "Top Right",
+                      "translation": "右上角"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogPositionOption_4",
+                  "attributes": {
+                    "label": {
+                      "source": "Bottom Left",
+                      "translation": "左下角"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "ScriptDialogPositionOption_5",
+                  "attributes": {
+                    "label": {
+                      "source": "Bottom Right",
+                      "translation": "右下角"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAnimatedScriptDialogs",
+              "attributes": {
+                "label": {
+                  "source": "Animate Script Dialogs",
+                  "translation": "启用脚本对话框动画"
+                },
+                "tool_tip": {
+                  "source": "Set this to make script dialogs animate when opening (Classic V1.x behavior). Only works when dialogs open from the top down.",
+                  "translation": "启用后，脚本对话框打开时将播放动画（经典 V1.x 行为）。仅当对话框从顶部向下打开时有效。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSRowsPerScriptDialog",
+              "attributes": {
+                "label": {
+                  "source": "Visible rows per script dialog:",
+                  "translation": "每个脚本对话框可见行数："
+                },
+                "tool_tip": {
+                  "source": "The maximum number of rows in a script dialog that will be visible at the same time.",
+                  "translation": "脚本对话框中同时可见的最大行数。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "UsePieMenu",
+              "attributes": {
+                "label": {
+                  "source": "Use Pie Menu",
+                  "translation": "使用饼状菜单"
+                },
+                "tool_tip": {
+                  "source": "Use the classic V1 ring menu instead of rectangular context menus when right clicking on land, avatars, objects or attachments.",
+                  "translation": "在陆地、角色、物体或附件上右键单击时，使用经典 V1 环形菜单，而非矩形上下文菜单。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PieMenuPopupFontEffect",
+              "attributes": {
+                "label": {
+                  "source": "Enable text animation",
+                  "translation": "启用文字动画"
+                },
+                "tool_tip": {
+                  "source": "Enables the text within the pie menu being part of the animation when the pie menu opens.",
+                  "translation": "饼状菜单打开时，菜单内的文字也会参与动画。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PieMenuOuterRingShade",
+              "attributes": {
+                "label": {
+                  "source": "Enable outer ring shade",
+                  "translation": "启用外环阴影"
+                },
+                "tool_tip": {
+                  "source": "Enables an additional outer ring shade that helps visualizing sub menus.",
+                  "translation": "启用额外的外环阴影，便于分辨子菜单。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ShowGroupNoticesTopRightLabel",
+              "body": [
+                {
+                  "source": "\n           Group Notices and chiclets location:\n        ",
+                  "translation": "群组通知和 chiclet 标签位置："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "ShowGroupNoticesTopRight",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose where group notifications and chiclet icons will appear on the screen.",
+                  "translation": "选择群组通知和 chiclet 图标在屏幕上的显示位置。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "radio",
+                  "attributes": {
+                    "label": {
+                      "source": "Bottom Right",
+                      "translation": "右下角"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio1",
+                  "attributes": {
+                    "label": {
+                      "source": "Top Right",
+                      "translation": "右上角"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "GroupTopRightRequiresRestart",
+              "body": [
+                {
+                  "source": "\n           (requires restart)\n        ",
+                  "translation": "（需要重启）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableIMChiclets",
+              "attributes": {
+                "label": {
+                  "source": "Hide group and IM chat chiclets",
+                  "translation": "隐藏群组和私聊 chiclet"
+                },
+                "tool_tip": {
+                  "source": "If checked, Firestorm will not show any group / IM chat chiclets (notifications envelope and sum of IMs will remain on the screen).",
+                  "translation": "启用后，Firestorm 不会显示群组或私聊的 chiclet（通知信封图标和私聊总数仍会显示在屏幕上）。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLegacyNotificationWell",
+              "attributes": {
+                "label": {
+                  "source": "Use legacy list layout for Notifications window",
+                  "translation": "通知窗口使用旧版列表布局"
+                },
+                "tool_tip": {
+                  "source": "If checked, Firestorm will use the legacy list view to display stored notifications.",
+                  "translation": "启用后，Firestorm 将使用旧版列表视图显示已存储的通知。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSLegacyNotificationWellRequiresRestart",
+              "body": [
+                {
+                  "source": "\n            (requires restart)\n        ",
+                  "translation": "（需要重启）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLegacyNotificationWellAutoResize",
+              "attributes": {
+                "label": {
+                  "source": "Auto-resize Conversations and legacy Notifications lists",
+                  "translation": "自动调整对话列表和旧版通知列表的大小"
+                },
+                "tool_tip": {
+                  "source": "If checked, Firestorm will always resize the Conversations and legacy Notifications lists automatically when items get added or removed.",
+                  "translation": "启用后，Firestorm 会在添加或移除项目时自动调整对话列表和旧版通知列表的大小。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSRemapLinuxShortcuts",
+              "attributes": {
+                "label": {
+                  "source": "Remap shortcuts already used by Linux (Linux only; requires restart)",
+                  "translation": "重映射 Linux 已使用的快捷键（仅限 Linux；需要重启）"
+                },
+                "tool_tip": {
+                  "source": "If enabled, shortcuts that are already used by the Linux operating system (such as CTRL-ALT-Fx) will be remapped.",
+                  "translation": "启用后，将重映射 Linux 操作系统已使用的快捷键（例如 CTRL-ALT-Fx）。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSStatisticsNoFocus",
+              "attributes": {
+                "label": {
+                  "source": "Prevent statistics window from gaining focus",
+                  "translation": "阻止统计窗口获取焦点"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the statistics window will never receive focus when another window is closed (actions such as changing graph layout for items are still possible when enabled).",
+                  "translation": "启用后，关闭其他窗口时统计窗口将不会获得焦点（启用后仍可执行更改图表布局等操作）。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowInventoryThumbnailTooltips",
+              "attributes": {
+                "label": {
+                  "source": "Show thumbnails of inventory items in tooltips",
+                  "translation": "在工具提示中显示物品栏物品的缩略图"
+                },
+                "tool_tip": {
+                  "source": "If enabled, hovering over inventory items containing a thumbnail will show the thumbnail in a tooltip.",
+                  "translation": "启用后，将鼠标悬停在带缩略图的物品栏物品上时，工具提示中会显示该缩略图。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSInventoryThumbnailTooltipsDelay",
+              "attributes": {
+                "label": {
+                  "source": "Thumbnail tooltip delay:",
+                  "translation": "缩略图提示延迟："
+                },
+                "tool_tip": {
+                  "source": "The delay for tooltips showing thumbnails of inventory item",
+                  "translation": "显示物品栏物品缩略图的工具提示延迟时间"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSInventoryThumbnailTooltipsDelayText",
+              "body": [
+                {
+                  "source": "\n            sec\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ButtonsFlashCount",
+              "attributes": {
+                "label": {
+                  "source": "Number of times IM tabs flash:",
+                  "translation": "即时消息标签页闪烁次数："
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "ButtonFlashRate",
+              "attributes": {
+                "label": {
+                  "source": "IM tab flash period:",
+                  "translation": "即时消息标签页闪烁周期："
+                },
+                "tool_tip": {
+                  "source": "Time in seconds a single flash of IM tabs takes - used for IM notifications",
+                  "translation": "即时消息标签页单次闪烁的持续时间（秒），用于即时消息通知"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ButtonFlashRateText",
+              "body": [
+                {
+                  "source": "\n            sec\n        ",
+                  "translation": "秒"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "UI-interface-top-bars",
+          "attributes": {
+            "label": {
+              "source": "Top Bars",
+              "translation": "顶部栏"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "statusbar_textbox",
+              "body": [
+                {
+                  "source": "\n\t\tStatus bar:\n\t\t",
+                  "translation": "状态栏："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowNetStats",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show traffic indicator in top menu",
+                  "translation": "在顶部菜单显示流量指示器"
+                },
+                "label": {
+                  "source": "Show traffic indicator in upper right corner of the screen",
+                  "translation": "在屏幕右上角显示流量指示器"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSStatbarLegacyMeanPerSec",
+              "attributes": {
+                "label": {
+                  "source": "Use legacy period mean per second display for traffic indicator",
+                  "translation": "流量指示器使用旧版周期平均值显示"
+                },
+                "tool_tip": {
+                  "source": "If enabled, Firestorm will use the legacy method of showing the period mean per second value in the traffic indicator instead of the current observed value",
+                  "translation": "启用后，Firestorm 将在流量指示器中采用旧版方法显示周期平均值，而不是当前观测值"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseStatsInsteadOfLagMeter",
+              "attributes": {
+                "label": {
+                  "source": "Clicking on traffic indicator opens Statistics instead of the Lag Meter",
+                  "translation": "单击流量指示器打开统计窗口而不是延迟仪"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSEnableVolumeControls",
+              "attributes": {
+                "label": {
+                  "source": "Show media controls in top menu",
+                  "translation": "在顶部菜单显示媒体控件"
+                },
+                "tool_tip": {
+                  "source": "If checked, Firestorm will show media controls (volume, media, stream) in upper right corner of the screen. Useful, if skin already has its own controls.",
+                  "translation": "如果勾选，Firestorm 将在屏幕右上角显示媒体控件（音量、媒体、流）。如果皮肤已有自己的控件，此选项很有用。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowMenuBarLocation",
+              "attributes": {
+                "label": {
+                  "source": "Show location in top menu",
+                  "translation": "在顶部菜单显示位置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSStatusbarShowSimulatorVersion",
+              "attributes": {
+                "label": {
+                  "source": "Show simulator version in top menu",
+                  "translation": "在顶部菜单显示模拟器版本"
+                },
+                "tool_tip": {
+                  "source": "Shows the current simulator version in the V1-like status bar.",
+                  "translation": "在仿 V1 状态栏中显示当前模拟器版本。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_omnifilter_controls_check",
+              "attributes": {
+                "label": {
+                  "source": "Show omnifilter controls",
+                  "translation": "显示全能筛选控件"
+                },
+                "tool_tip": {
+                  "source": "Controls include enable|disable omnifilter, toggle omnifilter rules editor and change active rule set.",
+                  "translation": "控件包括启用|禁用全能筛选、切换全能筛选规则编辑器和更改活动规则集。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_search_menu_check",
+              "attributes": {
+                "label": {
+                  "source": "Show menu search",
+                  "translation": "显示菜单搜索"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowCurrencyBalanceInStatusbar",
+              "attributes": {
+                "label": {
+                  "source": "Show currency balance",
+                  "translation": "显示货币余额"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSStatusBarMenuButtonPopupOnRollover",
+              "attributes": {
+                "label": {
+                  "source": "Enable mouse rollover popup on status bar menu icons",
+                  "translation": "启用状态栏菜单图标的鼠标悬停弹窗"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "statusbar_timeformat_textbox",
+              "body": [
+                {
+                  "source": "\n\t\t Clock format:\n\t\t",
+                  "translation": "时钟格式："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSStatusBarTimeFormat",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Selects the time format used on main menu bar.",
+                  "translation": "选择主菜单栏使用的时间格式。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Language",
+                  "attributes": {
+                    "label": {
+                      "source": "Language default",
+                      "translation": "默认语言"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "12_Hour",
+                  "attributes": {
+                    "label": {
+                      "source": "12 Hour",
+                      "translation": "12 小时制"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "12_Hour_Seconds",
+                  "attributes": {
+                    "label": {
+                      "source": "12 Hour incl. Seconds",
+                      "translation": "12 小时制（含秒）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "12_Hour_TZ",
+                  "attributes": {
+                    "label": {
+                      "source": "12 Hour incl. Timezone",
+                      "translation": "12 小时制（含时区）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "12_Hour_TZ_Seconds",
+                  "attributes": {
+                    "label": {
+                      "source": "12 Hour incl. Seconds & Timezone",
+                      "translation": "12 小时制（含秒 & 时区）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "24_Hour",
+                  "attributes": {
+                    "label": {
+                      "source": "24 Hour",
+                      "translation": "24 小时制"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "24_Hour_Seconds",
+                  "attributes": {
+                    "label": {
+                      "source": "24 Hour incl. Seconds",
+                      "translation": "24 小时制（含秒）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "24_Hour_TZ",
+                  "attributes": {
+                    "label": {
+                      "source": "24 Hour incl. Timezone",
+                      "translation": "24 小时制（含时区）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "24_Hour_TZ_Seconds",
+                  "attributes": {
+                    "label": {
+                      "source": "24 Hour incl. Seconds & Timezone",
+                      "translation": "24 小时制（含秒 & 时区）"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "navfav_textbox",
+              "body": [
+                {
+                  "source": "\n\t\tNavigation & Favourites bars:\n\t\t",
+                  "translation": "导航 & 收藏夹栏："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowNavbarFavoritesPanel",
+              "attributes": {
+                "label": {
+                  "source": "Show Favorites Bar",
+                  "translation": "显示收藏夹栏"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowNavbarNavigationPanel",
+              "attributes": {
+                "label": {
+                  "source": "Show Navigation and Search Bar",
+                  "translation": "显示导航和搜索栏"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowSearchTopBar",
+              "attributes": {
+                "label": {
+                  "source": "Show Search Bar",
+                  "translation": "显示搜索栏"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "UI-interface-windows-tab",
+          "attributes": {
+            "label": {
+              "source": "Interface Windows",
+              "translation": "界面窗口"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSInspectAvatarSlurlOpensProfile",
+              "attributes": {
+                "label": {
+                  "source": "Open avatar profile directly when clicking on its name",
+                  "translation": "点击角色名称时直接打开其个人资料"
+                },
+                "tool_tip": {
+                  "source": "If enabled, Firestorm will open the profile of an avatar directly when clicking on a link with its name",
+                  "translation": "启用后，点击角色名称链接时，Firestorm 将直接打开该角色的个人资料"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableBlockListAutoOpen",
+              "attributes": {
+                "label": {
+                  "source": "Disable automatic opening of block list",
+                  "translation": "禁用自动打开屏蔽列表"
+                },
+                "tool_tip": {
+                  "source": "Disables the automatic opening of the block list when blocking avatars or objects.",
+                  "translation": "禁用屏蔽角色或对象时自动打开屏蔽列表。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseV2Friends",
+              "attributes": {
+                "label": {
+                  "source": "'Friends' and 'Groups' in 'Comm' menu opens the [SHORT_VIEWER_GENERATION] based windows",
+                  "translation": "“通讯”菜单中的“好友”和“群组”打开 [SHORT_VIEWER_GENERATION] 版窗口"
+                },
+                "tool_tip": {
+                  "source": "If enabled, Friends / Groups will open through the People panel - otherwise they will open in the Contacts panel.",
+                  "translation": "启用后，“好友”和“群组”将通过“人物”面板打开，否则在“联系人”面板中打开。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseLegacyObjectProperties",
+              "attributes": {
+                "label": {
+                  "source": "Use legacy object properties",
+                  "translation": "使用旧版对象属性"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the legacy object profile window will be used when opening object properties.",
+                  "translation": "启用后，打开对象属性时将使用旧版对象资料窗口。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseSmallCameraFloater",
+              "attributes": {
+                "label": {
+                  "source": "Use small camera window",
+                  "translation": "使用小尺寸相机窗口"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the smaller, legacy camera window without camera preset controls will be used.",
+                  "translation": "启用后，将使用不含相机预设控件的旧版小尺寸相机窗口。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "DisableCameraJoystickCenterReset",
+              "attributes": {
+                "label": {
+                  "source": "Disable camera controls reset buttons",
+                  "translation": "禁用相机控制重置按钮"
+                },
+                "tool_tip": {
+                  "source": "Prevents the center bullseye of the orbit and move camera controls from resetting the camera.",
+                  "translation": "防止轨道和移动相机控制的中心靶心重置相机。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "standalone_textbox",
+              "body": [
+                {
+                  "source": "\n\t\tUse stand-alone windows for:\n\t\t",
+                  "translation": "以下内容使用独立窗口："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseStandaloneGroupFloater",
+              "attributes": {
+                "label": {
+                  "source": "Group profiles",
+                  "translation": "群组资料"
+                },
+                "tool_tip": {
+                  "source": "If enabled, group profiles will open in separate windows.",
+                  "translation": "启用后，群组资料将在独立窗口中打开。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseStandaloneTeleportHistoryFloater",
+              "attributes": {
+                "label": {
+                  "source": "Teleport history",
+                  "translation": "传送历史"
+                },
+                "tool_tip": {
+                  "source": "If enabled, using the shortcut for teleport history will open the history in a separate window.",
+                  "translation": "启用后，使用传送历史快捷键将在独立窗口中打开传送历史。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseStandaloneBlocklistFloater",
+              "attributes": {
+                "label": {
+                  "source": "Block/mute list",
+                  "translation": "屏蔽/静音列表"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the list of blocked/muted residents and objects will open in a separate window.",
+                  "translation": "启用后，被屏蔽/静音的居民和对象列表将在单独窗口中打开。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseStandalonePlaceDetailsFloater",
+              "attributes": {
+                "label": {
+                  "source": "Landmarks, place details and teleport history details",
+                  "translation": "地标、地点详情和传送历史详情"
+                },
+                "tool_tip": {
+                  "source": "If enabled, landmarks, place details and teleport history details will open in separate windows.",
+                  "translation": "启用后，地标、地点详情和传送历史详情将在单独窗口中打开。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ExtendedTeleportHistoryLabel",
+              "body": [
+                {
+                  "source": "\n\t\t\tExtend teleport history by:\n\t\t",
+                  "translation": "扩展传送历史记录："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSTeleportHistoryShowPosition",
+              "attributes": {
+                "label": {
+                  "source": "Position",
+                  "translation": "位置"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the local coordinates within the region will be shown in the teleport history.",
+                  "translation": "启用后，传送历史记录中将显示所在区域内的本地坐标。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSTeleportHistoryShowDate",
+              "attributes": {
+                "label": {
+                  "source": "Date",
+                  "translation": "日期"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the date and time of the teleport will be shown in the teleport history.",
+                  "translation": "启用后，传送历史记录中将显示传送的日期和时间。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "textFriendlistOptions",
+              "body": [
+                {
+                  "source": "\n\t\t\tContact list options:\n\t\t",
+                  "translation": "联系人列表选项："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "textFriendlistColumns",
+              "body": [
+                {
+                  "source": "\n\t\t\tVisible name columns:\n\t\t",
+                  "translation": "显示的名称列："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFriendListColumnShowUserName",
+              "attributes": {
+                "label": {
+                  "source": "Username",
+                  "translation": "用户名"
+                },
+                "tool_tip": {
+                  "source": "The contact list will show a column with the friend's username.",
+                  "translation": "联系人列表将显示一列好友用户名。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFriendListColumnShowDisplayName",
+              "attributes": {
+                "label": {
+                  "source": "Display name",
+                  "translation": "显示名称"
+                },
+                "tool_tip": {
+                  "source": "The contact list will show a column with the friend's display name.",
+                  "translation": "联系人列表将显示一列好友显示名称。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFriendListColumnShowFullName",
+              "attributes": {
+                "label": {
+                  "source": "Full name",
+                  "translation": "全名"
+                },
+                "tool_tip": {
+                  "source": "The contact list will show a column with the friend's full name.",
+                  "translation": "联系人列表将显示一列好友全名。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "textFriendListSortOrder",
+              "body": [
+                {
+                  "source": "\n\t\t Sort list by:\n\t\t",
+                  "translation": "列表排序依据："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "FSFriendListSortOrder",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "username",
+                  "attributes": {
+                    "label": {
+                      "source": "Username",
+                      "translation": "用户名"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "displayname",
+                  "attributes": {
+                    "label": {
+                      "source": "Display name",
+                      "translation": "显示名称"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "textFriendListFullNameFormat",
+              "body": [
+                {
+                  "source": "\n\t\t Show full name as:\n\t\t",
+                  "translation": "全名显示格式："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "FSFriendListFullNameFormat",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "username_displayname",
+                  "attributes": {
+                    "label": {
+                      "source": "Username (Display name)",
+                      "translation": "用户名（显示名称）"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "displayname_username",
+                  "attributes": {
+                    "label": {
+                      "source": "Display name (Username)",
+                      "translation": "显示名称（用户名）"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFriendListColumnShowPermissions",
+              "attributes": {
+                "label": {
+                  "source": "Show permissions column",
+                  "translation": "显示权限列"
+                },
+                "tool_tip": {
+                  "source": "The contact list will show the columns with the permissions you granted this avatar and vice versa.",
+                  "translation": "联系人列表将显示你授予该角色的权限列，以及对方授予你的权限列。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSContactListShowSearch",
+              "attributes": {
+                "label": {
+                  "source": "Show search filter",
+                  "translation": "显示搜索筛选框"
+                },
+                "tool_tip": {
+                  "source": "The contact list will show a search textbox to filter the list.",
+                  "translation": "联系人列表将显示一个搜索文本框，用于筛选列表。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "textInventoryOptions",
+              "body": [
+                {
+                  "source": "\n\t\t\tInventory options:\n\t\t",
+                  "translation": "物品栏选项："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "DebugHideEmptySystemFolders",
+              "attributes": {
+                "label": {
+                  "source": "Hide empty system folders from inventory",
+                  "translation": "隐藏物品栏中的空系统文件夹"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the inventory windows will hide all empty system folders like Favorites, Landmarks etc.",
+                  "translation": "启用后，物品栏窗口将隐藏所有空系统文件夹，如收藏夹、地标等。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowInboxFolder",
+              "attributes": {
+                "label": {
+                  "source": "Show the Received Items folder in normal inventory",
+                  "translation": "在物品栏中显示“收到的物品”文件夹"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the inventory windows will also show the Received Items folder",
+                  "translation": "如果启用，物品栏窗口也会显示“收到的物品”文件夹"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAlwaysShowInboxButton",
+              "attributes": {
+                "label": {
+                  "source": "Always show Received Items button at bottom of inventory",
+                  "translation": "始终在物品栏底部显示“收到的物品”按钮"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the Received Items button is always shown at the bottom of the inventory windows, even if the folder is shown in the inventory.",
+                  "translation": "如果启用，即使该文件夹已在物品栏中显示，“收到的物品”按钮也始终显示在物品栏窗口底部。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSSplitInventorySearchOverTabs",
+              "attributes": {
+                "label": {
+                  "source": "Allow separate search terms on each tab in inventory",
+                  "translation": "允许在物品栏的每个标签页中使用不同的搜索词"
+                },
+                "tool_tip": {
+                  "source": "If enabled, it is possible to enter a different search term for each tab in inventory.",
+                  "translation": "如果启用，可以在物品栏的每个标签页中输入不同的搜索词。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "UI-toasts-tab",
+          "attributes": {
+            "label": {
+              "source": "Toasts",
+              "translation": "提示通知"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "ToastSettings",
+              "body": [
+                {
+                  "source": "\n            Notification Display Settings (popups, console, toasts):\n        ",
+                  "translation": "通知显示设置（弹窗、控制台、提示通知）："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ToastSpace",
+              "attributes": {
+                "label": {
+                  "source": "Space between lowest Toast and bottom:",
+                  "translation": "最下方提示通知与底部的间距："
+                },
+                "tool_tip": {
+                  "source": "Space in pixels between the bottom of the UI and the bottom toast",
+                  "translation": "UI 底部与最下方提示通知之间的间距（像素）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ToastSpaceText",
+              "body": [
+                {
+                  "source": "\n            pixels\n        ",
+                  "translation": "像素"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ToastLifetime",
+              "attributes": {
+                "label": {
+                  "source": "Notification Toast life:",
+                  "translation": "通知提示显示时间："
+                },
+                "tool_tip": {
+                  "source": "Number of seconds that a notification toast is displayed before fading",
+                  "translation": "通知提示在淡出前显示的秒数"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ToastLifetimeText",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "TipToastLifetime",
+              "attributes": {
+                "label": {
+                  "source": "Tip Toast life:",
+                  "translation": "技巧提示显示时间："
+                },
+                "tool_tip": {
+                  "source": "Number of seconds that a tip toast is displayed before fading",
+                  "translation": "技巧提示在淡出前显示的秒数"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "TipToastLifetimeText",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "NearbyToastLifetime",
+              "attributes": {
+                "label": {
+                  "source": "Nearby Chat Toast life:",
+                  "translation": "附近聊天提示显示时间："
+                },
+                "tool_tip": {
+                  "source": "Number of seconds that a nearby chat popup is displayed before fading",
+                  "translation": "附近聊天提示在淡出前显示的秒数"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "NearbyToastLifetimeText",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "FSNearbyChatToastsOffset",
+              "attributes": {
+                "label": {
+                  "source": "Nearby Chat Toast z-offset:",
+                  "translation": "附近聊天提示的 z 轴偏移："
+                },
+                "tool_tip": {
+                  "source": "Controls the z-offset of nearby chat toasts",
+                  "translation": "控制附近聊天提示的 z 轴偏移"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSNearbyChatToastsOffsetText",
+              "body": [
+                {
+                  "source": "\n            pixels\n        ",
+                  "translation": "像素"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "NearbyToastFadingTime",
+              "attributes": {
+                "label": {
+                  "source": "Nearby Chat Toast fade time:",
+                  "translation": "附近聊天提示淡出时间："
+                },
+                "tool_tip": {
+                  "source": "Number of seconds that a nearby chat popup takes to fade completely",
+                  "translation": "附近聊天提示完全淡出所需的秒数"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "NearbyToastFadingTimeText",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "StartupToastLifetime",
+              "attributes": {
+                "label": {
+                  "source": "Startup Toast life:",
+                  "translation": "启动提示显示时间："
+                },
+                "tool_tip": {
+                  "source": "Number of seconds that a toast is shown on startup before fading",
+                  "translation": "启动时提示在淡出前显示的秒数"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "StartupToastLifetimeText",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ToastFadingTime",
+              "attributes": {
+                "label": {
+                  "source": "Normal Toast fade time:",
+                  "translation": "普通提示淡出时间："
+                },
+                "tool_tip": {
+                  "source": "Number of seconds that a normal toast is displayed before fading",
+                  "translation": "普通提示框淡出前显示的秒数"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ToastFadingTimeText",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "ToastGap",
+              "attributes": {
+                "label": {
+                  "source": "Gap between Toasts:",
+                  "translation": "提示框间距："
+                },
+                "tool_tip": {
+                  "source": "Gap between adjacent toasts in pixels",
+                  "translation": "相邻提示框之间的间距，单位为像素"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ToastGapText",
+              "body": [
+                {
+                  "source": "\n            pixels\n        ",
+                  "translation": "像素"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "OverflowToastHeight",
+              "attributes": {
+                "label": {
+                  "source": "Height of Overflow Toast:",
+                  "translation": "溢出提示框高度："
+                },
+                "tool_tip": {
+                  "source": "Height of an overflow toast in pixels",
+                  "translation": "溢出提示框的高度，单位为像素"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "OverflowToastHeightText",
+              "body": [
+                {
+                  "source": "\n            pixels\n        ",
+                  "translation": "像素"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "NearbyToastWidth",
+              "attributes": {
+                "label": {
+                  "source": "Width of Nearby Chat Toast:",
+                  "translation": "附近聊天提示框宽度："
+                },
+                "tool_tip": {
+                  "source": "Width of a the nearby chat popups in percent of screen width",
+                  "translation": "附近聊天弹出框的宽度，以屏幕宽度的百分比表示"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowToastsInFront",
+              "attributes": {
+                "label": {
+                  "source": "Show toasts in front of other windows",
+                  "translation": "在其他窗口前方显示提示框"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseNewRegionRestartNotification",
+              "attributes": {
+                "label": {
+                  "source": "Use new region restart notification",
+                  "translation": "使用新的区域重启通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSNoScreenShakeOnRegionRestart",
+              "attributes": {
+                "label": {
+                  "source": "Don't shake my screen when region restart alert message is shown",
+                  "translation": "显示区域重启警报消息时不抖动屏幕"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSReportRegionRestartToChat",
+              "attributes": {
+                "label": {
+                  "source": "Send region restart info to channel:",
+                  "translation": "将区域重启信息发送到频道："
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "UI-font-tab",
+          "attributes": {
+            "label": {
+              "source": "Font",
+              "translation": "字体"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "tooltip_textbox1",
+              "body": [
+                {
+                  "source": "\n           Font Scheme:\n        ",
+                  "translation": "字体方案："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "tooltip_textbox2",
+              "body": [
+                {
+                  "source": "\n           (Requires restart)\n        ",
+                  "translation": "（需要重启）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "tooltip_textbox5",
+              "body": [
+                {
+                  "source": "\n           Font Size Adjustment:\n        ",
+                  "translation": "字体大小调整："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "tooltip_textbox6",
+              "body": [
+                {
+                  "source": "\n           pt (requires restart)\nDefault 0. Larger values may not work well.\n        ",
+                  "translation": "pt（需要重启）\n默认 0。较大的值可能效果不佳。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "tooltip_textbox8",
+              "body": [
+                {
+                  "source": "\n           Line spacing:\n        ",
+                  "translation": "行间距："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "tooltip_textbox9",
+              "body": [
+                {
+                  "source": "\n          pixels (requires restart)\ndefault 0.\n        ",
+                  "translation": "像素（需要重启）\n默认 0。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "tooltip_textbox3",
+              "body": [
+                {
+                  "source": "\n           Chat Line spacing:\n        ",
+                  "translation": "聊天行间距："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "tooltip_textbox4",
+              "body": [
+                {
+                  "source": "\n          pixels (requires restart)\nSecond Life viewer default 0. Viewer 1 default 2.\n        ",
+                  "translation": "像素（需要重启）\nSecond Life 查看器默认 0，查看器 1 默认 2。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Label_FolderItemViewHeight",
+              "body": [
+                {
+                  "source": "\n           Folder Item Height:\n        ",
+                  "translation": "文件夹项目高度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Label_FolderItemViewHeight_Scale",
+              "body": [
+                {
+                  "source": "\n          pixels (requires restart)\nSecond Life viewer default 20. Viewer 1 default 18.\n        ",
+                  "translation": "像素（需要重启）\nSecond Life 查看器默认 20，查看器 1 默认 18。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text_box_notecard_font",
+              "body": [
+                {
+                  "source": "\n          Notecard Editor Font:\n        ",
+                  "translation": "记事卡编辑器字体："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSNotecardFontName",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Name of the font used in the notecard editor",
+                  "translation": "记事卡编辑器中使用的字体名称"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_item",
+                  "name": "Sans Serif",
+                  "attributes": {
+                    "label": {
+                      "source": "Sans Serif",
+                      "translation": "无衬线"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Monospace",
+                  "attributes": {
+                    "label": {
+                      "source": "Monospace",
+                      "translation": "等宽"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Scripting",
+                  "attributes": {
+                    "label": {
+                      "source": "Scripting",
+                      "translation": "脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Cascadia",
+                  "attributes": {
+                    "label": {
+                      "source": "Cascadia Code",
+                      "translation": "Cascadia Code"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "FSNotecardFontSize",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Size of the font used in the notecard editor",
+                  "translation": "记事卡编辑器中使用的字体大小"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_item",
+                  "name": "Monospace",
+                  "attributes": {
+                    "label": {
+                      "source": "Monospace",
+                      "translation": "等宽"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Scripting",
+                  "attributes": {
+                    "label": {
+                      "source": "Scripting",
+                      "translation": "脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Cascadia",
+                  "attributes": {
+                    "label": {
+                      "source": "Cascadia Code",
+                      "translation": "Cascadia Code"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Small",
+                  "attributes": {
+                    "label": {
+                      "source": "Small",
+                      "translation": "小"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Medium",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_item",
+                  "name": "Large",
+                  "attributes": {
+                    "label": {
+                      "source": "Large",
+                      "translation": "大"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "emoji_font_settings_label",
+              "body": [
+                {
+                  "source": "\n          Emoji Font Settings: (restart required for full effect)\n        ",
+                  "translation": "Emoji 字体设置：（需重新启动才能完全生效）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseBWEmojis",
+              "attributes": {
+                "label": {
+                  "source": "Display emojis in monochrome",
+                  "translation": "以单色显示表情符号"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUsePrettyEmojiButton",
+              "attributes": {
+                "label": {
+                  "source": "Use pretty Emoji button",
+                  "translation": "使用漂亮的表情符号按钮"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+name: 安装、还原或崩溃
+description: 记录版本、触发条件和对照结果。
+title: "[兼容性] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Windows、Firestorm、语言包版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤及结果
+      description: 哪一步出现问题？能否稳定复现？请只贴去除隐私的错误摘要，勿上传完整日志、转储、聊天或设置文件。
+    validations:
+      required: true
+  - type: dropdown
+    id: control
+    attributes:
+      label: 同一客户端切换英文并重启后是否仍出现
+      options: [未测试, 仍然出现, 未再出现, 无法切换]

@@ -1,0 +1,46 @@
+{
+  "tag": "panel",
+  "name": "panel_postcard_message",
+  "children": [
+    {
+      "tag": "text",
+      "name": "to_label",
+      "body": [
+        {
+          "source": "\n        To:\n    ",
+          "translation": "收件人："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "name_label",
+      "body": [
+        {
+          "source": "\n        From:\n    ",
+          "translation": "发件人："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "subject_label",
+      "body": [
+        {
+          "source": "\n        Subject:\n    ",
+          "translation": "主题："
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "name": "msg_form",
+      "body": [
+        {
+          "source": "\n        Type your message here.\n    ",
+          "translation": "在此输入消息。"
+        }
+      ]
+    }
+  ]
+}

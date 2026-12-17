@@ -1,0 +1,442 @@
+{
+  "tag": "floater",
+  "name": "gui_preview_tool",
+  "attributes": {
+    "title": {
+      "source": "XUI Preview Tool",
+      "translation": "XUI 预览工具"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "ExternalEditorNotSet",
+      "body": [
+        {
+          "source": "\nSelect an editor by setting the environment variable LL_XUI_EDITOR\nor the ExternalEditor setting\nor specifying its path in the \"Editor Path\" field.",
+          "translation": "请通过设置环境变量 LL_XUI_EDITOR\n或 ExternalEditor 设置\n或在“编辑器路径”字段中指定其路径来选择编辑器。"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "main_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "select_language_label",
+          "body": [
+            {
+              "source": "\n            Primary Language:\n        ",
+              "translation": "主要语言："
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "language_select_combo",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "item1",
+              "attributes": {
+                "label": {
+                  "source": "en",
+                  "translation": "en"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "display_floater",
+          "attributes": {
+            "label": {
+              "source": "Show",
+              "translation": "显示"
+            },
+            "label_selected": {
+              "source": "Show",
+              "translation": "显示"
+            },
+            "tool_tip": {
+              "source": "Display the XUI floater defined by the selected XML file",
+              "translation": "显示由所选 XML 文件定义的 XUI 浮动窗口"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "close_displayed_floater",
+          "attributes": {
+            "label": {
+              "source": "Hide",
+              "translation": "隐藏"
+            },
+            "label_selected": {
+              "source": "Hide",
+              "translation": "隐藏"
+            },
+            "tool_tip": {
+              "source": "Closes the currently-displayed floater, if one exists",
+              "translation": "关闭当前显示的浮动窗口（如果存在）"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "edit_floater",
+          "attributes": {
+            "label": {
+              "source": "Edit...",
+              "translation": "编辑..."
+            },
+            "label_selected": {
+              "source": "Edit...",
+              "translation": "编辑..."
+            },
+            "tool_tip": {
+              "source": "Edit the XUI floater defined by the selected XML file (opens external editor).  Opens en version if no localized version exists.",
+              "translation": "编辑由所选 XML 文件定义的 XUI 浮动窗口（打开外部编辑器）。如果不存在本地化版本，则打开英文版本。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "save_floater",
+          "attributes": {
+            "label": {
+              "source": "Save",
+              "translation": "保存"
+            },
+            "label_selected": {
+              "source": "Save",
+              "translation": "保存"
+            },
+            "tool_tip": {
+              "source": "Save the XUI floater defined by the selected XML file",
+              "translation": "保存由所选 XML 文件定义的 XUI 浮动窗口"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "save_all_floaters",
+          "attributes": {
+            "label": {
+              "source": "Save All",
+              "translation": "全部保存"
+            },
+            "label_selected": {
+              "source": "Save All",
+              "translation": "全部保存"
+            },
+            "tool_tip": {
+              "source": "Save all XUI floaters defined by the selected language",
+              "translation": "保存所选语言定义的所有 XUI 浮动窗口"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "toggle_overlap_panel",
+          "attributes": {
+            "tool_tip": {
+              "source": "Toggle highlighting and display panel for overlapping elements; right-click an element to select it for this feature.  The selected element is marked by a red rectangle.",
+              "translation": "切换重叠元素的高亮显示和显示面板；右键单击元素可将其选为此功能的操作对象。选中的元素用红色矩形标记。"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "select_language_label_2",
+          "body": [
+            {
+              "source": "\n            Secondary Language:\n        ",
+              "translation": "次级语言："
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "language_select_combo_2",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "item1",
+              "attributes": {
+                "label": {
+                  "source": "en",
+                  "translation": "en"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "display_floater_2",
+          "attributes": {
+            "label": {
+              "source": "Show",
+              "translation": "显示"
+            },
+            "tool_tip": {
+              "source": "Display the XUI floater defined by the selected XML file",
+              "translation": "显示由所选 XML 文件定义的 XUI 浮动窗口"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "close_displayed_floater_2",
+          "attributes": {
+            "label": {
+              "source": "Hide",
+              "translation": "隐藏"
+            },
+            "tool_tip": {
+              "source": "Closes the currently-displayed floater, if one exists",
+              "translation": "关闭当前显示的浮动窗口（如果存在）"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "export_schema",
+          "attributes": {
+            "label": {
+              "source": "Export Schema",
+              "translation": "导出架构"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "refresh_btn",
+          "attributes": {
+            "label": {
+              "source": "Refresh",
+              "translation": "刷新"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "show_rectangles",
+          "attributes": {
+            "label": {
+              "source": "Show Rectangles",
+              "translation": "显示矩形"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list",
+          "name": "name_list",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          },
+          "children": [
+            {
+              "tag": "scroll_list.columns",
+              "name": "title_column",
+              "attributes": {
+                "label": {
+                  "source": "Title",
+                  "translation": "标题"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "file_column",
+              "attributes": {
+                "label": {
+                  "source": "File",
+                  "translation": "文件"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "top_level_node_column",
+              "attributes": {
+                "label": {
+                  "source": "Top-Level Node",
+                  "translation": "顶级节点"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "editor_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "editor_path_label",
+              "body": [
+                {
+                  "source": "\n                Editor Path:\n            ",
+                  "translation": "编辑器路径："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "executable_path_field",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The full path to an editor (executable) to edit floater XML files (quotes not necessary)",
+                  "translation": "用于编辑浮动窗口 XML 文件的编辑器（可执行文件）完整路径（无需引号）"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "browse_for_executable",
+              "attributes": {
+                "label": {
+                  "source": "Browse...",
+                  "translation": "浏览…"
+                },
+                "label_selected": {
+                  "source": "Browse...",
+                  "translation": "浏览…"
+                },
+                "tool_tip": {
+                  "source": "Browse for an editor (executable) to edit floater XML files",
+                  "translation": "浏览用于编辑浮动窗口 XML 文件的编辑器（可执行文件）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "executable_args_label",
+              "body": [
+                {
+                  "source": "\n                Editor Arguments:\n            ",
+                  "translation": "编辑器参数："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "executable_args_field",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Command-line arguments to the editor; use '%FILE%' to refer to the target file; 'YourProgram.exe FileName.xml' will be run if this field is empty",
+                  "translation": "编辑器的命令行参数；使用“%FILE%”引用目标文件；如果此字段为空，将运行“YourProgram.exe FileName.xml”"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "vlt_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "diff_file_label",
+              "body": [
+                {
+                  "source": "\n                Delta File:\n            ",
+                  "translation": "差异文件："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "vlt_diff_path_field",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The full path to an XML D0 or D1 localization difference file generated by the Viewer Localization Toolkit",
+                  "translation": "由 Viewer Localization Toolkit 生成的 XML D0 或 D1 本地化差异文件的完整路径"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "browse_for_vlt_diffs",
+              "attributes": {
+                "label": {
+                  "source": "Browse...",
+                  "translation": "浏览…"
+                },
+                "label_selected": {
+                  "source": "Browse...",
+                  "translation": "浏览…"
+                },
+                "tool_tip": {
+                  "source": "Browse for a VLT-generated D0 or D1 difference file to highlight changed files and elements",
+                  "translation": "浏览由 VLT 生成的 D0 或 D1 差异文件，以高亮显示更改的文件和元素"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "toggle_vlt_diff_highlight",
+              "attributes": {
+                "label": {
+                  "source": "Highlight Diffs",
+                  "translation": "高亮差异"
+                },
+                "label_selected": {
+                  "source": "Unhighlight Diffs",
+                  "translation": "取消高亮差异"
+                },
+                "tool_tip": {
+                  "source": "Toggle highlighting of files and elements containing changed localization data",
+                  "translation": "切换包含已更改本地化数据的文件和元素的高亮显示"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "scroll_container",
+      "name": "overlap_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "overlap_dummy_panel",
+          "children": [
+            {
+              "tag": "overlap_panel",
+              "name": "overlap_panel",
+              "attributes": {
+                "label": {
+                  "source": "Overlap Panel",
+                  "translation": "重叠面板"
+                },
+                "tool_tip": {
+                  "source": "This panel displays the currently-selected element and all of the elements that overlap it, separated by horizontal lines",
+                  "translation": "此面板显示当前选中的元素以及所有与其重叠的元素，各元素之间用水平线分隔"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "overlap_panel_label",
+              "body": [
+                {
+                  "source": "\n            Overlapping Elements:\n        ",
+                  "translation": "重叠元素："
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

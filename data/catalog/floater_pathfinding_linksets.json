@@ -1,0 +1,722 @@
+{
+  "tag": "floater",
+  "name": "floater_pathfinding_linksets",
+  "attributes": {
+    "title": {
+      "source": "Region Objects",
+      "translation": "区域对象"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "messaging_get_inprogress",
+      "body": [
+        {
+          "source": "Querying for pathfinding linksets ...",
+          "translation": "正在查询寻路链接集…"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_get_error",
+      "body": [
+        {
+          "source": "Error detected while querying for pathfinding linksets.",
+          "translation": "查询寻路链接集时出错。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_set_inprogress",
+      "body": [
+        {
+          "source": "Modifying selected pathfinding linksets ...",
+          "translation": "正在修改所选寻路链接集…"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_set_error",
+      "body": [
+        {
+          "source": "Error detected while modifying selected pathfinding linksets.",
+          "translation": "修改所选寻路链接集时出错。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_complete_none_found",
+      "body": [
+        {
+          "source": "No pathfinding linksets.",
+          "translation": "没有寻路链接集。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_complete_available",
+      "body": [
+        {
+          "source": "[NUM_SELECTED] selected out of [NUM_TOTAL].",
+          "translation": "已选择 [NUM_SELECTED] 个，共 [NUM_TOTAL] 个。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "messaging_not_enabled",
+      "body": [
+        {
+          "source": "This region is not enabled for pathfinding.",
+          "translation": "此区域未启用寻路。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_is_scripted",
+      "body": [
+        {
+          "source": "Yes",
+          "translation": "是"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_is_not_scripted",
+      "body": [
+        {
+          "source": "No",
+          "translation": "否"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_is_unknown_scripted",
+      "body": [
+        {
+          "source": "Unknown",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_use_walkable",
+      "body": [
+        {
+          "source": "Walkable",
+          "translation": "可行走"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_use_static_obstacle",
+      "body": [
+        {
+          "source": "Static obstacle",
+          "translation": "静态障碍物"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_use_dynamic_obstacle",
+      "body": [
+        {
+          "source": "Movable obstacle",
+          "translation": "可移动障碍物"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_use_material_volume",
+      "body": [
+        {
+          "source": "Material volume",
+          "translation": "材质体积"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_use_exclusion_volume",
+      "body": [
+        {
+          "source": "Exclusion volume",
+          "translation": "排除体积"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_use_dynamic_phantom",
+      "body": [
+        {
+          "source": "Movable phantom",
+          "translation": "可移动幻影"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "linkset_choose_use",
+      "body": [
+        {
+          "source": "Choose linkset use...",
+          "translation": "选择链接集用途…"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "pathfinding_linksets_main",
+      "children": [
+        {
+          "tag": "text",
+          "name": "linksets_filter_label",
+          "body": [
+            {
+              "source": "\n      Filter by:\n    ",
+              "translation": "筛选方式："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "linksets_name_label",
+          "body": [
+            {
+              "source": "\n      Name\n    ",
+              "translation": "名称"
+            }
+          ]
+        },
+        {
+          "tag": "search_editor",
+          "name": "filter_by_name",
+          "attributes": {
+            "label": {
+              "source": "Objects by Name",
+              "translation": "按对象名称"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "linksets_desc_label",
+          "body": [
+            {
+              "source": "\n      Description\n    ",
+              "translation": "描述"
+            }
+          ]
+        },
+        {
+          "tag": "search_editor",
+          "name": "filter_by_description",
+          "attributes": {
+            "label": {
+              "source": "Objects by Description",
+              "translation": "按对象描述"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "filter_by_linkset_use",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "filter_by_linkset_use_none",
+              "attributes": {
+                "label": {
+                  "source": "Filter by linkset use...",
+                  "translation": "按链接集用途筛选…"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "filter_by_linkset_use_walkable",
+              "attributes": {
+                "label": {
+                  "source": "Walkable",
+                  "translation": "可行走"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "filter_by_linkset_use_static_obstacle",
+              "attributes": {
+                "label": {
+                  "source": "Static obstacle",
+                  "translation": "静态障碍物"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "filter_by_linkset_use_dynamic_obstacle",
+              "attributes": {
+                "label": {
+                  "source": "Movable obstacle",
+                  "translation": "可移动障碍物"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "filter_by_linkset_use_material_volume",
+              "attributes": {
+                "label": {
+                  "source": "Material volume",
+                  "translation": "材质体积"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "filter_by_linkset_use_exclusion_volume",
+              "attributes": {
+                "label": {
+                  "source": "Exclusion volume",
+                  "translation": "排除体积"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "filter_by_linkset_use_dynamic_phantom",
+              "attributes": {
+                "label": {
+                  "source": "Movable phantom",
+                  "translation": "可移动幻影"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "apply_filters",
+          "attributes": {
+            "label": {
+              "source": "Apply",
+              "translation": "应用"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "clear_filters",
+          "attributes": {
+            "label": {
+              "source": "Clear",
+              "translation": "清除"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list",
+          "name": "objects_scroll_list",
+          "children": [
+            {
+              "tag": "scroll_list.columns",
+              "name": "name",
+              "attributes": {
+                "label": {
+                  "source": "Name (root prim)",
+                  "translation": "名称（根图元）"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "description",
+              "attributes": {
+                "label": {
+                  "source": "Description (root prim)",
+                  "translation": "描述（根图元）"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "owner",
+              "attributes": {
+                "label": {
+                  "source": "Owner",
+                  "translation": "所有者"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "scripted",
+              "attributes": {
+                "label": {
+                  "source": "Scripted",
+                  "translation": "含脚本"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "land_impact",
+              "attributes": {
+                "label": {
+                  "source": "Impact",
+                  "translation": "影响"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "dist_from_you",
+              "attributes": {
+                "label": {
+                  "source": "Distance",
+                  "translation": "距离"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "linkset_use",
+              "attributes": {
+                "label": {
+                  "source": "Pathfinding use",
+                  "translation": "寻路用途"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "a_percent",
+              "attributes": {
+                "label": {
+                  "source": "A %",
+                  "translation": "A %"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "b_percent",
+              "attributes": {
+                "label": {
+                  "source": "B %",
+                  "translation": "B %"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "c_percent",
+              "attributes": {
+                "label": {
+                  "source": "C %",
+                  "translation": "C %"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list.columns",
+              "name": "d_percent",
+              "attributes": {
+                "label": {
+                  "source": "D %",
+                  "translation": "D %"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "messaging_status",
+          "body": [
+            {
+              "source": "\n      Linksets:\n    ",
+              "translation": "连接集："
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "refresh_objects_list",
+          "attributes": {
+            "label": {
+              "source": "Refresh list",
+              "translation": "刷新列表"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "select_all_objects",
+          "attributes": {
+            "label": {
+              "source": "Select all",
+              "translation": "全选"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "select_none_objects",
+          "attributes": {
+            "label": {
+              "source": "Select none",
+              "translation": "全不选"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "pathfinding_linksets_actions",
+      "children": [
+        {
+          "tag": "text",
+          "name": "linksets_actions_label",
+          "body": [
+            {
+              "source": "\n      Actions on selected\n    ",
+              "translation": "对所选对象执行操作"
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "show_beacon",
+          "attributes": {
+            "label": {
+              "source": "Show beacon",
+              "translation": "显示信标"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "take_objects",
+          "attributes": {
+            "label": {
+              "source": "Take",
+              "translation": "拿取"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "take_copy_objects",
+          "attributes": {
+            "label": {
+              "source": "Take copy",
+              "translation": "拿取副本"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "teleport_me_to_object",
+          "attributes": {
+            "label": {
+              "source": "Teleport me to it",
+              "translation": "传送到该处"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "return_objects",
+          "attributes": {
+            "label": {
+              "source": "Return",
+              "translation": "退回"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "delete_objects",
+          "attributes": {
+            "label": {
+              "source": "Delete",
+              "translation": "删除"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "pathfinding_linksets_attributes",
+      "children": [
+        {
+          "tag": "text",
+          "name": "linksets_attributes_label",
+          "body": [
+            {
+              "source": "\n      Edit pathfinding attributes\n    ",
+              "translation": "编辑寻路属性"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "walkability_coefficients_label",
+          "body": [
+            {
+              "source": "\n      Walkability:\n    ",
+              "translation": "可行走性："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "edit_a_label",
+          "body": [
+            {
+              "source": "\n      A\n    ",
+              "translation": "A"
+            }
+          ]
+        },
+        {
+          "tag": "line_editor",
+          "name": "edit_a_value",
+          "attributes": {
+            "tool_tip": {
+              "source": "Walkability for characters of type A.  Example character type is humanoid.",
+              "translation": "A 类型角色的可行走性。示例角色类型：类人。"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "edit_b_label",
+          "body": [
+            {
+              "source": "\n      B\n    ",
+              "translation": "B"
+            }
+          ]
+        },
+        {
+          "tag": "line_editor",
+          "name": "edit_b_value",
+          "attributes": {
+            "tool_tip": {
+              "source": "Walkability for characters of type B.  Example character type is creature.",
+              "translation": "B 类型角色的可行走性。示例角色类型：生物。"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "edit_c_label",
+          "body": [
+            {
+              "source": "\n      C\n    ",
+              "translation": "C"
+            }
+          ]
+        },
+        {
+          "tag": "line_editor",
+          "name": "edit_c_value",
+          "attributes": {
+            "tool_tip": {
+              "source": "Walkability for characters of type C.  Example character type is mechanical.",
+              "translation": "C 类型角色的可行走性。示例角色类型：机械。"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "edit_d_label",
+          "body": [
+            {
+              "source": "\n      D\n    ",
+              "translation": "D"
+            }
+          ]
+        },
+        {
+          "tag": "line_editor",
+          "name": "edit_d_value",
+          "attributes": {
+            "tool_tip": {
+              "source": "Walkability for characters of type D.  Example character type is other.",
+              "translation": "D 类型角色的可行走性。示例角色类型：其他。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "apply_edit_values",
+          "attributes": {
+            "label": {
+              "source": "Apply changes",
+              "translation": "应用更改"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "suggested_use_a_label",
+          "body": [
+            {
+              "source": "\n      (Humanoid)\n    ",
+              "translation": "（类人）"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "suggested_use_b_label",
+          "body": [
+            {
+              "source": "\n      (Creature)\n    ",
+              "translation": "（生物）"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "suggested_use_c_label",
+          "body": [
+            {
+              "source": "\n      (Mechanical)\n    ",
+              "translation": "（机械）"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "suggested_use_d_label",
+          "body": [
+            {
+              "source": "\n      (Other)\n    ",
+              "translation": "（其他）"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

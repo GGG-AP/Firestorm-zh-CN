@@ -1,0 +1,92 @@
+{
+  "tag": "panel",
+  "name": "panel_snapshot_postcard",
+  "children": [
+    {
+      "tag": "string",
+      "name": "default_subject",
+      "body": [
+        {
+          "source": "\n        Postcard from [SECOND_LIFE].\n    ",
+          "translation": "来自[SECOND_LIFE]的明信片。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "default_message",
+      "body": [
+        {
+          "source": "\n        Check this out!\n    ",
+          "translation": "快来看看这个！"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "upload_message",
+      "body": [
+        {
+          "source": "\n        Sending...\n    ",
+          "translation": "正在发送..."
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n        E-mail\n    ",
+          "translation": "电子邮件"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "postcard_tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "panel_postcard_message",
+          "attributes": {
+            "label": {
+              "source": "Message",
+              "translation": "消息"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_postcard_settings",
+          "attributes": {
+            "label": {
+              "source": "Settings",
+              "translation": "设置"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "▶ Selection",
+          "translation": "▶ 选择"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "send_btn",
+      "attributes": {
+        "label": {
+          "source": "Send",
+          "translation": "发送"
+        }
+      }
+    }
+  ]
+}

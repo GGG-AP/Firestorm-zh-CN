@@ -1,0 +1,88 @@
+{
+  "tag": "floater",
+  "name": "floater_auction",
+  "attributes": {
+    "title": {
+      "source": "Start Linden Land Sale",
+      "translation": "开始 Linden 土地出售"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "already for sale",
+      "body": [
+        {
+          "source": "\n        You cannot auction parcels which are already for sale.\n    ",
+          "translation": "无法拍卖已在出售的地块。"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "fence_check",
+      "attributes": {
+        "label": {
+          "source": "Include yellow selection fence",
+          "translation": "包含黄色选区边框"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "snapshot_btn",
+      "attributes": {
+        "label": {
+          "source": "Snapshot",
+          "translation": "快照"
+        },
+        "label_selected": {
+          "source": "Snapshot",
+          "translation": "快照"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "sell_to_anyone_btn",
+      "attributes": {
+        "label": {
+          "source": "Sell to Anyone",
+          "translation": "出售给任何人"
+        },
+        "label_selected": {
+          "source": "Sell to Anyone",
+          "translation": "出售给任何人"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "reset_parcel_btn",
+      "attributes": {
+        "label": {
+          "source": "Clear Settings",
+          "translation": "清除设置"
+        },
+        "label_selected": {
+          "source": "Clear Settings",
+          "translation": "清除设置"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "start_auction_btn",
+      "attributes": {
+        "label": {
+          "source": "Start Auction",
+          "translation": "开始拍卖"
+        },
+        "label_selected": {
+          "source": "Start Auction",
+          "translation": "开始拍卖"
+        }
+      }
+    }
+  ]
+}

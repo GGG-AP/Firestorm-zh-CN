@@ -1,0 +1,498 @@
+{
+  "tag": "panel",
+  "name": "item properties",
+  "attributes": {
+    "title": {
+      "source": "Item Profile",
+      "translation": "物品属性"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "loading_experience",
+      "body": [
+        {
+          "source": "\n    (loading)\n  ",
+          "translation": "（加载中）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "unknown",
+      "body": [
+        {
+          "source": "\n    (unknown)\n  ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "unknown_multiple",
+      "body": [
+        {
+          "source": "\n    (unknown / multiple)\n  ",
+          "translation": "（未知 / 多项）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "public",
+      "body": [
+        {
+          "source": "\n    (public)\n  ",
+          "translation": "（公开）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "you_can",
+      "body": [
+        {
+          "source": "\n    You can:\n  ",
+          "translation": "你可以："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "owner_can",
+      "body": [
+        {
+          "source": "\n    Owner can:\n  ",
+          "translation": "所有者可以："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "origin_inventory",
+      "body": [
+        {
+          "source": "\n    (Inventory)\n  ",
+          "translation": "（物品栏）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "origin_inworld",
+      "body": [
+        {
+          "source": "\n    (Inworld)\n  ",
+          "translation": "（世界内）"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "main_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "layout_item_name",
+          "children": [
+            {
+              "tag": "line_editor",
+              "name": "LabelItemName",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The name is limited to 63 characters. Longer prim names are cut short. Names can only consist of printable characters found in the ASCII-7 (non-extended) character set, with the exception of the vertical bar/pipe '|'.",
+                  "translation": "名称限 63 个字符。较长的基本体名称会被截断。名称只能由 ASCII-7（非扩展）字符集中的可打印字符组成，竖线“|”除外。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_item_details",
+          "children": [
+            {
+              "tag": "text",
+              "name": "LabelOwnerTitle",
+              "body": [
+                {
+                  "source": "\n        Owner:\n      ",
+                  "translation": "所有者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LabelOwnerName",
+              "body": [
+                {
+                  "source": "\nTestString PleaseIgnore\n      ",
+                  "translation": "TestString PleaseIgnore"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LabelCreatorTitle",
+              "body": [
+                {
+                  "source": "\n        Creator:\n      ",
+                  "translation": "创建者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LabelCreatorName",
+              "body": [
+                {
+                  "source": "\nTestString PleaseIgnore\n      ",
+                  "translation": "TestString PleaseIgnore"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LabelAcquiredTitle",
+              "body": [
+                {
+                  "source": "\n        Acquired:\n      ",
+                  "translation": "获得时间："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "change_thumbnail_btn",
+              "attributes": {
+                "label": {
+                  "source": "Image...",
+                  "translation": "图像..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_item_description",
+          "children": [
+            {
+              "tag": "text",
+              "name": "LabelItemDescTitle",
+              "body": [
+                {
+                  "source": "\n        Description:\n      ",
+                  "translation": "描述："
+                }
+              ]
+            },
+            {
+              "tag": "text_editor",
+              "name": "LabelItemDesc",
+              "attributes": {
+                "tool_tip": {
+                  "source": "When people have 'Hover Tips on All Objects' selected in the viewer's settings, they'll see the object description pop-up for any object under their mouse pointer. The prim description is limited to 127 bytes any string longer then that will be truncated.",
+                  "translation": "如果用户在查看器设置中选择了“显示所有对象的悬停提示”，当鼠标指针悬停在对象上时，就会看到该对象的描述弹出提示。基本体描述限 127 字节，超过的字符串会被截断。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "LabelItemExperienceTitle",
+              "body": [
+                {
+                  "source": "\n          Experience:\n        ",
+                  "translation": "体验："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_item_permissions_sale",
+          "children": [
+            {
+              "tag": "text",
+              "name": "perm_modify",
+              "body": [
+                {
+                  "source": "\n        Permissions\n      ",
+                  "translation": "权限"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "you_perm_modify",
+              "body": [
+                {
+                  "source": "\n        You can:\n      ",
+                  "translation": "你可以："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckOwnerModify",
+              "attributes": {
+                "label": {
+                  "source": "Modify",
+                  "translation": "修改"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckOwnerCopy",
+              "attributes": {
+                "label": {
+                  "source": "Copy",
+                  "translation": "复制"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckOwnerTransfer",
+              "attributes": {
+                "label": {
+                  "source": "Transfer",
+                  "translation": "转移"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "AnyoneLabel",
+              "body": [
+                {
+                  "source": "\n        Anyone:\n      ",
+                  "translation": "任何人："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckEveryoneCopy",
+              "attributes": {
+                "label": {
+                  "source": "Copy",
+                  "translation": "复制"
+                },
+                "tool_tip": {
+                  "source": "Anyone can take a copy of the object. Object and all of its contents must be copy and transfer permissive.",
+                  "translation": "任何人都可以取用该对象的副本。对象及其全部内容都必须允许复制和转移。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "GroupLabel",
+              "body": [
+                {
+                  "source": "\n        Group:\n      ",
+                  "translation": "群组："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckShareWithGroup",
+              "attributes": {
+                "label": {
+                  "source": "Share",
+                  "translation": "共享"
+                },
+                "tool_tip": {
+                  "source": "Allow all members of the set group to share your modify permissions for this object. You must Deed to enable role restrictions.",
+                  "translation": "允许群组所有成员共享你对此对象的修改权限。必须先转让才能启用角色限制。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "NextOwnerLabel",
+              "body": [
+                {
+                  "source": "\n        Next owner:\n      ",
+                  "translation": "下一所有者："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckNextOwnerModify",
+              "attributes": {
+                "label": {
+                  "source": "Modify",
+                  "translation": "修改"
+                },
+                "tool_tip": {
+                  "source": "Next owner can edit properties like item name or scale of this object.",
+                  "translation": "下一所有者可以编辑此对象的属性，如物品名称或大小。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckNextOwnerCopy",
+              "attributes": {
+                "label": {
+                  "source": "Copy",
+                  "translation": "复制"
+                },
+                "tool_tip": {
+                  "source": "Next owner can make unlimited copies of this object. Copies maintain creator information, and can never be more permissive than the item being copied.",
+                  "translation": "下一所有者可以无限复制此对象。副本保留创建者信息，且权限不能高于被复制的物品。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckNextOwnerTransfer",
+              "attributes": {
+                "label": {
+                  "source": "Transfer",
+                  "translation": "转让"
+                },
+                "tool_tip": {
+                  "source": "Next owner can give away or resell this object.",
+                  "translation": "下一所有者可以赠送或转售此对象。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "CheckPurchase",
+              "attributes": {
+                "label": {
+                  "source": "For Sale",
+                  "translation": "出售"
+                },
+                "tool_tip": {
+                  "source": "Lets people buy this object, its content or it copy inworld for specified price.",
+                  "translation": "允许他人在虚拟世界中以指定价格购买此对象、其内容或其副本。"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "ComboBoxSaleType",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Select whether purchaser will receive a copy, copy of the content or item itself.",
+                  "translation": "选择购买者将获得副本、内容副本还是物品本身。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Copy",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "副本"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Contents",
+                  "attributes": {
+                    "label": {
+                      "source": "Contents",
+                      "translation": "内容"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Original",
+                  "attributes": {
+                    "label": {
+                      "source": "Original",
+                      "translation": "原件"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Edit Cost",
+              "attributes": {
+                "label": {
+                  "source": "Price: L$",
+                  "translation": "价格：L$"
+                },
+                "tool_tip": {
+                  "source": "Object cost.",
+                  "translation": "对象价格。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "layout_debug_permissions",
+          "children": [
+            {
+              "tag": "text",
+              "name": "BaseMaskDebug",
+              "body": [
+                {
+                  "source": "\n          B:\n        ",
+                  "translation": "B:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "OwnerMaskDebug",
+              "body": [
+                {
+                  "source": "\n          O:\n        ",
+                  "translation": "O:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "GroupMaskDebug",
+              "body": [
+                {
+                  "source": "\n          G:\n        ",
+                  "translation": "G:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "EveryoneMaskDebug",
+              "body": [
+                {
+                  "source": "\n          E:\n        ",
+                  "translation": "E:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "NextMaskDebug",
+              "body": [
+                {
+                  "source": "\n          N:\n        ",
+                  "translation": "N:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

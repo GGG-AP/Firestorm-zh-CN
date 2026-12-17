@@ -1,0 +1,128 @@
+{
+  "tag": "panel",
+  "name": "script_limits_region_memory_panel",
+  "attributes": {
+    "label": {
+      "source": "Region Memory",
+      "translation": "区域内存"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "script_memory",
+      "body": [
+        {
+          "source": "\n\t   Parcel Script Memory\n\t",
+          "translation": "地块脚本内存"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "loading_text",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "scripts_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "size",
+          "attributes": {
+            "label": {
+              "source": "Size (kb)",
+              "translation": "大小 (kb)"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "urls",
+          "attributes": {
+            "label": {
+              "source": "URLs",
+              "translation": "URL"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Object Name",
+              "translation": "对象名称"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "owner",
+          "attributes": {
+            "label": {
+              "source": "Object Owner",
+              "translation": "对象所有者"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "parcel",
+          "attributes": {
+            "label": {
+              "source": "Parcel",
+              "translation": "地块"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "location",
+          "attributes": {
+            "label": {
+              "source": "Location",
+              "translation": "位置"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "refresh_list_btn",
+      "attributes": {
+        "label": {
+          "source": "Refresh List",
+          "translation": "刷新列表"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "return_btn",
+      "attributes": {
+        "label": {
+          "source": "Return",
+          "translation": "返回"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "highlight_btn",
+      "attributes": {
+        "label": {
+          "source": "Highlight",
+          "translation": "高亮显示"
+        }
+      }
+    }
+  ]
+}

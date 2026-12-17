@@ -1,0 +1,190 @@
+{
+  "tag": "panel",
+  "name": "Estate",
+  "attributes": {
+    "label": {
+      "source": "Estate",
+      "translation": "领地"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "estate_help_text",
+      "body": [
+        {
+          "source": "\n        Changes to settings on this tab will affect all regions in the estate.\n    ",
+          "translation": "更改此选项卡上的设置将影响该领地中的所有区域。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_text",
+      "body": [
+        {
+          "source": "\n        Estate:\n    ",
+          "translation": "领地："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_name",
+      "body": [
+        {
+          "source": "\n        (unknown)\n    ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "owner_text",
+      "body": [
+        {
+          "source": "\n        Estate owner:\n    ",
+          "translation": "领地所有者："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_owner",
+      "body": [
+        {
+          "source": "\n        (unknown)\n    ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "externally_visible_radio",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "estate_restricted_access",
+          "attributes": {
+            "label": {
+              "source": "Allow only residents and groups listed on the Access tab",
+              "translation": "仅允许“访问”选项卡中列出的居民和群组"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "estate_public_access",
+          "attributes": {
+            "label": {
+              "source": "Anyone can visit",
+              "translation": "任何人都可访问"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "limit_age_verified",
+      "attributes": {
+        "label": {
+          "source": "Must be 18+",
+          "translation": "必须年满 18 岁"
+        },
+        "tool_tip": {
+          "source": "Residents must be age 18 or older to access this estate. See the [SUPPORT_SITE] for more information.",
+          "translation": "居民必须年满 18 岁才能访问此领地。有关更多信息，请参阅 [SUPPORT_SITE]。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "limit_payment",
+      "attributes": {
+        "label": {
+          "source": "Must have payment info on file",
+          "translation": "必须已登记付款信息"
+        },
+        "tool_tip": {
+          "source": "Residents must have payment information on file to access this estate. See the [SUPPORT_SITE] for more information.",
+          "translation": "居民必须已登记付款信息才能访问此领地。有关更多信息，请参阅 [SUPPORT_SITE]。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "limit_bots",
+      "attributes": {
+        "label": {
+          "source": "Must not be a scripted agent",
+          "translation": "不能是脚本化代理（机器人）"
+        },
+        "tool_tip": {
+          "source": "Residents must not be a scripted agents (bots) to access this estate. See the [SUPPORT_SITE] for more information.",
+          "translation": "居民不能是脚本化代理（机器人）才能访问此领地。有关更多信息，请参阅 [SUPPORT_SITE]。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "parcel_access_override",
+      "attributes": {
+        "label": {
+          "source": "Parcel owners can be more restrictive",
+          "translation": "地块所有者可以施加更严格的限制"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "voice_chat_check",
+      "attributes": {
+        "label": {
+          "source": "Allow Voice Chat",
+          "translation": "允许语音聊天"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "allow_direct_teleport",
+      "attributes": {
+        "label": {
+          "source": "Allow Direct Teleport",
+          "translation": "允许直接传送"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "apply_btn",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "message_estate_btn",
+      "attributes": {
+        "label": {
+          "source": "Send Message To Estate...",
+          "translation": "向领地发送消息..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "kick_user_from_estate_btn",
+      "attributes": {
+        "label": {
+          "source": "Kick Resident from Estate...",
+          "translation": "将居民逐出领地..."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "tag": "contents",
+  "children": [
+    {
+      "tag": "rows",
+      "name": "move_actions",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "label": {
+              "source": "Move Actions",
+              "translation": "移动操作"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "walk_to",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Walk to location mouse cursor points to",
+              "translation": "走向鼠标光标指向的位置"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "teleport_to",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Teleport to location mouse cursor points to, but not all locations allow direct teleportation so you might be teleported closer to destination instead",
+              "translation": "传送到鼠标光标指向的位置，但并非所有位置都允许直接传送，因此可能会传送到更靠近目的地的位置"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

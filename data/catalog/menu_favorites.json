@@ -1,0 +1,106 @@
+{
+  "tag": "menu",
+  "name": "Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Teleport To Landmark",
+      "attributes": {
+        "label": {
+          "source": "Teleport",
+          "translation": "传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Show On Map",
+      "attributes": {
+        "label": {
+          "source": "Show on Map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Landmark Open",
+      "attributes": {
+        "label": {
+          "source": "View/Edit Landmark",
+          "translation": "查看/编辑地标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Move to Landmarks",
+      "attributes": {
+        "label": {
+          "source": "Move to Landmarks",
+          "translation": "移至地标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy slurl",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl",
+          "translation": "复制 SLurl"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "create_pick",
+      "attributes": {
+        "label": {
+          "source": "Create Pick",
+          "translation": "创建精选地点"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Landmark Copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Landmark Paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rename",
+      "attributes": {
+        "label": {
+          "source": "Rename",
+          "translation": "重命名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    }
+  ]
+}

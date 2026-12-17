@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "material editor",
+  "attributes": {
+    "title": {
+      "source": "Editing Material",
+      "translation": "编辑材质"
+    }
+  }
+}

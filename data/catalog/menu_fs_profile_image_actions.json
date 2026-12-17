@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Avatar Profile Image Actions",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "upload_photo",
+      "attributes": {
+        "label": {
+          "source": "Upload Photo",
+          "translation": "上传照片"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "change_photo",
+      "attributes": {
+        "label": {
+          "source": "Change Photo",
+          "translation": "更改照片"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_photo",
+      "attributes": {
+        "label": {
+          "source": "Remove Photo",
+          "translation": "移除照片"
+        }
+      }
+    }
+  ]
+}

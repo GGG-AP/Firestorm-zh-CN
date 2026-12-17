@@ -1,0 +1,126 @@
+{
+  "tag": "panel",
+  "name": "panel_ls_groups",
+  "attributes": {
+    "label": {
+      "source": "Groups",
+      "translation": "群组"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_ls_input",
+      "children": [
+        {
+          "tag": "text",
+          "name": "search_text",
+          "body": [
+            {
+              "source": "\n\t\t\tEnter search terms:\n\t\t",
+              "translation": "输入搜索词："
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "groups_maturity",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "Desired_PG",
+              "attributes": {
+                "label": {
+                  "source": "General",
+                  "translation": "普通"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Desired_Mature",
+              "attributes": {
+                "label": {
+                  "source": "General and Moderate",
+                  "translation": "普通和中度"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Desired_Adult",
+              "attributes": {
+                "label": {
+                  "source": "General, Moderate, Adult",
+                  "translation": "普通、中度、成人"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_ls_scrolllist",
+      "children": [
+        {
+          "tag": "scroll_list",
+          "name": "search_results_groups",
+          "children": [
+            {
+              "tag": "columns",
+              "name": "group_name",
+              "attributes": {
+                "label": {
+                  "source": "Group Name",
+                  "translation": "群组名称"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "members",
+              "attributes": {
+                "label": {
+                  "source": "Members",
+                  "translation": "成员"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "score",
+              "attributes": {
+                "label": {
+                  "source": "Score",
+                  "translation": "分数"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "groups_back",
+          "attributes": {
+            "label": {
+              "source": "Back",
+              "translation": "上一页"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "groups_next",
+          "attributes": {
+            "label": {
+              "source": "Next",
+              "translation": "下一页"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3806 @@
+{
+  "tag": "floater",
+  "name": "phototools",
+  "attributes": {
+    "title": {
+      "source": "Phototools",
+      "translation": "摄影工具"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "EnvironmentTab",
+          "attributes": {
+            "label": {
+              "source": "Env",
+              "translation": "环境"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "PT_WL_Settings",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_WL_Settings",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tEnvironment Settings\n\t\t\t\t",
+                      "translation": "环境设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_WL_Sky_Water",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "WL Sky",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Select and manage sky presets to adjust the atmospheric lighting.",
+                      "translation": "选择并管理天空预设，以调整大气光照。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tSky\n\t\t\t\t",
+                      "translation": "天空"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "WL Water",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Choose water presets to modify reflections and surface properties.",
+                      "translation": "选择水体预设，以修改反射和表面属性。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tWater\n\t\t\t\t",
+                      "translation": "水"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "Day Cycle",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Manage day cycle presets to control time-based environmental changes.",
+                      "translation": "管理昼夜循环预设，以控制随时间变化的环境变化。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tDay Cycle\n\t\t\t\t",
+                      "translation": "昼夜循环"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_WL_Sky_Water_2",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "btn_personal_lighting",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "This opens the Personal Lighting window. The Personal Lighting window is used to make temporary adjustments to the environment where you are. This is useful for photography or simply for changing something to suit your own preference. It is NOT for creating your own settings assets, and changes cannot be saved.",
+                      "translation": "打开个人光照窗口。个人光照窗口用于临时调整所在环境，适合摄影或按个人喜好调整。此窗口不能用于创建自己的环境设置资产，且更改无法保存。"
+                    },
+                    "label": {
+                      "source": "Personal Lighting",
+                      "translation": "个人光照"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "PauseClouds",
+                  "attributes": {
+                    "label": {
+                      "source": "Pause Clouds",
+                      "translation": "暂停云层"
+                    },
+                    "tool_tip": {
+                      "source": "Pause dynamic cloud movement for static sky compositions.",
+                      "translation": "暂停动态云层移动，以便拍摄静态天空构图。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Q_Windlights",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Q_Windlights",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tQuick Environments\n\t\t\t\t",
+                      "translation": "快速环境"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Sunrise",
+                  "attributes": {
+                    "label": {
+                      "source": "Sunrise",
+                      "translation": "日出"
+                    },
+                    "tool_tip": {
+                      "source": "Set the environment to sunrise lighting conditions.",
+                      "translation": "将环境设为日出光照条件。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Noon",
+                  "attributes": {
+                    "label": {
+                      "source": "Noon",
+                      "translation": "正午"
+                    },
+                    "tool_tip": {
+                      "source": "Adjust lighting to simulate the brightness of midday.",
+                      "translation": "调整光照以模拟正午的亮度。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Sunset",
+                  "attributes": {
+                    "label": {
+                      "source": "Sunset",
+                      "translation": "日落"
+                    },
+                    "tool_tip": {
+                      "source": "Apply sunset lighting for warm, golden hues.",
+                      "translation": "应用日落光照，呈现温暖的金色色调。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Midnight",
+                  "attributes": {
+                    "label": {
+                      "source": "Midnight",
+                      "translation": "午夜"
+                    },
+                    "tool_tip": {
+                      "source": "Switch to nighttime settings for low-light environments.",
+                      "translation": "切换到夜间设置，适用于低光环境。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Revert to Region Default",
+                  "attributes": {
+                    "label": {
+                      "source": "Shared Environment",
+                      "translation": "共享环境"
+                    },
+                    "tool_tip": {
+                      "source": "Revert to the region's shared environment settings.",
+                      "translation": "恢复为该区域的共享环境设置。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_WL_Presets",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_WL_Presets",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tEnvironment Presets\n\t\t\t\t",
+                      "translation": "环境预设"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "new_sky_preset",
+                  "attributes": {
+                    "label": {
+                      "source": "New Sky Preset",
+                      "translation": "新建天空预设"
+                    },
+                    "tool_tip": {
+                      "source": "Create new environment preset based on the currently loaded sky settings.",
+                      "translation": "基于当前加载的天空设置创建新的环境预设。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "new_water_preset",
+                  "attributes": {
+                    "label": {
+                      "source": "New Water Preset",
+                      "translation": "新建水体预设"
+                    },
+                    "tool_tip": {
+                      "source": "Create new environment preset based on the currently loaded water settings.",
+                      "translation": "基于当前加载的水体设置创建新的环境预设。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "new_day_preset",
+                  "attributes": {
+                    "label": {
+                      "source": "New Day Preset",
+                      "translation": "新建昼夜预设"
+                    },
+                    "tool_tip": {
+                      "source": "Create new environment preset based on the currently loaded day settings.",
+                      "translation": "基于当前加载的昼夜设置创建新的环境预设。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_W_Reflections",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_W_Reflections",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tReflection Settings\n\t\t\t\t",
+                      "translation": "反射设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_R_Res",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "TransparentWater",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Transparent Water",
+                      "translation": "启用透明水面"
+                    },
+                    "tool_tip": {
+                      "source": "Render water as transparent. Disabling renders water as opaque with a simple texture applied.",
+                      "translation": "将水面渲染为透明。禁用后，水面将使用简单纹理呈现为不透明。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "ScreenSpaceReflections",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Screen Space Reflections",
+                      "translation": "启用屏幕空间反射"
+                    },
+                    "tool_tip": {
+                      "source": "Enables reflections based on the screen's current view. Provides realistic reflections for objects within the camera's field of view, but may miss details outside the screen. Can impact performance depending on the complexity of the scene.",
+                      "translation": "启用基于屏幕当前视图的反射。可为相机视野内的物体提供逼真的反射，但可能遗漏屏幕外的细节。性能可能因场景复杂度而受影响。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Mirrors",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Mirrors",
+                      "translation": "启用镜子"
+                    },
+                    "tool_tip": {
+                      "source": "Enables real-time mirror reflections. Accurately reflects the environment, including objects and avatars, but may significantly affect performance due to the additional rendering load.",
+                      "translation": "启用实时镜面反射。可准确反射环境，包括物体和角色或虚拟形象，但额外的渲染负载可能显著影响性能。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox select probes",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Reflection Probe Selection",
+                      "translation": "启用反射探针选择"
+                    },
+                    "tool_tip": {
+                      "source": "Enable to select and inspect reflection probes in the scene.",
+                      "translation": "启用后可在场景中选择并检查反射探针。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_R_Res_2",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "ReflectionDetailText",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Determines the level of detail in reflections. 'Static Only' reflects non-moving objects, while higher settings include dynamic objects and real-time reflections.",
+                      "translation": "决定反射的细节级别。“仅静态”只反射静止物体，更高的设置会包含动态物体和实时反射。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t  Reflection Detail\n\t\t\t\t",
+                      "translation": "反射细节"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "ReflectionDetail",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "0",
+                      "attributes": {
+                        "label": {
+                          "source": "Static Only",
+                          "translation": "仅静态"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1",
+                      "attributes": {
+                        "label": {
+                          "source": "Static & Dynamic",
+                          "translation": "静态 & 动态"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "2",
+                      "attributes": {
+                        "label": {
+                          "source": "Realtime",
+                          "translation": "实时"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "ReflectionProbeText",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls how much of the scene is covered by reflections. 'Manual Only' reflects selected objects, while 'Full Scene' includes everything in view.",
+                      "translation": "控制反射覆盖场景的范围。“仅手动”只反射选中的物体，“全场景”包含视野内的所有内容。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t  Reflection Coverage\n\t\t\t\t",
+                      "translation": "反射覆盖"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "ReflectionLevel",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "0",
+                      "attributes": {
+                        "label": {
+                          "source": "None",
+                          "translation": "无"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1",
+                      "attributes": {
+                        "label": {
+                          "source": "Manual only",
+                          "translation": "仅手动"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "2",
+                      "attributes": {
+                        "label": {
+                          "source": "Manual & terrain",
+                          "translation": "手动 & 地形"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "3",
+                      "attributes": {
+                        "label": {
+                          "source": "Full scene",
+                          "translation": "全场景"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "MirrorResolutionText",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets the resolution for mirror reflections. Higher values produce sharper reflections but require more processing power.",
+                      "translation": "设置镜面反射的分辨率。数值越高反射越清晰，但需要更多处理能力。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t  Mirror Resolution\n\t\t\t\t",
+                      "translation": "镜面分辨率"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "HeroProbeUpdateText",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts how frequently mirror reflections are updated. Higher settings offer smoother real-time reflections but can impact performance.",
+                      "translation": "调整镜面反射的更新频率。较高的设置可提供更流畅的实时反射，但可能影响性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t  Mirror Update Rate\n\t\t\t\t",
+                      "translation": "镜面更新频率"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "HeroProbeUpdateRate",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "6",
+                      "attributes": {
+                        "label": {
+                          "source": "Low",
+                          "translation": "低"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "3",
+                      "attributes": {
+                        "label": {
+                          "source": "Medium",
+                          "translation": "中"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1",
+                      "attributes": {
+                        "label": {
+                          "source": "High",
+                          "translation": "高"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "0",
+                      "attributes": {
+                        "label": {
+                          "source": "Ultra",
+                          "translation": "极致"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "Probe_Resolution",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Defines the resolution of reflection probes. Higher resolutions provide more detailed reflections but may increase memory usage and require a viewer restart to apply. Settings above 128 can consume significant amounts of video RAM, potentially impacting performance on systems with limited GPU resources.",
+                      "translation": "定义反射探针的分辨率。较高的分辨率可提供更详细的反射，但可能增加内存占用，并且需要重启查看器才能生效。高于 128 的设置会消耗大量显存，在 GPU 资源有限的系统上可能影响性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tProbe Resolution (Restart)\n\t\t\t\t",
+                      "translation": "探针分辨率（需重启）"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_R_Res_3",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Reflection_Distance",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the visibility range for reflections, affecting reflection detail and performance across reflection probes, mirrors, and screen space reflections. Higher values increase the distance at which reflections are visible, enhancing detail but increasing performance cost.",
+                      "translation": "控制反射的可见范围，影响反射探针、镜面和屏幕空间反射的细节和性能。数值越高，反射可见的距离越远，细节越丰富，但性能开销也越大。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tReflect. Dist.\n\t\t\t\t",
+                      "translation": "反射距离"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Reflection_Distance",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "P_Lighting",
+          "attributes": {
+            "label": {
+              "source": "Shdw",
+              "translation": "阴影"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "PT_Light_Shadows",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Light_Shadows",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tLights and Shadows Settings\n\t\t\t\t",
+                      "translation": "光源和阴影设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_L_S_Settings",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Shadow_Types",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the types of shadows rendered from light sources. Point lights without projection features create lighting effects but do not cast shadows. Projected light textures remain visible regardless of this setting.",
+                      "translation": "控制光源生成的阴影类型。不具备投影功能的点光源会产生光照效果，但不会投射阴影。无论此设置如何，投影光源纹理始终可见。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tShadow Types\n\t\t\t\t",
+                      "translation": "阴影类型"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "ShadowDetail",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "0",
+                      "attributes": {
+                        "label": {
+                          "source": "None",
+                          "translation": "无"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1",
+                      "attributes": {
+                        "label": {
+                          "source": "Sun/Moon",
+                          "translation": "太阳/月亮"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "2",
+                      "attributes": {
+                        "label": {
+                          "source": "Sun/Moon + Projectors",
+                          "translation": "太阳/月亮 + 投影"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "local lights_label",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Defines how many local light sources are rendered simultaneously. Setting this to 0 turns off all local lights. Higher values may impact performance in complex scenes.",
+                      "translation": "定义同时渲染的局部光源数量。设为 0 将关闭所有局部光源。在复杂场景中，较高的值可能影响性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t  Point Lighting (Restart)\n\t\t\t\t",
+                      "translation": "点光源照明（需重启）"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "LocalLightsDetail",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "3",
+                      "attributes": {
+                        "label": {
+                          "source": "Full (default)",
+                          "translation": "完整（默认）"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "2",
+                      "attributes": {
+                        "label": {
+                          "source": "Reduced",
+                          "translation": "减少"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1",
+                      "attributes": {
+                        "label": {
+                          "source": "Sun/Moon Only",
+                          "translation": "仅太阳/月亮"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Render Attached Lights",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Attached Lights (Face Lights)",
+                      "translation": "启用附着光源（面部光源）"
+                    },
+                    "tool_tip": {
+                      "source": "This will enable any lights, such as face lights, avatars have attached to them. Useful for turning off facelights when necessary.",
+                      "translation": "启用角色附着的所有光源，例如面部光源。需要时可用来关闭面部光源。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Shadow_Res",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Local_Lights",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Number of local lights to render.",
+                      "translation": "要渲染的局部光源数量。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tLoc Lights\n\t\t\t\t",
+                      "translation": "局部光源"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Local_Lights",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Shadow_Res",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the quality and sharpness of shadows. Higher values produce more detailed shadows but can significantly impact performance, especially in complex scenes. For general use, keep this setting low to maintain smooth performance. When preparing for high-quality snapshots, set it around 1.0, then gradually increase while monitoring your framerate. Using the Statistics Bar (found under 'Aids' in 'Interface Aids') can help you find the optimal balance for your system. Caution: Increasing this setting too quickly or setting it too high may cause viewer instability or crashes.",
+                      "translation": "调整阴影的质量和清晰度。较高的值会生成更精细的阴影，但在复杂场景中可能显著影响性能。日常使用时请保持较低设置以维持流畅性能。准备高画质快照时，可先设为约 1.0，再逐步提高并留意帧率。使用统计栏（位于“界面辅助”中的“辅助工具”下）有助于为系统找到最佳平衡。注意：提高过快或设得过高可能导致查看器不稳定或崩溃。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tShd. Res\n\t\t\t\t",
+                      "translation": "阴影分辨率"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Shadow_Res",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Shd_Clarity",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "This setting controls how sharp and defined the Sun/Moon shadows appear. It’s recommended to adjust this setting after setting the Shadow Resolution to around 1.0 for optimal results. Gradually increase the Shadow Clarity value until the shadows reach the desired sharpness. Keep in mind that shadow clarity is influenced by both the camera angle and the position of the Sun/Moon, so any changes to lighting or camera placement may require readjustments. For easier fine-tuning, temporarily set 'Shadow Blur' to 0.0 to clearly see the effects of this adjustment before reapplying blur if needed.",
+                      "translation": "控制太阳/月亮阴影的锐利程度和清晰度。建议先将阴影分辨率设为约 1.0，再调整此项以获得最佳效果。逐步提高阴影清晰度，直到阴影达到所需的锐利程度。请注意，阴影清晰度受相机角度和太阳/月亮位置影响，更改光照或相机位置后可能需要重新调整。为便于微调，可暂时将“阴影模糊”设为 0.0，清楚观察调整效果后再根据需要重新应用模糊。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tShd. Clarity\n\t\t\t\t",
+                      "translation": "阴影清晰度"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Shd_Clarity_Reset",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Blur_Size",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "This setting controls the softness of shadow edges, allowing you to create either sharp, well-defined shadows or softer, more diffused ones. Increasing the value results in blurrier shadow edges, while setting it to 0 produces the sharpest shadows possible. Shadow Blur works in conjunction with the 'Shadow Soften' setting, which allows for additional fine-tuning of shadow softness, especially when Shadow Blur is set to higher values (e.g., around 4.0). For precise adjustments, consider setting Shadow Blur to 0.0 temporarily to observe changes in clarity before reapplying blur. Note: Ambient Occlusion must be enabled for this setting to function properly, as it relies on depth-based lighting calculations.",
+                      "translation": "控制阴影边缘的柔和程度，可生成锐利清晰的阴影或更柔和的漫射阴影。增大该值会使阴影边缘更模糊，设为 0 则生成最锐利的阴影。阴影模糊与“阴影柔化”配合使用，当阴影模糊设为较高值（例如约 4.0）时，可用于进一步微调阴影柔和度。为精确调整，可暂时将阴影模糊设为 0.0，观察清晰度变化后再重新应用模糊。注意：此设置依赖基于深度的光照计算，必须启用环境光遮蔽才能正常工作。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tShd. Blur\n\t\t\t\t",
+                      "translation": "阴影模糊"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Blur_Reset",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Shd_Soften",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the softening effect of Sun/Moon shadows. One simple way to set this value for your specific needs is to first set the 'Shd. Blur' value above to around 3.0. Then the slider here to soften the Sun/Moon shadows to your liking. Please note, a value of 0.0 will effectively turn off all Sun/Moon shadows. In addition, this has no effect of shadows the caused by projector lights",
+                      "translation": "控制太阳/月亮阴影的柔化效果。一个简单的设置方法：先将上方的“阴影模糊”设为 3.0 左右，再通过此滑块调整太阳/月亮阴影的柔化程度，直到满意为止。请注意，值为 0.0 会完全关闭所有太阳/月亮阴影。此外，此设置对投影灯产生的阴影无效。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tShd. Soften\n\t\t\t\t",
+                      "translation": "阴影柔化"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Shd_Soften_Reset",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Blur_Dist",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Determines the distance from the camera where shadows begin to blur. Lower values apply blur closer to the viewer. Requires Ambient Occlusion to be enabled.",
+                      "translation": "设定阴影开始模糊时与相机的距离。较小的值会在更靠近视角的位置应用模糊。需要启用环境光遮蔽。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tBlur Dist.\n\t\t\t\t",
+                      "translation": "模糊距离"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Blur_Dist_Reset",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_FOV_Cutoff",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets the Field of View (FOV) threshold where the viewer switches from perspective to orthographic shadow rendering. Adjust to reduce jagged shadow artifacts.",
+                      "translation": "设定视野（FOV）阈值，达到该阈值时查看器从透视阴影渲染切换为正交阴影渲染。调整此值可减少锯齿状阴影伪影。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tFOV Cutoff\n\t\t\t\t",
+                      "translation": "视野截止"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "FOV_Cutoff_Reset",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Spot_Cutoff",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the offset of shadows cast by spotlights to minimize artifacts like shadow 'acne' or unwanted lines on surfaces.",
+                      "translation": "调整聚光灯投射阴影的偏移量，以减少阴影“痤疮”或表面多余线条等伪影。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tSpot Offset\n\t\t\t\t",
+                      "translation": "聚光灯偏移"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Spot_Cutoff_Reset",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Shd_Bias",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the depth bias applied to shadows to prevent self-shadowing artifacts (known as 'shadow acne'). Lower values create more accurate shadows, while slightly higher values can help reduce flickering or overlapping shadow issues. Adjusting this setting can also help correct shadows that appear to float above surfaces or do not touch the edges of objects properly. Adjust gradually to balance shadow accuracy and artifact prevention.",
+                      "translation": "控制应用于阴影的深度偏差，以防止自阴影伪影（即“阴影痤疮”）。较小的值可生成更准确的阴影，稍大的值有助于减少闪烁或阴影重叠问题。调整此设置还可修正阴影看起来悬浮在表面上方或未能正确贴合物体边缘的问题。请逐步调整，以平衡阴影准确性与伪影抑制。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tShd. Bias\n\t\t\t\t",
+                      "translation": "阴影偏差"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Shd_Bias_Reset",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Ambient_Occlusion",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Ambient_Occlusion",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tAmbient Occlusion Settings\n\t\t\t\t",
+                      "translation": "环境光遮蔽设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Amb_Occ_Settings",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "UseSSAO",
+                  "attributes": {
+                    "label": {
+                      "source": "Ambient Occlusion (Depth Perception)",
+                      "translation": "环境光遮蔽（深度感）"
+                    },
+                    "tool_tip": {
+                      "source": "Ambient Occlusion (AO) simulates the soft shadows that occur in creases, corners, and where objects are close together, enhancing depth and realism by mimicking how ambient light is naturally occluded. While AO works effectively on its own, the 'Effect' and 'AO Soften' settings help fine-tune the intensity and smoothness of the shading. AO contributes to a more realistic image at any resolution, though its subtle details are more noticeable at higher resolutions, such as 2048 pixels and above.",
+                      "translation": "环境光遮蔽（AO）模拟褶皱、角落以及物体彼此靠近处产生的柔和阴影，通过模拟环境光被自然遮蔽的方式增强深度感和真实感。AO 单独使用效果已很好，而“效果”和“AO 柔化”设置可帮助微调阴影的强度和柔和度。AO 在任何分辨率下都能让图像更真实，但其细微细节在较高分辨率（如 2048 像素及以上）下更明显。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Scale",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Scale",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the size of the sampling area used for Ambient Occlusion. Larger values increase shadow accuracy and detail but may impact performance. Best used with shadow blur adjustments to achieve softer shading effects.",
+                      "translation": "控制用于环境光遮蔽的采样区域大小。较大的值可提高阴影的准确性和细节，但可能影响性能。最好结合阴影模糊调整使用，以获得更柔和的阴影效果。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tScale\n\t\t\t\t",
+                      "translation": "缩放"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Scale",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Max_Scale",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Defines the maximum distance over which Ambient Occlusion samples are taken. Higher values improve depth shading across large scenes but may reduce performance. Adjust in conjunction with 'Scale' for optimal results.",
+                      "translation": "设置环境光遮蔽采样的最大距离。较高的值可以改善大型场景中的深度阴影，但可能会降低性能。与“缩放”配合调整可获得最佳效果。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tMax Scale\n\t\t\t\t",
+                      "translation": "最大缩放"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Max_Scale",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Scaling_Factor",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the overall strength of the Ambient Occlusion effect. Higher values create darker, more pronounced shadows in creases and corners. Use with caution to avoid unnatural over-darkening.",
+                      "translation": "调整环境光遮蔽效果的整体强度。较高的值会在褶皱和角落处产生更深、更明显的阴影。请谨慎使用，以免出现不自然的过度变暗。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tFactor\n\t\t\t\t",
+                      "translation": "系数"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Scaling_Factor",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_I_Max",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets the maximum brightness limit for irradiance in Ambient Occlusion calculations. Acts as an upper cap to prevent overly bright areas from dominating the AO effect.",
+                      "translation": "设置环境光遮蔽计算中辐照度的最大亮度上限。作为上限，防止过于明亮的区域主导环境光遮蔽效果。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tIrrad. Max\n\t\t\t\t",
+                      "translation": "辐照度上限"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_I_Max",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_I_Scaling",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the scaling of light irradiance within Ambient Occlusion, affecting how light intensity influences shadow darkness. Adjust for balanced lighting in bright scenes.",
+                      "translation": "控制环境光遮蔽中光辐照度的缩放，影响光强度对阴影暗度的作用。调整此项可在明亮场景中实现均衡的光照。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tIrrad. Scale\n\t\t\t\t",
+                      "translation": "辐照度缩放"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_I_Scaling",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Effect",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the intensity of the Ambient Occlusion (AO) darkening effect, which adds subtle shadows in creases, corners, and where objects meet to enhance depth and realism. Lower values create softer, more natural shading that blends seamlessly with the environment, resulting in a realistic look. Higher values produce stronger, more dramatic contrast, which can make the AO effect appear more pronounced but may look unnatural in some lighting conditions. Adjust this setting carefully to avoid overly dark or harsh shadows that can distort the scene's natural lighting. For creative or experimental effects, negative values can be used to invert the shading, creating unusual lighting results. This setting works best when fine-tuned alongside the 'AO Soften' control to balance sharpness and smoothness of the shadows.",
+                      "translation": "控制环境光遮蔽（AO）变暗效果的强度，该效果会在褶皱、角落及物体接触处添加细微阴影，以增强深度感和真实感。较低的值会产生更柔和、更自然的阴影，与环境无缝融合，呈现真实外观。较高的值会产生更强、更显著的对比，可能使环境光遮蔽效果更明显，但在某些光照条件下可能显得不自然。请谨慎调整此设置，以免出现过暗或生硬的阴影而扭曲场景的自然光照。如需创意或实验性效果，可使用负值反转阴影，产生不寻常的光照效果。建议将此设置与“AO 柔化”配合微调，以平衡阴影的锐度与平滑度。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tEffect\n\t\t\t\t",
+                      "translation": "效果"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Effect",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_AO_Soften",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the smoothness of the Ambient Occlusion effect, reducing harsh edges and noise. Works best when combined with 'Shd. Blur' set around 4.0 for balanced softness.",
+                      "translation": "调整环境光遮蔽效果的平滑度，减少生硬的边缘和噪点。与设置为 4.0 左右的“阴影模糊”配合使用效果最佳，可实现均衡的柔和度。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tAO Soften\n\t\t\t\t",
+                      "translation": "AO 柔化"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_AO_Soften",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "P_DoF_Glow",
+          "attributes": {
+            "label": {
+              "source": "VFX",
+              "translation": "视觉效果"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "PT_DoF_Glow",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_DoF",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tDepth of Field Settings\n\t\t\t\t",
+                      "translation": "景深设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_DoF_Settings",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "UseDepthofField",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Depth of Field (DoF)",
+                      "translation": "启用景深（DoF）"
+                    },
+                    "tool_tip": {
+                      "source": "Enables Depth of Field (DoF), which simulates camera focus by blurring objects outside the focal plane, creating a realistic photographic effect. Turning this off can improve performance.",
+                      "translation": "启用景深（DoF），通过模糊焦平面外的物体来模拟相机对焦，营造真实的摄影效果。关闭此功能可提升性能。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "FSFocusPointFollowsPointer",
+                  "attributes": {
+                    "label": {
+                      "source": "Depth of Field focus follows pointer",
+                      "translation": "景深焦点跟随指针"
+                    },
+                    "tool_tip": {
+                      "source": "Allows the DoF focus point to follow your mouse cursor, similar to flycam behavior. Useful when combined with DoF focus lock for dynamic focus adjustments.",
+                      "translation": "允许景深焦点跟随鼠标光标，类似飞行相机的行为。与景深焦点锁定结合使用时，便于动态调整焦点。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "FocusPointRenderToggle",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Toggle the focus point crosshair display. The crosshair is yellow when free and red when locked.",
+                      "translation": "切换焦点十字线显示。十字线在自由状态下为黄色，锁定时为红色。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "MIC_Show_FOV",
+                  "attributes": {
+                    "label": {
+                      "source": "Show the Current FOV of Viewer Screen",
+                      "translation": "显示当前视图窗口的视场角"
+                    },
+                    "tool_tip": {
+                      "source": "Displays an on-screen overlay showing the current vertical Field of View (FOV) of the camera, helping you visualize how different FOV settings affect composition and perspective. A smaller FOV simulates a longer focal length, similar to zooming in with a telephoto lens—for example, a standard 50mm lens corresponds to an vertical FOV of approximately 27°, creating a narrower view with background compression. A larger FOV mimics wide-angle lenses, capturing more of the scene while exaggerating spatial relationships. You can adjust the FOV using the zoom slider below to fine-tune your framing. For more details on the relationship between vertical FOV and focal length, refer to this table.",
+                      "translation": "在屏幕上叠加显示相机当前的垂直视场角（FOV），帮助你直观了解不同视场角设置对构图和透视的影响。较小的 FOV 模拟更长的焦距，类似用长焦镜头拉近画面——例如标准 50mm 镜头对应的垂直 FOV 约为 27°，视野更窄并产生背景压缩效果。较大的 FOV 则模拟广角镜头，能拍到更多场景，同时夸大空间关系。你可以使用下方的缩放滑块调整 FOV，以微调构图。有关垂直 FOV 与焦距关系的更多详情，请参阅下表。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Zoom",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Zoom",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the camera's view angle, effectively zooming in or out. Functions similarly to Ctrl + 0 (zoom in) and Ctrl + 8 (zoom out). This setting is disabled when flycam (3D SpaceNavigator) is active.",
+                      "translation": "调整相机的视角，相当于拉近或拉远画面。功能类似于 Ctrl + 0（放大）和 Ctrl + 8（缩小）。启用飞行相机（3D SpaceNavigator）时此设置不可用。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tView angle\n\t\t\t\t",
+                      "translation": "视角"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Zoom",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_FOV",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Defines the camera's Field of View (FOV) for simulating lens perspectives. Adjust to match the current viewer FOV for consistent Depth of Field effects.",
+                      "translation": "定义相机的视场角（FOV），用于模拟镜头视角。调整至与当前视图的 FOV 一致，以确保景深效果一致。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tFOV\n\t\t\t\t",
+                      "translation": "视场角"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_FOV",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_F_Number",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Represents the camera’s aperture setting. Lower values create a shallower depth of field (more blur), while higher values increase depth of field, making more of the scene appear in focus.",
+                      "translation": "表示相机的光圈设置。数值越低，景深越浅（模糊越多）；数值越高，景深越大，场景中清晰的范围越广。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tf-number\n\t\t\t\t",
+                      "translation": "光圈值"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_F_Number",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Focal_Length",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Simulates the focal length of a camera lens. Higher values produce a narrower depth of field and magnify distant objects, mimicking telephoto lenses.",
+                      "translation": "模拟相机镜头的焦距。数值越高，景深越浅，远处物体被放大，类似长焦镜头。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tFoc Length\n\t\t\t\t",
+                      "translation": "焦距"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Focal_Length",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Foc_Time",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Focal time controls how quickly the camera shifts focus between objects. A higher value results in a slower, smoother transition, enhancing cinematic effects.",
+                      "translation": "聚焦时间控制相机在物体之间切换焦点的速度。数值越高，过渡越慢、越平滑，可增强电影效果。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tFoc Time\n\t\t\t\t",
+                      "translation": "聚焦时间"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Foc_Time",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_CoC",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Circle of Confusion (CoC) determines the intensity of the blur outside the depth of field. It doesn’t affect the depth range itself but controls how strongly out-of-focus areas are blurred. Negative values in the spinner can create unique visual effects.",
+                      "translation": "模糊圈（CoC）决定景深外区域的模糊强度。它不影响景深范围本身，只控制失焦区域的模糊程度。微调框中的负值可产生独特的视觉效果。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tCoC\n\t\t\t\t",
+                      "translation": "模糊圈"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_CoC",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Resolution",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the rendering resolution of the Depth of Field (DoF) effect, impacting both its visual quality and performance. Higher values (up to 1.00) create sharper, more detailed blur transitions, ideal for high-quality snapshots. Medium settings (0.50–0.70) offer a good balance for setting up shots, while lower values (around 0.25) reduce quality but improve performance, suitable for regular use. Note: Higher settings can significantly impact frame rates, especially on less powerful systems. The spinner allows negative values for creative, experimental effects.",
+                      "translation": "调整景深（DoF）效果的渲染分辨率，影响其视觉质量和性能。较高的值（最高 1.00）可产生更清晰、更细致的模糊过渡，适合高质量快照。中等设置（0.50–0.70）在构图时比较均衡，较低的值（约 0.25）会降低质量但提升性能，适合日常使用。注意：较高的设置会显著影响帧率，尤其是在性能较弱的系统上。调节框允许输入负值，以实现创意和实验效果。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tResolution\n\t\t\t\t",
+                      "translation": "分辨率"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Resolution",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Tone_Settings",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Tone_Settings",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tHDR Tone Mapping Settings\n\t\t\t\t",
+                      "translation": "HDR 色调映射设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Tone_Settings_2",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "Disable_Vintage_Mode",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable HDR and Emissive",
+                      "translation": "启用 HDR 和自发光"
+                    },
+                    "tool_tip": {
+                      "source": "Enables High Dynamic Range (HDR) and emissive effects, enhancing color vibrancy, dynamic lighting, and the glow from emissive materials. This setting improves the overall realism of lighting in scenes, especially with PBR (Physically Based Rendering) textured objects. Disabling this option reverts to a 'vintage' lighting mode with less contrast and glow, and it also removes emissive light from PBR-textured objects, making them appear flat or less illuminated.",
+                      "translation": "启用高动态范围（HDR）和自发光效果，增强色彩鲜艳度、动态光照以及自发光材质的光晕。此设置可提升场景光照的整体真实感，尤其是在包含 PBR（基于物理的渲染）纹理对象时。禁用此选项会恢复为“复古”光照模式，对比度和光晕较弱，同时移除 PBR 纹理对象的自发光，使其看起来平淡或照明不足。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Tone_Settings_3",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Tonemap_Type",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the algorithm used for High Dynamic Range (HDR) tone mapping, which affects how bright and dark areas are balanced. Khronos Neutral provides a natural, neutral look with less contrast and minimal color manipulation, maintaining the original lighting as intended. ACES (Academy Color Encoding System) is designed to mimic film-like dynamic range, offering richer colors, higher contrast, and more cinematic highlights. Changing this setting may alter overall brightness and color balance, depending on the scene.",
+                      "translation": "控制用于高动态范围（HDR）色调映射的算法，影响明暗区域的平衡方式。Khronos Neutral 提供自然、中性的效果，对比度较低，对色彩的调整极少，保持原本预期的光照。ACES（学院色彩编码系统）模拟胶片般的动态范围，色彩更丰富、对比度更高，高光更具电影感。更改此设置可能会改变整体亮度和色彩平衡，具体取决于场景。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tHDR Tonemap Type\n\t\t\t\t",
+                      "translation": "HDR 色调映射类型"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "CB_Tonemap_Type",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "0",
+                      "attributes": {
+                        "label": {
+                          "source": "Khronos Neutral",
+                          "translation": "Khronos Neutral"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1",
+                      "attributes": {
+                        "label": {
+                          "source": "ACES",
+                          "translation": "ACES"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Tonemap_Type",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Blends between the selected HDR tonemapping style and raw linear lighting. A value of 1.0 applies the full effect of the chosen tonemap (either Khronos Neutral or ACES). A value of 0.0 disables tonemapping, showing raw linear lighting without post-processing adjustments. Adjust this slider to fine-tune the balance between natural realism and cinematic contrast. Higher values emphasize the tonemapping effect, while lower values produce a flatter, unprocessed look.",
+                      "translation": "在选定的 HDR 色调映射风格与原始线性光照之间混合。1.0 会完整应用所选色调映射的效果（Khronos Neutral 或 ACES）。0.0 会禁用色调映射，显示未经后期处理调整的原始线性光照。调整此滑块可微调自然真实感与电影感对比度之间的平衡。数值越高，色调映射效果越强；数值越低，画面越平淡、越接近未处理状态。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tTone Mix\n\t\t\t\t",
+                      "translation": "色调混合"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Tonemap_Type",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Glow_Settings",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Glow_Settings",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tGlow Settings\n\t\t\t\t",
+                      "translation": "光晕设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Glow_Quality",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "UseGlow",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Glow Effect",
+                      "translation": "启用光晕效果"
+                    },
+                    "tool_tip": {
+                      "source": "Activates the glow effect, causing bright objects and light sources to emit a soft halo, simulating a bloom effect. This enhances the appearance of emissive materials, reflections, and highlights, adding a more dynamic and vibrant look to illuminated areas. Disabling this option can improve performance, especially in scenes with complex lighting.",
+                      "translation": "启用光晕效果，使明亮的物体和光源散发柔和光晕，模拟泛光效果。这会增强自发光材质、反射和高光的外观，让受光区域更生动、更有活力。禁用此选项可提升性能，尤其是在复杂光照场景中。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "GlowHDR",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable HDR for Glow Map",
+                      "translation": "为光晕贴图启用 HDR"
+                    },
+                    "tool_tip": {
+                      "source": "Enables High Dynamic Range (HDR) processing for the glow effect, allowing for more intense, vibrant glows with realistic brightness transitions. This enhances glow quality, especially in high-contrast scenes, by improving how light spreads from very bright areas. Useful when working with emissive textures and strong lighting effects.",
+                      "translation": "为光晕效果启用高动态范围（HDR）处理，可呈现更强烈、更鲜艳的光晕以及真实的亮度过渡。通过改善光线从极亮区域的扩散方式，提升光晕质量，尤其适用于高对比度场景。适合处理自发光纹理和强光效果。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Glow_Iterations",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Glow_Quality",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the resolution at which the glow effect is rendered. Higher values (closer to 10) produce sharper, more defined glows, while lower values (closer to 8) are more performance-friendly but may appear slightly softer. The difference between settings 8 and 10 is subtle, but higher values can impact performance on less powerful systems.",
+                      "translation": "控制光晕效果的渲染分辨率。数值越高（越接近 10），光晕越清晰、轮廓越分明；数值越低（越接近 8），性能开销越小，但效果可能略显柔和。8 和 10 之间的差异较细微，但较高值可能影响性能较弱的系统。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tQuality\n\t\t\t\t",
+                      "translation": "质量"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Glow_Quality",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Glow_Iterations",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Determines how many times the glow effect is processed to create smoothness and spread. Lower values result in tighter, sharper glows with minimal blur, while higher values create wider, softer glow halos with a more diffused appearance. Increasing the number of iterations can enhance glow quality but may reduce performance.",
+                      "translation": "决定光晕效果的处理次数，以控制光晕的平滑度和扩散范围。数值越低，光晕越集中、清晰，模糊程度最低；数值越高，光晕晕圈越宽、越柔和，外观更弥散。增加处理次数可以提升光晕质量，但可能降低性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tIterations\n\t\t\t\t",
+                      "translation": "次数"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Glow_Iterations",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Glow_Strength",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the intensity of the glow effect. Low values (around 0.01 to 0.05) provide subtle, natural-looking glows. Higher values make objects appear intensely bright, but excessive settings can cause unrealistic blooming or overpower the scene. Adjust this setting gradually, as small changes can significantly affect the final look.",
+                      "translation": "控制光晕效果的强度。较低的值（约 0.01 至 0.05）可产生微妙、自然的光晕。较高的值会让物体显得异常明亮，但设置过高可能导致不真实的泛光或压过场景。请逐步调整此设置，因为细微变化就可能显著影响最终效果。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tStrength\n\t\t\t\t",
+                      "translation": "强度"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Glow_Strength",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Glow_Width",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the width of the glow effect, determining how far the glow spreads from light-emitting objects. Higher values create a wider, softer glow that covers a larger area, enhancing the bloom effect. However, increasing the width too much can cause the glow to appear pixelated or lose detail. Lower values produce a tighter, more focused glow around the source. Adjust this setting gradually to find a balance between a natural, soft glow and maintaining visual clarity.",
+                      "translation": "控制光晕效果的宽度，决定光晕从发光物体向外扩散的距离。数值越高，光晕越宽、越柔和，覆盖范围越大，泛光效果越强。但宽度过大可能导致光晕出现像素化或丢失细节。数值越低，光晕越集中，更贴近光源。请逐步调整此设置，在自然柔和的光晕与视觉清晰度之间取得平衡。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tWidth\n\t\t\t\t",
+                      "translation": "宽度"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Glow_Width",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "P_General",
+          "attributes": {
+            "label": {
+              "source": "Gen",
+              "translation": "常规"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "PT_General",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_General",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tGeneral Render Settings\n\t\t\t\t",
+                      "translation": "常规渲染设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_General_Settings",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Draw_Distance",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets the maximum distance at which objects are rendered in the scene. Increasing this value allows you to see farther into the environment, enhancing detail in large landscapes or distant objects. However, higher values significantly impact performance, reducing FPS, especially in complex areas. For better performance, use lower values in crowded regions or when using older hardware.",
+                      "translation": "设置场景中物体的最大渲染距离。提高此值可以看得更远，增强大型景观或远处物体的细节。但较高的值会显著影响性能并降低帧率，在复杂区域尤其明显。为获得更好的性能，在拥挤区域或使用旧硬件时请使用较低的值。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tDraw Dist.\n\t\t\t\t",
+                      "translation": "绘制距离"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Draw_Distance",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Avi_Count",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the maximum number of avatars rendered in the scene. Limiting this number improves performance, especially in crowded events or busy locations. Lower values reduce visual clutter and increase FPS, while higher values allow more avatars to be visible but may slow performance in large gatherings.",
+                      "translation": "控制场景中渲染的最大角色数量。限制此数量可提升性能，在拥挤的活动或繁忙地点尤其明显。较低的值可减少视觉杂乱并提高帧率；较高的值可显示更多角色，但在大型聚会中可能降低性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tAvi Count\n\t\t\t\t",
+                      "translation": "角色数量"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Avi_Count",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Avi_Detail",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the level of detail (LOD) for avatars. Higher values improve visual quality, making legacy avatars appear more detailed even at greater distances. Lower values reduce detail to improve performance, which is useful in high-density areas or on lower-end systems. This setting primarily affects legacy (system) avatars. Mesh avatars are less affected by this setting as their detail levels are controlled by their own LOD settings within the mesh and further influenced by the Avatar Complexity settings found in the Graphics panel of the Preferences floater.",
+                      "translation": "调整角色的细节层次（LOD）。较高的值可提升视觉质量，使旧版角色在更远距离下也显得更精细。较低的值会减少细节以提升性能，适用于高密度区域或低端系统。此设置主要影响旧版（系统）角色。网格角色受此设置影响较小，因为其细节层次由网格自身的 LOD 设置控制，并进一步受「首选项」窗口「图形」面板中的「角色复杂度」设置影响。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tAvi Detail\n\t\t\t\t",
+                      "translation": "角色细节"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Avi_Detail",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Avi_Physics",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the level of detail for avatar physics effects, such as breast physics and other mesh deformation behaviors. Higher values provide smoother, more realistic motion at the cost of performance. Lower values reduce the complexity of physics calculations, improving performance in crowded areas.",
+                      "translation": "控制角色物理效果（如胸部物理和其他网格变形行为）的细节层次。较高的值可提供更平滑、更自然的运动，但会牺牲性能。较低的值会降低物理计算的复杂度，从而提升拥挤区域中的性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tAvi Physics\n\t\t\t\t",
+                      "translation": "角色物理"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Avi_Physics",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Particle_Cnt",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets the maximum number of particles the viewer will render at once. This affects effects like smoke, fire, magic spells, ropes, chains and particle-based animations. Higher values allow more particles for detailed visual effects but may reduce performance in particle-heavy environments.",
+                      "translation": "设置查看器一次最多渲染的粒子数。这会影响烟雾、火焰、魔法咒语、绳索、链条以及基于粒子的动画等效果。较高的值允许渲染更多粒子以呈现精细的视觉效果，但可能会降低粒子密集环境下的性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tParticle Cnt.\n\t\t\t\t",
+                      "translation": "粒子数上限"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Particle_Cnt",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Terrain_Scale",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Determines the scaling factor for the default ground (terrain) texture, affecting how stretched or detailed the terrain appears. Higher values create finer, more detailed textures, while lower values reduce detail but can improve performance.",
+                      "translation": "确定默认地面（地形）纹理的缩放系数，影响地形的拉伸程度或细节表现。较高的值会产生更精细、更详细的纹理，较低的值会减少细节，但能提升性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tTerrain Scale\n\t\t\t\t",
+                      "translation": "地形缩放"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Terrain_Scale",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Terrain_Quality",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the level of detail (LOD) factor for terrain rendering. Higher values provide more detailed terrain, especially at greater distances, enhancing realism. Lower values simplify terrain detail for better performance in large regions.",
+                      "translation": "控制地形渲染的细节层次（LOD）系数。较高的值可提供更精细的地形，尤其是在较远距离下，从而增强真实感。较低的值会简化地形细节，以便在大型区域中获得更好的性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tTerrain Qual.\n\t\t\t\t",
+                      "translation": "地形质量"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Terrain_Quality",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Object_Detail",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the level of detail (LOD) for in-world objects. Higher values maintain high-quality object details even at greater distances but may reduce performance, especially in complex environments. Lower values trigger simpler object models (LODs) sooner, improving FPS but potentially reducing visual fidelity.",
+                      "translation": "调整世界内物体的细节层次（LOD）。较高的值可在较远距离下保持高质量的物体细节，但可能会降低性能，尤其是在复杂环境中。较低的值会更早切换到简化的物体模型，提高帧率，但可能会降低视觉保真度。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tObject Detail\n\t\t\t\t",
+                      "translation": "物体细节"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Object_Detail",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Flexi_Detail",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the level of detail for flexible (flexi) objects like flowing hair, flags, and ropes. Higher values produce smoother, more realistic motion but may affect performance. Lower values simplify movement calculations for faster rendering.",
+                      "translation": "控制柔性（flexi）物体（如飘动的头发、旗帜和绳索）的细节层次。较高的值会产生更平滑、更自然的运动，但可能影响性能。较低的值会简化运动计算，以加快渲染速度。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tFlexiprims\n\t\t\t\t",
+                      "translation": "柔性图元"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Flexi_Detail",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Tree_Detail",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets the level of detail (LOD) for trees and other vegetation. Higher values result in more complex, detailed foliage, while lower values simplify tree geometry for improved performance, especially in densely vegetated regions. This setting applies specifically to system (legacy) trees and does not affect non-system or mesh-based trees, which manage their detail through their own LOD settings.",
+                      "translation": "设置树木和其他植被的细节层次（LOD）。较高的值会产生更复杂、更细致的植被，而较低的值会简化树木几何形状以提高性能，尤其在植被密集的区域。此设置仅适用于系统（旧版）树木，不影响非系统树木或基于网格的树木，这些树木由各自的 LOD 设置管理细节。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tTree Detail\n\t\t\t\t",
+                      "translation": "树木细节"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Tree_Detail",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Sky_Detail",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the vertex detail of the Enviroment sky, affecting the smoothness of gradients, cloud shapes, and atmospheric effects. Higher values enhance sky realism but may reduce performance. Lower values improve FPS but may make the sky appear blocky or less detailed.",
+                      "translation": "控制环境天空的顶点细节，影响渐变的平滑度、云层形状和大气效果。较高的值可增强天空的真实感，但可能降低性能。较低的值可提高帧率，但可能使天空显得块状或细节不足。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tSky Detail\n\t\t\t\t",
+                      "translation": "天空细节"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Sky_Detail",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Sharpening",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the sharpness of the overall image using Contrast-Adaptive Sharpening (CAS). Higher values enhance image clarity by increasing contrast around edges, which can improve visual detail. Excessive sharpening may introduce artifacts or make the image look harsh.",
+                      "translation": "使用对比度自适应锐化（CAS）调整整体图像的锐化程度。较高的值通过增加边缘对比度来增强图像清晰度，可改善视觉细节。过度锐化可能产生伪影或使图像看起来生硬。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tSharpening\n\t\t\t\t",
+                      "translation": "锐化"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Sharpening",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Exposure",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the overall brightness of the scene, simulating camera exposure settings. Higher values make the image brighter, useful for dark environments, while lower values darken the scene, enhancing contrast in bright areas. Adjust carefully to prevent washed-out highlights or overly dark shadows.",
+                      "translation": "控制场景的整体亮度，模拟相机曝光设置。较高的值使图像更亮，适用于昏暗环境；较低的值使场景变暗，增强亮区的对比度。请谨慎调整，以避免高光过曝或阴影过暗。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tExposure\n\t\t\t\t",
+                      "translation": "曝光"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Exposure",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Render",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "UseFarClip",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Draw Distance",
+                      "translation": "启用绘制距离"
+                    },
+                    "tool_tip": {
+                      "source": "Enables the draw distance limit, restricting how far the viewer will render objects based on the set draw distance. Disabling this will cause the viewer to render objects beyond the defined distance, which can significantly decrease performance in large, detailed environments.",
+                      "translation": "启用绘制距离限制，根据设定的绘制距离限制查看器渲染对象的距离。禁用此选项后，查看器将渲染超出定义距离的对象，在大型、复杂的场景中可能会显著降低性能。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "RednerLod1",
+                  "attributes": {
+                    "label": {
+                      "source": "Dynamically adjust level of detail",
+                      "translation": "动态调整细节层次"
+                    },
+                    "tool_tip": {
+                      "source": "Allows the viewer to automatically adjust the level of detail (LOD) for objects based on your distance from them. This improves performance by reducing detail for distant objects while maintaining high detail for nearby ones. However, it may cause noticeable reductions in object quality when moving quickly or in large scenes.",
+                      "translation": "允许查看器根据您与对象的距离自动调整对象的细节层次（LOD）。这可通过减少远处对象的细节来提高性能，同时保持近处对象的高细节。但在快速移动或大型场景中，可能会导致对象质量明显下降。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "UssOcclusion1",
+                  "attributes": {
+                    "label": {
+                      "source": "Render only Objects visible to the Camera",
+                      "translation": "仅渲染相机可见的对象"
+                    },
+                    "tool_tip": {
+                      "source": "Enables occlusion culling, which optimizes performance by rendering only objects within the camera’s field of view and not hidden behind other objects. This can boost performance in complex scenes but may occasionally reduce performance in sparsely populated areas. Toggle this setting to see if it improves performance in your specific environment.",
+                      "translation": "启用遮挡剔除，通过仅渲染相机视野内且未被其他对象遮挡的对象来优化性能。这可在复杂场景中提升性能，但在对象稀疏的区域偶尔可能降低性能。请切换此设置，看看是否能改善您的特定环境中的性能。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Anisotropic",
+                  "attributes": {
+                    "label": {
+                      "source": "Anisotropic Filtering (texture crispness)",
+                      "translation": "各向异性过滤（纹理清晰度）"
+                    },
+                    "tool_tip": {
+                      "source": "Improves the sharpness and clarity of textures viewed at angles, making surfaces like floors, roads, and walls appear crisper. While enhancing visual quality, enabling anisotropic filtering may slightly impact performance, especially on lower-end graphics hardware.",
+                      "translation": "提高以一定角度查看纹理时的锐度和清晰度，使地板、道路和墙壁等表面看起来更清晰。虽然能提升画质，但启用各向异性过滤可能会略微影响性能，尤其是在低端显卡上。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Render Attached Particle",
+                  "attributes": {
+                    "label": {
+                      "source": "Render Particles Attached to other Avatars",
+                      "translation": "渲染附着在其他角色上的粒子"
+                    },
+                    "tool_tip": {
+                      "source": "Enables the rendering of particle effects that are attached to or emitted from other avatars, such as glow effects, particle trails, or avatar-based visual effects. This also includes particles attached to furniture or objects that avatars are sitting on. Disabling this can improve performance in crowded areas but will hide these particle effects from view.",
+                      "translation": "启用渲染附着在其他角色上或从其他角色发出的粒子效果，例如光晕效果、粒子轨迹或基于角色的视觉效果。这还包括附着在角色所坐家具或物体上的粒子。禁用此选项可提高拥挤区域的性能，但会隐藏这些粒子效果。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Anti-aliasing",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Antialiasing_Type",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Selects the type of antialiasing used to smooth jagged edges on objects. FXAA (Fast Approximate Antialiasing) is a fast method with moderate quality. SMAA (Subpixel Morphological Antialiasing) offers better edge smoothing with slightly higher performance cost. Changes to this setting may require a viewer restart to take effect on some hardware.",
+                      "translation": "选择用于平滑物体锯齿边缘的抗锯齿类型。FXAA（快速近似抗锯齿）速度快，画质中等。SMAA（子像素形态抗锯齿）边缘平滑效果更好，但性能开销略高。更改此设置后，在某些硬件上可能需要重启查看器才能生效。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t  Antialiasing Type (Restart)\n\t\t\t\t",
+                      "translation": "抗锯齿类型（需要重启）"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "CB_Antialiasing_Type",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "FSAADisabled",
+                      "attributes": {
+                        "label": {
+                          "source": "Disabled",
+                          "translation": "禁用"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "FXAA",
+                      "attributes": {
+                        "label": {
+                          "source": "FXAA",
+                          "translation": "FXAA"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "SMAA",
+                      "attributes": {
+                        "label": {
+                          "source": "SMAA",
+                          "translation": "SMAA"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Anti-aliasing",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Determines the quality of antialiasing, which smooths the edges of objects. Higher settings reduce jagged edges, providing a cleaner look. On high-end graphics cards, higher values have minimal performance impact. On lower-end systems, higher settings can reduce performance.",
+                      "translation": "决定抗锯齿质量，用于平滑物体边缘。较高的设置可减少锯齿，使画面更干净。在高端显卡上，较高的值对性能影响很小。在低端系统上，较高的设置可能会降低性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tAntialiasing Quality\n\t\t\t\t",
+                      "translation": "抗锯齿质量"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "fsaa",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Low",
+                      "attributes": {
+                        "label": {
+                          "source": "Low",
+                          "translation": "低"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Medium",
+                      "attributes": {
+                        "label": {
+                          "source": "Medium",
+                          "translation": "中"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "High",
+                      "attributes": {
+                        "label": {
+                          "source": "High",
+                          "translation": "高"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Ultra",
+                      "attributes": {
+                        "label": {
+                          "source": "Ultra",
+                          "translation": "超高"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Texture_Bumpiness",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the strength and resolution of normal and bump maps, which add texture detail to surfaces without increasing polygon count. Higher settings enhance surface detail, while lower settings improve performance by reducing visual complexity.",
+                      "translation": "控制法线贴图和凹凸贴图的强度和分辨率，这些贴图可在不增加多边形数量的情况下为表面添加纹理细节。较高的设置可增强表面细节，较低的设置则通过降低视觉复杂度来提高性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tTexture Bumpiness\n\t\t\t\t",
+                      "translation": "纹理凹凸度"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "BumpStrengthSelection",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "0",
+                      "attributes": {
+                        "label": {
+                          "source": "Very fine",
+                          "translation": "极细"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1",
+                      "attributes": {
+                        "label": {
+                          "source": "Finer",
+                          "translation": "较细"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "2",
+                      "attributes": {
+                        "label": {
+                          "source": "Fine",
+                          "translation": "细"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "3",
+                      "attributes": {
+                        "label": {
+                          "source": "Normal",
+                          "translation": "普通"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "4",
+                      "attributes": {
+                        "label": {
+                          "source": "Rough",
+                          "translation": "粗糙"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "5",
+                      "attributes": {
+                        "label": {
+                          "source": "Rougher",
+                          "translation": "较粗糙"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "T_RestrictMaxTexture",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets the maximum resolution for textures displayed in-world. Higher resolutions (like 2048 px) provide sharper, more detailed images but use more video memory, which can affect performance. Lower settings help conserve memory, reducing the chance of blurry textures due to memory limits.",
+                      "translation": "设置世界内显示的纹理最大分辨率。较高的分辨率（如 2048 像素）可提供更清晰、更精细的图像，但会占用更多显存，可能影响性能。较低的设置有助于节省显存，减少因显存限制而导致纹理模糊的情况。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t  Max Texture Resolution\n\t\t\t\t",
+                      "translation": "最大纹理分辨率"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "MaxTextureResolutionSelection",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "512",
+                      "attributes": {
+                        "label": {
+                          "source": "512 px",
+                          "translation": "512 像素"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1024",
+                      "attributes": {
+                        "label": {
+                          "source": "1024 px",
+                          "translation": "1024 像素"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "2048",
+                      "attributes": {
+                        "label": {
+                          "source": "2048 px",
+                          "translation": "2048 像素"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "T_AvatarDisplay",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls how avatars are displayed based on complexity and friendship status. 'Limit by Complexity' restricts rendering of avatars above a certain complexity to improve performance. 'Always Show Friends' ensures friends are fully rendered regardless of their complexity. 'Only Show Friends' renders only your friends, hiding other avatars to optimize performance in crowded areas.",
+                      "translation": "根据复杂度和好友状态控制角色的显示方式。“按复杂度限制”会将复杂度超过一定值的角色限制为不渲染，以提升性能。“始终显示好友”确保好友无论复杂度如何都能完整渲染。“仅显示好友”只渲染好友，隐藏其他角色，以优化拥挤区域的性能。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t  Avatar Display\n\t\t\t\t",
+                      "translation": "角色显示"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "AvatarComplexityModeSelection",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "0",
+                      "attributes": {
+                        "label": {
+                          "source": "Limit by Complexity",
+                          "translation": "按复杂度限制"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "1",
+                      "attributes": {
+                        "label": {
+                          "source": "Always Show Friends",
+                          "translation": "始终显示好友"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "2",
+                      "attributes": {
+                        "label": {
+                          "source": "Only Show Friends",
+                          "translation": "仅显示好友"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "P_Aids",
+          "attributes": {
+            "label": {
+              "source": "Aids",
+              "translation": "辅助功能"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "PT_Aids",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Aids",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tInterface Aids\n\t\t\t\t",
+                      "translation": "界面辅助功能"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Aids_Settings",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "Lights",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Displays wireframe boxes around all light sources in the scene, helping to visualize the placement and range of lights for debugging or scene setup.",
+                      "translation": "显示场景中所有光源周围的线框盒，便于直观查看光源的位置和范围，用于调试或场景设置。"
+                    },
+                    "label": {
+                      "source": "Show Bounding Boxes for All Lights in Scene",
+                      "translation": "显示场景中所有光源的边界框"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Show Light Radius for Selection",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Displays the effective radius of selected light sources, allowing you to see how far the light reaches in the scene. Useful for fine-tuning lighting setups.",
+                      "translation": "显示所选光源的有效半径，便于查看光照在场景中能到达多远。适合精细调整照明设置。"
+                    },
+                    "label": {
+                      "source": "Show Light Radius for Selected Light(s)",
+                      "translation": "显示所选光源的光照半径"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Bounding Boxes",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Enables wireframe bounding boxes around all objects in the scene. This aids in identifying object boundaries for alignment, scaling, or troubleshooting rendering issues.",
+                      "translation": "为场景中所有对象启用线框边界框，便于识别对象边界，用于对齐、缩放或排查渲染问题。"
+                    },
+                    "label": {
+                      "source": "Show Bounding Boxes for Objects in Scene",
+                      "translation": "显示场景中对象的边界框"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Statistics Bar",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Displays real-time performance statistics, including frame rate (FPS), network data, and rendering metrics. Useful for monitoring viewer performance and identifying bottlenecks.",
+                      "translation": "显示实时性能统计，包括帧率（FPS）、网络数据和渲染指标。用于监控查看器性能并识别瓶颈。"
+                    },
+                    "label": {
+                      "source": "Show the Statistics Bar",
+                      "translation": "显示统计信息栏"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Camera",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Displays detailed information about the camera's position, orientation, and movement in the scene. Useful for precise camera work in photography, machinima, or building.",
+                      "translation": "显示相机在场景中的位置、方向和移动的详细信息。适用于摄影、影片制作或搭建中的精确相机操作。"
+                    },
+                    "label": {
+                      "source": "Show Detailed Camera Position Data",
+                      "translation": "显示详细的相机位置数据"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Texture Console",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Opens the texture console, showing real-time information on how textures are loaded, including their sizes, load times, and memory usage. Helps diagnose texture-related performance issues.",
+                      "translation": "打开纹理控制台，显示纹理加载的实时信息，包括大小、加载时间和内存占用。有助于诊断与纹理相关的性能问题。"
+                    },
+                    "label": {
+                      "source": "Show Detailed Texture Loading Information",
+                      "translation": "显示详细的纹理加载信息"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Show Color Under Cursor",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Displays the RGB (Red, Green, Blue) and intensity (I) color values of the pixel directly under your cursor. Useful for color matching, design work, or debugging lighting issues.",
+                      "translation": "显示光标下像素的 RGB（红、绿、蓝）和强度（I）颜色值。用于颜色匹配、设计工作或排查照明问题。"
+                    },
+                    "label": {
+                      "source": "Show RGB-I Color Values Under Cursor",
+                      "translation": "显示光标下的 RGB-I 颜色值"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Highlight Transparent",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Highlights transparent objects in red, making them easier to identify. This is especially helpful for locating invisible prims or hidden objects when building or troubleshooting scenes.",
+                      "translation": "以红色高亮显示透明对象，便于识别。在搭建或排查场景问题时，有助于定位不可见的基本体或隐藏对象。"
+                    },
+                    "label": {
+                      "source": "Highlight Transparent Objects in Red",
+                      "translation": "以红色高亮显示透明对象"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Wireframe",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Renders the entire scene in wireframe mode, displaying the underlying geometry of objects without textures or shading. Useful for analyzing object structure, LOD (level of detail), and mesh topology.",
+                      "translation": "以线框模式渲染整个场景，只显示对象的底层几何结构，不显示纹理或阴影。用于分析对象结构、细节级别（LOD）和网格拓扑。"
+                    },
+                    "label": {
+                      "source": "Show the Scene as Wireframe",
+                      "translation": "以线框模式显示场景"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Show HUD Attachments",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Displays all HUD (Heads-Up Display) attachments currently worn by your avatar. Disabling this hides HUDs, which can be useful for reducing screen clutter or improving performance.",
+                      "translation": "显示角色当前佩戴的所有 HUD（抬头显示）附件。禁用此选项会隐藏 HUD，有助于减少屏幕杂乱或提升性能。"
+                    },
+                    "label": {
+                      "source": "Show the HUD attached to your Avatar",
+                      "translation": "显示角色佩戴的 HUD"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Slow Motion Animations",
+                  "attributes": {
+                    "label": {
+                      "source": "Slow-mo Animation - Your Avatar & Viewer",
+                      "translation": "慢动作动画 - 你的角色和查看器 &"
+                    },
+                    "tool_tip": {
+                      "source": "Slows down avatar animations in your viewer, allowing you to observe movement in detail. This setting does not affect how others see your avatar.",
+                      "translation": "减慢查看器中角色动画的速度，便于仔细观察动作。此设置不会影响其他人看到的你的角色。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Rebake Texture",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Forces the viewer to rebake or refresh your avatar's appearance textures. This can fix issues like blurry skins, clothing not loading properly, or other texture-related problems.",
+                      "translation": "强制查看器重新烘焙或刷新角色的外观纹理。可修复皮肤模糊、衣物加载异常等纹理相关问题。"
+                    },
+                    "label": {
+                      "source": "Force Appearance Update (Rebake)",
+                      "translation": "强制外观更新（重新烘焙）"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Set Window Size...",
+                  "attributes": {
+                    "label": {
+                      "source": "Set Window Viewer Size...",
+                      "translation": "设置查看器窗口大小..."
+                    },
+                    "tool_tip": {
+                      "source": "Opens a dialog to set the exact dimensions of your viewer window. Useful for creating screenshots at specific resolutions or for matching window size requirements in machinima.",
+                      "translation": "打开对话框，设置查看器窗口的精确尺寸。可用于按特定分辨率拍摄截图，或在影片制作中匹配窗口尺寸要求。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Debug Settings",
+                  "attributes": {
+                    "label": {
+                      "source": "Show Debug Settings Menu",
+                      "translation": "显示调试设置菜单"
+                    },
+                    "tool_tip": {
+                      "source": "Opens the debug settings menu, allowing access to advanced viewer settings not available in the standard preferences. Use with caution, as changes can affect performance and stability.",
+                      "translation": "打开调试设置菜单，可访问标准首选项中不可用的高级查看器设置。请谨慎使用，更改可能影响性能和稳定性。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Quick_Stats",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Quick_Stats",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Displays real-time system performance statistics to help you gauge the viewer's efficiency. You can expand or collapse individual metrics by clicking their labels.",
+                      "translation": "显示实时系统性能统计，帮助你评估查看器的效率。点击各项指标的标签可展开或折叠。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tQuick Stats\n\t\t\t\t",
+                      "translation": "快速统计"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "scroll_container",
+              "name": "statistics_scroll",
+              "children": [
+                {
+                  "tag": "container_view",
+                  "name": "statistics_view",
+                  "children": [
+                    {
+                      "tag": "stat_view",
+                      "name": "basic",
+                      "children": [
+                        {
+                          "tag": "stat_bar",
+                          "name": "fps",
+                          "attributes": {
+                            "label": {
+                              "source": "Frames Per Second",
+                              "translation": "帧率"
+                            },
+                            "unit_label": {
+                              "source": "fps",
+                              "translation": "fps"
+                            },
+                            "tool_tip": {
+                              "source": "Shows how many times per second the screen is refreshed. Higher FPS indicates smoother performance. Typical rates are 12-15 FPS for basic animations, 24 FPS for movies, and 25-30 FPS for television.",
+                              "translation": "显示屏幕每秒刷新次数。帧率越高，画面越流畅。基本动画通常为 12-15 FPS，电影为 24 FPS，电视为 25-30 FPS。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "bandwidth",
+                          "attributes": {
+                            "label": {
+                              "source": "Bandwidth",
+                              "translation": "带宽"
+                            },
+                            "tool_tip": {
+                              "source": "Displays the current data transfer rate between your computer and the virtual world. Higher values indicate active data flow. A consistent 0 Kbps may signal a partial disconnection.",
+                              "translation": "显示计算机与虚拟世界之间的当前数据传输速率。数值较高表示数据流活跃。持续为 0 Kbps 可能表示部分断开连接。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "ktrisframe",
+                          "attributes": {
+                            "label": {
+                              "source": "KTris Drawn per Frame",
+                              "translation": "每帧绘制的千三角形"
+                            },
+                            "unit_label": {
+                              "source": "/fr",
+                              "translation": "/帧"
+                            },
+                            "tool_tip": {
+                              "source": "Represents the number of triangles (the basic 3D building block) drawn per frame. A higher count suggests more detailed 3D models are being rendered.",
+                              "translation": "表示每帧绘制的三角形（基本 3D 构建单元）数量。数量越高，说明渲染的 3D 模型越精细。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "ktrissec",
+                          "attributes": {
+                            "label": {
+                              "source": "KTris Drawn per Sec",
+                              "translation": "每秒绘制的千三角形"
+                            },
+                            "unit_label": {
+                              "source": "/sec",
+                              "translation": "/秒"
+                            },
+                            "tool_tip": {
+                              "source": "Indicates the total number of triangles drawn every second. This helps measure the overall complexity of the scene being rendered.",
+                              "translation": "表示每秒绘制的三角形总数，有助于衡量所渲染场景的整体复杂度。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "objs",
+                          "attributes": {
+                            "label": {
+                              "source": "Total Objects",
+                              "translation": "对象总数"
+                            },
+                            "tool_tip": {
+                              "source": "Shows the total number of objects currently visible in the scene, including avatars, prims, terrain patches, and other entities.",
+                              "translation": "显示当前场景中可见的对象总数，包括角色、基础体、地形块及其他实体。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "newobjs",
+                          "attributes": {
+                            "label": {
+                              "source": "New Objects",
+                              "translation": "新对象"
+                            },
+                            "unit_label": {
+                              "source": "/sec",
+                              "translation": "/秒"
+                            },
+                            "tool_tip": {
+                              "source": "Displays how many new objects are being loaded into the scene per second, reflecting asset streaming activity.",
+                              "translation": "显示每秒加载到场景中的新对象数量，反映资源流式传输活动。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "numimagesstat",
+                          "attributes": {
+                            "label": {
+                              "source": "Texture Count",
+                              "translation": "纹理数量"
+                            },
+                            "tool_tip": {
+                              "source": "Indicates the total number of unique textures currently loaded in the viewer, which impacts video memory usage.",
+                              "translation": "表示查看器中当前加载的不同纹理会总数，这会影响显存使用。"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "P_Cam",
+          "attributes": {
+            "label": {
+              "source": "Cam",
+              "translation": "相机"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "PT_Cam",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Cam",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\t3D Mouse (Joystick) Settings\n\t\t\t\t",
+                      "translation": "3D 鼠标（操纵杆）设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Cam_Settings",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_LR_Axis",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity for horizontal camera movement. Lower values allow for finer control, while higher values increase movement speed.",
+                      "translation": "调整相机水平移动的灵敏度。较低的值可实现更精细的控制，较高的值会提高移动速度。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tLeft/Right\n\t\t\t\t",
+                      "translation": "左/右"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_LR_Axis",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_UD_Axis",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity for vertical camera movement. Reducing this setting improves precision for small adjustments.",
+                      "translation": "调整相机垂直移动的灵敏度。降低此设置可提高小幅调整的精确度。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tUp/Down\n\t\t\t\t",
+                      "translation": "上/下"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_UD_Axis",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_IO_Axis",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the sensitivity of forward and backward camera movement, similar to dollying in and out in real-world cinematography. This moves the entire camera closer to or farther from the subject, changing perspective rather than adjusting the Field of View (FOV) like a zoom would. Lower values provide more precise control for smooth, gradual dolly movements, while higher values increase movement speed for quicker adjustments.",
+                      "translation": "控制相机前后移动的灵敏度，类似于现实世界摄影中的推拉镜头。这会让整个相机靠近或远离被摄主体，从而改变透视，而不是像变焦那样调整视场角（FOV）。较低的值可实现更精确的控制，便于平滑、渐进地推拉；较高的值会提高移动速度，便于快速调整。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tIn/Out\n\t\t\t\t",
+                      "translation": "前/后"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_IO_Axis",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Tilt",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the responsiveness of the pitch (tilting up and down) movement. Reducing this setting makes camera tilting more gradual.",
+                      "translation": "调整俯仰（上下倾斜）移动的响应速度。降低此设置会使相机倾斜更平缓。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tPitch\n\t\t\t\t",
+                      "translation": "俯仰"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Tilt",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Spin",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Modifies the sensitivity for yaw (rotational movement left and right). Lower settings slow rotation, useful for precise framing.",
+                      "translation": "修改偏航（左右旋转移动）的灵敏度。较低的设置会减慢旋转速度，适合精确构图。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tYaw\n\t\t\t\t",
+                      "translation": "偏航"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Spin",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Roll",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity of the roll movement, which tilts the camera sideways, similar to rotating your head left or right. Lower values provide finer control for precise adjustments, while higher values make the roll more responsive. Note: This setting will not have any effect if 'Enable Auto Leveling' is enabled, as auto leveling keeps the camera horizon perfectly level, preventing any roll movement.",
+                      "translation": "调整滚转移动的灵敏度，滚转会使相机侧向倾斜，类似于将头向左右偏转。较低的值可实现更精细的控制，便于精确调整；较高的值会使滚转响应更快。注意：如果启用了“启用自动水平校正”，此设置将不起作用，因为自动水平校正会让相机保持完全水平，阻止任何滚转移动。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tRoll\n\t\t\t\t",
+                      "translation": "滚转"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Roll",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Zoom_Speed",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the method for zooming in and out by adjusting the camera’s focal length or vertical Field of View (FOV), similar to changing the lens on a real camera. This affects how much of the scene is visible and how 'zoomed in' the view appears. To activate zoom functionality, set the Zoom Axis Mapping to '4'. This setting does not affect the smoothness of the zoom but rather determines the range of FOV adjustment, allowing for precise control over the camera’s zoom level.",
+                      "translation": "控制通过调整相机焦距或垂直视场角（FOV）来缩放视野的方式，类似于更换真实相机的镜头。这会影响场景的可见范围以及视图的“拉近”程度。要启用缩放功能，请将缩放轴映射设为“4”。此设置不影响缩放的平滑度，而是决定 FOV 的调整范围，便于精确控制相机的缩放级别。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tZoom\n\t\t\t\t",
+                      "translation": "缩放"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Zoom_Speed",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Feathering",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls the fluidity of camera movements. Moving the slider to the right makes the camera rigid and responsive to joystick input. Moving it left makes the camera behave more like it has inertia, ideal for cinematic fly-by shots.",
+                      "translation": "控制相机移动的流畅度。滑块向右移动会使相机更刚性，直接响应操纵杆输入；向左移动会使相机更像带有惯性，适合电影式飞掠镜头。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tFeathering\n\t\t\t\t",
+                      "translation": "缓动"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Feathering",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Axis_Mapping",
+              "children": [
+                {
+                  "tag": "spinner",
+                  "name": "JoystickAxis6",
+                  "attributes": {
+                    "label": {
+                      "source": "Zoom Axis Mapping",
+                      "translation": "缩放轴映射"
+                    },
+                    "tool_tip": {
+                      "source": "Determines which joystick or mouse axis controls the zoom function. Set this to '4' to enable zoom via the joystick.",
+                      "translation": "确定由哪个操纵杆或鼠标轴控制缩放功能。将其设为“4”可启用操纵杆缩放。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "enable_joystick",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable 3D Mouse",
+                      "translation": "启用 3D 鼠标"
+                    },
+                    "tool_tip": {
+                      "source": "Enables or disables joystick/3D mouse support for controlling the camera.",
+                      "translation": "启用或禁用用于控制相机的操纵杆/3D 鼠标支持。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CB_ZoomDirect",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Zoom Control (See Tool Tip!)",
+                      "translation": "启用缩放控制（见工具提示！）"
+                    },
+                    "tool_tip": {
+                      "source": "Activates zoom control with the 3D mouse. Ensure the 'Zoom Axis Mapping' is set to '4' for proper functionality.",
+                      "translation": "使用 3D 鼠标启用缩放控制。请确保“缩放轴映射”设为“4”以正常工作。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CB_AutoLeveling",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Auto Leveling (Prevents Camera Roll)",
+                      "translation": "启用自动校平（防止相机倾斜）"
+                    },
+                    "tool_tip": {
+                      "source": "Keeps the camera level, preventing unintended roll. This is useful for maintaining a stable horizon while moving.",
+                      "translation": "保持相机水平，防止意外倾斜。适合在移动时保持地平线稳定。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CB_Move_Avatar",
+                  "attributes": {
+                    "label": {
+                      "source": "Use 3D Mouse to move the avatar",
+                      "translation": "使用 3D 鼠标移动角色"
+                    },
+                    "tool_tip": {
+                      "source": "Allows the 3D mouse to control avatar movement instead of just the camera.",
+                      "translation": "允许 3D 鼠标移动角色，而不仅仅是控制相机。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CB_Move_Objects",
+                  "attributes": {
+                    "label": {
+                      "source": "Use 3D Mouse to move objects (building)",
+                      "translation": "使用 3D 鼠标移动物体（建造）"
+                    },
+                    "tool_tip": {
+                      "source": "Enables the 3D mouse for object manipulation during building and editing.",
+                      "translation": "启用 3D 鼠标，用于建造和编辑时操控物体。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CAM_Show_FOV",
+                  "attributes": {
+                    "label": {
+                      "source": "Show the Current FOV of Viewer Screen",
+                      "translation": "显示查看器屏幕当前 FOV"
+                    },
+                    "tool_tip": {
+                      "source": "Displays the current vertical field of view (FOV) overlay. Adjust the FOV using the zoom slider.",
+                      "translation": "显示当前垂直视场（FOV）叠加层。使用缩放滑块调整 FOV。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "Camera",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Displays detailed information about the camera’s position, orientation, and movement. Useful for photography, machinima, or precise editing.",
+                      "translation": "显示相机位置、朝向和移动的详细信息。适用于摄影、动画制作或精确编辑。"
+                    },
+                    "label": {
+                      "source": "Show Detailed Camera Position Data",
+                      "translation": "显示详细的相机位置数据"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Viewer_Cam_Menu",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "PT_Viewer_Cam_Menu",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tViewer Camera Menu Settings\n\t\t\t\t",
+                      "translation": "查看器相机菜单设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Viewer_Cam_Menu_Settings",
+              "children": [
+                {
+                  "tag": "tab_container",
+                  "name": "TC_Viewer_Cam_Menu_Settings",
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "CamMov",
+                      "attributes": {
+                        "label": {
+                          "source": "Camera Movement",
+                          "translation": "相机移动"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "panel",
+                          "name": "P_Cam2",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "T_Zoom2",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "In real world terms this is a Zoom feature. This will change the field of view in your viewer window. It is the same as hitting Ctrl + 0 or Ctrl+8. NOTE: This will not function if you have flycam enabled (3D SpaceNavigator).",
+                                  "translation": "实际上这是一个缩放功能，会改变查看器窗口中的视场。作用等同于按 Ctrl + 0 或 Ctrl+8。注意：启用飞行相机（3D SpaceNavigator）时此功能不可用。"
+                                }
+                              },
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tView angle\n\t\t\t\t\t\t\t",
+                                  "translation": "视角"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "Reset_Zoom2",
+                              "attributes": {
+                                "label": {
+                                  "source": "D",
+                                  "translation": "D"
+                                },
+                                "tool_tip": {
+                                  "source": "Reset to the default value.",
+                                  "translation": "重置为默认值。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text",
+                              "name": "T_Zoom_Speed2",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Controls how fast/slow the camera will zoom in and out. Higher values produce slower and smoother zoom.",
+                                  "translation": "控制相机放大和缩小的速度。数值越高，缩放越慢、越平滑。"
+                                }
+                              },
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tZoom Speed\n\t\t\t\t\t\t\t",
+                                  "translation": "缩放速度"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "Reset_Zoom_Speed2",
+                              "attributes": {
+                                "label": {
+                                  "source": "D",
+                                  "translation": "D"
+                                },
+                                "tool_tip": {
+                                  "source": "Reset to the default value.",
+                                  "translation": "重置为默认值。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text",
+                              "name": "T_Camera_Lag",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Amount camera lags behind avatar motion (0 = none, 30 = avatar velocity).",
+                                  "translation": "设置相机跟随角色移动的延迟程度（0 = 无延迟，30 = 角色速度）。"
+                                }
+                              },
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tCamera Lag\n\t\t\t\t\t\t\t",
+                                  "translation": "相机延迟"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "Reset_Camera_Lag",
+                              "attributes": {
+                                "label": {
+                                  "source": "D",
+                                  "translation": "D"
+                                },
+                                "tool_tip": {
+                                  "source": "Reset to the default value.",
+                                  "translation": "重置为默认值。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text",
+                              "name": "T_Camera_Offset",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Controls how far the camera is offset/distance from the default point of view.",
+                                  "translation": "控制相机偏离默认视角的距离。"
+                                }
+                              },
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tCamera Offset\n\t\t\t\t\t\t\t",
+                                  "translation": "相机偏移"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "Reset_Camera_Offset",
+                              "attributes": {
+                                "label": {
+                                  "source": "D",
+                                  "translation": "D"
+                                },
+                                "tool_tip": {
+                                  "source": "Reset to the default value.",
+                                  "translation": "重置为默认值。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text",
+                              "name": "T_Cam_Smoothing",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Controls how smoothly the camera starts and stops. Higher values produce smoother (and somewhat slower) movement.",
+                                  "translation": "控制相机启动和停止移动的平滑度。数值越高，移动越平滑（也稍慢）。"
+                                }
+                              },
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tCam. Smoothing\n\t\t\t\t\t\t\t",
+                                  "translation": "相机平滑"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "Reset_Cam_Smoothing",
+                              "attributes": {
+                                "label": {
+                                  "source": "D",
+                                  "translation": "D"
+                                },
+                                "tool_tip": {
+                                  "source": "Reset to the default value.",
+                                  "translation": "重置为默认值。"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "P_Mouse",
+                      "attributes": {
+                        "label": {
+                          "source": "Mouse",
+                          "translation": "鼠标"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "panel",
+                          "name": "P_Mouse_Settings",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "T_Mouse_Sens",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Controls responsiveness of mouse when in mouselook mode.",
+                                  "translation": "控制鼠标视角模式下鼠标的响应速度。"
+                                }
+                              },
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tMouse Sensitivity\n\t\t\t\t\t\t\t",
+                                  "translation": "鼠标灵敏度"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "Reset_Mouse_Sens",
+                              "attributes": {
+                                "label": {
+                                  "source": "D",
+                                  "translation": "D"
+                                },
+                                "tool_tip": {
+                                  "source": "Reset to the default value.",
+                                  "translation": "重置为默认值。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "check_box",
+                              "name": "first_person_avatar_visible",
+                              "attributes": {
+                                "label": {
+                                  "source": "Display avatar & attachments in mouselook",
+                                  "translation": "在鼠标视角模式下显示角色 & 的附件"
+                                },
+                                "tool_tip": {
+                                  "source": "Displays avatar and attachments below neck while in mouselook. Default is OFF.",
+                                  "translation": "在鼠标视角模式下显示颈部以下的角色和附件。默认关闭。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "check_box",
+                              "name": "MouseSmooth",
+                              "attributes": {
+                                "label": {
+                                  "source": "Smooth Mouselook Movements",
+                                  "translation": "平滑鼠标视角移动"
+                                },
+                                "tool_tip": {
+                                  "source": "Smooths out motion of mouse when in mouselook mode.",
+                                  "translation": "在鼠标视角模式下平滑鼠标的移动。"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "P_Misc",
+                      "attributes": {
+                        "label": {
+                          "source": "Misc Settings",
+                          "translation": "其他设置"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "panel",
+                          "name": "P_Misc_Settings",
+                          "children": [
+                            {
+                              "tag": "check_box",
+                              "name": "clickonavatarkeepscamera",
+                              "attributes": {
+                                "label": {
+                                  "source": "Clicking your avatar keeps camera position",
+                                  "translation": "点击自己的角色时保持相机位置"
+                                },
+                                "tool_tip": {
+                                  "source": "Normally, clicking on your avatar resets the camera position. This option removes this behavior.",
+                                  "translation": "通常情况下，点击自己的角色会重置相机位置。启用此选项可取消该行为。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "check_box",
+                              "name": "FSResetCameraOnTP",
+                              "attributes": {
+                                "label": {
+                                  "source": "Reset camera position after teleport",
+                                  "translation": "传送后重置相机位置"
+                                },
+                                "tool_tip": {
+                                  "source": "Normally, the camera position gets reset when teleporting (within a region). This option prevents this behavior.",
+                                  "translation": "通常情况下，传送（同一区域内）会重置相机位置。启用此选项可取消该行为。"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "check_box",
+                              "name": "ignorecameraconstraints",
+                              "attributes": {
+                                "label": {
+                                  "source": "Allow the camera to move w/o constraints",
+                                  "translation": "允许相机不受约束移动"
+                                },
+                                "tool_tip": {
+                                  "source": "Ignores the 'push' the simulator applies to your camera to keep it out of objects. REQUIRES RESTART!",
+                                  "translation": "忽略模拟器为防止相机进入物体而施加的“推力”。需要重启才能生效！"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "check_box",
+                              "name": "resetcamerapositiononmovement",
+                              "attributes": {
+                                "label": {
+                                  "source": "Reset camera position on avatar movement",
+                                  "translation": "角色移动时重置相机位置"
+                                },
+                                "tool_tip": {
+                                  "source": "Resets the camera to its default position when you move the avatar",
+                                  "translation": "移动角色时，将相机重置到默认位置。"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

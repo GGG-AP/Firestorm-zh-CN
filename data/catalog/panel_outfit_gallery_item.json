@@ -1,0 +1,42 @@
+{
+  "tag": "panel",
+  "name": "gallery_item_panel",
+  "children": [
+    {
+      "tag": "string",
+      "name": "worn_string",
+      "body": [
+        {
+          "source": "\n    (worn)\n  ",
+          "translation": "（已穿戴）"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "text_bg_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "outfit_name",
+          "body": [
+            {
+              "source": "\n      Summer hipster, Pierce Pierce Pierce Pierce\n    ",
+              "translation": "Summer hipster, Pierce Pierce Pierce Pierce"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "outfit_worn_text",
+          "body": [
+            {
+              "source": "\n      (worn)\n    ",
+              "translation": "（已穿戴）"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

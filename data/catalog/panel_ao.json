@@ -1,0 +1,402 @@
+{
+  "tag": "panel",
+  "name": "animation_overrider_outer_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "animation_overrider_panel",
+      "children": [
+        {
+          "tag": "combo_box",
+          "name": "ao_set_selection_combo",
+          "attributes": {
+            "tool_tip": {
+              "source": "Select animation set to edit.",
+              "translation": "选择要编辑的动画集。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "ao_activate",
+          "attributes": {
+            "tool_tip": {
+              "source": "Activate this animation set now.",
+              "translation": "立即启用此动画集。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "ao_default",
+          "attributes": {
+            "label": {
+              "source": "Default",
+              "translation": "默认"
+            },
+            "tool_tip": {
+              "source": "Make this animation set the default set that plays when you log in. If no animation set is the default, use the animation set from last session.",
+              "translation": "将此动画集设为登录时默认播放的动画集。如果没有默认动画集，则使用上次会话的动画集。"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "ao_add",
+          "attributes": {
+            "tool_tip": {
+              "source": "Create a new animation set.",
+              "translation": "新建动画集。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "ao_remove",
+          "attributes": {
+            "tool_tip": {
+              "source": "Remove this animation set.",
+              "translation": "移除该动画集。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "ao_sit_override",
+          "attributes": {
+            "label": {
+              "source": "Override Sits",
+              "translation": "覆盖坐姿"
+            },
+            "tool_tip": {
+              "source": "Check this if you want sit animation overrides.",
+              "translation": "勾选此项以启用坐姿动画覆盖。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "ao_smart",
+          "attributes": {
+            "label": {
+              "source": "Be smart",
+              "translation": "智能模式"
+            },
+            "tool_tip": {
+              "source": "Smart mode tries to determine if the sit override would clash with the object's own animation and disables the overrider temporarily.",
+              "translation": "智能模式会尝试判断坐姿覆盖是否与物体自带动画冲突，并临时停用覆盖。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "ao_disable_stands_in_mouselook",
+          "attributes": {
+            "label": {
+              "source": "Disable Stands in Mouselook",
+              "translation": "第一人称视角下禁用站立动画"
+            },
+            "tool_tip": {
+              "source": "If you need to preserve your custom stand animation in mouselook, check this box.",
+              "translation": "如需在第一人称视角下保留自定义站立动画，请勾选此项。"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "ao_state_selection_combo",
+          "attributes": {
+            "tool_tip": {
+              "source": "Select animation state to edit.",
+              "translation": "选择要编辑的动画状态。"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "ao_animation_move_trash_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "ao_move_up",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Move the selected animation or animation group up in the list.",
+                  "translation": "将选中的动画或动画组在列表中上移。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ao_move_down",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Move the selected animation or animation group down in the list.",
+                  "translation": "将选中的动画或动画组在列表中下移。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ao_rename",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Rename the selected animation group.",
+                  "translation": "重命名选中的动画组。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ao_trash",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Remove the selected animation from the list.",
+                  "translation": "从列表中移除选中的动画。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "ao_track_selection_combo",
+          "attributes": {
+            "tool_tip": {
+              "source": "Select which animation track of this state to show. The main list plays as usual, additional tracks play and cycle independently alongside it, for example a tail wag next to all walking animations.",
+              "translation": "选择此状态要显示的动画轨道。主列表照常播放，附加轨道会在其旁独立播放并循环，例如在所有行走动画中同时播放摇尾巴动画。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "ao_track_add",
+          "attributes": {
+            "tool_tip": {
+              "source": "Add a new independent animation track to this state.",
+              "translation": "为此状态添加新的独立动画轨道。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "ao_cycle",
+          "attributes": {
+            "label": {
+              "source": "Cycle",
+              "translation": "循环"
+            },
+            "tool_tip": {
+              "source": "Play a different animation from the list every time the animation state is called.",
+              "translation": "每次触发动画状态时，播放列表中的下一个动画。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "ao_randomize",
+          "attributes": {
+            "label": {
+              "source": "Randomize order",
+              "translation": "随机顺序"
+            },
+            "tool_tip": {
+              "source": "Randomize order of animations in cycle mode.",
+              "translation": "在循环模式下随机排列动画顺序。"
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "ao_cycle_time",
+          "attributes": {
+            "tool_tip": {
+              "source": "Time before switching to the next animation in the list. Set this to 0 to disable automatic animation cycling.",
+              "translation": "切换到列表中下一个动画前的等待时间。设为 0 可禁用自动循环动画。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "ao_reload",
+          "attributes": {
+            "label": {
+              "source": "Reload",
+              "translation": "重新载入"
+            },
+            "tool_tip": {
+              "source": "Reload animation overrider configuration.",
+              "translation": "重新载入动画覆盖器配置。"
+            }
+          }
+        },
+        {
+          "tag": "layout_stack",
+          "name": "next_previous_buttons_stack",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "next_previous_buttons_stack_left",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "ao_previous",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Switch to previous animation of the current state.",
+                      "translation": "切换到当前状态的上一个动画。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "next_previous_buttons_stack_right",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "ao_next",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Switch to next animation of the current state.",
+                      "translation": "切换到当前状态的下一个动画。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "ao_less",
+          "attributes": {
+            "tool_tip": {
+              "source": "Show small Animation Overrider interface.",
+              "translation": "显示简化的动画覆盖器界面。"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "ao_drop_zone_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "ao_drop_zone_add_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tDrop here to add\n\t\t\t",
+                  "translation": "拖放到此处以添加"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ao_drop_zone_group_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tDrop on existing to group\n\t\t\t",
+                  "translation": "拖放到现有项上以建立分组"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "ao_reload_cover",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "ao_reload_text_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "reload_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tReloading Config\n\t\t\t",
+                  "translation": "重新载入配置"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "wait_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tPlease Wait\n\t\t\t",
+                  "translation": "请稍候"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "animation_overrider_panel_small",
+      "children": [
+        {
+          "tag": "combo_box",
+          "name": "ao_set_selection_combo_small",
+          "attributes": {
+            "tool_tip": {
+              "source": "Select animation set to edit.",
+              "translation": "选择要编辑的动画集。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "ao_more",
+          "attributes": {
+            "tool_tip": {
+              "source": "Show full interface for configuration.",
+              "translation": "显示完整的配置界面。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "ao_previous_small",
+          "attributes": {
+            "tool_tip": {
+              "source": "Switch to previous animation of the current state.",
+              "translation": "切换到当前状态的上一个动画。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "ao_next_small",
+          "attributes": {
+            "tool_tip": {
+              "source": "Switch to next animation of the current state.",
+              "translation": "切换到当前状态的下一个动画。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "ao_sit_override_small",
+          "attributes": {
+            "label": {
+              "source": "Sits",
+              "translation": "坐姿"
+            },
+            "tool_tip": {
+              "source": "Check this if you want sit animation overrides.",
+              "translation": "勾选后启用坐姿动画覆盖。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

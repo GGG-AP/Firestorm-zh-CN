@@ -1,0 +1,1090 @@
+{
+  "tag": "panel",
+  "name": "move_panel",
+  "attributes": {
+    "label": {
+      "source": "Move",
+      "translation": "移动"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Move and View",
+          "translation": "移动与视图"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "tab-view",
+          "attributes": {
+            "label": {
+              "source": "View",
+              "translation": "视图"
+            }
+          },
+          "children": [
+            {
+              "tag": "slider",
+              "name": "camera_fov",
+              "attributes": {
+                "label": {
+                  "source": "View angle",
+                  "translation": "视野角度"
+                },
+                "tool_tip": {
+                  "source": "In real world terms this is a Zoom feature. This will change the field of view in your viewer window. It is the same as hitting Ctrl + 0 or Ctrl+8. NOTE: This will not function if you have flycam enabled (3D SpaceNavigator).",
+                  "translation": "在现实生活中，这是一项缩放功能。它将改变查看器窗口中的视野角度。效果与按下 Ctrl + 0 或 Ctrl+8 相同。注意：如果启用了 flycam（3D SpaceNavigator），此功能将不可用。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_CameraAngle",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default value.",
+                  "translation": "重置为默认值。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "camera_offset_scale",
+              "attributes": {
+                "label": {
+                  "source": "Distance",
+                  "translation": "距离"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_CameraOffsetScale",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default value.",
+                  "translation": "重置为默认值。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "camera_transition_time",
+              "attributes": {
+                "label": {
+                  "source": "Transition Time",
+                  "translation": "过渡时间"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_ZoomTime",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default value.",
+                  "translation": "重置为默认值。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "camera_position_smoothing",
+              "attributes": {
+                "label": {
+                  "source": "Smoothing",
+                  "translation": "平滑度"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Def_CameraPositionSmoothing",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default value.",
+                  "translation": "重置为默认值。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "DisableCameraConstraints",
+              "attributes": {
+                "label": {
+                  "source": "Disable camera constraints",
+                  "translation": "禁用相机限制"
+                },
+                "tool_tip": {
+                  "source": "Set this to move your camera beyond its normal bounds and below land level. If you are not good at moving the camera, more of your shots may be at bad angles.",
+                  "translation": "选中后可将相机移至常规范围之外以及地面以下。若不擅长操作相机，拍摄画面可能更容易出现不良角度。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableMouseWheelCameraZoom",
+              "attributes": {
+                "label": {
+                  "source": "Don't use the mouse wheel to control zoom level of the camera",
+                  "translation": "不使用鼠标滚轮控制相机缩放"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "heading2",
+              "body": [
+                {
+                  "source": "\n         Automatically pose avatar during (select one or more):\n        ",
+                  "translation": "自动调整角色姿势的条件（可多选）："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "edit_camera_movement",
+              "attributes": {
+                "label": {
+                  "source": "Build/Edit",
+                  "translation": "建造/编辑"
+                },
+                "tool_tip": {
+                  "source": "Use automatic camera positioning when entering and exiting edit mode",
+                  "translation": "进入和退出编辑模式时自动调整相机位置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "appearance_camera_movement",
+              "attributes": {
+                "label": {
+                  "source": "Appearance",
+                  "translation": "修改外观"
+                },
+                "tool_tip": {
+                  "source": "Use automatic camera positioning while in edit mode",
+                  "translation": "在修改外观时自动调整相机位置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAppearanceShowHints",
+              "attributes": {
+                "label": {
+                  "source": "Show Visual Hints",
+                  "translation": "显示视觉提示"
+                },
+                "tool_tip": {
+                  "source": "Enable or disable the visual hints showing the avatar parts being modified.",
+                  "translation": "启用或禁用显示正在修改的角色部位的视觉提示。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "clickonavatarkeepscamera",
+              "attributes": {
+                "label": {
+                  "source": "Clicking your avatar keeps camera position",
+                  "translation": "点击自己的角色时保持相机位置"
+                },
+                "tool_tip": {
+                  "source": "Normally, clicking on your avatar resets the camera position. This option removes this behavior.",
+                  "translation": "通常，点击自己的角色会重置相机位置。启用此选项可取消该行为。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSResetCameraOnTP",
+              "attributes": {
+                "label": {
+                  "source": "Reset camera position after teleport (within a region)",
+                  "translation": "在区域内传送后重置相机位置"
+                },
+                "tool_tip": {
+                  "source": "Normally, the camera position gets reset when teleporting. This option prevents this behavior.",
+                  "translation": "通常，传送时会重置相机位置。启用此选项可取消该行为。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSResetCameraOnMovement",
+              "attributes": {
+                "label": {
+                  "source": "Reset camera position on avatar movement",
+                  "translation": "角色移动时重置相机位置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "resetviewturnsavatar",
+              "attributes": {
+                "label": {
+                  "source": "Turn avatar towards camera direction on reset view",
+                  "translation": "重置视角时将角色转向相机方向"
+                },
+                "tool_tip": {
+                  "source": "This option keeps the camera direction and turns the avatar when Reset View is selected (hit ESC key).",
+                  "translation": "选择“重置视角”（按 ESC 键）时，保持相机方向不变，并将角色转向相机方向。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ignorecameraconstraints",
+              "attributes": {
+                "label": {
+                  "source": "Allow the camera to move without constraints through prims",
+                  "translation": "允许相机不受限制地穿过图元"
+                },
+                "tool_tip": {
+                  "source": "Ignores the 'push' the simulator applies to your camera to keep it out of objects.",
+                  "translation": "忽略模拟服务器为防相机进入物体而施加的“推力”。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "ignorecameraconstraints_requires_restart",
+              "body": [
+                {
+                  "source": "\n            (requires restart)\n        ",
+                  "translation": "（需要重启）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSTempDerenderUntilTeleport",
+              "attributes": {
+                "label": {
+                  "source": "Re-render temporary derendered objects after teleport",
+                  "translation": "传送后重新渲染临时隐藏的物件"
+                },
+                "tool_tip": {
+                  "source": "If enabled, temporary derendered objects will stay derendered until teleport. If disabled, they stay derendered until the end of the session or get manually re-rendered via the asset blacklist window.",
+                  "translation": "启用后，临时隐藏的物件会保持隐藏，直到传送为止。禁用后，这些物件会保持隐藏，直到本次会话结束，或在资产黑名单窗口中手动重新渲染。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "mouse_warp_lbl",
+              "body": [
+                {
+                  "source": "\n            Mouse Warp:\n        ",
+                  "translation": "鼠标归位："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "mouse_warp_combo",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Controls warping of the mouse to the center of the screen during alt-zoom and mouse look.",
+                  "translation": "控制使用 Alt 缩放和第一人称视角时鼠标是否自动移至屏幕中心。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Automatic",
+                      "translation": "自动"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "On",
+                      "translation": "开启"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Off",
+                      "translation": "关闭"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-mouselook",
+          "attributes": {
+            "label": {
+              "source": "Mouselook",
+              "translation": "第一人称视角"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "EnableMouselook",
+              "attributes": {
+                "label": {
+                  "source": "Enable Mouselook functionality",
+                  "translation": "启用第一人称视角功能"
+                },
+                "tool_tip": {
+                  "source": "Allow first person perspective and mouse control of camera",
+                  "translation": "允许使用第一人称视角并用鼠标控制相机"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "first_person_avatar_visible",
+              "attributes": {
+                "label": {
+                  "source": "Show avatar in Mouselook",
+                  "translation": "在第一人称视角中显示角色"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "first_person_ui_visible",
+              "attributes": {
+                "label": {
+                  "source": "Show user interface in Mouselook",
+                  "translation": "在第一人称视角中显示用户界面"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowConvoAndRadarInML",
+              "attributes": {
+                "label": {
+                  "source": "Keep Conversations and Radar windows open when changing into Mouselook",
+                  "translation": "切换到第一人称视角时保持会话和雷达窗口打开"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSEnableRightclickMenuInMouselook",
+              "attributes": {
+                "label": {
+                  "source": "Enable context menus in Mouselook",
+                  "translation": "在第一人称视角中启用上下文菜单"
+                },
+                "tool_tip": {
+                  "source": "Opens pie/context menu in mouselook mode upon ALT + right mouse button",
+                  "translation": "在第一人称视角下按住 Alt 并单击鼠标右键时打开饼状/上下文菜单"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSScrollWheelExitsMouselook",
+              "attributes": {
+                "label": {
+                  "source": "Leave Mouselook using the scroll wheel",
+                  "translation": "使用滚轮退出第一人称视角"
+                },
+                "tool_tip": {
+                  "source": "If enabled, turning the scroll wheel on the mouse will exit Mouselook",
+                  "translation": "启用后，滚动鼠标滚轮即可退出第一人称视角"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "mouselook_instructions_visible",
+              "attributes": {
+                "label": {
+                  "source": "Show Mouselook instructions",
+                  "translation": "显示第一人称视角操作说明"
+                },
+                "tool_tip": {
+                  "source": "Show Mouselook Instructions",
+                  "translation": "显示第一人称视角操作说明"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowCrosshairs",
+              "attributes": {
+                "label": {
+                  "source": "Show Mouselook crosshairs",
+                  "translation": "在第一人称视角中显示准星"
+                },
+                "tool_tip": {
+                  "source": "Display crosshairs when in mouselook mode",
+                  "translation": "处于第一人称视角时显示准星"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSMouselookCombatFeatures",
+              "attributes": {
+                "label": {
+                  "source": "Enable combat features",
+                  "translation": "启用战斗功能"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ExodusMouselookIFF",
+              "attributes": {
+                "label": {
+                  "source": "Draw target markers",
+                  "translation": "绘制目标标记"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "ExodusMouselookIFFRange",
+              "attributes": {
+                "label": {
+                  "source": "Range (m):",
+                  "translation": "范围（米）："
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Mouse Sensitivity",
+              "body": [
+                {
+                  "source": "\n         Mouselook mouse sensitivity:\n        ",
+                  "translation": "第一人称视角鼠标灵敏度："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "invert_mouse",
+              "attributes": {
+                "label": {
+                  "source": "Invert",
+                  "translation": "反转"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-movement",
+          "attributes": {
+            "label": {
+              "source": "Movement",
+              "translation": "移动"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "arrow_keys_move_avatar_check",
+              "attributes": {
+                "label": {
+                  "source": "Arrow keys always move me while in chat",
+                  "translation": "聊天时方向键始终移动角色"
+                },
+                "tool_tip": {
+                  "source": "Only applies to the Nearby Chat entry field at the bottom of the viewer, not to the Nearby Chat tab in Conversations.",
+                  "translation": "仅适用于检视器底部的附近聊天输入栏，不适用于“会话”窗口中的附近聊天标签页。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "LetterKeysAffectsMovementNotFocusChatBar",
+              "attributes": {
+                "label": {
+                  "source": "Pressing letter keys affects movement (i.e. WASD) instead of starting nearby chat",
+                  "translation": "按字母键时移动（即 WASD），而不是开始附近聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "tap_tap_hold_to_run",
+              "attributes": {
+                "label": {
+                  "source": "Tap-tap-hold to run",
+                  "translation": "双击方向键后按住以奔跑"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "automatic_fly",
+              "attributes": {
+                "label": {
+                  "source": "Fly / land on holding up (jump) / down (crouch)",
+                  "translation": "按住上（跳跃）/下（下蹲）键时起飞/降落"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "crouch_toggle_mode",
+              "attributes": {
+                "label": {
+                  "source": "Enable crouch toggle mode",
+                  "translation": "启用下蹲切换模式"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSIgnoreFinishAnimation",
+              "attributes": {
+                "label": {
+                  "source": "Disable waiting for pre-jump and landing animations",
+                  "translation": "禁用起跳前和落地动画的等待"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableTurningAroundWhenWalkingBackwards",
+              "attributes": {
+                "label": {
+                  "source": "Allow avatars to walk backwards on your screen (SL default, local only)",
+                  "translation": "允许角色在屏幕上向后走（SL 默认设置，仅限本地）"
+                },
+                "tool_tip": {
+                  "source": "When checked, this option allows avatars that are moving backwards to be seen on your screen as walking backwards. This setting only affects what your viewer shows, not what the avatar actually does. This is the default behavior in the Second Life viewer. The avatar's AO may override this behavior and force turning the avatar around instead.",
+                  "translation": "勾选后，角色向后移动时会在您的屏幕上显示为向后走。此设置只影响查看器的显示，不改变角色的实际行为。这是 Second Life 查看器的默认行为。角色的 AO 可能覆盖此行为，强制角色转身。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSTurnAvatarToSelectedObject",
+              "attributes": {
+                "label": {
+                  "source": "Turn avatar towards a selected object",
+                  "translation": "选中的物件使角色转向它"
+                },
+                "tool_tip": {
+                  "source": "Turns your avatar around to face the object you are currently selecting.",
+                  "translation": "将角色转向当前选中的物件。"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "av_turn_spd",
+              "attributes": {
+                "label": {
+                  "source": "Avatar Rotation Turn Speed:",
+                  "translation": "角色旋转速度："
+                },
+                "tool_tip": {
+                  "source": "Alters the rate at which your avatar responds to turning. 0-100 as estimated percentage of max turn rate. 0 is default. High values will be snappy/jerky",
+                  "translation": "调整角色响应转向的速度。0-100 表示最高旋转速度的估计百分比。0 为默认值。数值过高会导致旋转过于灵敏/顿挫"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableNeighbourRegionConnections",
+              "attributes": {
+                "label": {
+                  "source": "Disable connecting to neighbouring regions (important: read tooltip)",
+                  "translation": "禁用连接相邻区域（重要：请阅读工具提示）"
+                },
+                "tool_tip": {
+                  "source": "Shows/loads only the region you are in, which can improve performance and network stability, but region crossings on foot or in vehicles will be less reliable and manual teleporting may be needed.",
+                  "translation": "仅显示/加载您所在的区域，可提升性能和网络稳定性，但步行或乘载具跨越区域时将不那么可靠，可能需要手动传送。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Region_Crossing_Movement_Label",
+              "body": [
+                {
+                  "source": "\n            Region crossing movement prediction:\n        ",
+                  "translation": "跨区域移动预测："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "Region_Crossing_Movement",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "move_predict",
+                  "attributes": {
+                    "label": {
+                      "source": "Unlimited",
+                      "translation": "无限制"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "move_stop",
+                  "attributes": {
+                    "label": {
+                      "source": "Stop when error gets too large",
+                      "translation": "误差过大时停止"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "movelock_lbl",
+              "body": [
+                {
+                  "source": "\n         If built in LSL Bridge movelock is active...\n        ",
+                  "translation": "如果 LSL Bridge 内置移动锁定已启用……"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "RelockMoveLockAfterRegionChange",
+              "attributes": {
+                "label": {
+                  "source": "Always re-lock position after region change",
+                  "translation": "切换区域后始终重新锁定位置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "RelockMoveLockAfterMovement",
+              "attributes": {
+                "label": {
+                  "source": "Lock and unlock position after stopping or starting movement",
+                  "translation": "停止或开始移动后锁定/解锁位置"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "single_click_action_lbl",
+              "body": [
+                {
+                  "source": "\n         Single click on land:\n        ",
+                  "translation": "单击地面："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "single_click_action_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "No action",
+                      "translation": "无操作"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Move to clicked point",
+                      "translation": "移动到点击处"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "double_click_action_lbl",
+              "body": [
+                {
+                  "source": "\n         Double click on land:\n        ",
+                  "translation": "双击地面："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "double_click_action_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "No action",
+                      "translation": "无操作"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Move to clicked point",
+                      "translation": "移动到点击处"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Teleport to clicked point",
+                      "translation": "传送到点击处"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAllowDoubleClickOnScriptedObjects",
+              "attributes": {
+                "label": {
+                  "source": "Allow double-click action on scripted objects",
+                  "translation": "允许对脚本化物件执行双击操作"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "joystick_setup_button",
+              "attributes": {
+                "label": {
+                  "source": "Joystick Configuration",
+                  "translation": "摇杆设置"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-teleports",
+          "attributes": {
+            "label": {
+              "source": "Teleports",
+              "translation": "传送"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "PlayTeleportSound",
+              "attributes": {
+                "label": {
+                  "source": "Play sound effect when teleporting",
+                  "translation": "传送时播放音效"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFlyAfterTeleport",
+              "attributes": {
+                "label": {
+                  "source": "Always fly after teleporting",
+                  "translation": "传送后始终飞行"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAlwaysShowTPCancel",
+              "attributes": {
+                "label": {
+                  "source": "Always show the Teleport cancel button",
+                  "translation": "始终显示传送取消按钮"
+                },
+                "tool_tip": {
+                  "source": "Always show the TP cancel button even if the sim says it can't be canceled. The sim will always know if it can and will ignore cancel requests on death/god TPs anyways. This setting is ignored by RestrainedLoveAPI (i.e. its restrictions can still disable it).",
+                  "translation": "即使区域表示无法取消，也始终显示传送取消按钮。区域本身会判断能否取消，并会忽略死亡/上帝模式传送的取消请求。RestrainedLoveAPI 会忽略此设置（即其限制仍可禁用此按钮）。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "tp_beam_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Disable Teleport Beacons",
+                  "translation": "禁用传送信标"
+                },
+                "tool_tip": {
+                  "source": "Disables the teleport destination beacons after teleports.",
+                  "translation": "传送后关闭目的地信标显示。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "tp_screen_toggle",
+              "attributes": {
+                "label": {
+                  "source": "Disable Teleport Screens",
+                  "translation": "禁用传送黑屏"
+                },
+                "tool_tip": {
+                  "source": "Disables the black teleport screen during all teleports.",
+                  "translation": "在所有传送过程中禁用传送黑屏。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDoNotHideMapOnTeleport",
+              "attributes": {
+                "label": {
+                  "source": "Do not close the map when teleporting",
+                  "translation": "传送时不关闭地图"
+                },
+                "tool_tip": {
+                  "source": "Disables the automatic closing of the map when teleporting.",
+                  "translation": "传送时禁止自动关闭地图。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSRenderFriendsOnlyPersistsTP",
+              "attributes": {
+                "label": {
+                  "source": "Keep 'Show Friends Only' enabled after teleporting.",
+                  "translation": "传送后保持启用“仅显示好友”。"
+                },
+                "tool_tip": {
+                  "source": "Disables the automatic cancelling of the 'Show Friends Only' function (default: off)",
+                  "translation": "传送后不自动取消“仅显示好友”功能（默认：关闭）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowBackSLURL",
+              "attributes": {
+                "label": {
+                  "source": "Report the SLURL of the region you completed a teleport from",
+                  "translation": "报告传送完成时所离开区域的 SLURL"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-maps",
+          "attributes": {
+            "label": {
+              "source": "Map & Minimap",
+              "translation": "地图 & 小地图"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "minimap_options_label",
+              "body": [
+                {
+                  "source": "\n         Minimap options:\n        ",
+                  "translation": "小地图选项："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "minimaprotate",
+              "attributes": {
+                "label": {
+                  "source": "Enable Minimap rotation",
+                  "translation": "启用小地图旋转"
+                },
+                "tool_tip": {
+                  "source": "Rotate miniature world map to avatar direction.",
+                  "translation": "将小地图旋转至角色朝向。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "netmap_double_click_action_lbl",
+              "body": [
+                {
+                  "source": "\n         Double click on Minimap:\n        ",
+                  "translation": "双击小地图："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "netmap_double_click_action_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "No action",
+                      "translation": "无操作"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Open world map",
+                      "translation": "打开世界地图"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Teleport to clicked point",
+                      "translation": "传送到点击处"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "FSMinimapPickScale",
+              "attributes": {
+                "label": {
+                  "source": "Pick radius:",
+                  "translation": "选取半径："
+                },
+                "tool_tip": {
+                  "source": "Controls the radius of the pick range on the minimap. The opacity and color of the pick range can be adjusted with the Pick radius color and Opacity settings.",
+                  "translation": "控制小地图上选取范围的大小。选取范围的不透明度和颜色可通过“选取半径颜色”和“不透明度”设置调整。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "world_map_options_label",
+              "body": [
+                {
+                  "source": "\n         World Map options:\n        ",
+                  "translation": "世界地图选项："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "WorldmapFilterDuplicateLandmarks",
+              "attributes": {
+                "label": {
+                  "source": "Filter duplicate Landmarks on World Map",
+                  "translation": "在世界地图上过滤重复地标"
+                },
+                "tool_tip": {
+                  "source": "Filters duplicate Landmark entries in the Landmark list on the World Map.",
+                  "translation": "过滤世界地图地标列表中的重复地标条目。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAdvancedWorldmapRegionInfo",
+              "attributes": {
+                "label": {
+                  "source": "Show additional region information on World Map",
+                  "translation": "在世界地图上显示额外的区域信息"
+                },
+                "tool_tip": {
+                  "source": "Shows additional region infos on the World Map (avatar count and maturity level).",
+                  "translation": "在世界地图上显示额外的区域信息（角色数量和内容分级）。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowRegionGridCoordinates",
+              "attributes": {
+                "label": {
+                  "source": "Show grid coordinates on the World Map",
+                  "translation": "在世界地图上显示网格坐标"
+                },
+                "tool_tip": {
+                  "source": "Shows the grid coordinates (in units of regions) on the World Map.",
+                  "translation": "在世界地图上显示网格坐标（以区域为单位）。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSWorldMapDoubleclickTeleport",
+              "attributes": {
+                "label": {
+                  "source": "Enable double click teleports on the World Map",
+                  "translation": "启用世界地图双击传送"
+                },
+                "tool_tip": {
+                  "source": "Enables teleporting via double click to a destination on the World Map.",
+                  "translation": "启用双击世界地图中的目的地进行传送。"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

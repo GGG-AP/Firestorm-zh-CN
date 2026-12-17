@@ -1,0 +1,42 @@
+{
+  "tag": "panel",
+  "name": "wearable_item",
+  "children": [
+    {
+      "tag": "button",
+      "name": "btn_delete",
+      "attributes": {
+        "tool_tip": {
+          "source": "Remove from outfit",
+          "translation": "从装束中移除"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "btn_lock",
+      "attributes": {
+        "tool_tip": {
+          "source": "You don't have permission to edit",
+          "translation": "没有编辑权限"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "btn_edit_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "btn_edit",
+          "attributes": {
+            "tool_tip": {
+              "source": "Edit this wearable",
+              "translation": "编辑此服饰"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

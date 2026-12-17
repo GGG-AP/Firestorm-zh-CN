@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_buy_currency_html",
+  "attributes": {
+    "title": {
+      "source": "Buy Currency",
+      "translation": "购买货币"
+    }
+  }
+}

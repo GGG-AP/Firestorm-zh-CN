@@ -1,0 +1,252 @@
+{
+  "tag": "panel",
+  "name": "panel_ls_land",
+  "attributes": {
+    "label": {
+      "source": "Land Sales",
+      "translation": "土地出售"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_ls_input",
+      "children": [
+        {
+          "tag": "text",
+          "name": "search_text",
+          "body": [
+            {
+              "source": "\n\t\t\tEnter search terms:\n\t\t",
+              "translation": "输入搜索词："
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "land_category",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "All",
+              "attributes": {
+                "label": {
+                  "source": "All Categories",
+                  "translation": "全部分类"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Auction",
+              "attributes": {
+                "label": {
+                  "source": "Auction",
+                  "translation": "拍卖"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Mainland",
+              "attributes": {
+                "label": {
+                  "source": "Mainland Sales",
+                  "translation": "大陆出售"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Estate",
+              "attributes": {
+                "label": {
+                  "source": "Estate Sales",
+                  "translation": "领地出售"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "price_check",
+          "attributes": {
+            "label": {
+              "source": "Price <",
+              "translation": "价格 <"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "area_check",
+          "attributes": {
+            "label": {
+              "source": "Area >",
+              "translation": "面积 >"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "sort_text",
+          "body": [
+            {
+              "source": "\n         Sort results by:\n\t\t",
+              "translation": "排序方式："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "ascending_check",
+          "attributes": {
+            "label": {
+              "source": "Ascending",
+              "translation": "升序"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "land_sort_combo",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "Name_item",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Price_item",
+              "attributes": {
+                "label": {
+                  "source": "Price",
+                  "translation": "价格"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "PPM_item",
+              "attributes": {
+                "label": {
+                  "source": "Price per meter",
+                  "translation": "每平方米价格"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Area_item",
+              "attributes": {
+                "label": {
+                  "source": "Area",
+                  "translation": "面积"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "land_find",
+          "attributes": {
+            "label": {
+              "source": "Search",
+              "translation": "搜索"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_ls_scrolllist",
+      "children": [
+        {
+          "tag": "scroll_list",
+          "name": "search_results_land",
+          "children": [
+            {
+              "tag": "columns",
+              "name": "land_name",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "price",
+              "attributes": {
+                "label": {
+                  "source": "Price",
+                  "translation": "价格"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "area",
+              "attributes": {
+                "label": {
+                  "source": "Area",
+                  "translation": "面积"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "ppm",
+              "attributes": {
+                "label": {
+                  "source": "L$/m",
+                  "translation": "L$/m"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "land_type",
+              "attributes": {
+                "label": {
+                  "source": "Type",
+                  "translation": "类型"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "land_back",
+          "attributes": {
+            "label": {
+              "source": "Back",
+              "translation": "上一页"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "land_next",
+          "attributes": {
+            "label": {
+              "source": "Next",
+              "translation": "下一页"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "tag": "panel",
+  "name": "controls",
+  "attributes": {
+    "label": {
+      "source": "Controls",
+      "translation": "控制"
+    }
+  },
+  "children": [
+    {
+      "tag": "combo_box",
+      "name": "key_mode",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "third_person",
+          "attributes": {
+            "label": {
+              "source": "When in third person",
+              "translation": "第三人称视角下"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "first_person",
+          "attributes": {
+            "label": {
+              "source": "When in first person mode (Mouselook)",
+              "translation": "第一人称模式（鼠标视角）下"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "edit_avatar",
+          "attributes": {
+            "label": {
+              "source": "When editing avatar",
+              "translation": "编辑角色时"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "sitting",
+          "attributes": {
+            "label": {
+              "source": "When sitting",
+              "translation": "坐下时"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "restore_defaults",
+      "attributes": {
+        "label": {
+          "source": "Restore Defaults",
+          "translation": "恢复默认值"
+        },
+        "tool_tip": {
+          "source": "Restores default values for all control modes.",
+          "translation": "恢复所有控制模式的默认值。"
+        }
+      }
+    }
+  ]
+}

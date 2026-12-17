@@ -1,0 +1,26 @@
+{
+  "tag": "toggleable_menu",
+  "name": "save_outfit_menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "save_outfit",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "save_as_new_outfit",
+      "attributes": {
+        "label": {
+          "source": "Save As",
+          "translation": "另存为"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "tag": "floater",
+  "name": "floater_combo",
+  "children": [
+    {
+      "tag": "text",
+      "name": "combo_text",
+      "body": [
+        {
+          "source": "\n     Select an option:\n    ",
+          "translation": "选择一个选项："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "combo_ok",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "combo_cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

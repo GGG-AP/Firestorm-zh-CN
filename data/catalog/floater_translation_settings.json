@@ -1,0 +1,490 @@
+{
+  "tag": "floater",
+  "name": "floater_translation_settings",
+  "attributes": {
+    "title": {
+      "source": "Chat Translation Settings",
+      "translation": "聊天翻译设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "azure_api_key_not_verified",
+      "body": [
+        {
+          "source": "Azure service identifier not verified. Status: [STATUS]. Please check your settings and try again.",
+          "translation": "Azure 服务标识符未验证。状态：[STATUS]。请检查设置并重试。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "google_api_key_not_verified",
+      "body": [
+        {
+          "source": "Google API key not verified. Status: [STATUS]. Please check your key and try again.",
+          "translation": "Google API 密钥未验证。状态：[STATUS]。请检查密钥并重试。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "deepl_api_key_not_verified",
+      "body": [
+        {
+          "source": "DeepL Auth Key key not verified. Status: [STATUS]. Please check your key and try again.",
+          "translation": "DeepL 身份验证密钥未验证。状态：[STATUS]。请检查密钥并重试。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "azure_api_key_verified",
+      "body": [
+        {
+          "source": "Azure service identifier verified.",
+          "translation": "Azure 服务标识符已验证。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "google_api_key_verified",
+      "body": [
+        {
+          "source": "Google API key verified.",
+          "translation": "Google API 密钥已验证。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "deepl_api_key_verified",
+      "body": [
+        {
+          "source": "DeepL API key verified.",
+          "translation": "DeepL API 密钥已验证。"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "translate_chat_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Enable machine translation while chatting",
+          "translation": "聊天时启用机器翻译"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "translate_language_label",
+      "body": [
+        {
+          "source": "\n  Translate chat into: \n ",
+          "translation": "将聊天内容翻译为："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "translate_language_combo",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "System Default Language",
+          "attributes": {
+            "label": {
+              "source": "System Default",
+              "translation": "系统默认"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "English",
+          "attributes": {
+            "label": {
+              "source": "English",
+              "translation": "English（英语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Danish",
+          "attributes": {
+            "label": {
+              "source": "Dansk (Danish)",
+              "translation": "Dansk（丹麦语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "German",
+          "attributes": {
+            "label": {
+              "source": "Deutsch (German)",
+              "translation": "Deutsch（德语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Spanish",
+          "attributes": {
+            "label": {
+              "source": "Español (Spanish)",
+              "translation": "Español（西班牙语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "French",
+          "attributes": {
+            "label": {
+              "source": "Français (French)",
+              "translation": "Français（法语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Italian",
+          "attributes": {
+            "label": {
+              "source": "Italiano (Italian)",
+              "translation": "Italiano（意大利语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Hungarian",
+          "attributes": {
+            "label": {
+              "source": "Magyar (Hungarian)",
+              "translation": "Magyar（匈牙利语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Dutch",
+          "attributes": {
+            "label": {
+              "source": "Nederlands (Dutch)",
+              "translation": "Nederlands（荷兰语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Polish",
+          "attributes": {
+            "label": {
+              "source": "Polski (Polish)",
+              "translation": "Polski（波兰语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Portugese",
+          "attributes": {
+            "label": {
+              "source": "Português (Portuguese)",
+              "translation": "Português（葡萄牙语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Russian",
+          "attributes": {
+            "label": {
+              "source": "Русский (Russian)",
+              "translation": "Русский（俄语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Turkish",
+          "attributes": {
+            "label": {
+              "source": "Türkçe (Turkish)",
+              "translation": "Türkçe（土耳其语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Ukrainian",
+          "attributes": {
+            "label": {
+              "source": "Українська (Ukrainian)",
+              "translation": "Українська（乌克兰语）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Chinese",
+          "attributes": {
+            "label": {
+              "source": "中文 (正體) (Chinese)",
+              "translation": "中文（繁体）（中文）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Japanese",
+          "attributes": {
+            "label": {
+              "source": "日本語 (Japanese)",
+              "translation": "日本語 (日语)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Korean",
+          "attributes": {
+            "label": {
+              "source": "한국어 (Korean)",
+              "translation": "한국어 (韩语)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "tip",
+      "body": [
+        {
+          "source": "\n  Choose translation service:\n ",
+          "translation": "选择翻译服务："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "translation_service_rg",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "azure",
+          "attributes": {
+            "label": {
+              "source": "Azure Translator",
+              "translation": "Azure Translator"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "google",
+          "attributes": {
+            "label": {
+              "source": "Google Translate",
+              "translation": "Google Translate"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "deepl",
+          "attributes": {
+            "label": {
+              "source": "DeepL Translator",
+              "translation": "DeepL Translator"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "azure_api_endoint_label",
+      "body": [
+        {
+          "source": "\n    Endpoint:\n  ",
+          "translation": "端点："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "azure_api_key_label",
+      "body": [
+        {
+          "source": "\n  Azure Key:\n  ",
+          "translation": "Azure 密钥："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "azure_api_key",
+      "attributes": {
+        "default_text": {
+          "source": "Enter Translator Key and click \"Verify\"",
+          "translation": "输入翻译器密钥并点击“验证”"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "azure_api_region_label",
+      "body": [
+        {
+          "source": "\n    Region:\n  ",
+          "translation": "区域："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "azure_api_region",
+      "attributes": {
+        "default_text": {
+          "source": "Can be left empty for global services",
+          "translation": "全球服务可留空"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "verify_azure_api_key_btn",
+      "attributes": {
+        "label": {
+          "source": "Verify",
+          "translation": "验证"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "google_api_key_label",
+      "body": [
+        {
+          "source": "\n  Google [https://docs.cloud.google.com/translate/docs/authentication#api-keys API key]:\n ",
+          "translation": "Google [https://docs.cloud.google.com/translate/docs/authentication#api-keys API key]："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "google_api_key",
+      "attributes": {
+        "default_text": {
+          "source": "Enter Google API key and click \"Verify\"",
+          "translation": "输入 Google API 密钥并点击“验证”"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "verify_google_api_key_btn",
+      "attributes": {
+        "label": {
+          "source": "Verify",
+          "translation": "验证"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "deepl_api_domain_label",
+      "body": [
+        {
+          "source": "\n        Endpoint:\n    ",
+          "translation": "端点："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "deepl_api_domain_combo",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "global",
+          "attributes": {
+            "label": {
+              "source": "DeepL Free",
+              "translation": "DeepL Free"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "api-apc",
+          "attributes": {
+            "label": {
+              "source": "DeepL Pro",
+              "translation": "DeepL Pro"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "deepl_api_key_label",
+      "body": [
+        {
+          "source": "\n      DeepL API key:\n    ",
+          "translation": "DeepL API 密钥："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "deepl_api_key",
+      "attributes": {
+        "default_text": {
+          "source": "Enter DeepL API key and click \"Verify\"",
+          "translation": "输入 DeepL API 密钥并点击“验证”"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "verify_deepl_api_key_btn",
+      "attributes": {
+        "label": {
+          "source": "Verify",
+          "translation": "验证"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

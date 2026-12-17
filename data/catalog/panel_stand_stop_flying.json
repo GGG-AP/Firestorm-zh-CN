@@ -1,0 +1,48 @@
+{
+  "tag": "panel",
+  "name": "panel_stand_stop_flying",
+  "children": [
+    {
+      "tag": "button",
+      "name": "stand_btn",
+      "attributes": {
+        "label": {
+          "source": "Stand",
+          "translation": "站立"
+        },
+        "tool_tip": {
+          "source": "Click here to stand up.",
+          "translation": "点击此处站起。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "stop_fly_btn",
+      "attributes": {
+        "label": {
+          "source": "Stop Flying",
+          "translation": "停止飞行"
+        },
+        "tool_tip": {
+          "source": "Stop flying",
+          "translation": "停止飞行"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "flycam_btn",
+      "attributes": {
+        "label": {
+          "source": "Flycam",
+          "translation": "自由视角镜头"
+        },
+        "tool_tip": {
+          "source": "Stop Flycam Mode",
+          "translation": "退出自由视角镜头模式"
+        }
+      }
+    }
+  ]
+}

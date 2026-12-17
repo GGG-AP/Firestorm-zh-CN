@@ -1,0 +1,50 @@
+{
+  "tag": "floater",
+  "name": "modal container",
+  "attributes": {
+    "title": {
+      "source": "Save Outfit",
+      "translation": "保存装扮"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "Save",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        },
+        "label_selected": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "Save item as:",
+      "body": [
+        {
+          "source": "\n        Save what I'm wearing\nas a new Outfit:\n    ",
+          "translation": "将当前穿戴的\n保存为新装扮："
+        }
+      ]
+    }
+  ]
+}

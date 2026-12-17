@@ -1,0 +1,200 @@
+{
+  "tag": "panel",
+  "name": "status",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "parcel_info_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "buy_land_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Parcel is for sale",
+              "translation": "此地块正在出售"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "parcel_info_text",
+          "attributes": {
+            "tool_tip": {
+              "source": "Name of land parcel on which you are standing. Click for About Land.",
+              "translation": "你当前所在的地块名称。点击可查看土地信息。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "packet_loss_tooltip",
+      "body": [
+        {
+          "source": "\n        Packet Loss\n    ",
+          "translation": "数据包丢失"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "bandwidth_tooltip",
+      "body": [
+        {
+          "source": "\n        Bandwidth\n    ",
+          "translation": "带宽"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "buycurrencylabel",
+      "body": [
+        {
+          "source": "\n        L$ [AMT]\n    ",
+          "translation": "L$ [AMT]"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "omnifilter_controls_panel",
+      "children": [
+        {
+          "tag": "check_box",
+          "name": "enable_omnifilter",
+          "attributes": {
+            "tool_tip": {
+              "source": "Enable Omnifilter",
+              "translation": "启用 Omni 筛选"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "btn_show_omnifilter",
+          "attributes": {
+            "tool_tip": {
+              "source": "Show Omnifilter",
+              "translation": "显示 Omni 筛选"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "cmb_omnifilter_rule_sets",
+          "attributes": {
+            "tool_tip": {
+              "source": "Choose the Omnifilter Rule Set to use.",
+              "translation": "选择要使用的 Omni 筛选规则集。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "menu_search_panel",
+      "children": [
+        {
+          "tag": "search_editor",
+          "name": "search_menu_edit",
+          "attributes": {
+            "label": {
+              "source": "Search Menus",
+              "translation": "搜索菜单"
+            },
+            "tool_tip": {
+              "source": "Type the search term you are interested in here. Results will be displayed for partial fulltext matches within the menu.",
+              "translation": "在此输入要搜索的词。菜单中部分匹配全文的结果将会显示。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "balance_bg",
+      "children": [
+        {
+          "tag": "text",
+          "name": "balance",
+          "attributes": {
+            "tool_tip": {
+              "source": "Click to refresh your L$ balance",
+              "translation": "单击以刷新 L$ 余额"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "buyL",
+          "attributes": {
+            "label": {
+              "source": "BUY L$",
+              "translation": "购买 L$"
+            },
+            "tool_tip": {
+              "source": "Click to buy more L$",
+              "translation": "单击以购买更多 L$"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "time_and_media_bg",
+      "children": [
+        {
+          "tag": "text",
+          "name": "TimeText",
+          "attributes": {
+            "tool_tip": {
+              "source": "Current time (Pacific)",
+              "translation": "当前时间（太平洋时间）"
+            }
+          },
+          "body": [
+            {
+              "source": "\n        24:00:00 AM PST\n    ",
+              "translation": "24:00:00 AM PST"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "stream_toggle_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Start/Stop Parcel Audio Stream",
+              "translation": "开始/停止地块音频流"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "media_toggle_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Start/Stop All Media (Music, Video, Web pages)",
+              "translation": "开始/停止所有媒体（音乐、视频、网页）"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "FPSText",
+          "attributes": {
+            "tool_tip": {
+              "source": "Frames per second (click to adjust limit)",
+              "translation": "每秒帧数（单击以调整上限）"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

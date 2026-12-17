@@ -1,0 +1,102 @@
+{
+  "tag": "panel",
+  "name": "crash_reports",
+  "attributes": {
+    "label": {
+      "source": "Crash Reports",
+      "translation": "崩溃报告"
+    }
+  },
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "checkSendCrashReports",
+      "attributes": {
+        "label": {
+          "source": "Send crash reports to firestormviewer.org",
+          "translation": "将崩溃报告发送至 firestormviewer.org"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkSendCrashReportsAlwaysAsk",
+      "attributes": {
+        "label": {
+          "source": "Always ask before sending",
+          "translation": "发送前始终询问"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "checkSendSettings",
+      "attributes": {
+        "label": {
+          "source": "Include settings files",
+          "translation": "包含设置文件"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "textSendSettings",
+      "body": [
+        {
+          "source": "\n        (contains username)\n    ",
+          "translation": "（包含用户名）"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "checkSendName",
+      "attributes": {
+        "label": {
+          "source": "Include username",
+          "translation": "包含用户名"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "textSendName",
+      "body": [
+        {
+          "source": "\n        (used to ask for additional information if needed)\n    ",
+          "translation": "（用于在需要时请求更多信息）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "textRestartRequired",
+      "body": [
+        {
+          "source": "\n        Changes made to any setting require a restart to become effective.\n    ",
+          "translation": "更改任何设置后需要重启才能生效。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "textInformation",
+      "body": [
+        {
+          "source": "\n        Unless checked above crash reports only contain information relevant to the crash. Logs are not sent, please review the contents and email separately if you feel they might contain additional information.\n    ",
+          "translation": "除非上述选项已勾选，否则崩溃报告仅包含与崩溃相关的信息。日志不会被发送，请查看其内容，如认为其中可能包含更多信息，请另行通过电子邮件发送。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "textInformation4",
+      "body": [
+        {
+          "source": "\n        Privacy policy: [URL]\n    ",
+          "translation": "隐私政策：[URL]"
+        }
+      ]
+    }
+  ]
+}

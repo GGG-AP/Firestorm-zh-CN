@@ -1,0 +1,36 @@
+{
+  "tag": "context_menu",
+  "name": "Url Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "teleport",
+      "attributes": {
+        "label": {
+          "source": "Teleport to this Location",
+          "translation": "传送到此位置"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_on_map",
+      "attributes": {
+        "label": {
+          "source": "Show on Map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl to clipboard",
+          "translation": "复制 SLurl 到剪贴板"
+        }
+      }
+    }
+  ]
+}

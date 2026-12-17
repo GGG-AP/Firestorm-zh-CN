@@ -1,0 +1,112 @@
+{
+  "tag": "floater",
+  "name": "object_vram_usage",
+  "attributes": {
+    "title": {
+      "source": "Object impact on VRAM",
+      "translation": "对象对显存的影响"
+    }
+  },
+  "children": [
+    {
+      "tag": "scroll_list",
+      "name": "result_list",
+      "children": [
+        {
+          "tag": "column",
+          "name": "uuid",
+          "attributes": {
+            "label": {
+              "source": "uuid",
+              "translation": "UUID"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "distance",
+          "attributes": {
+            "label": {
+              "source": "Distance",
+              "translation": "距离"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "faces",
+          "attributes": {
+            "label": {
+              "source": "Faces",
+              "translation": "面数"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "vertices",
+          "attributes": {
+            "label": {
+              "source": "Vertices",
+              "translation": "顶点数"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "indices",
+          "attributes": {
+            "label": {
+              "source": "Indices",
+              "translation": "索引数"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "vram_usage",
+          "attributes": {
+            "label": {
+              "source": "VRAM (Textures) in KB",
+              "translation": "显存（纹理），单位 KB"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "vram_usage_vbo",
+          "attributes": {
+            "label": {
+              "source": "VRAM (VBO) in KB",
+              "translation": "显存（VBO），单位 KB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "refresh_button",
+      "attributes": {
+        "label": {
+          "source": "Refresh",
+          "translation": "刷新"
+        },
+        "label_selected": {
+          "source": "Refresh",
+          "translation": "刷新"
+        }
+      }
+    }
+  ]
+}

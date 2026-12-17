@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_teleport_history_timezone",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "teleport_history_tz_utc",
+      "attributes": {
+        "label": {
+          "source": "UTC",
+          "translation": "UTC"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "teleport_history_tz_slt",
+      "attributes": {
+        "label": {
+          "source": "SLT",
+          "translation": "SLT"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "teleport_history_tz_local",
+      "attributes": {
+        "label": {
+          "source": "Local",
+          "translation": "本地时间"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_blocked_gear",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "unblock",
+      "attributes": {
+        "label": {
+          "source": "Unblock",
+          "translation": "取消屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "BlockVoice",
+      "attributes": {
+        "label": {
+          "source": "Block Voice",
+          "translation": "屏蔽语音"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "MuteText",
+      "attributes": {
+        "label": {
+          "source": "Block Text",
+          "translation": "屏蔽文字"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "MuteParticles",
+      "attributes": {
+        "label": {
+          "source": "Block Particles",
+          "translation": "屏蔽粒子效果"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "BlockObjectSounds",
+      "attributes": {
+        "label": {
+          "source": "Block Object Sounds",
+          "translation": "屏蔽对象声音"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "profile",
+      "attributes": {
+        "label": {
+          "source": "Profile...",
+          "translation": "个人资料…"
+        }
+      }
+    }
+  ]
+}

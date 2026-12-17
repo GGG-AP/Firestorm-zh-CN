@@ -1,0 +1,158 @@
+{
+  "tag": "panel",
+  "name": "panel_performance_autotune",
+  "children": [
+    {
+      "tag": "text",
+      "name": "back_lbl",
+      "body": [
+        {
+          "source": "\n  Back\n  ",
+          "translation": "返回"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "settings_title",
+      "body": [
+        {
+          "source": "\nAuto Tune Preferences\n  ",
+          "translation": "自动调节首选项"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "quality_lbl",
+      "body": [
+        {
+          "source": "\nDistant Avatars\n  ",
+          "translation": "远处角色"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "FSAutoTuneImpostorByDistEnabled",
+      "attributes": {
+        "label": {
+          "source": "Enable distance-based optimization",
+          "translation": "启用基于距离的优化"
+        },
+        "tool_tip": {
+          "source": "When enabled the viewer will adjust the MaxNonImpostors setting to limit fully rendered avatars to those within the defined radius.",
+          "translation": "启用后，查看器将调整 MaxNonImpostors 设置，使只有位于指定半径内的角色才会完整渲染。"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "ffa_autotune",
+      "attributes": {
+        "label": {
+          "source": "Farthest full avatar",
+          "translation": "完整渲染角色的最远距离"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "distant_av_advice",
+      "body": [
+        {
+          "source": "\nDistant avatars can be automatically optimized regardless of their render cost.\nSet the distance from camera beyond which an avatar will be optimized.\nNote: This setting will force MaxNonImpostors to 1 if nobody is nearby.\n",
+          "translation": "远处角色无论其渲染开销如何，都可自动优化。\n设置相机距离，超出该距离的角色将被优化。\n注意：如果附近没有角色，此设置会将 MaxNonImpostors 强制设为 1。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "distance_lbl",
+      "body": [
+        {
+          "source": "\nVisibility distance tuning limits\n",
+          "translation": "可见距离调整范围"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "min_dd_autotune",
+      "attributes": {
+        "label": {
+          "source": "Minimum Distance",
+          "translation": "最小距离"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "pref_dd_autotune",
+      "attributes": {
+        "label": {
+          "source": "Preferred distance",
+          "translation": "首选距离"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "distance_desc1",
+      "body": [
+        {
+          "source": "\nWhen adjusting scene parameters, autotune will choose values between the minimum and the preferred draw distances.\n",
+          "translation": "调整场景参数时，自动调整会在最小绘制距离和首选绘制距离之间选择数值。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "sundry_lbl",
+      "body": [
+        {
+          "source": "\nSundry Settings\n",
+          "translation": "其他设置"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "alow_self_impostor",
+      "attributes": {
+        "label": {
+          "source": "Allow your own avatar to be optimized",
+          "translation": "允许优化自己的角色"
+        },
+        "tool_tip": {
+          "source": "When enabled the viewer may render your own avatar as an impostor.",
+          "translation": "启用后，查看器可能会将自己的角色渲染为替代体。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "show_tuned_art",
+      "attributes": {
+        "label": {
+          "source": "Show optimized render time",
+          "translation": "显示优化后的渲染时间"
+        },
+        "tool_tip": {
+          "source": "When enabled the Time column shows the current render time not the pre-tuning render time.",
+          "translation": "启用后，“时间”列显示当前渲染时间，而非优化前的渲染时间。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "sundry_desc1",
+      "body": [
+        {
+          "source": "\nThese options control more subtle settings. Use the online help page to get more information on what these do.\n",
+          "translation": "这些选项控制更细微的设置。请查看在线帮助页面以了解更多信息。"
+        }
+      ]
+    }
+  ]
+}

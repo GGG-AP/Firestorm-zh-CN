@@ -1,0 +1,638 @@
+{
+  "tag": "floater",
+  "name": "particle_editor_floater",
+  "attributes": {
+    "title": {
+      "source": "Particle Editor",
+      "translation": "粒子编辑器"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "particle_editor_panel",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "top_left_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "Pattern_Label",
+              "body": [
+                {
+                  "source": "\nPattern:\n",
+                  "translation": "模式："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "pattern_type_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "explode",
+                  "attributes": {
+                    "label": {
+                      "source": "Explode",
+                      "translation": "爆炸"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "angle",
+                  "attributes": {
+                    "label": {
+                      "source": "Angle",
+                      "translation": "角度"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "angle_cone",
+                  "attributes": {
+                    "label": {
+                      "source": "Angle Cone",
+                      "translation": "角度锥"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "angle_cone_empty",
+                  "attributes": {
+                    "label": {
+                      "source": "Angle Cone Empty",
+                      "translation": "空心角度锥"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "drop",
+                  "attributes": {
+                    "label": {
+                      "source": "Drop",
+                      "translation": "下落"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Texture_Label",
+              "body": [
+                {
+                  "source": "\n\tTexture:\n",
+                  "translation": "纹理："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Burst_Rate_Label",
+              "body": [
+                {
+                  "source": "\n\tBurst Rate:\n",
+                  "translation": "爆发速率："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Burst_Count_Label",
+              "body": [
+                {
+                  "source": "\n\tBurst Count:\n",
+                  "translation": "爆发数量："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Burst_Radius_Label",
+              "body": [
+                {
+                  "source": "\n\tBurst Radius:\n",
+                  "translation": "爆发半径："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Angle_Begin_Label",
+              "body": [
+                {
+                  "source": "\n\tAngle Begin:\n",
+                  "translation": "起始角度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Burst_Speed_Min_Label",
+              "body": [
+                {
+                  "source": "\n\tBurst Speed Min:\n",
+                  "translation": "最小爆发速度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Angle_End_Label",
+              "body": [
+                {
+                  "source": "\n\tAngle End:\n",
+                  "translation": "结束角度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Burst_Speed_Max_Label",
+              "body": [
+                {
+                  "source": "\n\tBurst Speed Max:\n",
+                  "translation": "最大爆发速度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Source_Max_Age_Label",
+              "body": [
+                {
+                  "source": "\n\tSource Max Age:\n",
+                  "translation": "源最大时限："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Start_Alpha_Label",
+              "body": [
+                {
+                  "source": "\n\tStart Alpha:\n",
+                  "translation": "起始透明度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Particles_Max_Age_Label",
+              "body": [
+                {
+                  "source": "\n\tParticles Max Age:\n",
+                  "translation": "粒子最大时限："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "End_Alpha_Label",
+              "body": [
+                {
+                  "source": "\n\tEnd Alpha:\n",
+                  "translation": "结束透明度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Start_Glow_Label",
+              "body": [
+                {
+                  "source": "\n\tStart Glow:\n",
+                  "translation": "起始光晕："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "blend_func_src_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_one",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend One",
+                      "translation": "混合一"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_zero",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend Zero",
+                      "translation": "混合零"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_dest_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend Dest Color",
+                      "translation": "混合目标颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_src_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend Src Color",
+                      "translation": "混合源颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_one_minus_dest_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend 1 - Dest Color",
+                      "translation": "混合 1 - 目标颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_one_minus_src_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend 1 - Src Color",
+                      "translation": "混合 1 - 源颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_src_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend Src Alpha",
+                      "translation": "混合源 Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_one_minus_src_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend 1 - Src Alpha",
+                      "translation": "混合 1 - 源 Alpha"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "End_Glow_Label",
+              "body": [
+                {
+                  "source": "\n\tEnd Glow:\n",
+                  "translation": "结束辉光："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "blend_func_dest_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_one",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend One",
+                      "translation": "混合一"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_zero",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend Zero",
+                      "translation": "混合零"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_dest_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend Dest Color",
+                      "translation": "混合目标颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_src_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend Src Color",
+                      "translation": "混合源颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_one_minus_dest_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend 1 - Dest Color",
+                      "translation": "混合 1 - 目标颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_one_minus_src_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend 1 - Src Color",
+                      "translation": "混合 1 - 源颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_src_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend Src Alpha",
+                      "translation": "混合源 Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "blend_one_minus_src_alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Blend 1 - Src Alpha",
+                      "translation": "混合 1 - 源 Alpha"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Scale_Start_Label",
+              "body": [
+                {
+                  "source": "\n\tScale Start:\n",
+                  "translation": "起始缩放："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "End_Label",
+              "body": [
+                {
+                  "source": "\n\tEnd:\n",
+                  "translation": "结束："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "top_right_panel",
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "bounce_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Bounce",
+                  "translation": "反弹"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "emissive_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Emissive",
+                  "translation": "自发光"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "follow_source_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Follow Source",
+                  "translation": "跟随源"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "follow_velocity_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Follow Velocity",
+                  "translation": "跟随速度"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "interpolate_color_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Interpolate Color",
+                  "translation": "颜色插值"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "interpolate_scale_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Interpolate Scale",
+                  "translation": "缩放插值"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "target_position_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Target Position",
+                  "translation": "目标位置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "target_linear_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Target Linear",
+                  "translation": "目标线性"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "wind_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Wind",
+                  "translation": "风"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ribbon_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Ribbon",
+                  "translation": "带状"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "copy_button",
+              "attributes": {
+                "label": {
+                  "source": "Copy",
+                  "translation": "复制"
+                },
+                "tool_tip": {
+                  "source": "Copies the particle system's parameter as LSL script to the clipboard.",
+                  "translation": "将粒子系统的参数复制为 LSL 脚本到剪贴板。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "inject_button",
+              "attributes": {
+                "label": {
+                  "source": "Inject",
+                  "translation": "注入"
+                },
+                "tool_tip": {
+                  "source": "Inject this particle system into the selected object.",
+                  "translation": "将此粒子系统注入所选对象。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "bottom_left_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "Target_Key_Label",
+              "body": [
+                {
+                  "source": "\n\tTarget Key:\n",
+                  "translation": "目标键值："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "clear_target_button",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Clear target object or avatar.",
+                  "translation": "清除目标对象或角色。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "pick_target_button",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Click here to select the particle target object or avatar.",
+                  "translation": "点击此处选择粒子目标对象或角色。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Acceleration_Label",
+              "body": [
+                {
+                  "source": "\n\tAcceleration:\n",
+                  "translation": "加速度："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Omega_Label",
+              "body": [
+                {
+                  "source": "\n\tOmega:\n",
+                  "translation": "Omega："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "bottom_right_panel",
+          "children": [
+            {
+              "tag": "color_swatch",
+              "name": "start_color_selector",
+              "attributes": {
+                "label": {
+                  "source": "Start Color",
+                  "translation": "起始颜色"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "end_color_selector",
+              "attributes": {
+                "label": {
+                  "source": "End Color",
+                  "translation": "结束颜色"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

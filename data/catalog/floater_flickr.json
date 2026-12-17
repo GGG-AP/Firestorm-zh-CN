@@ -1,0 +1,70 @@
+{
+  "tag": "floater",
+  "name": "floater_flickr",
+  "attributes": {
+    "title": {
+      "source": "Share to Flickr",
+      "translation": "分享到 Flickr"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "background",
+      "children": [
+        {
+          "tag": "tab_container",
+          "name": "tabs",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "panel_flickr_photo",
+              "attributes": {
+                "label": {
+                  "source": "Photo",
+                  "translation": "照片"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "panel_flickr_account",
+              "attributes": {
+                "label": {
+                  "source": "Account",
+                  "translation": "账户"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "connection_status_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "connection_error_text",
+              "body": [
+                {
+                  "source": "\n      Error\n     ",
+                  "translation": "错误"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "connection_loading_text",
+              "body": [
+                {
+                  "source": "\n      Loading...\n    ",
+                  "translation": "正在加载…"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "tag": "panel",
+  "name": "advanced",
+  "attributes": {
+    "label": {
+      "source": "Advanced",
+      "translation": "高级"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "middle_mouse",
+      "body": [
+        {
+          "source": "\n        Middle Mouse\n    ",
+          "translation": "鼠标中键"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "allow_multiple_viewer_check",
+      "attributes": {
+        "label": {
+          "source": "Allow Multiple Viewers (May reduce stability and performance)",
+          "translation": "允许多个客户端同时运行（可能降低稳定性和性能）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "show_grid_selection_check",
+      "attributes": {
+        "label": {
+          "source": "Allow login to other grids (Not all grids will support Firestorm)",
+          "translation": "允许登录其他网格（并非所有网格都支持 Firestorm）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "show_advanced_menu_check",
+      "attributes": {
+        "label": {
+          "source": "Show Advanced Menu (Use at own risk!)",
+          "translation": "显示高级菜单（使用风险自负！）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "show_develop_menu_check",
+      "attributes": {
+        "label": {
+          "source": "Show Developer Menu (Use at own risk!)",
+          "translation": "显示开发者菜单（使用风险自负！）"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSDisableWMIProbing",
+      "attributes": {
+        "label": {
+          "source": "Disable VRAM detection via WMI probing on Windows systems",
+          "translation": "在 Windows 系统上禁用通过 WMI 探测检测显存"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "BackgroundYieldTimeText",
+      "body": [
+        {
+          "source": "\n        Amount of time, in milliseconds, to yield every frame to other applications when [APP_NAME] is not the foreground window (default: 40; 1 second = 1000 milliseconds):\n    ",
+          "translation": "当 [APP_NAME] 不是前台窗口时，每帧让出给其他应用程序的时间（毫秒，默认：40；1 秒 = 1000 毫秒）："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "clear_settings",
+      "attributes": {
+        "label": {
+          "source": "Reset All Settings",
+          "translation": "重置所有设置"
+        },
+        "label_selected": {
+          "source": "Reset All Settings...",
+          "translation": "重置所有设置..."
+        }
+      }
+    }
+  ]
+}

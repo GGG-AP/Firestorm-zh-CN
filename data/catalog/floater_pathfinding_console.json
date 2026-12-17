@@ -1,0 +1,586 @@
+{
+  "tag": "floater",
+  "name": "floater_pathfinding_console",
+  "attributes": {
+    "title": {
+      "source": "Pathfinding view / test",
+      "translation": "寻路视图 / 测试"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "no_havok",
+      "body": [
+        {
+          "source": "Pathfinding view / test",
+          "translation": "寻路视图 / 测试"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_viewer_status_library_not_implemented",
+      "body": [
+        {
+          "source": "Cannot find pathing library implementation.",
+          "translation": "找不到寻路库的实现。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_viewer_status_region_not_enabled",
+      "body": [
+        {
+          "source": "This region is not enabled for pathfinding.",
+          "translation": "此区域未启用寻路。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_viewer_status_region_loading",
+      "body": [
+        {
+          "source": "Waiting for the region to finish loading.",
+          "translation": "正在等待区域加载完成。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_viewer_status_checking_version",
+      "body": [
+        {
+          "source": "Checking the status of the navmesh.",
+          "translation": "正在检查导航网格状态。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_viewer_status_downloading",
+      "body": [
+        {
+          "source": "Downloading the navmesh.",
+          "translation": "正在下载导航网格。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_viewer_status_updating",
+      "body": [
+        {
+          "source": "The navmesh has changed on the server. Downloading the latest navmesh.",
+          "translation": "服务器上的导航网格已更改。正在下载最新的导航网格。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_viewer_status_has_navmesh",
+      "body": [
+        {
+          "source": "Latest navmesh has been downloaded.",
+          "translation": "已下载最新的导航网格。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_viewer_status_error",
+      "body": [
+        {
+          "source": "Unable to download navmesh successfully.",
+          "translation": "无法成功下载导航网格。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_simulator_status_pending",
+      "body": [
+        {
+          "source": "Navmesh has pending changes.",
+          "translation": "导航网格有待处理的更改。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_simulator_status_building",
+      "body": [
+        {
+          "source": "Navmesh is building.",
+          "translation": "正在构建导航网格。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_simulator_status_some_pending",
+      "body": [
+        {
+          "source": "Some navmesh regions have pending changes.",
+          "translation": "部分导航网格区域有待处理的更改。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_simulator_status_some_building",
+      "body": [
+        {
+          "source": "Some navmesh regions are building.",
+          "translation": "部分导航网格区域正在构建。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_simulator_status_pending_and_building",
+      "body": [
+        {
+          "source": "Some navmesh regions have pending changes and others are building.",
+          "translation": "部分导航网格区域有待处理的更改，其他区域正在构建。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "navmesh_simulator_status_complete",
+      "body": [
+        {
+          "source": "Navmesh is up-to-date.",
+          "translation": "导航网格已是最新。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pathing_library_not_implemented",
+      "body": [
+        {
+          "source": "Cannot find pathing library implementation.",
+          "translation": "找不到寻路库的实现。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pathing_region_not_enabled",
+      "body": [
+        {
+          "source": "This region is not enabled for pathfinding.",
+          "translation": "此区域未启用寻路。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pathing_choose_start_and_end_points",
+      "body": [
+        {
+          "source": "Please choose start and end points.",
+          "translation": "请选择起点和终点。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pathing_choose_start_point",
+      "body": [
+        {
+          "source": "Please choose start point.",
+          "translation": "请选择起点。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pathing_choose_end_point",
+      "body": [
+        {
+          "source": "Please choose end point.",
+          "translation": "请选择终点。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pathing_path_valid",
+      "body": [
+        {
+          "source": "Path is shown in orange.",
+          "translation": "路径以橙色显示。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pathing_path_invalid",
+      "body": [
+        {
+          "source": "A path between the chosen points cannot be found.",
+          "translation": "无法找到所选点之间的路径。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pathing_error",
+      "body": [
+        {
+          "source": "An error occurred during path generation.",
+          "translation": "生成路径时出错。"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "pathfinding_console_main",
+      "children": [
+        {
+          "tag": "text",
+          "name": "viewer_status_label",
+          "body": [
+            {
+              "source": "\n      Viewer status\n    ",
+              "translation": "查看器状态"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "pathfinding_console_simulator",
+      "children": [
+        {
+          "tag": "text",
+          "name": "simulator_status_label",
+          "body": [
+            {
+              "source": "\n      Simulator status\n    ",
+              "translation": "区域控制台状态"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "view_test_tab_container",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "view_panel",
+          "attributes": {
+            "label": {
+              "source": "View",
+              "translation": "视图"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "show_label",
+              "body": [
+                {
+                  "source": "\n        Show:\n      ",
+                  "translation": "显示："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "show_world",
+              "attributes": {
+                "label": {
+                  "source": "World",
+                  "translation": "世界"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_world_movables_only",
+              "attributes": {
+                "label": {
+                  "source": "Movables only",
+                  "translation": "仅可移动对象"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_navmesh",
+              "attributes": {
+                "label": {
+                  "source": "Navmesh",
+                  "translation": "导航网格"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "show_walkability_label",
+              "body": [
+                {
+                  "source": "\n        Show walkability map:\n      ",
+                  "translation": "显示可通行地图："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "show_heatmap_mode",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "show_heatmap_mode_none",
+                  "attributes": {
+                    "label": {
+                      "source": "Do not show",
+                      "translation": "不显示"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "show_heatmap_mode_a",
+                  "attributes": {
+                    "label": {
+                      "source": "Character type A",
+                      "translation": "角色类型 A"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "show_heatmap_mode_b",
+                  "attributes": {
+                    "label": {
+                      "source": "Character type B",
+                      "translation": "角色类型 B"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "show_heatmap_mode_c",
+                  "attributes": {
+                    "label": {
+                      "source": "Character type C",
+                      "translation": "角色类型 C"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "show_heatmap_mode_d",
+                  "attributes": {
+                    "label": {
+                      "source": "Character type D",
+                      "translation": "角色类型 D"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "show_walkables",
+              "attributes": {
+                "label": {
+                  "source": "Walkables",
+                  "translation": "可行走区域"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_material_volumes",
+              "attributes": {
+                "label": {
+                  "source": "Material volumes",
+                  "translation": "材质体积"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_static_obstacles",
+              "attributes": {
+                "label": {
+                  "source": "Static obstacles",
+                  "translation": "静态障碍物"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_exclusion_volumes",
+              "attributes": {
+                "label": {
+                  "source": "Exclusion volumes",
+                  "translation": "排除体积"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_water_plane",
+              "attributes": {
+                "label": {
+                  "source": "Water plane",
+                  "translation": "水面"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_xray",
+              "attributes": {
+                "label": {
+                  "source": "With X-ray vision",
+                  "translation": "启用透视"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "test_panel",
+          "attributes": {
+            "label": {
+              "source": "Test path",
+              "translation": "测试路径"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "ctrl_click_label",
+              "body": [
+                {
+                  "source": "\n        Ctrl-click to select start point.\n      ",
+                  "translation": "按住 Ctrl 单击可选择起点。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "shift_click_label",
+              "body": [
+                {
+                  "source": "\n        Shift-click to select end point.\n      ",
+                  "translation": "按住 Shift 单击可选择终点。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "character_width_label",
+              "body": [
+                {
+                  "source": "\n        Character width\n      ",
+                  "translation": "角色宽度"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "character_width_unit_label",
+              "body": [
+                {
+                  "source": "\n        m\n      ",
+                  "translation": "米"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "character_type_label",
+              "body": [
+                {
+                  "source": "\n        Character type\n      ",
+                  "translation": "角色类型"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "path_character_type",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "path_character_type_none",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "path_character_type_a",
+                  "attributes": {
+                    "label": {
+                      "source": "A",
+                      "translation": "A"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "path_character_type_b",
+                  "attributes": {
+                    "label": {
+                      "source": "B",
+                      "translation": "B"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "path_character_type_c",
+                  "attributes": {
+                    "label": {
+                      "source": "C",
+                      "translation": "C"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "path_character_type_d",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "clear_path",
+              "attributes": {
+                "label": {
+                  "source": "Clear path",
+                  "translation": "清除路径"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

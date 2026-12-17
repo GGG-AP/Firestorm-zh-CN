@@ -1,0 +1,450 @@
+{
+  "tag": "panel",
+  "name": "panel_profile",
+  "attributes": {
+    "label": {
+      "source": "Profile",
+      "translation": "个人资料"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "status_online",
+      "body": [
+        {
+          "source": "\n        Online\n    ",
+          "translation": "在线"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_offline",
+      "body": [
+        {
+          "source": "\n        Offline\n    ",
+          "translation": "离线"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_unknown",
+      "body": [
+        {
+          "source": "\n        Unknown\n    ",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "name_holder",
+      "children": [
+        {
+          "tag": "menu_button",
+          "name": "copy_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Copy options",
+              "translation": "复制选项"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "set_name",
+      "attributes": {
+        "tool_tip": {
+          "source": "Set Display Name",
+          "translation": "设置显示名称"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "can_see_online",
+      "attributes": {
+        "tool_tip": {
+          "source": "Friend can see my online status",
+          "translation": "好友可以看到我的在线状态"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "cant_see_online",
+      "attributes": {
+        "tool_tip": {
+          "source": "Friend can not see my online status",
+          "translation": "好友无法看到我的在线状态"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "can_see_on_map",
+      "attributes": {
+        "tool_tip": {
+          "source": "Friend can see me on map",
+          "translation": "好友可以在地图上看到我"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "cant_see_on_map",
+      "attributes": {
+        "tool_tip": {
+          "source": "Friend can not see me on map",
+          "translation": "好友无法在地图上看到我"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "can_edit_objects",
+      "attributes": {
+        "tool_tip": {
+          "source": "Friend can edit my objects",
+          "translation": "好友可以编辑我的物件"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "cant_edit_objects",
+      "attributes": {
+        "tool_tip": {
+          "source": "Friend can not edit my objects",
+          "translation": "好友无法编辑我的物件"
+        }
+      }
+    },
+    {
+      "tag": "layout_stack",
+      "name": "imagepositioner",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "image_action_panel",
+          "children": [
+            {
+              "tag": "menu_button",
+              "name": "image_action_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Perform profile picture related actions",
+                  "translation": "执行个人资料图片相关操作"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "label_stack",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "badgepositioner",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "badge_layout",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "badge_stacker",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "top_badge_layout",
+                          "children": [
+                            {
+                              "tag": "icon",
+                              "name": "top_badge_icon",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Linden Lab Employee",
+                                  "translation": "Linden Lab 员工"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "bottom_badge_layout",
+                          "children": [
+                            {
+                              "tag": "icon",
+                              "name": "bottom_badge_icon",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Linden Lab Employee",
+                                  "translation": "Linden Lab 员工"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "btn_preview",
+      "attributes": {
+        "tool_tip": {
+          "source": "Toggle preview of your profile 'about' section",
+          "translation": "切换个人资料“关于”部分的预览"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "group_invite",
+      "attributes": {
+        "tool_tip": {
+          "source": "Invite to Group",
+          "translation": "邀请加入群组"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "Give inventory",
+      "attributes": {
+        "tool_tip": {
+          "source": "Drop inventory items here to give them to this person.",
+          "translation": "将物品栏中的物品拖放到此处，即可赠送给此人。"
+        }
+      },
+      "body": [
+        {
+          "source": "\n      Drop inventory item here.\n    ",
+          "translation": "将物品栏中的物品拖放到此处。"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "buttonstack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "left_buttonstack",
+          "children": [
+            {
+              "tag": "button",
+              "name": "show_on_map_btn",
+              "attributes": {
+                "label": {
+                  "source": "Find on Map",
+                  "translation": "在地图上查找"
+                },
+                "tool_tip": {
+                  "source": "Locate the Resident on the map",
+                  "translation": "在地图上定位该居民"
+                },
+                "label_selected": {
+                  "source": "Find on Map",
+                  "translation": "在地图上查找"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "pay",
+              "attributes": {
+                "label": {
+                  "source": "Pay",
+                  "translation": "付款"
+                },
+                "tool_tip": {
+                  "source": "Pay money to the Resident",
+                  "translation": "向该居民付款"
+                },
+                "label_selected": {
+                  "source": "Pay",
+                  "translation": "付款"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "middle_buttonstack",
+          "children": [
+            {
+              "tag": "button",
+              "name": "teleport",
+              "attributes": {
+                "label": {
+                  "source": "Offer Teleport",
+                  "translation": "发送传送邀请"
+                },
+                "tool_tip": {
+                  "source": "Offer a teleport to the Resident",
+                  "translation": "向该居民发送传送邀请"
+                },
+                "label_selected": {
+                  "source": "Offer Teleport",
+                  "translation": "发送传送邀请"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "im",
+              "attributes": {
+                "label": {
+                  "source": "Instant Message",
+                  "translation": "即时消息"
+                },
+                "tool_tip": {
+                  "source": "Open instant message session",
+                  "translation": "打开即时消息会话"
+                },
+                "label_selected": {
+                  "source": "Instant Message",
+                  "translation": "即时消息"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "right_buttonstack",
+          "children": [
+            {
+              "tag": "button",
+              "name": "add_friend",
+              "attributes": {
+                "label": {
+                  "source": "Add Friend",
+                  "translation": "添加好友"
+                },
+                "tool_tip": {
+                  "source": "Offer friendship to the Resident",
+                  "translation": "向该居民发送好友申请"
+                },
+                "label_selected": {
+                  "source": "Add Friend",
+                  "translation": "添加好友"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "remove_friend",
+              "attributes": {
+                "label": {
+                  "source": "Remove Friend",
+                  "translation": "移除好友"
+                },
+                "tool_tip": {
+                  "source": "Terminate friendship with the Resident",
+                  "translation": "解除与此居民的友谊"
+                },
+                "label_selected": {
+                  "source": "Remove Friend",
+                  "translation": "移除好友"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "block",
+              "attributes": {
+                "label": {
+                  "source": "Block",
+                  "translation": "屏蔽"
+                },
+                "tool_tip": {
+                  "source": "Block this Resident",
+                  "translation": "屏蔽此居民"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "unblock",
+              "attributes": {
+                "label": {
+                  "source": "Unblock",
+                  "translation": "取消屏蔽"
+                },
+                "tool_tip": {
+                  "source": "Unblock this Resident",
+                  "translation": "取消屏蔽此居民"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "show_in_search",
+      "attributes": {
+        "label": {
+          "source": "Show in search",
+          "translation": "在搜索中显示"
+        },
+        "tool_tip": {
+          "source": "Let people see you in search results",
+          "translation": "允许其他人在搜索结果中看到你"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "hide_sl_age",
+      "attributes": {
+        "label": {
+          "source": "Show full birthdate",
+          "translation": "显示完整出生日期"
+        },
+        "tool_tip": {
+          "source": "Let people see your SL age",
+          "translation": "允许他人查看你的 Second Life 年龄"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "save_description_changes",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "discard_description_changes",
+      "attributes": {
+        "label": {
+          "source": "Discard",
+          "translation": "放弃"
+        }
+      }
+    }
+  ]
+}

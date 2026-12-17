@@ -1,0 +1,76 @@
+{
+  "tag": "context_menu",
+  "name": "Land Pie",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Place Information...",
+      "attributes": {
+        "label": {
+          "source": "About Land",
+          "translation": "土地信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Sit Here",
+      "attributes": {
+        "label": {
+          "source": "Sit Here",
+          "translation": "坐在这里"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Land Buy",
+      "attributes": {
+        "label": {
+          "source": "Buy This Land",
+          "translation": "购买这块土地"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Land Buy Pass",
+      "attributes": {
+        "label": {
+          "source": "Buy Pass",
+          "translation": "购买通行证"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Create",
+      "attributes": {
+        "label": {
+          "source": "Build",
+          "translation": "建造"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Edit Terrain",
+      "attributes": {
+        "label": {
+          "source": "Edit Terrain",
+          "translation": "编辑地形"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Mute Particle",
+      "attributes": {
+        "label": {
+          "source": "Block Particle Owner",
+          "translation": "屏蔽粒子所有者"
+        }
+      }
+    }
+  ]
+}

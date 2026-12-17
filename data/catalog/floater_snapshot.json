@@ -1,0 +1,428 @@
+{
+  "tag": "floater",
+  "name": "Snapshot",
+  "attributes": {
+    "title": {
+      "source": "Snapshot",
+      "translation": "快照"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "unknown",
+      "body": [
+        {
+          "source": "\n        unknown\n    ",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "postcard_progress_str",
+      "body": [
+        {
+          "source": "\n        Sending Email\n    ",
+          "translation": "正在发送电子邮件"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "profile_progress_str",
+      "body": [
+        {
+          "source": "\n        Posting\n    ",
+          "translation": "正在发布"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "inventory_progress_str",
+      "body": [
+        {
+          "source": "\n        Saving to Inventory\n    ",
+          "translation": "正在保存到物品栏"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "local_progress_str",
+      "body": [
+        {
+          "source": "\n        Saving to Computer\n    ",
+          "translation": "正在保存到计算机"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "profile_succeeded_str",
+      "body": [
+        {
+          "source": "\n \t    Image uploaded\n \t",
+          "translation": "图像已上传"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "postcard_succeeded_str",
+      "body": [
+        {
+          "source": "\n \t    Email Sent!\n \t",
+          "translation": "电子邮件发送成功！"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "inventory_succeeded_str",
+      "body": [
+        {
+          "source": "\n \t    Saved to Inventory!\n \t",
+          "translation": "已保存到物品栏！"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "local_succeeded_str",
+      "body": [
+        {
+          "source": "\n \t    Saved to Computer!\n \t",
+          "translation": "已保存到计算机！"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "profile_failed_str",
+      "body": [
+        {
+          "source": "\n \t    Failed to upload image to your Profile Feed.\n \t",
+          "translation": "无法将图像上传到个人资料动态。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "postcard_failed_str",
+      "body": [
+        {
+          "source": "\n \t    Failed to send email.\n \t",
+          "translation": "电子邮件发送失败。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "inventory_failed_str",
+      "body": [
+        {
+          "source": "\n \t    Failed to save to inventory.\n \t",
+          "translation": "无法保存到物品栏。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "local_failed_str",
+      "body": [
+        {
+          "source": "\n \t    Failed to save to computer.\n \t",
+          "translation": "无法保存到计算机。"
+        }
+      ]
+    },
+    {
+      "tag": "view",
+      "name": "controls_container",
+      "children": [
+        {
+          "tag": "button",
+          "name": "new_snapshot_btn",
+          "attributes": {
+            "label": {
+              "source": "Refresh",
+              "translation": "刷新"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "advanced_options_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "layer_type_label",
+              "body": [
+                {
+                  "source": "\n            Capture:\n        ",
+                  "translation": "捕获："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "layer_types",
+              "attributes": {
+                "label": {
+                  "source": "Image Layers",
+                  "translation": "图像图层"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Colors",
+                  "attributes": {
+                    "label": {
+                      "source": "Colors",
+                      "translation": "颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Depth",
+                  "attributes": {
+                    "label": {
+                      "source": "Depth",
+                      "translation": "深度"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Depth24",
+                  "attributes": {
+                    "label": {
+                      "source": "Depth (24 bit)",
+                      "translation": "深度（24 位）"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "ui_check",
+              "attributes": {
+                "label": {
+                  "source": "Interface",
+                  "translation": "界面"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "currency_check",
+              "attributes": {
+                "label": {
+                  "source": "L$ Balance",
+                  "translation": "L$ 余额"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "hud_check",
+              "attributes": {
+                "label": {
+                  "source": "HUDs",
+                  "translation": "HUD"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_frame",
+              "attributes": {
+                "label": {
+                  "source": "Show capture frame",
+                  "translation": "显示捕获框"
+                },
+                "tool_tip": {
+                  "source": "Show a frame on-screen that surrounds the areas of the snapshot. Parts of the scene that are outside of the snapshot will be de-saturated and slightly blurred.",
+                  "translation": "在屏幕上显示一个框住快照区域的框架。场景中快照范围以外的部分将去饱和并略微模糊。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_guides",
+              "attributes": {
+                "label": {
+                  "source": "Show framing guide",
+                  "translation": "显示取景辅助线"
+                },
+                "tool_tip": {
+                  "source": "Show framing guide (rule of thirds) inside the snapshot frame",
+                  "translation": "在快照取景框内显示取景辅助线（三分法）"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "guide_settings_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Open frame guide settings",
+                  "translation": "打开取景辅助线设置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "freeze_frame_check",
+              "attributes": {
+                "label": {
+                  "source": "Freeze frame (fullscreen)",
+                  "translation": "冻结画面（全屏）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "auto_snapshot_check",
+              "attributes": {
+                "label": {
+                  "source": "Auto-refresh",
+                  "translation": "自动刷新"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "no_post_check",
+              "attributes": {
+                "label": {
+                  "source": "No post-processing",
+                  "translation": "不进行后期处理"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "filter_list_label",
+              "body": [
+                {
+                  "source": "\n            Filter:\n        ",
+                  "translation": "滤镜："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "filters_combobox",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Image filters",
+                  "translation": "图像滤镜"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "NoFilter",
+                  "attributes": {
+                    "label": {
+                      "source": "No Filter",
+                      "translation": "无滤镜"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "succeeded_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "succeeded_lbl",
+              "body": [
+                {
+                  "source": "\n              Succeeded\n          ",
+                  "translation": "成功"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "failed_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "failed_lbl",
+              "body": [
+                {
+                  "source": "\n              Failed\n          ",
+                  "translation": "失败"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "working_lbl",
+          "body": [
+            {
+              "source": "\n          Working\n      ",
+              "translation": "正在处理"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "refresh_lbl",
+          "body": [
+            {
+              "source": "\n          Refresh to save.\n      ",
+              "translation": "请刷新后保存。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "image_res_text",
+      "body": [
+        {
+          "source": "\n       [WIDTH]px (width) x [HEIGHT]px (height)\n   ",
+          "translation": "[WIDTH]px（宽）x [HEIGHT]px（高）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "file_size_label",
+      "body": [
+        {
+          "source": "\n       [SIZE] KB\n   ",
+          "translation": "[SIZE] KB"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "360_label",
+      "attributes": {
+        "label": {
+          "source": "Take 360° snapshot",
+          "translation": "拍摄 360° 快照"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "tag": "context_menu",
+  "name": "Attachment Pie",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Attachment Object Touch",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Show original",
+      "attributes": {
+        "label": {
+          "source": "Show in inventory",
+          "translation": "在物品栏中显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to favorites",
+      "attributes": {
+        "label": {
+          "source": "Add to favorites",
+          "translation": "添加到收藏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Remove from favorites",
+      "attributes": {
+        "label": {
+          "source": "Remove from favorites",
+          "translation": "从收藏中移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Edit...",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "EditGLTFMaterial",
+      "attributes": {
+        "label": {
+          "source": "Edit PBR Material",
+          "translation": "编辑 PBR 材质"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Detach",
+      "attributes": {
+        "label": {
+          "source": "Detach",
+          "translation": "卸下"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Export Menu",
+      "attributes": {
+        "label": {
+          "source": "Save as",
+          "translation": "另存为"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Backup",
+          "attributes": {
+            "label": {
+              "source": "Backup",
+              "translation": "备份"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Collada",
+          "attributes": {
+            "label": {
+              "source": "Collada",
+              "translation": "Collada"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Sit Down Here",
+      "attributes": {
+        "label": {
+          "source": "Sit Down",
+          "translation": "坐下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Stand Up",
+      "attributes": {
+        "label": {
+          "source": "Stand Up",
+          "translation": "站起"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "AppearanceSubmenu",
+      "attributes": {
+        "label": {
+          "source": "Appearance",
+          "translation": "外观"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "NowWearing",
+          "attributes": {
+            "label": {
+              "source": "Now wearing...",
+              "translation": "当前着装…"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Change Outfit",
+          "attributes": {
+            "label": {
+              "source": "Change Outfit",
+              "translation": "更换装束"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Edit Shape",
+          "attributes": {
+            "label": {
+              "source": "Edit Shape",
+              "translation": "编辑身形"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Edit Outfit Parts",
+          "attributes": {
+            "label": {
+              "source": "Edit Outfit",
+              "translation": "编辑装扮"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Hover Height",
+          "attributes": {
+            "label": {
+              "source": "Hover Height",
+              "translation": "悬浮高度"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Reset Skeleton",
+          "attributes": {
+            "label": {
+              "source": "Reset Skeleton",
+              "translation": "重置骨架"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Reset Skeleton And Animations",
+          "attributes": {
+            "label": {
+              "source": "Reset Skeleton And Animations",
+              "translation": "重置骨架和动画"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Reset Mesh LOD",
+          "attributes": {
+            "label": {
+              "source": "Reset Mesh LOD",
+              "translation": "重置网格 LOD"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "context_menu",
+      "name": "Take Off >",
+      "attributes": {
+        "label": {
+          "source": "Take off",
+          "translation": "脱下"
+        }
+      },
+      "children": [
+        {
+          "tag": "context_menu",
+          "name": "Clothes >",
+          "attributes": {
+            "label": {
+              "source": "Clothes",
+              "translation": "服装"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Shirt",
+              "attributes": {
+                "label": {
+                  "source": "Shirt",
+                  "translation": "衬衫"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Pants",
+              "attributes": {
+                "label": {
+                  "source": "Pants",
+                  "translation": "裤子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Skirt",
+              "attributes": {
+                "label": {
+                  "source": "Skirt",
+                  "translation": "裙子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Shoes",
+              "attributes": {
+                "label": {
+                  "source": "Shoes",
+                  "translation": "鞋子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Socks",
+              "attributes": {
+                "label": {
+                  "source": "Socks",
+                  "translation": "袜子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Jacket",
+              "attributes": {
+                "label": {
+                  "source": "Jacket",
+                  "translation": "夹克"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Gloves",
+              "attributes": {
+                "label": {
+                  "source": "Gloves",
+                  "translation": "手套"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Undershirt",
+              "attributes": {
+                "label": {
+                  "source": "Undershirt",
+                  "translation": "内衣"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Underpants",
+              "attributes": {
+                "label": {
+                  "source": "Underpants",
+                  "translation": "内裤"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Tattoo",
+                  "translation": "纹身"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Physics",
+              "attributes": {
+                "label": {
+                  "source": "Physics",
+                  "translation": "物理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Self Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Alpha",
+                  "translation": "Alpha"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "All Clothes",
+              "attributes": {
+                "label": {
+                  "source": "All Clothes",
+                  "translation": "所有服装"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "context_menu",
+          "name": "Detach Self HUD",
+          "attributes": {
+            "label": {
+              "source": "HUD",
+              "translation": "HUD"
+            }
+          }
+        },
+        {
+          "tag": "context_menu",
+          "name": "Detach Self",
+          "attributes": {
+            "label": {
+              "source": "Detach",
+              "translation": "卸下"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Detach All",
+          "attributes": {
+            "label": {
+              "source": "Detach All",
+              "translation": "全部卸下"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Sit stand",
+      "attributes": {
+        "label": {
+          "source": "Sit / stand",
+          "translation": "坐下/站起"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Fly land",
+      "attributes": {
+        "label": {
+          "source": "Fly / land",
+          "translation": "飞行/降落"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Stop Animating My Avatar",
+      "attributes": {
+        "label": {
+          "source": "Stop animations",
+          "translation": "停止动画"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "CommunitySubmenu",
+      "attributes": {
+        "label": {
+          "source": "Community",
+          "translation": "社交"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Friends...",
+          "attributes": {
+            "label": {
+              "source": "Friends",
+              "translation": "好友"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Groups...",
+          "attributes": {
+            "label": {
+              "source": "Groups",
+              "translation": "群组"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Profile...",
+          "attributes": {
+            "label": {
+              "source": "Profile",
+              "translation": "个人资料"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Dump XML",
+      "attributes": {
+        "label": {
+          "source": "Dump XML",
+          "translation": "转储 XML"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Object Inspect",
+      "attributes": {
+        "label": {
+          "source": "Object Profile",
+          "translation": "对象资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Object_Inspect_Floater",
+      "attributes": {
+        "label": {
+          "source": "Inspect",
+          "translation": "检查"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "ScriptInfo",
+      "attributes": {
+        "label": {
+          "source": "Script Info",
+          "translation": "脚本信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Derender",
+      "attributes": {
+        "label": {
+          "source": "Derender",
+          "translation": "隐藏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "DerenderPermanent",
+      "attributes": {
+        "label": {
+          "source": "Derender + Blacklist",
+          "translation": "隐藏并加入黑名单"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Debug...",
+      "attributes": {
+        "label": {
+          "source": "Show Textures",
+          "translation": "显示纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Texture Refresh",
+      "attributes": {
+        "label": {
+          "source": "Texture Refresh",
+          "translation": "刷新纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Drop",
+      "attributes": {
+        "label": {
+          "source": "Drop",
+          "translation": "放到地上"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Mute Particle",
+      "attributes": {
+        "label": {
+          "source": "Block Particle Owner",
+          "translation": "屏蔽粒子所有者"
+        }
+      }
+    }
+  ]
+}

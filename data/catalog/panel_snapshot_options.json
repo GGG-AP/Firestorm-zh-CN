@@ -1,0 +1,118 @@
+{
+  "tag": "panel",
+  "name": "panel_snapshot_options",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "option_buttons",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "lp_download",
+          "children": [
+            {
+              "tag": "button",
+              "name": "save_to_computer_btn",
+              "attributes": {
+                "label": {
+                  "source": "Save to Disk",
+                  "translation": "保存到磁盘"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_inventory",
+          "children": [
+            {
+              "tag": "button",
+              "name": "save_to_inventory_btn",
+              "attributes": {
+                "label": {
+                  "source": "Save to Inventory",
+                  "translation": "保存到物品栏"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_profile",
+          "children": [
+            {
+              "tag": "button",
+              "name": "save_to_profile_btn",
+              "attributes": {
+                "label": {
+                  "source": "Share to Profile Feed",
+                  "translation": "分享到个人资料动态"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_flickr",
+          "children": [
+            {
+              "tag": "button",
+              "name": "send_to_flickr_btn",
+              "attributes": {
+                "label": {
+                  "source": "Share to Flickr",
+                  "translation": "分享到 Flickr"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_primfeed",
+          "children": [
+            {
+              "tag": "button",
+              "name": "send_to_primfeed_btn",
+              "attributes": {
+                "label": {
+                  "source": "Share to Primfeed",
+                  "translation": "分享到 Primfeed"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_email",
+          "children": [
+            {
+              "tag": "button",
+              "name": "save_to_email_btn",
+              "attributes": {
+                "label": {
+                  "source": "Send via E-mail",
+                  "translation": "通过电子邮件发送"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "fee_hint_lbl",
+      "body": [
+        {
+          "source": "\n    Fee is based on your subscription level. Higher levels are charged lower fees.\n  ",
+          "translation": "费用取决于您的订阅级别。级别越高，收费越低。"
+        }
+      ]
+    }
+  ]
+}

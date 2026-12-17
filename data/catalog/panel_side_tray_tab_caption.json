@@ -1,0 +1,36 @@
+{
+  "tag": "panel",
+  "name": "sidetray_tab_panel",
+  "children": [
+    {
+      "tag": "button",
+      "name": "undock",
+      "attributes": {
+        "tool_tip": {
+          "source": "Undock",
+          "translation": "取消停靠"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "dock",
+      "attributes": {
+        "tool_tip": {
+          "source": "Dock",
+          "translation": "停靠"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "minimize",
+      "attributes": {
+        "tool_tip": {
+          "source": "Collapse",
+          "translation": "折叠"
+        }
+      }
+    }
+  ]
+}

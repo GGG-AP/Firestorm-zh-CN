@@ -1,0 +1,118 @@
+{
+  "tag": "floater",
+  "name": "bulk_upload",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "maint_layout",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "count_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "number_of_items",
+              "body": [
+                {
+                  "source": "\n                Number of items to upload: [COUNT]\n            ",
+                  "translation": "要上传的项目数：[COUNT]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "warning_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "textures_2k_warning",
+              "body": [
+                {
+                  "source": "\n                By default, one or more selected textures will be scaled to 2048px.\n            ",
+                  "translation": "默认情况下，一个或多个所选纹理将缩放到 2048px。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "checkbox_panel",
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "upload_2k",
+              "attributes": {
+                "label": {
+                  "source": "Scale textures to a maximum of 1024px",
+                  "translation": "将纹理最大缩放到 1024px"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "cost_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "upload_cost",
+              "body": [
+                {
+                  "source": "\n                Upload cost: L$[COST]\n            ",
+                  "translation": "上传费用：L$[COST]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "buttoms_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "upload_btn",
+              "attributes": {
+                "label": {
+                  "source": "Upload",
+                  "translation": "上传"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "cancel_btn",
+              "attributes": {
+                "label": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "link_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "new_folder_textbox",
+              "body": [
+                {
+                  "source": "\nHow textures are scaled during upload:\nhttps://wiki.secondlife.com/wiki/Limits#All_Viewers\n            ",
+                  "translation": "上传时纹理的缩放方式：\nhttps://wiki.secondlife.com/wiki/Limits#All_Viewers"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "tag": "floater",
+  "name": "floater_about",
+  "attributes": {
+    "title": {
+      "source": "Media Browser",
+      "translation": "媒体浏览器"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "stack1",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "nav_controls",
+          "children": [
+            {
+              "tag": "button",
+              "name": "back",
+              "attributes": {
+                "label": {
+                  "source": "Back",
+                  "translation": "后退"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "forward",
+              "attributes": {
+                "label": {
+                  "source": "Forward",
+                  "translation": "前进"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "reload",
+              "attributes": {
+                "label": {
+                  "source": "Reload",
+                  "translation": "重新加载"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "go",
+              "attributes": {
+                "label": {
+                  "source": "Go",
+                  "translation": "前往"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "time_controls",
+          "children": [
+            {
+              "tag": "button",
+              "name": "rewind",
+              "attributes": {
+                "label": {
+                  "source": "rewind",
+                  "translation": "快退"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "stop",
+              "attributes": {
+                "label": {
+                  "source": "stop",
+                  "translation": "停止"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "seek",
+              "attributes": {
+                "label": {
+                  "source": "forward",
+                  "translation": "快进"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "parcel_owner_controls",
+          "children": [
+            {
+              "tag": "button",
+              "name": "assign",
+              "attributes": {
+                "label": {
+                  "source": "Send Current Page to Parcel",
+                  "translation": "将当前页面发送到地块"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "external_controls",
+          "children": [
+            {
+              "tag": "text",
+              "name": "plugin_fail_text",
+              "body": [
+                {
+                  "source": "\nThe web browser plugin seems to be taking a while to open.\nIf the plugin never loads, please visit:\n\nhttps://wiki.firestormviewer.org/fs_media\n\nfor possible steps to resolve this issue.\n          ",
+                  "translation": "网页浏览器插件似乎需要较长时间才能打开。\n如果插件始终未加载，请访问：\n\nhttps://wiki.firestormviewer.org/fs_media\n\n以了解解决此问题的可能步骤。"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "open_browser",
+              "attributes": {
+                "label": {
+                  "source": "Open in My Web Browser",
+                  "translation": "在我的浏览器中打开"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "close",
+              "attributes": {
+                "label": {
+                  "source": "Close",
+                  "translation": "关闭"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

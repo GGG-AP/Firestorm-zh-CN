@@ -1,0 +1,170 @@
+{
+  "tag": "panel",
+  "name": "panel_settings_sky_clouds",
+  "attributes": {
+    "label": {
+      "source": "Clouds",
+      "translation": "云层"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "main_ls",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "left_lp",
+          "children": [
+            {
+              "tag": "text",
+              "name": "cloud_coverage_label",
+              "body": [
+                {
+                  "source": "\n                Cloud Coverage:\n            ",
+                  "translation": "云层覆盖："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "cloud_scale_label",
+              "body": [
+                {
+                  "source": "\n                Cloud Scale:\n            ",
+                  "translation": "云层缩放："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "cloud_variance_label",
+              "body": [
+                {
+                  "source": "\n                Cloud Variance:\n            ",
+                  "translation": "云层变化："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "cloud_scroll_label",
+              "body": [
+                {
+                  "source": "\n                    Cloud Scroll:\n            ",
+                  "translation": "云层滚动："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "cloud_image_label",
+              "body": [
+                {
+                  "source": "\n                    Cloud Image:\n                ",
+                  "translation": "云层图像："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "cloud_color_label",
+              "body": [
+                {
+                  "source": "\n                    Cloud Color:\n                ",
+                  "translation": "云层颜色："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "right_lp",
+          "children": [
+            {
+              "tag": "text",
+              "name": "cloud_density_label",
+              "body": [
+                {
+                  "source": "\n                    Cloud Density:\n                ",
+                  "translation": "云层密度："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "cloud_density_x",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "cloud_density_y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "cloud_density_d",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "cloud_detail_label",
+              "body": [
+                {
+                  "source": "\n                Cloud Detail:\n            ",
+                  "translation": "云层细节："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "cloud_detail_x",
+              "attributes": {
+                "label": {
+                  "source": "X",
+                  "translation": "X"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "cloud_detail_y",
+              "attributes": {
+                "label": {
+                  "source": "Y",
+                  "translation": "Y"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "cloud_detail_d",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

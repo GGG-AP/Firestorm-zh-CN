@@ -1,0 +1,106 @@
+{
+  "tag": "floater",
+  "name": "modal container",
+  "attributes": {
+    "title": {
+      "source": "Select Key",
+      "translation": "选择按键"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "keyboard",
+      "body": [
+        {
+          "source": "\n    Keyboard\n  ",
+          "translation": "键盘"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "mouse",
+      "body": [
+        {
+          "source": "\n    Mouse Buttons\n  ",
+          "translation": "鼠标按键"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "basic_description",
+      "body": [
+        {
+          "source": "\nPress a key or mouse button to set your trigger.\nAllowed input: [INPUT].\n  ",
+          "translation": "按下一个按键或鼠标按钮以设置触发器。\n允许的输入：[INPUT]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "reserved_by_menu",
+      "body": [
+        {
+          "source": "\nCombination [KEYSTR] is reserved by menu.\n  ",
+          "translation": "组合键 [KEYSTR] 已由菜单占用。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "description",
+      "body": [
+        {
+          "source": "\nPress a key or mouse button to set your trigger.\nAllowed input: [INPUT].\n    ",
+          "translation": "按下一个按键或鼠标按钮以设置触发器。\n允许的输入：[INPUT]。"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "apply_all",
+      "attributes": {
+        "label": {
+          "source": "Apply to all",
+          "translation": "应用于所有模式"
+        },
+        "tool_tip": {
+          "source": "Viewer uses different control combinations depending on what you are doing in world, setting this will apply your change to all combinations",
+          "translation": "检视器会根据您在虚拟世界中的操作使用不同的控制键组合，启用此选项可将更改应用于所有组合。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "SetEmpty",
+      "attributes": {
+        "label": {
+          "source": "Set Empty",
+          "translation": "设为空"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Default",
+      "attributes": {
+        "label": {
+          "source": "Default",
+          "translation": "默认"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

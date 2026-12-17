@@ -1,0 +1,826 @@
+{
+  "tag": "floater",
+  "name": "omnifilter",
+  "attributes": {
+    "title": {
+      "source": "Omnifilter Rules Editor",
+      "translation": "全能过滤器规则编辑器"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "OmnifilterNewNeedle",
+      "body": [
+        {
+          "source": "\n\t\tNEW RULE\n\t",
+          "translation": "新规则"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "OmnifilterNewRuleSet",
+      "body": [
+        {
+          "source": "\n\t\tNEW RULE SET\n\t",
+          "translation": "新规则集"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "OmnifilterCloneRuleSet",
+      "body": [
+        {
+          "source": "\n\t\tCLONED RULE SET\n\t",
+          "translation": "规则集副本"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "needle_rule_set_controls",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "rule_set_buttons_stack",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "rule_set_group_1",
+              "children": [
+                {
+                  "tag": "combo_box",
+                  "name": "cmb_rule_sets",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Choose the Omnifilter Rule Set to use.",
+                      "translation": "选择要使用的 Omnifilter 规则集。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "rule_set_group_2",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "btn_rule_set_new",
+                  "attributes": {
+                    "label": {
+                      "source": "New Rule Set",
+                      "translation": "新建规则集"
+                    },
+                    "tool_tip": {
+                      "source": "Create a new blank Omnifilter Rule Set.",
+                      "translation": "创建一个新的空白 Omnifilter 规则集。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "rule_set_group_3",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "btn_rule_set_clone",
+                  "attributes": {
+                    "label": {
+                      "source": "Clone Rule Set",
+                      "translation": "克隆规则集"
+                    },
+                    "tool_tip": {
+                      "source": "Create a clone of the current Omnifilter Rule Set.",
+                      "translation": "创建当前 Omnifilter 规则集的副本。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "rule_set_group_4",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "btn_rule_set_remove",
+                  "attributes": {
+                    "label": {
+                      "source": "Remove Rule Set",
+                      "translation": "移除规则集"
+                    },
+                    "tool_tip": {
+                      "source": "Remove the current Omnifilter Rule Set.",
+                      "translation": "移除当前 Omnifilter 规则集。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "needle_list_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "needle_list_layout",
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "enable_omnifilter",
+              "attributes": {
+                "label": {
+                  "source": "Enable Omnifilter",
+                  "translation": "启用 Omnifilter"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_omnifilter_controls",
+              "attributes": {
+                "tool_tip": {
+                  "source": "When enabled, shortcut controls are displayed on the top bar of the main UI.",
+                  "translation": "启用后，快捷控件将显示在主界面顶部栏。"
+                },
+                "label": {
+                  "source": "Show Top Bar Controls",
+                  "translation": "在顶部栏显示控件"
+                }
+              }
+            },
+            {
+              "tag": "fs_scroll_list",
+              "name": "needle_list",
+              "children": [
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "enabled",
+                  "attributes": {
+                    "label": {
+                      "source": "On",
+                      "translation": "启用"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "needle_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Rule",
+                      "translation": "规则"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "add_needle",
+              "attributes": {
+                "label": {
+                  "source": "Add",
+                  "translation": "添加"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "remove_needle",
+              "attributes": {
+                "label": {
+                  "source": "Remove",
+                  "translation": "移除"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "up_needle",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Selected rule is moved up one position.",
+                  "translation": "将选中的规则上移一个位置。"
+                },
+                "label": {
+                  "source": "Up",
+                  "translation": "上移"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "down_needle",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Selected rule is moved down one position.",
+                  "translation": "将选中的规则下移一个位置。"
+                },
+                "label": {
+                  "source": "Down",
+                  "translation": "下移"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "filter_log_layout",
+          "children": [
+            {
+              "tag": "fs_scroll_list",
+              "name": "filter_log",
+              "children": [
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "timestamp",
+                  "attributes": {
+                    "label": {
+                      "source": "Time (SLT)",
+                      "translation": "时间 (SLT)"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "log_entry",
+                  "attributes": {
+                    "label": {
+                      "source": "Rule",
+                      "translation": "规则"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "inport_export_layout",
+          "children": [
+            {
+              "tag": "button",
+              "name": "btn_rule_set_export",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Export rule set to a Notecard.",
+                  "translation": "将规则集导出到记事卡。"
+                },
+                "label": {
+                  "source": "Export",
+                  "translation": "导出"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "btn_rule_set_import",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Import a rule set from a Notecard.",
+                  "translation": "从记事卡导入规则集。"
+                },
+                "label": {
+                  "source": "Import",
+                  "translation": "导入"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_details",
+      "children": [
+        {
+          "tag": "line_editor",
+          "name": "sender_name",
+          "attributes": {
+            "tool_tip": {
+              "source": "The avatar or object name the message comes from",
+              "translation": "消息来源的角色或物体名称"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "sender_case",
+          "attributes": {
+            "label": {
+              "source": "Aa",
+              "translation": "Aa"
+            },
+            "tool_tip": {
+              "source": "Case Sensitivity",
+              "translation": "区分大小写"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "sender_match_type",
+          "attributes": {
+            "tool_tip": {
+              "source": "Matching Mode",
+              "translation": "匹配模式"
+            }
+          },
+          "children": [
+            {
+              "tag": "combo_item",
+              "name": "sender_exact",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "label",
+                  "attributes": {
+                    "label": {
+                      "source": "|Abc|",
+                      "translation": "|Abc|"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "longtext",
+                  "attributes": {
+                    "label": {
+                      "source": "Match full text",
+                      "translation": "匹配全文"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "combo_item",
+              "name": "sender_substring",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "label",
+                  "attributes": {
+                    "label": {
+                      "source": "*Abc*",
+                      "translation": "*Abc*"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "longtext",
+                  "attributes": {
+                    "label": {
+                      "source": "Match substring",
+                      "translation": "匹配子字符串"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "combo_item",
+              "name": "sender_regex",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "longtext",
+                  "attributes": {
+                    "label": {
+                      "source": "Match regular expression",
+                      "translation": "匹配正则表达式"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "text_editor",
+          "name": "content",
+          "attributes": {
+            "tool_tip": {
+              "source": "The actual text of the message",
+              "translation": "消息的实际文本"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "btn_match_dlg_btn_lbl",
+          "attributes": {
+            "label": {
+              "source": "Match Dialog Button Label",
+              "translation": "匹配对话框按钮标签"
+            },
+            "tool_tip": {
+              "source": "Allows for matching a dialog window's button label. Can be used to auto responsd to a button.",
+              "translation": "允许匹配对话框窗口的按钮标签，可用于自动响应按钮。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "content_case",
+          "attributes": {
+            "label": {
+              "source": "Aa",
+              "translation": "Aa"
+            },
+            "tool_tip": {
+              "source": "Case Sensitivity",
+              "translation": "区分大小写"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "content_match_type",
+          "attributes": {
+            "tool_tip": {
+              "source": "Matching Mode",
+              "translation": "匹配模式"
+            }
+          },
+          "children": [
+            {
+              "tag": "combo_item",
+              "name": "content_exact",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "label",
+                  "attributes": {
+                    "label": {
+                      "source": "|Abc|",
+                      "translation": "|Abc|"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "longtext",
+                  "attributes": {
+                    "label": {
+                      "source": "Match full text",
+                      "translation": "匹配全文"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "combo_item",
+              "name": "content_substring",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "label",
+                  "attributes": {
+                    "label": {
+                      "source": "*Abc*",
+                      "translation": "*Abc*"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "longtext",
+                  "attributes": {
+                    "label": {
+                      "source": "Match substring",
+                      "translation": "匹配子字符串"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "combo_item",
+              "name": "content_regex",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "longtext",
+                  "attributes": {
+                    "label": {
+                      "source": "Match regular expression",
+                      "translation": "匹配正则表达式"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "line_editor",
+          "name": "region_name",
+          "attributes": {
+            "tool_tip": {
+              "source": "The region name of the source. Only available for inventory offers.",
+              "translation": "来源的区域名称。仅适用于物品栏赠予。"
+            }
+          }
+        },
+        {
+          "tag": "line_editor",
+          "name": "owner_uuid",
+          "attributes": {
+            "tool_tip": {
+              "source": "For group invites: The group's UUID. For object chat, owner say, debug chat or direct chat: The UUID of the object. For object IMs: The UUID of the object owner. For everything else, the UUID of the sender avatar.",
+              "translation": "群组邀请：群组的 UUID。对象聊天、所有者消息、调试聊天或直接聊天：对象的 UUID。对象 IM：对象所有者的 UUID。其他所有情况：发送者角色的 UUID。"
+            }
+          }
+        },
+        {
+          "tag": "layout_stack",
+          "name": "buttons_stack",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "buttons_group_1",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "type_nearby",
+                  "attributes": {
+                    "label": {
+                      "source": "Local Chat",
+                      "translation": "本地聊天"
+                    },
+                    "tool_tip": {
+                      "source": "Regular public avatar chat nearby.",
+                      "translation": "附近角色发送的普通公开聊天。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_im",
+                  "attributes": {
+                    "label": {
+                      "source": "IM",
+                      "translation": "IM"
+                    },
+                    "tool_tip": {
+                      "source": "Instant messages from residents.",
+                      "translation": "居民发送的即时消息。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_group_im",
+                  "attributes": {
+                    "label": {
+                      "source": "Group Chat",
+                      "translation": "群组聊天"
+                    },
+                    "tool_tip": {
+                      "source": "Group chat from residents.",
+                      "translation": "居民发送的群组聊天消息。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "buttons_group_2",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "type_group_notice",
+                  "attributes": {
+                    "label": {
+                      "source": "Notice",
+                      "translation": "通知"
+                    },
+                    "tool_tip": {
+                      "source": "Group notices.",
+                      "translation": "群组通知。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_invite",
+                  "attributes": {
+                    "label": {
+                      "source": "Invite",
+                      "translation": "邀请"
+                    },
+                    "tool_tip": {
+                      "source": "Group invitations.",
+                      "translation": "群组邀请。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_object_chat",
+                  "attributes": {
+                    "label": {
+                      "source": "Obj. Chat",
+                      "translation": "对象聊天"
+                    },
+                    "tool_tip": {
+                      "source": "Nearby chat from objects.",
+                      "translation": "对象发送的附近聊天。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "buttons_group_3",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "type_object_im",
+                  "attributes": {
+                    "label": {
+                      "source": "Object IM",
+                      "translation": "对象 IM"
+                    },
+                    "tool_tip": {
+                      "source": "Instant messages from objects.",
+                      "translation": "对象发送的即时消息。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_script_error",
+                  "attributes": {
+                    "label": {
+                      "source": "Error",
+                      "translation": "错误"
+                    },
+                    "tool_tip": {
+                      "source": "Debug chat coming from scripts.",
+                      "translation": "脚本发送的调试聊天。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_dialog",
+                  "attributes": {
+                    "label": {
+                      "source": "Dialog",
+                      "translation": "对话框"
+                    },
+                    "tool_tip": {
+                      "source": "Matches fields in script dialogs.",
+                      "translation": "匹配脚本对话框中的字段。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "buttons_group_4",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "type_inventory_offer",
+                  "attributes": {
+                    "label": {
+                      "source": "Offer",
+                      "translation": "赠予"
+                    },
+                    "tool_tip": {
+                      "source": "Matches fields in inventory offers.",
+                      "translation": "匹配物品接收请求中的字段。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_friendship",
+                  "attributes": {
+                    "label": {
+                      "source": "Friendship",
+                      "translation": "好友请求"
+                    },
+                    "tool_tip": {
+                      "source": "Friend requests from residents.",
+                      "translation": "居民发来的好友请求。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_lure",
+                  "attributes": {
+                    "label": {
+                      "source": "TP Lure",
+                      "translation": "传送邀请"
+                    },
+                    "tool_tip": {
+                      "source": "Teleport offers from residents.",
+                      "translation": "居民发来的传送邀请。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "buttons_group_5",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "type_tp_request",
+                  "attributes": {
+                    "label": {
+                      "source": "TP Request",
+                      "translation": "传送请求"
+                    },
+                    "tool_tip": {
+                      "source": "Requests from residents to send them a teleport offer.",
+                      "translation": "居民请求向其发送传送邀请。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "type_load_url",
+                  "attributes": {
+                    "label": {
+                      "source": "Load URL",
+                      "translation": "加载网址"
+                    },
+                    "tool_tip": {
+                      "source": "Scripted requests to visit a website.",
+                      "translation": "脚本发出的访问网站请求。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "line_editor",
+          "name": "chat_replace",
+          "attributes": {
+            "tool_tip": {
+              "source": "Replacement text that can be used to alter how the message is displayed",
+              "translation": "可用于更改消息显示方式的替换文本"
+            }
+          }
+        },
+        {
+          "tag": "line_editor",
+          "name": "button_reply",
+          "attributes": {
+            "tool_tip": {
+              "source": "The label of a button to \"click\" on the scripted dialog, including \"Ignore\"",
+              "translation": "在脚本对话框中要“点击”的按钮标签，包括“忽略”"
+            }
+          }
+        },
+        {
+          "tag": "text_editor",
+          "name": "text_box_reply",
+          "attributes": {
+            "tool_tip": {
+              "source": "A reply text, as if it had been typed manually into the scripted dialog text box",
+              "translation": "回复文本，如同在脚本对话框文本框中手动输入的一样"
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "reply_delay_slider",
+          "attributes": {
+            "tool_tip": {
+              "source": "Amount of seconds before sending the reply for the triggered event. Default is 0.0, which is no delay.",
+              "translation": "触发事件后等待发送回复的秒数。默认为 0.0，即不延迟。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

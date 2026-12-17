@@ -1,0 +1,88 @@
+{
+  "tag": "panel",
+  "name": "edit_alpha_panel",
+  "children": [
+    {
+      "tag": "scroll_container",
+      "name": "avatar_alpha_color_panel_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "avatar_alpha_color_panel",
+          "children": [
+            {
+              "tag": "texture_picker",
+              "name": "Lower Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Lower Alpha",
+                  "translation": "下半身 Alpha"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Upper Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Upper Alpha",
+                  "translation": "上半身 Alpha"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Head Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Head Alpha",
+                  "translation": "头部 Alpha"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Eye Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Eye Alpha",
+                  "translation": "眼睛 Alpha"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "texture_picker",
+              "name": "Hair Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Hair Alpha",
+                  "translation": "头发 Alpha"
+                },
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

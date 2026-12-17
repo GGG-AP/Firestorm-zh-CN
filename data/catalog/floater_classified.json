@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_classified",
+  "attributes": {
+    "title": {
+      "source": "Classified",
+      "translation": "分类广告"
+    }
+  }
+}

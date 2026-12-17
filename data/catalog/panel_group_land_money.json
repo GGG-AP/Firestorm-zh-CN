@@ -1,0 +1,364 @@
+{
+  "tag": "panel",
+  "name": "land_money_tab",
+  "attributes": {
+    "label": {
+      "source": "Land & L$",
+      "translation": "土地& L$"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "help_text",
+      "body": [
+        {
+          "source": "\n   A warning appears until the Total Land in Use is less than or = to the Total Contribution.\n    ",
+          "translation": "在使用中的土地总面积小于或等于总贡献面积之前，将持续显示警告。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "cant_view_group_land_text",
+      "body": [
+        {
+          "source": "\n        You don't have permission to view group owned land\n    ",
+          "translation": "你没有权限查看群组拥有的土地"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "epmty_view_group_land_text",
+      "body": [
+        {
+          "source": "\n        No entries\n    ",
+          "translation": "没有条目"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "cant_view_group_accounting_text",
+      "body": [
+        {
+          "source": "\n        You don't have permission to view the group's accounting information.\n    ",
+          "translation": "你没有权限查看该群组的账户信息。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "loading_txt",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "land_contrib_error",
+      "body": [
+        {
+          "source": "\n        Unable to set your land contribution\n    ",
+          "translation": "无法设置你的土地贡献"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "group_parcel_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Parcel",
+              "translation": "地块"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "location",
+          "attributes": {
+            "label": {
+              "source": "Region",
+              "translation": "区域"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "type",
+          "attributes": {
+            "label": {
+              "source": "Type",
+              "translation": "类型"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "area",
+          "attributes": {
+            "label": {
+              "source": "Area",
+              "translation": "面积"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "hidden",
+          "attributes": {
+            "label": {
+              "source": "Hidden",
+              "translation": "隐藏"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "map_button",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        },
+        "label_selected": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "total_land_in_use_label",
+      "body": [
+        {
+          "source": "\n        Total land in use:\n    ",
+          "translation": "使用中的土地总面积："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "total_land_in_use_value",
+      "body": [
+        {
+          "source": "\n        [AREA] m²\n    ",
+          "translation": "[AREA] m²"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "land_available_label",
+      "body": [
+        {
+          "source": "\n        Land available:\n    ",
+          "translation": "可用土地："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "land_available_value",
+      "body": [
+        {
+          "source": "\n        [AREA] m²\n    ",
+          "translation": "[AREA] m²"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "total_contributed_land_label",
+      "body": [
+        {
+          "source": "\n        Total contribution:\n    ",
+          "translation": "总贡献："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "total_contributed_land_value",
+      "body": [
+        {
+          "source": "\n        [AREA] m²\n    ",
+          "translation": "[AREA] m²"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "your_contribution_label",
+      "body": [
+        {
+          "source": "\n        Your contribution:\n    ",
+          "translation": "你的贡献："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "your_contribution_units",
+      "body": [
+        {
+          "source": "\n        m²\n    ",
+          "translation": "m²"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "your_contribution_max_value",
+      "body": [
+        {
+          "source": "\n        ([AMOUNT] max)\n    ",
+          "translation": "（最多 [AMOUNT]）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "group_money_heading",
+      "body": [
+        {
+          "source": "\n        Group L$\n    ",
+          "translation": "群组 L$"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "group_over_limit_text",
+      "body": [
+        {
+          "source": "\n        More land credits are needed to support land in use\n    ",
+          "translation": "需要更多土地额度来支持正在使用的土地"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "group_money_tab_container",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "group_money_planning_tab",
+          "attributes": {
+            "label": {
+              "source": "Planning",
+              "translation": "规划"
+            }
+          },
+          "children": [
+            {
+              "tag": "text_editor",
+              "name": "group_money_planning_text",
+              "body": [
+                {
+                  "source": "\n                Loading...\n            ",
+                  "translation": "正在加载…"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "group_money_details_tab",
+          "attributes": {
+            "label": {
+              "source": "Details",
+              "translation": "详情"
+            }
+          },
+          "children": [
+            {
+              "tag": "text_editor",
+              "name": "group_money_details_text",
+              "body": [
+                {
+                  "source": "\n         Loading...\n        ",
+                  "translation": "正在加载…"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "earlier_details_button",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Back",
+                  "translation": "返回"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "later_details_button",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Next",
+                  "translation": "下一个"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "group_money_sales_tab",
+          "attributes": {
+            "label": {
+              "source": "Sales",
+              "translation": "销售"
+            }
+          },
+          "children": [
+            {
+              "tag": "text_editor",
+              "name": "group_money_sales_text",
+              "body": [
+                {
+                  "source": "\n         Loading...\n        ",
+                  "translation": "正在加载…"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "earlier_sales_button",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Back",
+                  "translation": "返回"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "later_sales_button",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Next",
+                  "translation": "下一个"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

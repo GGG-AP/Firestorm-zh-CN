@@ -1,0 +1,106 @@
+{
+  "tag": "floater",
+  "name": "BeamColor",
+  "attributes": {
+    "title": {
+      "source": "Beam Color rotate",
+      "translation": "光束颜色旋转"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "start_hue",
+      "body": [
+        {
+          "source": "\n\t\tStart Hue\n\t",
+          "translation": "起始色相"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "end_hue",
+      "body": [
+        {
+          "source": "\n\t\tEnd Hue\n\t",
+          "translation": "结束色相"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "beamcolor_text",
+      "body": [
+        {
+          "source": "\n\t\tPlease use the mouse to select the colors for which you wish your beam color to start and stop on. Left click changes start position. Right click changes end position.\n\t",
+          "translation": "请用鼠标选择光束颜色的起始和结束范围。左键单击更改起始位置，右键单击更改结束位置。"
+        }
+      ]
+    },
+    {
+      "tag": "color_swatch",
+      "name": "BeamColor_Preview",
+      "attributes": {
+        "tool_tip": {
+          "source": "Click to open Color Picker",
+          "translation": "点击打开颜色选择器"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "beamcolor_text2",
+      "body": [
+        {
+          "source": "\n\t\tPreview\n\t",
+          "translation": "预览"
+        }
+      ]
+    },
+    {
+      "tag": "slider",
+      "name": "BeamColor_Speed",
+      "attributes": {
+        "label": {
+          "source": "Rotation Speed:",
+          "translation": "旋转速度："
+        },
+        "tool_tip": {
+          "source": "Controls the speed of the color cycle",
+          "translation": "控制颜色循环的速度"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "BeamColor_Save",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "BeamColor_Load",
+      "attributes": {
+        "label": {
+          "source": "Load",
+          "translation": "加载"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "BeamColor_Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "tag": "floater",
+  "name": "floater_voice_controls",
+  "attributes": {
+    "title": {
+      "source": "Voice Controls",
+      "translation": "语音控制"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "title_nearby",
+      "body": [
+        {
+          "source": "\n        Nearby Voice\n    ",
+          "translation": "附近语音"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_group",
+      "body": [
+        {
+          "source": "\n        Group Call with [GROUP]\n    ",
+          "translation": "与 [GROUP] 群组通话"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_adhoc",
+      "body": [
+        {
+          "source": "\n        Conference Call\n    ",
+          "translation": "电话会议"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_peer_2_peer",
+      "body": [
+        {
+          "source": "\n        Call with [NAME]\n    ",
+          "translation": "与 [NAME] 通话"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "no_one_near",
+      "body": [
+        {
+          "source": "\n        No one near has voice enabled\n    ",
+          "translation": "附近没有人启用语音"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "my_call_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "leave_call_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "leave_call_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Leave Call",
+                  "translation": "离开通话"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

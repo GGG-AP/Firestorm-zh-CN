@@ -1,0 +1,32 @@
+{
+  "tag": "floater",
+  "name": "stream_info",
+  "attributes": {
+    "title": {
+      "source": "Now playing:",
+      "translation": "正在播放："
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "NoStream",
+      "body": [
+        {
+          "source": "\n\tNo stream playing\n",
+          "translation": "没有正在播放的媒体流"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "btn_history",
+      "attributes": {
+        "label": {
+          "source": "History",
+          "translation": "历史记录"
+        }
+      }
+    }
+  ]
+}

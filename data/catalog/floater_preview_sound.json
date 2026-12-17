@@ -1,0 +1,62 @@
+{
+  "tag": "floater",
+  "name": "preview_sound",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n        Sound: [NAME]\n    ",
+          "translation": "声音：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "desc txt",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Sound play btn",
+      "attributes": {
+        "label": {
+          "source": "Play Inworld",
+          "translation": "在世界中播放"
+        },
+        "label_selected": {
+          "source": "Play Inworld",
+          "translation": "在世界中播放"
+        },
+        "tool_tip": {
+          "source": "Play this sound so that others can hear it",
+          "translation": "播放此声音，让其他人也能听到"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Sound audition btn",
+      "attributes": {
+        "label": {
+          "source": "Play Locally",
+          "translation": "本地播放"
+        },
+        "label_selected": {
+          "source": "Play Locally",
+          "translation": "本地播放"
+        },
+        "tool_tip": {
+          "source": "Play this sound so that only you can hear it",
+          "translation": "播放此声音，仅自己可听见"
+        }
+      }
+    }
+  ]
+}

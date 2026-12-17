@@ -1,0 +1,82 @@
+{
+  "tag": "floater",
+  "name": "money_tracker",
+  "attributes": {
+    "title": {
+      "source": "Money Tracker",
+      "translation": "资金追踪"
+    }
+  },
+  "children": [
+    {
+      "tag": "name_list",
+      "name": "payment_list",
+      "children": [
+        {
+          "tag": "name_list.columns",
+          "name": "time",
+          "attributes": {
+            "label": {
+              "source": "Time",
+              "translation": "时间"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "amount",
+          "attributes": {
+            "label": {
+              "source": "Amount",
+              "translation": "金额"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "summary",
+      "body": [
+        {
+          "source": "\n\t\tPaid: L$ [PAID] - Received: L$ [RECEIVED]\n\t",
+          "translation": "已支付：L$ [PAID] - 已收到：L$ [RECEIVED]"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "FSAlwaysTrackPayments",
+      "attributes": {
+        "label": {
+          "source": "Track when closed",
+          "translation": "关闭时仍记录"
+        },
+        "tool_tip": {
+          "source": "Always track payments, even if the money tracker is closed.",
+          "translation": "即使资金追踪窗口已关闭，也始终记录付款。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Clear",
+      "attributes": {
+        "label": {
+          "source": "Clear",
+          "translation": "清除"
+        }
+      }
+    }
+  ]
+}

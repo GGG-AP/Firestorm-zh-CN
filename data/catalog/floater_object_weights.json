@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "object_weights",
+  "attributes": {
+    "title": {
+      "source": "Advanced",
+      "translation": "高级"
+    }
+  }
+}

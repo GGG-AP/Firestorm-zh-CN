@@ -1,0 +1,330 @@
+{
+  "tag": "panel",
+  "name": "panel_flickr_photo",
+  "children": [
+    {
+      "tag": "combo_box",
+      "name": "resolution_combobox",
+      "attributes": {
+        "tool_tip": {
+          "source": "Image resolution",
+          "translation": "图像分辨率"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "CurrentWindow",
+          "attributes": {
+            "label": {
+              "source": "Current Window",
+              "translation": "当前窗口"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "320x240",
+          "attributes": {
+            "label": {
+              "source": "320x240",
+              "translation": "320x240"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "640x480",
+          "attributes": {
+            "label": {
+              "source": "640x480",
+              "translation": "640x480"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "800x600",
+          "attributes": {
+            "label": {
+              "source": "800x600",
+              "translation": "800x600"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1024x768",
+          "attributes": {
+            "label": {
+              "source": "1024x768",
+              "translation": "1024x768"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1280x1024",
+          "attributes": {
+            "label": {
+              "source": "1280x1024",
+              "translation": "1280x1024"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1600x1200",
+          "attributes": {
+            "label": {
+              "source": "1600x1200",
+              "translation": "1600x1200"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Custom",
+          "attributes": {
+            "label": {
+              "source": "Custom",
+              "translation": "自定义"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "filters_combobox",
+      "attributes": {
+        "tool_tip": {
+          "source": "Image filters",
+          "translation": "图像滤镜"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "NoFilter",
+          "attributes": {
+            "label": {
+              "source": "No Filter",
+              "translation": "无滤镜"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "spinner_x_lbl",
+      "body": [
+        {
+          "source": "\n              x\n            ",
+          "translation": "x"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "keep_aspect_ratio",
+      "attributes": {
+        "label": {
+          "source": "Keep Aspect ratio",
+          "translation": "保持纵横比"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "working_lbl",
+      "body": [
+        {
+          "source": "\n                Refreshing...\n            ",
+          "translation": "刷新中..."
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "options_panel",
+      "children": [
+        {
+          "tag": "check_box",
+          "name": "show_frame",
+          "attributes": {
+            "label": {
+              "source": "Show Snapshot Frame",
+              "translation": "显示快照边框"
+            },
+            "tool_tip": {
+              "source": "Show a frame on-screen that surrounds the areas of the snapshot. Parts of the scene that are outside of the snapshot will be de-saturated and slightly blurred.",
+              "translation": "在屏幕上显示一个包围快照区域的边框。场景中位于快照范围外的部分将降低饱和度并略微模糊。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "show_guides",
+          "attributes": {
+            "label": {
+              "source": "Show Composition Guide",
+              "translation": "显示构图辅助线"
+            },
+            "tool_tip": {
+              "source": "Show composition helper inside the snapshot frame.",
+              "translation": "在快照边框内显示构图辅助线。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "guide_settings_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Open frame guide settings",
+              "translation": "打开边框辅助线设置"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "new_snapshot_btn",
+      "attributes": {
+        "label": {
+          "source": "Refresh",
+          "translation": "刷新"
+        },
+        "tool_tip": {
+          "source": "Click to refresh",
+          "translation": "点击刷新"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "big_preview_btn",
+      "attributes": {
+        "label": {
+          "source": "Preview",
+          "translation": "预览"
+        },
+        "tool_tip": {
+          "source": "Click to toggle preview",
+          "translation": "点击切换预览"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "title_label",
+      "body": [
+        {
+          "source": "\n              Title:\n            ",
+          "translation": "标题："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "description_label",
+      "body": [
+        {
+          "source": "\n              Description:\n            ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "add_location_cb",
+      "attributes": {
+        "label": {
+          "source": "Include location at end of description",
+          "translation": "在描述末尾包含位置"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "tags_label",
+      "attributes": {
+        "tool_tip": {
+          "source": "Separate tags with spaces. Use \"\" for multi-word tags",
+          "translation": "用空格分隔标签。多词标签请使用 \"\""
+        }
+      },
+      "body": [
+        {
+          "source": "\n              Tags:\n            ",
+          "translation": "标签："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "rating_combobox",
+      "attributes": {
+        "tool_tip": {
+          "source": "Flickr content rating",
+          "translation": "Flickr 内容分级"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "SafeRating",
+          "attributes": {
+            "label": {
+              "source": "Safe Flickr rating",
+              "translation": "安全级 Flickr 内容"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "ModerateRating",
+          "attributes": {
+            "label": {
+              "source": "Moderate Flickr rating",
+              "translation": "适中阶 Flickr 内容"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "RestrictedRating",
+          "attributes": {
+            "label": {
+              "source": "Restricted Flickr rating",
+              "translation": "限制级 Flickr 内容"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "post_photo_btn",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_photo_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

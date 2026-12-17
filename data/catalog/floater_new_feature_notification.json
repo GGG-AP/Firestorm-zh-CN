@@ -1,0 +1,62 @@
+{
+  "tag": "floater",
+  "name": "floater_new_feature_notification",
+  "attributes": {
+    "title": {
+      "source": "NEW FEATURE",
+      "translation": "新功能"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "title_txt_inventory",
+      "body": [
+        {
+          "source": "\nNew inventory features\n    ",
+          "translation": "物品栏新功能"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "description_txt_inventory",
+      "body": [
+        {
+          "source": "\nYou can now mark items and folders as favorites. Favorited items will appear in the Favorites tab of inventory and by default will be highlighted with a star in the main inventory view.\n    ",
+          "translation": "现在可以将物品和文件夹标记为收藏。收藏的物品会显示在物品栏的“收藏”标签页中，在主物品栏视图中默认以星号突出显示。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_txt",
+      "body": [
+        {
+          "source": "\nNew feature\n  ",
+          "translation": "新功能"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "description_txt",
+      "body": [
+        {
+          "source": "\nFeature description\n  ",
+          "translation": "功能描述"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "close_btn",
+      "attributes": {
+        "label": {
+          "source": "Got it!",
+          "translation": "知道了！"
+        }
+      }
+    }
+  ]
+}

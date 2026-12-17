@@ -1,0 +1,126 @@
+{
+  "tag": "panel",
+  "name": "volumepulldown_floater",
+  "children": [
+    {
+      "tag": "slider",
+      "name": "System Volume",
+      "attributes": {
+        "label": {
+          "source": "Master",
+          "translation": "主音量"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "UI Volume",
+      "attributes": {
+        "label": {
+          "source": "Interface",
+          "translation": "界面"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "Wind Volume",
+      "attributes": {
+        "label": {
+          "source": "Ambient",
+          "translation": "环境音"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "collisions_audio_play_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Enable default sounds from collisions",
+          "translation": "启用碰撞默认音效"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "SFX Volume",
+      "attributes": {
+        "label": {
+          "source": "Sounds",
+          "translation": "音效"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "gesture_audio_play_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Enable sounds from gestures",
+          "translation": "启用手势音效"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "Music Volume",
+      "attributes": {
+        "label": {
+          "source": "Music",
+          "translation": "音乐"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "enable_music",
+      "attributes": {
+        "tool_tip": {
+          "source": "Enable Streaming Music",
+          "translation": "启用流媒体音乐"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "Media Volume",
+      "attributes": {
+        "label": {
+          "source": "Media",
+          "translation": "媒体"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "enable_media",
+      "attributes": {
+        "tool_tip": {
+          "source": "Enable Streaming Media",
+          "translation": "启用流媒体"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "Voice Volume",
+      "attributes": {
+        "label": {
+          "source": "Voice",
+          "translation": "语音"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "enable_voice_check",
+      "attributes": {
+        "tool_tip": {
+          "source": "Enable Voice Chat",
+          "translation": "启用语音聊天"
+        }
+      }
+    }
+  ]
+}

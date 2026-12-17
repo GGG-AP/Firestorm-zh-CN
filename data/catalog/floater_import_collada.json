@@ -1,0 +1,92 @@
+{
+  "tag": "floater",
+  "name": "Import Collada",
+  "attributes": {
+    "title": {
+      "source": "Import Scene",
+      "translation": "导入场景"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "mesh count",
+      "body": [
+        {
+          "source": "\n\tMeshes: [COUNT]\n  ",
+          "translation": "网格：[COUNT]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "texture count",
+      "body": [
+        {
+          "source": "\n\tTextures: [COUNT]\n  ",
+          "translation": "纹理：[COUNT]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "status",
+      "body": [
+        {
+          "source": "\n    Status: [STATUS]\n  ",
+          "translation": "状态：[STATUS]"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ok",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "string",
+      "name": "status_idle",
+      "body": [
+        {
+          "source": "Idle",
+          "translation": "空闲"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_uploading",
+      "body": [
+        {
+          "source": "Uploading [NAME]",
+          "translation": "正在上传 [NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_creating",
+      "body": [
+        {
+          "source": "Creating object [NAME]",
+          "translation": "正在创建对象 [NAME]"
+        }
+      ]
+    }
+  ]
+}

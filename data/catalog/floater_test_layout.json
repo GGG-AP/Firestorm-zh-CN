@@ -1,0 +1,78 @@
+{
+  "tag": "floater",
+  "name": "floater_test_layout",
+  "children": [
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        bottom 400 left 10\n    ",
+          "translation": "底部 400，左侧 10"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Bottom delta -20\n    ",
+          "translation": "底部差值 -20"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        bottom 300 left 10, should delta_bottom\n    ",
+          "translation": "底部 300，左侧 10，应为 delta_bottom"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        bottom 300 left 250, should delta_left\n    ",
+          "translation": "底部 300，左侧 250，应为 delta_left"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        bottom 280 left 10, should absolute position\n    ",
+          "translation": "底部 280，左侧 10，应为绝对位置"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        bottom 282 left 250, should delta_left and delta_bottom\n    ",
+          "translation": "底部 282，左侧 250，应为 delta_left 和 delta_bottom"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        bottom 250 left 10, should absolute position\n    ",
+          "translation": "底部 250，左侧 10，应为绝对位置"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        bottom 240 left 250, should absolute position\n    ",
+          "translation": "底部 240，左侧 250，应为绝对位置"
+        }
+      ]
+    }
+  ]
+}

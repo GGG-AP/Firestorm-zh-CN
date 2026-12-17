@@ -1,0 +1,332 @@
+{
+  "tag": "panel",
+  "name": "MediaControls",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "progress_indicator_area",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "media_progress_indicator",
+          "children": [
+            {
+              "tag": "progress_bar",
+              "name": "media_progress_bar",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Media is Loading",
+                  "translation": "媒体正在加载"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "media_controls",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "back",
+          "children": [
+            {
+              "tag": "button",
+              "name": "back_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Navigate back",
+                  "translation": "后退"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "fwd",
+          "children": [
+            {
+              "tag": "button",
+              "name": "fwd_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Navigate forward",
+                  "translation": "前进"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "home",
+          "children": [
+            {
+              "tag": "button",
+              "name": "home_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Home page",
+                  "translation": "主页"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "media_stop",
+          "children": [
+            {
+              "tag": "button",
+              "name": "media_stop_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Stop media",
+                  "translation": "停止媒体"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "reload",
+          "children": [
+            {
+              "tag": "button",
+              "name": "reload_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Reload",
+                  "translation": "重新加载"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "stop",
+          "children": [
+            {
+              "tag": "button",
+              "name": "stop_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Stop loading",
+                  "translation": "停止加载"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "play",
+          "children": [
+            {
+              "tag": "button",
+              "name": "play_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Play media",
+                  "translation": "播放媒体"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "pause",
+          "children": [
+            {
+              "tag": "button",
+              "name": "pause_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Pause media",
+                  "translation": "暂停媒体"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "media_address",
+          "children": [
+            {
+              "tag": "line_editor",
+              "name": "media_address_url",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Media URL",
+                  "translation": "媒体 URL"
+                }
+              }
+            },
+            {
+              "tag": "icon",
+              "name": "media_secure_lock_flag",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Secured Browsing",
+                  "translation": "安全浏览"
+                }
+              }
+            },
+            {
+              "tag": "layout_stack",
+              "name": "media_address_url_icons",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "media_address_url_icons_wl",
+                  "children": [
+                    {
+                      "tag": "icon",
+                      "name": "media_whitelist_flag",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "White List enabled",
+                          "translation": "已启用白名单"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "media_play_position",
+          "children": [
+            {
+              "tag": "slider_bar",
+              "name": "media_play_slider",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Movie play progress",
+                  "translation": "影片播放进度"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "skip_back",
+          "children": [
+            {
+              "tag": "button",
+              "name": "skip_back_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Step back",
+                  "translation": "后退"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "skip_forward",
+          "children": [
+            {
+              "tag": "button",
+              "name": "skip_forward_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Step forward",
+                  "translation": "前进"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "media_volume",
+          "children": [
+            {
+              "tag": "button",
+              "name": "media_mute_button",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Mute This Media",
+                  "translation": "将此媒体静音"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "volume_slider",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Media Volume",
+                  "translation": "媒体音量"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "zoom_frame",
+          "children": [
+            {
+              "tag": "button",
+              "name": "zoom_frame_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Zoom into media",
+                  "translation": "放大至媒体"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "close",
+          "children": [
+            {
+              "tag": "button",
+              "name": "close_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Zoom Back",
+                  "translation": "缩小"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "new_window",
+          "children": [
+            {
+              "tag": "button",
+              "name": "new_window_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Open URL in browser",
+                  "translation": "在浏览器中打开 URL"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

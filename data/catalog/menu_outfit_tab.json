@@ -1,0 +1,106 @@
+{
+  "tag": "context_menu",
+  "name": "Outfit",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "wear_replace",
+      "attributes": {
+        "label": {
+          "source": "Replace Current Outfit",
+          "translation": "替换当前装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "wear_add",
+      "attributes": {
+        "label": {
+          "source": "Add to Current Outfit",
+          "translation": "添加到当前装束"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "take_off",
+      "attributes": {
+        "label": {
+          "source": "Remove from Current Outfit",
+          "translation": "从当前装束移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "thumbnail",
+      "attributes": {
+        "label": {
+          "source": "Image...",
+          "translation": "图片..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "favorites_add",
+      "attributes": {
+        "label": {
+          "source": "Add to Favorites",
+          "translation": "添加到收藏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "favorites_remove",
+      "attributes": {
+        "label": {
+          "source": "Remove from Favorites",
+          "translation": "从收藏中移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit",
+      "attributes": {
+        "label": {
+          "source": "Edit Outfit",
+          "translation": "编辑装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rename",
+      "attributes": {
+        "label": {
+          "source": "Rename Outfit",
+          "translation": "重命名装束"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "save",
+      "attributes": {
+        "label": {
+          "source": "Save to this Outfit",
+          "translation": "保存到此装束"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "delete",
+      "attributes": {
+        "label": {
+          "source": "Delete Outfit",
+          "translation": "删除装束"
+        }
+      }
+    }
+  ]
+}

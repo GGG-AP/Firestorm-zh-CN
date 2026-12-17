@@ -1,0 +1,700 @@
+{
+  "tag": "pie_menu",
+  "name": "Object Pie",
+  "children": [
+    {
+      "tag": "pie_slice",
+      "name": "Open",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Build",
+      "attributes": {
+        "label": {
+          "source": "Create",
+          "translation": "创建"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Pie Object Touch",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触碰"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Pie Object Sit",
+      "attributes": {
+        "label": {
+          "source": "Sit Here",
+          "translation": "坐在这里"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Object Stand Up",
+      "attributes": {
+        "label": {
+          "source": "Stand Up",
+          "translation": "站立"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Buy...",
+      "attributes": {
+        "label": {
+          "source": "Buy",
+          "translation": "购买"
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "Take Submenu",
+      "attributes": {
+        "label": {
+          "source": "Take >",
+          "translation": "拿取 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_slice",
+          "name": "Take Copy Separate",
+          "attributes": {
+            "label": {
+              "source": "Copies: Separately",
+              "translation": "拿取：单独"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Take Copy",
+          "attributes": {
+            "label": {
+              "source": "Take copy",
+              "translation": "拿取副本"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Take",
+          "attributes": {
+            "label": {
+              "source": "Take",
+              "translation": "拿取"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Take combined",
+          "attributes": {
+            "label": {
+              "source": "Take: Combined",
+              "translation": "拿取：合并"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Take Copy combined",
+          "attributes": {
+            "label": {
+              "source": "Copy: Combined",
+              "translation": "复制：合并"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Take Separate",
+          "attributes": {
+            "label": {
+              "source": "Take: Separately",
+              "translation": "拿取：单独"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Pay...",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "Object Pie More 1",
+      "attributes": {
+        "label": {
+          "source": "More >",
+          "translation": "更多 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_slice",
+          "name": "Delete",
+          "attributes": {
+            "label": {
+              "source": "Delete",
+              "translation": "删除"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Wear",
+          "attributes": {
+            "label": {
+              "source": "Wear",
+              "translation": "穿戴"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Take Copy",
+          "attributes": {
+            "label": {
+              "source": "Take Copy",
+              "translation": "拿取副本"
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "Pie Object Attach HUD",
+          "attributes": {
+            "label": {
+              "source": "Attach HUD >",
+              "translation": "附加到 HUD >"
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "Pie Object Attach",
+          "attributes": {
+            "label": {
+              "source": "Attach >",
+              "translation": "附加 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_menu",
+              "name": "Enhanced Skeleton",
+              "attributes": {
+                "label": {
+                  "source": "Ext. Skeleton >",
+                  "translation": "扩展骨架 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "Right Wing",
+                  "attributes": {
+                    "label": {
+                      "source": "Right Wing",
+                      "translation": "右翼"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Groin",
+                  "attributes": {
+                    "label": {
+                      "source": "Groin",
+                      "translation": "腹股沟"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Tail Base",
+                  "attributes": {
+                    "label": {
+                      "source": "Tail Base",
+                      "translation": "尾根"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Tail Tip",
+                  "attributes": {
+                    "label": {
+                      "source": "Tail Tip",
+                      "translation": "尾尖"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Left Wing",
+                  "attributes": {
+                    "label": {
+                      "source": "Left Wing",
+                      "translation": "左翼"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Left Hind Foot",
+                  "attributes": {
+                    "label": {
+                      "source": "L Hind Foot",
+                      "translation": "左后脚"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_menu",
+                  "name": "Enhanced Skeleton More",
+                  "attributes": {
+                    "label": {
+                      "source": "More >",
+                      "translation": "更多 >"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "pie_slice",
+                      "name": "Alt Right Ear",
+                      "attributes": {
+                        "label": {
+                          "source": "Alt R Ear",
+                          "translation": "备用右耳"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Alt Right Eye",
+                      "attributes": {
+                        "label": {
+                          "source": "Alt R Eye",
+                          "translation": "备用右眼"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Tongue",
+                      "attributes": {
+                        "label": {
+                          "source": "Tongue",
+                          "translation": "舌头"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Alt Left Eye",
+                      "attributes": {
+                        "label": {
+                          "source": "Alt L Eye",
+                          "translation": "备用左眼"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Alt Left Ear",
+                      "attributes": {
+                        "label": {
+                          "source": "Alt L Ear",
+                          "translation": "备用左耳"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Left Ring Finger",
+                      "attributes": {
+                        "label": {
+                          "source": "L Ring Finger",
+                          "translation": "左无名指"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Jaw",
+                      "attributes": {
+                        "label": {
+                          "source": "Jaw",
+                          "translation": "下颌"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pie_slice",
+                      "name": "Right Ring Finger",
+                      "attributes": {
+                        "label": {
+                          "source": "R Ring Finger",
+                          "translation": "右无名指"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Right Hind Foot",
+                  "attributes": {
+                    "label": {
+                      "source": "R Hind Foot",
+                      "translation": "右后脚"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Return...",
+          "attributes": {
+            "label": {
+              "source": "Return",
+              "translation": "返回"
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "Object Pie More 2",
+          "attributes": {
+            "label": {
+              "source": "More >",
+              "translation": "更多 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_menu",
+              "name": "ResetMenu",
+              "attributes": {
+                "label": {
+                  "source": "Reset >",
+                  "translation": "重置 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "Texture Refresh",
+                  "attributes": {
+                    "label": {
+                      "source": "Tex Refresh",
+                      "translation": "刷新纹理"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Reset Skeleton",
+                  "attributes": {
+                    "label": {
+                      "source": "Skeleton",
+                      "translation": "骨架"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_menu",
+              "name": "DerenderMenu",
+              "attributes": {
+                "label": {
+                  "source": "Derender >",
+                  "translation": "取消渲染 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "DerenderPermanent",
+                  "attributes": {
+                    "label": {
+                      "source": "Blacklist",
+                      "translation": "永久黑名单"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Derender",
+                  "attributes": {
+                    "label": {
+                      "source": "Temporary",
+                      "translation": "临时"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Report Abuse...",
+              "attributes": {
+                "label": {
+                  "source": "Report...",
+                  "translation": "举报…"
+                }
+              }
+            },
+            {
+              "tag": "pie_menu",
+              "name": "ExportMenu",
+              "attributes": {
+                "label": {
+                  "source": "Save as >",
+                  "translation": "另存为 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "Backup",
+                  "attributes": {
+                    "label": {
+                      "source": "Backup",
+                      "translation": "备份"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Collada",
+                  "attributes": {
+                    "label": {
+                      "source": "Collada",
+                      "translation": "Collada"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Dump XML",
+                  "attributes": {
+                    "label": {
+                      "source": "Dump XML",
+                      "translation": "导出 XML"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_menu",
+              "name": "Pathfinding",
+              "attributes": {
+                "label": {
+                  "source": "Pathfinding >",
+                  "translation": "寻路 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "show_in_linksets",
+                  "attributes": {
+                    "label": {
+                      "source": "Show in linksets",
+                      "translation": "在链接集中显示"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "show_in_characters",
+                  "attributes": {
+                    "label": {
+                      "source": "Show in characters",
+                      "translation": "在角色中显示"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_menu",
+              "name": "mute_menu",
+              "attributes": {
+                "label": {
+                  "source": "Mute >",
+                  "translation": "屏蔽 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "Object Mute",
+                  "attributes": {
+                    "label": {
+                      "source": "Mute",
+                      "translation": "屏蔽"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Mute Particle",
+                  "attributes": {
+                    "label": {
+                      "source": "Part. Owner",
+                      "translation": "粒子所有者"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_menu",
+              "name": "ScriptsMenu",
+              "attributes": {
+                "label": {
+                  "source": "Scripts >",
+                  "translation": "脚本 >"
+                }
+              },
+              "children": [
+                {
+                  "tag": "pie_slice",
+                  "name": "CompileMono",
+                  "attributes": {
+                    "label": {
+                      "source": "Compile (Mono)",
+                      "translation": "编译 (Mono)"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "CompileLSL",
+                  "attributes": {
+                    "label": {
+                      "source": "Compile (LSL)",
+                      "translation": "编译 (LSL)"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Object Reset Scripts",
+                  "attributes": {
+                    "label": {
+                      "source": "Reset Scripts",
+                      "translation": "重置脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Object Set Scripts to Running",
+                  "attributes": {
+                    "label": {
+                      "source": "Run Scripts",
+                      "translation": "运行脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Object Set Scripts to Not Running",
+                  "attributes": {
+                    "label": {
+                      "source": "Stop Scripts",
+                      "translation": "停止脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "Remove Scripts From Selection",
+                  "attributes": {
+                    "label": {
+                      "source": "Remove Scripts",
+                      "translation": "移除脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "pie_slice",
+                  "name": "ScriptInfo",
+                  "attributes": {
+                    "label": {
+                      "source": "Script Info",
+                      "translation": "脚本信息"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Object Inspect",
+              "attributes": {
+                "label": {
+                  "source": "Inspect",
+                  "translation": "检查"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Buy...",
+          "attributes": {
+            "label": {
+              "source": "Buy",
+              "translation": "购买"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Edit...",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    }
+  ]
+}

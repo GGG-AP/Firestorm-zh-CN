@@ -1,0 +1,26 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_settings_add.xml",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "add_avatar_always_render",
+      "attributes": {
+        "label": {
+          "source": "Always full detail...",
+          "translation": "始终完整显示..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_avatar_never_render",
+      "attributes": {
+        "label": {
+          "source": "Never full detail...",
+          "translation": "从不完整显示..."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "tag": "panel",
+  "name": "panel_ls_events",
+  "attributes": {
+    "label": {
+      "source": "Events",
+      "translation": "活动"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_ls_input",
+      "children": [
+        {
+          "tag": "text",
+          "name": "search_text",
+          "body": [
+            {
+              "source": "\n\t\t Enter search terms:\n\t\t",
+              "translation": "输入搜索词："
+            }
+          ]
+        },
+        {
+          "tag": "radio_group",
+          "name": "events_search_mode",
+          "children": [
+            {
+              "tag": "radio_item",
+              "name": "current",
+              "attributes": {
+                "label": {
+                  "source": "Ongoing and Upcoming",
+                  "translation": "进行中和即将举行的活动"
+                }
+              }
+            },
+            {
+              "tag": "radio_item",
+              "name": "date",
+              "attributes": {
+                "label": {
+                  "source": "By Date",
+                  "translation": "按日期"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "events_category",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "any",
+              "attributes": {
+                "label": {
+                  "source": "Any Category",
+                  "translation": "所有类别"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "discussion",
+              "attributes": {
+                "label": {
+                  "source": "Discussion",
+                  "translation": "讨论"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "sports",
+              "attributes": {
+                "label": {
+                  "source": "Sports",
+                  "translation": "体育"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "dj",
+              "attributes": {
+                "label": {
+                  "source": "Live DJ",
+                  "translation": "现场 DJ"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "music",
+              "attributes": {
+                "label": {
+                  "source": "Live Music",
+                  "translation": "现场音乐"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "commercial",
+              "attributes": {
+                "label": {
+                  "source": "Commercial",
+                  "translation": "商业"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "nightlife",
+              "attributes": {
+                "label": {
+                  "source": "Nightlife/Entertainment",
+                  "translation": "夜生活/娱乐"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "games",
+              "attributes": {
+                "label": {
+                  "source": "Games/Contests",
+                  "translation": "游戏/比赛"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "pageants",
+              "attributes": {
+                "label": {
+                  "source": "Pageants",
+                  "translation": "选美"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "education",
+              "attributes": {
+                "label": {
+                  "source": "Education",
+                  "translation": "教育"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "arts",
+              "attributes": {
+                "label": {
+                  "source": "Arts and Culture",
+                  "translation": "艺术与文化"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "charity",
+              "attributes": {
+                "label": {
+                  "source": "Charity/Support Groups",
+                  "translation": "慈善/互助群组"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "misc",
+              "attributes": {
+                "label": {
+                  "source": "Miscellaneous",
+                  "translation": "其他"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_ls_scrolllist",
+      "children": [
+        {
+          "tag": "scroll_list",
+          "name": "search_results_events",
+          "children": [
+            {
+              "tag": "columns",
+              "name": "name",
+              "attributes": {
+                "label": {
+                  "source": "Event Name",
+                  "translation": "活动名称"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "date",
+              "attributes": {
+                "label": {
+                  "source": "Date/Time",
+                  "translation": "日期/时间"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "time",
+              "attributes": {
+                "label": {
+                  "source": "Time",
+                  "translation": "时间"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "events_yesterday",
+          "attributes": {
+            "label": {
+              "source": "Yesterday",
+              "translation": "昨天"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "events_today",
+          "attributes": {
+            "label": {
+              "source": "Today",
+              "translation": "今天"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "events_tomorrow",
+          "attributes": {
+            "label": {
+              "source": "Tomorrow",
+              "translation": "明天"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "events_back",
+          "attributes": {
+            "label": {
+              "source": "Back",
+              "translation": "上一步"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "events_next",
+          "attributes": {
+            "label": {
+              "source": "Next",
+              "translation": "下一步"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

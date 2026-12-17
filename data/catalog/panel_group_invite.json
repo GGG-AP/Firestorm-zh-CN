@@ -1,0 +1,146 @@
+{
+  "tag": "panel",
+  "name": "invite_panel",
+  "attributes": {
+    "label": {
+      "source": "Invite a Member",
+      "translation": "邀请成员"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "confirm_invite_owner_str",
+      "body": [
+        {
+          "source": "\n        Are you sure you want to invite new owner(s)? This action is permanent!\n    ",
+          "translation": "确定要邀请新所有者吗？此操作不可撤销！"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "loading",
+      "body": [
+        {
+          "source": "\n        (loading...)\n    ",
+          "translation": "（加载中...）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "already_in_group",
+      "body": [
+        {
+          "source": "\n        Some Residents you chose are already in the group, and so were not sent an invitation.\n    ",
+          "translation": "你选择的某些居民已在该群组中，因此未向其发送邀请。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "invite_selection_too_large",
+      "body": [
+        {
+          "source": "\n\t\tGroup Invitations not sent: too many Residents selected. Group Invitations are limited to 100 per request.\n\t",
+          "translation": "未发送群组邀请：选择的居民过多。每次请求最多可发送 100 份群组邀请。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "help_text",
+      "body": [
+        {
+          "source": "\n        You can select multiple Residents to invite to your group. Click 'Open Resident Chooser' to start.\n    ",
+          "translation": "可以选择多位居民邀请到群组。点击“打开居民选择器”开始选择。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "add_button",
+      "attributes": {
+        "label": {
+          "source": "Open Resident Chooser",
+          "translation": "打开居民选择器"
+        }
+      }
+    },
+    {
+      "tag": "name_list",
+      "name": "invitee_list",
+      "attributes": {
+        "tool_tip": {
+          "source": "Hold the Ctrl key and click Resident names to multi-select",
+          "translation": "按住 Ctrl 键并点击居民姓名可多选"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_button",
+      "attributes": {
+        "label": {
+          "source": "Remove Selected from List",
+          "translation": "从列表中移除所选"
+        },
+        "tool_tip": {
+          "source": "Removes the Residents selected above from the invite list",
+          "translation": "将上方选中的居民从邀请列表中移除"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "role_text",
+      "body": [
+        {
+          "source": "\n        Choose what Role to assign them to:\n    ",
+          "translation": "选择要为其分配的角色："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "role_name",
+      "attributes": {
+        "tool_tip": {
+          "source": "Choose from the list of Roles you are allowed to assign members to",
+          "translation": "从你有权分配给成员的角色列表中选择"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "invite_button",
+      "attributes": {
+        "label": {
+          "source": "Send Invitations",
+          "translation": "发送邀请"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_button",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "string",
+      "name": "GroupInvitation",
+      "body": [
+        {
+          "source": "\n\t Group Invitation\n\t ",
+          "translation": "群组邀请"
+        }
+      ]
+    }
+  ]
+}

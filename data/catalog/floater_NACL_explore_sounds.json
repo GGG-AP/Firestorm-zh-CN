@@ -1,0 +1,258 @@
+{
+  "tag": "floater",
+  "name": "sound_explorer",
+  "attributes": {
+    "title": {
+      "source": "Sounds",
+      "translation": "声音"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Playing",
+      "body": [
+        {
+          "source": "\n\t\tPlaying\n\t",
+          "translation": "正在播放"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "NotPlaying",
+      "body": [
+        {
+          "source": "\n\t\t[TIME] min ago\n\t",
+          "translation": "[TIME] 分钟前"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Type_UI",
+      "body": [
+        {
+          "source": "\n\t\tUI\n\t",
+          "translation": "界面"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Type_Avatar",
+      "body": [
+        {
+          "source": "\n\t\tAvatar\n\t",
+          "translation": "虚拟形象"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Type_llTriggerSound",
+      "body": [
+        {
+          "source": "\n\t\tllTriggerSound\n\t",
+          "translation": "llTriggerSound"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Type_llLoopSound",
+      "body": [
+        {
+          "source": "\n\t\tllLoopSound\n\t",
+          "translation": "llLoopSound"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Type_llPlaySound",
+      "body": [
+        {
+          "source": "\n\t\tllPlaySound\n\t",
+          "translation": "llPlaySound"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "avatars_chk",
+      "attributes": {
+        "label": {
+          "source": "Avatars",
+          "translation": "虚拟形象"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "objects_chk",
+      "attributes": {
+        "label": {
+          "source": "Objects",
+          "translation": "物体"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "collision_chk",
+      "attributes": {
+        "label": {
+          "source": "Default Collision Sounds",
+          "translation": "默认碰撞声音"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "repeated_asset_chk",
+      "attributes": {
+        "label": {
+          "source": "Repeated Asset",
+          "translation": "重复资源"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "pause_chk",
+      "attributes": {
+        "label": {
+          "source": "Pause Log",
+          "translation": "暂停日志"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "sound_list",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "playing",
+          "attributes": {
+            "label": {
+              "source": "Playing",
+              "translation": "正在播放"
+            }
+          }
+        },
+        {
+          "tag": "columns",
+          "name": "type",
+          "attributes": {
+            "label": {
+              "source": "Type",
+              "translation": "类型"
+            }
+          }
+        },
+        {
+          "tag": "columns",
+          "name": "owner",
+          "attributes": {
+            "label": {
+              "source": "Owner",
+              "translation": "所有者"
+            }
+          }
+        },
+        {
+          "tag": "columns",
+          "name": "sound",
+          "attributes": {
+            "label": {
+              "source": "Sound",
+              "translation": "声音"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "play_locally_btn",
+      "attributes": {
+        "label": {
+          "source": "Play Locally",
+          "translation": "本地播放"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "stop_locally_btn",
+      "attributes": {
+        "label": {
+          "source": "Stop Locally",
+          "translation": "本地停止"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "look_at_btn",
+      "attributes": {
+        "label": {
+          "source": "Look At",
+          "translation": "查看"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "stop_btn",
+      "attributes": {
+        "label": {
+          "source": "Stop",
+          "translation": "停止"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "bl_btn",
+      "attributes": {
+        "label": {
+          "source": "Blacklist",
+          "translation": "黑名单"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "block_avatar_worn_sounds_btn",
+      "attributes": {
+        "label": {
+          "source": "Block AV worn sounds",
+          "translation": "屏蔽虚拟形象穿戴物声音"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "block_avatar_rezzed_sounds_btn",
+      "attributes": {
+        "label": {
+          "source": "Block AV rezzed sounds",
+          "translation": "屏蔽虚拟形象放置物声音"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "block_avatar_gesture_sounds_btn",
+      "attributes": {
+        "label": {
+          "source": "Block AV gesture sounds",
+          "translation": "屏蔽虚拟形象手势声音"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "tag": "panel",
+  "name": "contact_sets_panel",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "empty_list",
+      "body": [
+        {
+          "source": "\n    This contact set is empty.\n    ",
+          "translation": "此联系人集合为空。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "no_sets",
+      "body": [
+        {
+          "source": "\n    No sets\n    ",
+          "translation": "无集合"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "all_sets",
+      "body": [
+        {
+          "source": "\n    All sets\n    ",
+          "translation": "所有集合"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "pseudonyms",
+      "body": [
+        {
+          "source": "\n    Aliases\n    ",
+          "translation": "别名"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "non_friends",
+      "body": [
+        {
+          "source": "\n    Non-Friends\n    ",
+          "translation": "非好友"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "config_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Configure selected contact set",
+          "translation": "配置所选联系人集合"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "add_set_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Add a new contact set",
+          "translation": "添加新联系人集合"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_set_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Remove selected contact set",
+          "translation": "移除所选联系人集合"
+        }
+      }
+    },
+    {
+      "tag": "filter_editor",
+      "name": "contact_sets_filter_input",
+      "attributes": {
+        "label": {
+          "source": "Filter People",
+          "translation": "筛选人员"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "add_btn",
+      "attributes": {
+        "label": {
+          "source": "Add...",
+          "translation": "添加…"
+        },
+        "tool_tip": {
+          "source": "Add an avatar to the current contact set",
+          "translation": "将角色或虚拟形象添加到当前联系人集合"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "move_btn",
+      "attributes": {
+        "label": {
+          "source": "Move...",
+          "translation": "移动..."
+        },
+        "tool_tip": {
+          "source": "Move this avatar to another contact set",
+          "translation": "将此角色或虚拟形象移到另一个联系人集合"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_btn",
+      "attributes": {
+        "label": {
+          "source": "Remove...",
+          "translation": "移除…"
+        },
+        "tool_tip": {
+          "source": "Remove this avatar from the current contact set",
+          "translation": "从此联系人集合中移除该角色或虚拟形象"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "profile_btn",
+      "attributes": {
+        "label": {
+          "source": "Profile...",
+          "translation": "个人资料…"
+        },
+        "tool_tip": {
+          "source": "Open this avatar's profile",
+          "translation": "打开此角色或虚拟形象的个人资料"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "start_im_btn",
+      "attributes": {
+        "label": {
+          "source": "IM...",
+          "translation": "私聊..."
+        },
+        "tool_tip": {
+          "source": "Begin an instant message conversation",
+          "translation": "开始即时消息对话"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "offer_teleport_btn",
+      "attributes": {
+        "label": {
+          "source": "Teleport...",
+          "translation": "传送..."
+        },
+        "tool_tip": {
+          "source": "Offer a teleport to your current location",
+          "translation": "向对方提供传送到您当前位置的选项"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "set_pseudonym_btn",
+      "attributes": {
+        "label": {
+          "source": "Set Alias...",
+          "translation": "设置别名..."
+        },
+        "tool_tip": {
+          "source": "Give this avatar a pseudonym",
+          "translation": "为此角色设置别名"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_pseudonym_btn",
+      "attributes": {
+        "label": {
+          "source": "Rem Alias...",
+          "translation": "移除别名..."
+        },
+        "tool_tip": {
+          "source": "Remove an avatar's pseudonym",
+          "translation": "移除角色别名"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_displayname_btn",
+      "attributes": {
+        "label": {
+          "source": "Rem DN...",
+          "translation": "移除显示名..."
+        },
+        "tool_tip": {
+          "source": "Remove an avatar's display name",
+          "translation": "移除角色显示名"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "member_count",
+      "body": [
+        {
+          "source": "\n    Members: [COUNT]\n    ",
+          "translation": "成员：[COUNT]"
+        }
+      ]
+    }
+  ]
+}

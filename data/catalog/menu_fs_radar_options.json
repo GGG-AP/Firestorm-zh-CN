@@ -1,0 +1,342 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_group_plus",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "ShowRadarMinimap",
+      "attributes": {
+        "label": {
+          "source": "Show Minimap above Radar",
+          "translation": "在雷达上方显示小地图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "LimitRadarByRange",
+      "attributes": {
+        "label": {
+          "source": "Limit Results to specific Radius",
+          "translation": "将结果限制在指定半径内"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSRadarShowMutedAndDerendered",
+      "attributes": {
+        "label": {
+          "source": "Show blocked and blacklisted Avatars",
+          "translation": "显示已屏蔽和黑名单中的角色"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "radarNameFormat",
+      "attributes": {
+        "label": {
+          "source": "Radar Name Format",
+          "translation": "雷达名称格式"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "radarFmtDN",
+          "attributes": {
+            "label": {
+              "source": "Display Name",
+              "translation": "显示名"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "radarFmtUN",
+          "attributes": {
+            "label": {
+              "source": "Username",
+              "translation": "用户名"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "radarFmtDNUN",
+          "attributes": {
+            "label": {
+              "source": "Display Name (Username)",
+              "translation": "显示名（用户名）"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "radarFmtUNDN",
+          "attributes": {
+            "label": {
+              "source": "Username (Display Name)",
+              "translation": "用户名（显示名）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "context_menu",
+      "name": "visible_columns",
+      "attributes": {
+        "label": {
+          "source": "Displayed Columns",
+          "translation": "显示的列"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "voice_level",
+          "attributes": {
+            "label": {
+              "source": "Voice",
+              "translation": "语音"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "in_region",
+          "attributes": {
+            "label": {
+              "source": "Same Region",
+              "translation": "同一区域"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "typing_status",
+          "attributes": {
+            "label": {
+              "source": "Typing Status",
+              "translation": "输入状态"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "sitting_status",
+          "attributes": {
+            "label": {
+              "source": "Sitting Status",
+              "translation": "坐姿状态"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "flags",
+          "attributes": {
+            "label": {
+              "source": "Flags",
+              "translation": "信息标记"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "has_notes",
+          "attributes": {
+            "label": {
+              "source": "Notes",
+              "translation": "备注"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "age",
+          "attributes": {
+            "label": {
+              "source": "Age",
+              "translation": "年龄"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "seen",
+          "attributes": {
+            "label": {
+              "source": "Seen",
+              "translation": "最近在线"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "radarColorNamesBasedOnDistance",
+      "attributes": {
+        "label": {
+          "source": "Color names based on distance",
+          "translation": "按距离为名称着色"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "report_to_menu",
+      "attributes": {
+        "label": {
+          "source": "Report To",
+          "translation": "报告至"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "radar_nearby_chat",
+          "attributes": {
+            "label": {
+              "source": "Nearby Chat",
+              "translation": "附近聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "radar_nearby_chat",
+          "attributes": {
+            "label": {
+              "source": "Notification Toasts",
+              "translation": "通知弹出提示"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "MiniMapChatRing",
+      "attributes": {
+        "label": {
+          "source": "Nearby chat distance ring in Minimap",
+          "translation": "在小地图上显示附近聊天的距离圈"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarReportDrawRangeEnter",
+      "attributes": {
+        "label": {
+          "source": "Report Entering Draw Range",
+          "translation": "报告进入绘制范围"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarReportDrawRangeLeave",
+      "attributes": {
+        "label": {
+          "source": "Report Leaving Draw Range",
+          "translation": "报告离开绘制范围"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarReportChatRangeEnter",
+      "attributes": {
+        "label": {
+          "source": "Report Entering Chat Range",
+          "translation": "报告进入聊天范围"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarReportChatRangeLeave",
+      "attributes": {
+        "label": {
+          "source": "Report Leaving Chat Range",
+          "translation": "报告离开聊天范围"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarReportSimRangeEnter",
+      "attributes": {
+        "label": {
+          "source": "Report Entering your Region",
+          "translation": "报告进入所在区域"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarReportSimRangeLeave",
+      "attributes": {
+        "label": {
+          "source": "Report Leaving your Region",
+          "translation": "报告离开所在区域"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarReportAgeAlert",
+      "attributes": {
+        "label": {
+          "source": "Report Avatar Age Alert",
+          "translation": "触发角色年龄提醒时报告"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarEnterChannelAlert",
+      "attributes": {
+        "label": {
+          "source": "Report Enter Alerts to Scripts",
+          "translation": "向脚本报告进入提醒"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "RadarLeaveChannelAlert",
+      "attributes": {
+        "label": {
+          "source": "Report Exit Alerts to Scripts",
+          "translation": "向脚本报告离开提醒"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSRadarEnhanceByBridge",
+      "attributes": {
+        "label": {
+          "source": "Enhance Radar with LSL-Client Bridge",
+          "translation": "通过 LSL-客户端桥接增强雷达"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_blocked_list",
+      "attributes": {
+        "label": {
+          "source": "Open Blocked Residents & Objects",
+          "translation": "打开已屏蔽居民 & 物件列表"
+        }
+      }
+    }
+  ]
+}

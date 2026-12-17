@@ -1,0 +1,100 @@
+{
+  "tag": "panel",
+  "name": "skin_panel",
+  "attributes": {
+    "label": {
+      "source": "Skins",
+      "translation": "皮肤"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "skin_textbox",
+      "body": [
+        {
+          "source": "\n        Skin:\n    ",
+          "translation": "皮肤："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "skin_textbox1",
+      "body": [
+        {
+          "source": "\n        (Requires restart)\n    ",
+          "translation": "（需要重启）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "theme_textbox",
+      "body": [
+        {
+          "source": "\n        Colour scheme:\n    ",
+          "translation": "配色方案："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "theme_textbox2",
+      "body": [
+        {
+          "source": "\n        (Requires restart)\n    ",
+          "translation": "（需要重启）"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "reset_toolbar_settings",
+      "attributes": {
+        "label": {
+          "source": "Reset toolbars to the skin's preferred layout when changing skins.",
+          "translation": "更换皮肤时将工具栏重置为皮肤的首选布局。"
+        },
+        "tool_tip": {
+          "source": "When enabled, this option preserves the skin's designed toolbar button layout and will override your chosen button customisations when you change skins.",
+          "translation": "启用后，此选项会保留皮肤设计的工具栏按钮布局，并在更换皮肤时覆盖你所选的按钮自定义设置。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "FSToolbarsResetOnModeChange",
+      "attributes": {
+        "label": {
+          "source": "Reset toolbars to the login mode's preferred layout when changing login modes.",
+          "translation": "切换登录模式时，将工具栏重置为登录模式的首选布局。"
+        },
+        "tool_tip": {
+          "source": "When enabled, this option preserves the login mode's designed toolbar button layout and will override your chosen button customisations when you change login mode.",
+          "translation": "启用此选项后，将保留登录模式设计的工具栏按钮布局，并在您切换登录模式时覆盖您所选的按钮自定义设置。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "use_legacy_cursors",
+      "attributes": {
+        "label": {
+          "source": "Use Viewer 1 style cursors",
+          "translation": "使用 Viewer 1 风格的指针"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "theme_textbox3",
+      "body": [
+        {
+          "source": "\n        (Requires restart)\n    ",
+          "translation": "（需要重启）"
+        }
+      ]
+    }
+  ]
+}

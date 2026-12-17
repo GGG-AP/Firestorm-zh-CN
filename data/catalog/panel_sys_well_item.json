@@ -1,0 +1,16 @@
+{
+  "tag": "panel",
+  "name": "sys_well_item",
+  "children": [
+    {
+      "tag": "text",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n    Beware the trout. BEWARE! THE! TROUT!\n  ",
+          "translation": "当心鳟鱼。当心！鳟鱼！"
+        }
+      ]
+    }
+  ]
+}

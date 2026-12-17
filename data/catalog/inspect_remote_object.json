@@ -1,0 +1,66 @@
+{
+  "tag": "floater",
+  "name": "inspect_remote_object",
+  "children": [
+    {
+      "tag": "text",
+      "name": "object_name",
+      "body": [
+        {
+          "source": "\n     Test Object Name That Is Really Long OMG so long I can't believe how long the name of this object is, I mean really.\n  ",
+          "translation": "Test Object Name That Is Really Long OMG so long I can't believe how long the name of this object is, I mean really."
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "object_owner_label",
+      "body": [
+        {
+          "source": "\n     Owner:\n  ",
+          "translation": "所有者："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "object_owner",
+      "body": [
+        {
+          "source": "\n     Longavatarname Johnsonlongstonnammer\n  ",
+          "translation": "Longavatarname Johnsonlongstonnammer"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "map_btn",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "block_btn",
+      "attributes": {
+        "label": {
+          "source": "Block",
+          "translation": "屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "close_btn",
+      "attributes": {
+        "label": {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      }
+    }
+  ]
+}

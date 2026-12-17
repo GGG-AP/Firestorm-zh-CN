@@ -1,0 +1,2540 @@
+{
+  "tag": "floater",
+  "name": "floaterland",
+  "attributes": {
+    "title": {
+      "source": "About Land",
+      "translation": "关于土地"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "maturity_icon_general",
+      "body": [
+        {
+          "source": "\n      \"Parcel_PG_Dark\"\n    ",
+          "translation": "\"Parcel_PG_Dark\""
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "maturity_icon_moderate",
+      "body": [
+        {
+          "source": "\n      \"Parcel_M_Dark\"\n    ",
+          "translation": "\"Parcel_M_Dark\""
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "maturity_icon_adult",
+      "body": [
+        {
+          "source": "\n      \"Parcel_R_Dark\"\n    ",
+          "translation": "\"Parcel_R_Dark\""
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Hours",
+      "body": [
+        {
+          "source": "\n        [HOURS] hrs.\n    ",
+          "translation": "[HOURS] 小时"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Hour",
+      "body": [
+        {
+          "source": "\n        hr.\n    ",
+          "translation": "小时"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Minutes",
+      "body": [
+        {
+          "source": "\n        [MINUTES] min.\n    ",
+          "translation": "[MINUTES] 分钟"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Minute",
+      "body": [
+        {
+          "source": "\n        min.\n    ",
+          "translation": "分钟"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Seconds",
+      "body": [
+        {
+          "source": "\n        [SECONDS] sec.\n    ",
+          "translation": "[SECONDS] 秒"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Remaining",
+      "body": [
+        {
+          "source": "\n        remaining\n    ",
+          "translation": "剩余"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Always",
+      "body": [
+        {
+          "source": "\n        Always\n    ",
+          "translation": "始终"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "landtab",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "land_general_panel",
+          "attributes": {
+            "label": {
+              "source": "General",
+              "translation": "常规"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "new users only",
+              "body": [
+                {
+                  "source": "\n                New Residents only\n            ",
+                  "translation": "仅限新居民"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "anyone",
+              "body": [
+                {
+                  "source": "\n                Anyone\n            ",
+                  "translation": "任何人"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "area_text",
+              "body": [
+                {
+                  "source": "\n                Area\n            ",
+                  "translation": "区域"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "area_size_text",
+              "body": [
+                {
+                  "source": "\n                [AREA] m²\n            ",
+                  "translation": "[AREA] 平方米"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "auction_id_text",
+              "body": [
+                {
+                  "source": "\n                Auction ID: [ID]\n            ",
+                  "translation": "拍卖 ID：[ID]"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "need_tier_to_modify",
+              "body": [
+                {
+                  "source": "\n                You must approve your purchase to modify this land.\n            ",
+                  "translation": "您必须先批准购买，才能修改这块土地。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "group_owned_text",
+              "body": [
+                {
+                  "source": "\n                (Group Owned)\n            ",
+                  "translation": "（群组所有）"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "profile_text",
+              "body": [
+                {
+                  "source": "\n                Profile\n            ",
+                  "translation": "个人资料"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "info_text",
+              "body": [
+                {
+                  "source": "\n                Info\n            ",
+                  "translation": "信息"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "public_text",
+              "body": [
+                {
+                  "source": "\n                (public)\n            ",
+                  "translation": "（公共）"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "none_text",
+              "body": [
+                {
+                  "source": "\n                (none)\n            ",
+                  "translation": "（无）"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "sale_pending_text",
+              "body": [
+                {
+                  "source": "\n                (Sale Pending)\n            ",
+                  "translation": "（待售中）"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "no_selection_text",
+              "body": [
+                {
+                  "source": "\n                No parcel selected.\n            ",
+                  "translation": "未选择地块。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "error_resolving_uuid",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tThe parcel ID could not be resolved.\n\t\t\t",
+                  "translation": "无法解析地块 ID。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Name:",
+              "body": [
+                {
+                  "source": "\n                Name:\n            ",
+                  "translation": "名称："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "UUID:",
+              "body": [
+                {
+                  "source": "\n                Parcel ID:\n            ",
+                  "translation": "地块 ID："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Description:",
+              "body": [
+                {
+                  "source": "\n                Description:\n            ",
+                  "translation": "描述："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LandType",
+              "body": [
+                {
+                  "source": "\n                Type:\n            ",
+                  "translation": "类型："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "LandTypeText",
+              "body": [
+                {
+                  "source": "\n                Mainland / Homestead\n            ",
+                  "translation": "大陆 / Homestead"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ContentRating",
+              "body": [
+                {
+                  "source": "\n                Rating:\n            ",
+                  "translation": "分级："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ContentRatingText",
+              "body": [
+                {
+                  "source": "\n                Adult\n            ",
+                  "translation": "成人"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Owner:",
+              "body": [
+                {
+                  "source": "\n                Owner:\n            ",
+                  "translation": "所有者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "OwnerText",
+              "body": [
+                {
+                  "source": "\n                Loading...\n            ",
+                  "translation": "正在加载…"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Group:",
+              "body": [
+                {
+                  "source": "\n                Group:\n            ",
+                  "translation": "群组："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "GroupText",
+              "body": [
+                {
+                  "source": "\nLoading...  \n\t    ",
+                  "translation": "正在加载…"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Set...",
+              "attributes": {
+                "label": {
+                  "source": "Set",
+                  "translation": "设置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "check deed",
+              "attributes": {
+                "label": {
+                  "source": "Allow Deed to Group",
+                  "translation": "允许转让给群组"
+                },
+                "tool_tip": {
+                  "source": "A group officer can deed this land to the group, so it will be supported by the group's land allocation.",
+                  "translation": "群组管理人员可将此土地转让给群组，由群组的土地分配提供支持。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Deed...",
+              "attributes": {
+                "label": {
+                  "source": "Deed",
+                  "translation": "转让"
+                },
+                "tool_tip": {
+                  "source": "You may only deed land if you are an officer in the selected group.",
+                  "translation": "只有所选群组的管理人员才能转让土地。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "check contrib",
+              "attributes": {
+                "label": {
+                  "source": "Owner Makes Contribution With Deed",
+                  "translation": "所有者通过转让进行捐献"
+                },
+                "tool_tip": {
+                  "source": "When the land is deeded to the group, the former owner contributes enough land allocation to support it.",
+                  "translation": "土地转让给群组后，原所有者将捐献足够的土地分配来支持该土地。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "For Sale:",
+              "body": [
+                {
+                  "source": "\n                For Sale:\n            ",
+                  "translation": "出售："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Not for sale.",
+              "body": [
+                {
+                  "source": "\n                Not for sale\n            ",
+                  "translation": "不出售"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "For Sale: Price L$[PRICE].",
+              "body": [
+                {
+                  "source": "\n                Price: L$[PRICE] (L$[PRICE_PER_SQM]/m²)\n            ",
+                  "translation": "价格：L$[PRICE]（L$[PRICE_PER_SQM]/m²）"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Sell Land...",
+              "attributes": {
+                "label": {
+                  "source": "Sell Land",
+                  "translation": "出售土地"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "For sale to",
+              "body": [
+                {
+                  "source": "\n                For sale to: [BUYER]\n            ",
+                  "translation": "出售给：[BUYER]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Sell with landowners objects in parcel.",
+              "body": [
+                {
+                  "source": "\n                Objects included in sale\n            ",
+                  "translation": "含土地上的物体一起出售"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Selling with no objects in parcel.",
+              "body": [
+                {
+                  "source": "\n                Objects not included in sale\n            ",
+                  "translation": "不含土地上的物体出售"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Cancel Land Sale",
+              "attributes": {
+                "label": {
+                  "source": "Cancel Land Sale",
+                  "translation": "取消土地出售"
+                },
+                "label_selected": {
+                  "source": "Cancel Land Sale",
+                  "translation": "取消土地出售"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Claimed:",
+              "body": [
+                {
+                  "source": "\n                Claimed:\n            ",
+                  "translation": "认领于："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "DateClaimText",
+              "body": [
+                {
+                  "source": "\n                Tue Aug 15 13:47:25 2006\n            ",
+                  "translation": "2006年8月15日 星期二 13:47:25"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "PriceLabel",
+              "body": [
+                {
+                  "source": "\n                Area:\n            ",
+                  "translation": "面积："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "PriceText",
+              "body": [
+                {
+                  "source": "\n                4048 m²\n            ",
+                  "translation": "4048 平方米"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Traffic:",
+              "body": [
+                {
+                  "source": "\n                Traffic:\n            ",
+                  "translation": "流量："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "DwellText",
+              "body": [
+                {
+                  "source": "\n                Loading...\n            ",
+                  "translation": "正在加载…"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Buy Land...",
+              "attributes": {
+                "label": {
+                  "source": "Buy Land",
+                  "translation": "购买土地"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Linden Sale...",
+              "attributes": {
+                "label": {
+                  "source": "Linden Sale",
+                  "translation": "林登出售"
+                },
+                "tool_tip": {
+                  "source": "Land must be owned, set content, and not already for auction.",
+                  "translation": "土地必须有人拥有、已设置内容，且尚未挂牌拍卖。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Scripts...",
+              "attributes": {
+                "label": {
+                  "source": "Script Info",
+                  "translation": "脚本信息"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Buy For Group...",
+              "attributes": {
+                "label": {
+                  "source": "Buy For Group",
+                  "translation": "为群组购买"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Buy Pass...",
+              "attributes": {
+                "label": {
+                  "source": "Buy Pass",
+                  "translation": "购买通行权"
+                },
+                "tool_tip": {
+                  "source": "A pass gives you temporary access to this land.",
+                  "translation": "通行权可让你暂时进入这块土地。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Abandon Land...",
+              "attributes": {
+                "label": {
+                  "source": "Abandon Land",
+                  "translation": "放弃土地"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Reclaim Land...",
+              "attributes": {
+                "label": {
+                  "source": "Reclaim Land",
+                  "translation": "收回土地"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "land_covenant_panel",
+          "attributes": {
+            "label": {
+              "source": "Covenant",
+              "translation": "契约"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "can_resell",
+              "body": [
+                {
+                  "source": "\n                Purchased land in this region may be resold.\n            ",
+                  "translation": "本区域购买的土地可以转售。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "can_not_resell",
+              "body": [
+                {
+                  "source": "\n                Purchased land in this region may not be resold.\n            ",
+                  "translation": "本区域购买的土地不可转售。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "can_change",
+              "body": [
+                {
+                  "source": "\n                Purchased land in this region may be joined or subdivided.\n            ",
+                  "translation": "本区域购买的土地可以合并或分割。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "can_not_change",
+              "body": [
+                {
+                  "source": "\n                Purchased land in this region may not be joined or subdivided.\n            ",
+                  "translation": "本区域购买的土地不可合并或分割。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "estate_section_lbl",
+              "body": [
+                {
+                  "source": "\n                Estate:\n            ",
+                  "translation": "领地："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "estate_name_text",
+              "body": [
+                {
+                  "source": "\n                mainland\n            ",
+                  "translation": "大陆"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "estate_owner_lbl",
+              "body": [
+                {
+                  "source": "\n                Owner:\n            ",
+                  "translation": "所有者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "estate_owner_text",
+              "body": [
+                {
+                  "source": "\n                (none)\n            ",
+                  "translation": "（无）"
+                }
+              ]
+            },
+            {
+              "tag": "text_editor",
+              "name": "covenant_editor",
+              "body": [
+                {
+                  "source": "\n                There is no Covenant provided for this Estate.\n            ",
+                  "translation": "此领地没有提供契约。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "covenant_timestamp_text",
+              "body": [
+                {
+                  "source": "\n                Last Modified Wed Dec 31 16:00:00 1969\n            ",
+                  "translation": "上次修改于 1969年12月31日 星期三 16:00:00"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "region_section_lbl",
+              "body": [
+                {
+                  "source": "\n                Region:\n            ",
+                  "translation": "区域："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "region_name_text",
+              "body": [
+                {
+                  "source": "\n                Loading...\n            ",
+                  "translation": "正在加载…"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "region_landtype_lbl",
+              "body": [
+                {
+                  "source": "\n                Type:\n            ",
+                  "translation": "类型："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "region_landtype_text",
+              "body": [
+                {
+                  "source": "\n                Mainland / Homestead\n            ",
+                  "translation": "大陆 / 宅基地"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "region_maturity_lbl",
+              "body": [
+                {
+                  "source": "\n                Rating:\n            ",
+                  "translation": "分级："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "region_maturity_text",
+              "body": [
+                {
+                  "source": "\n                Adult\n            ",
+                  "translation": "成人"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "resellable_lbl",
+              "body": [
+                {
+                  "source": "\n                Resale:\n            ",
+                  "translation": "转售："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "resellable_clause",
+              "body": [
+                {
+                  "source": "\n                Land in this region may not be resold.\n            ",
+                  "translation": "此区域的土地不可转售。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "changeable_lbl",
+              "body": [
+                {
+                  "source": "\n                Subdivide:\n            ",
+                  "translation": "分割："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "changeable_clause",
+              "body": [
+                {
+                  "source": "\n                Land in this region may not be joined/subdivided.\n            ",
+                  "translation": "此区域的土地不可合并或分割。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "land_objects_panel",
+          "attributes": {
+            "label": {
+              "source": "Objects",
+              "translation": "物体"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "objects_available_text",
+              "body": [
+                {
+                  "source": "\n                [COUNT] out of [MAX] ([AVAILABLE] available)\n            ",
+                  "translation": "[COUNT] / [MAX]（剩余 [AVAILABLE]）"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "objects_deleted_text",
+              "body": [
+                {
+                  "source": "\n                [COUNT] out of [MAX] ([DELETED] will be deleted)\n            ",
+                  "translation": "[COUNT] / [MAX]（将删除 [DELETED]）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "parcel_object_bonus",
+              "body": [
+                {
+                  "source": "\n                Region Object Bonus Factor: [BONUS]\n            ",
+                  "translation": "区域物体上限倍率：[BONUS]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Simulator primitive usage:",
+              "body": [
+                {
+                  "source": "\n               Region capacity:\n            ",
+                  "translation": "区域容量："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "objects_available",
+              "body": [
+                {
+                  "source": "\n                [COUNT] out of [MAX] ([AVAILABLE] available)\n            ",
+                  "translation": "[COUNT] / [MAX]（剩余 [AVAILABLE]）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Primitives parcel supports:",
+              "body": [
+                {
+                  "source": "\n                Parcel land capacity:\n            ",
+                  "translation": "地块土地容量："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Primitives on parcel:",
+              "body": [
+                {
+                  "source": "\n                Parcel land impact:\n            ",
+                  "translation": "地块土地影响值："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Owned by parcel owner:",
+              "body": [
+                {
+                  "source": "\n                Owned by parcel owner:\n            ",
+                  "translation": "地块所有者占用："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "ShowOwner",
+              "attributes": {
+                "label": {
+                  "source": "Show",
+                  "translation": "显示"
+                },
+                "label_selected": {
+                  "source": "Show",
+                  "translation": "显示"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ReturnOwner...",
+              "attributes": {
+                "label": {
+                  "source": "Return",
+                  "translation": "归还"
+                },
+                "tool_tip": {
+                  "source": "Return objects to their owners.",
+                  "translation": "将物体归还给其所有者。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Set to group:",
+              "body": [
+                {
+                  "source": "\n                Set to group:\n            ",
+                  "translation": "群组占用："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "ShowGroup",
+              "attributes": {
+                "label": {
+                  "source": "Show",
+                  "translation": "显示"
+                },
+                "label_selected": {
+                  "source": "Show",
+                  "translation": "显示"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ReturnGroup...",
+              "attributes": {
+                "label": {
+                  "source": "Return",
+                  "translation": "归还"
+                },
+                "tool_tip": {
+                  "source": "Return objects to their owners.",
+                  "translation": "将物体归还给其所有者。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Owned by others:",
+              "body": [
+                {
+                  "source": "\n                Owned by others:\n            ",
+                  "translation": "其他人占用："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "ShowOther",
+              "attributes": {
+                "label": {
+                  "source": "Show",
+                  "translation": "显示"
+                },
+                "label_selected": {
+                  "source": "Show",
+                  "translation": "显示"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ReturnOther...",
+              "attributes": {
+                "label": {
+                  "source": "Return",
+                  "translation": "退回"
+                },
+                "tool_tip": {
+                  "source": "Return objects to their owners.",
+                  "translation": "将物品退回给其所有者。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Selected / sat upon:",
+              "body": [
+                {
+                  "source": "\n                Selected / sat upon:\n            ",
+                  "translation": "已选择 / 已有人坐："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Autoreturn",
+              "body": [
+                {
+                  "source": "\n                Auto return other Residents' objects (minutes, 0 for off):\n            ",
+                  "translation": "自动退回其他居民的物品（分钟，0 表示关闭）："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Object Owners:",
+              "body": [
+                {
+                  "source": "\n                Object Owners:\n            ",
+                  "translation": "物品所有者："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Refresh List",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Refresh Object List",
+                  "translation": "刷新物品列表"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Return objects...",
+              "attributes": {
+                "label": {
+                  "source": "Return Objects",
+                  "translation": "退回物品"
+                }
+              }
+            },
+            {
+              "tag": "name_list",
+              "name": "owner list",
+              "children": [
+                {
+                  "tag": "name_list.columns",
+                  "name": "type",
+                  "attributes": {
+                    "label": {
+                      "source": "Type",
+                      "translation": "类型"
+                    }
+                  }
+                },
+                {
+                  "tag": "name_list.columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "name_list.columns",
+                  "name": "count",
+                  "attributes": {
+                    "label": {
+                      "source": "Count",
+                      "translation": "数量"
+                    }
+                  }
+                },
+                {
+                  "tag": "name_list.columns",
+                  "name": "mostrecent",
+                  "attributes": {
+                    "label": {
+                      "source": "Most Recent",
+                      "translation": "最近"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "land_options_panel",
+          "attributes": {
+            "label": {
+              "source": "Options",
+              "translation": "选项"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "search_enabled_tooltip",
+              "body": [
+                {
+                  "source": "\n                Let people see this parcel in search results\n            ",
+                  "translation": "允许他人在搜索结果中看到此地块"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "search_disabled_small_tooltip",
+              "body": [
+                {
+                  "source": "\n                This option is disabled because this parcel's area is 128 m² or smaller.\nOnly large parcels can be listed in search.\n            ",
+                  "translation": "此选项不可用，因为此地块面积不超过 128 平方米。\n只有面积较大的地块才能列入搜索结果。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "search_disabled_permissions_tooltip",
+              "body": [
+                {
+                  "source": "\n                This option is disabled because you cannot modify this parcel's options.\n            ",
+                  "translation": "此选项不可用，因为你无法修改此地块的选项。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "mature_check_mature",
+              "body": [
+                {
+                  "source": "\n                Moderate Content\n            ",
+                  "translation": "中度内容"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "mature_check_adult",
+              "body": [
+                {
+                  "source": "\n                Adult Content\n            ",
+                  "translation": "成人内容"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "mature_check_mature_tooltip",
+              "body": [
+                {
+                  "source": "\n                Your parcel information or content is considered moderate.\n            ",
+                  "translation": "你的地块信息或内容被评定为中度。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "mature_check_adult_tooltip",
+              "body": [
+                {
+                  "source": "\n                Your parcel information or content is considered adult.\n            ",
+                  "translation": "你的地块信息或内容被评定为成人级。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "landing_point_none",
+              "body": [
+                {
+                  "source": "\n                (none)\n            ",
+                  "translation": "（无）"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "push_restrict_text",
+              "body": [
+                {
+                  "source": "\n                No Pushing\n            ",
+                  "translation": "禁止推撞"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "push_restrict_region_text",
+              "body": [
+                {
+                  "source": "\n                No Pushing (Region Override)\n            ",
+                  "translation": "禁止推撞（区域设置覆盖）"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "DirectoryFree",
+              "body": [
+                {
+                  "source": "\n                Show Place in Search\n            ",
+                  "translation": "在搜索中显示地点"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "DirectoryFee",
+              "body": [
+                {
+                  "source": "\n                Show Place in Search (L$[DIRECTORY_FEE]/week)\n            ",
+                  "translation": "在搜索中显示地点（每周 L$[DIRECTORY_FEE]）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "allow_label",
+              "body": [
+                {
+                  "source": "\n                Allow other Residents to:\n            ",
+                  "translation": "允许其他居民："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "allow_label1",
+              "body": [
+                {
+                  "source": "\n              Edit Terrain:\n            ",
+                  "translation": "编辑地形："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "edit land check",
+              "attributes": {
+                "label": {
+                  "source": "Everyone",
+                  "translation": "所有人"
+                },
+                "tool_tip": {
+                  "source": "If checked, anyone can terraform your land. It is best to leave this unchecked, as you can always edit your own land.",
+                  "translation": "勾选后，任何人都可以编辑你的地形。建议保持不勾选，因为你是所有者，随时可以编辑自己的地形。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "caution_text",
+              "body": [
+                {
+                  "source": "\n              (Use with caution!)\n            ",
+                  "translation": "（请谨慎使用！）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "allow_label0",
+              "body": [
+                {
+                  "source": "\n              Fly:\n            ",
+                  "translation": "飞行："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "check fly",
+              "attributes": {
+                "label": {
+                  "source": "Everyone",
+                  "translation": "所有人"
+                },
+                "tool_tip": {
+                  "source": "If checked, Residents can fly on your land. If unchecked, they can only fly into and over your land.",
+                  "translation": "如果勾选，居民可在你的土地上飞行。如果不勾选，居民只能飞入或飞越你的土地。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "allow_label2",
+              "body": [
+                {
+                  "source": "\n                Build:\n            ",
+                  "translation": "建造："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "edit objects check",
+              "attributes": {
+                "label": {
+                  "source": "Everyone",
+                  "translation": "所有人"
+                },
+                "tool_tip": {
+                  "source": "If checked, Residents can create and rez objects on your land.",
+                  "translation": "如果勾选，居民可在你的土地上创建和放置物品。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "edit group objects check",
+              "attributes": {
+                "label": {
+                  "source": "Group",
+                  "translation": "群组"
+                },
+                "tool_tip": {
+                  "source": "If checked, parcel group members can create and rez objects on your land.",
+                  "translation": "如果勾选，地块群组成员可以在你的土地上创建和放置物品。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "allow_label3",
+              "body": [
+                {
+                  "source": "\n                Object Entry:\n            ",
+                  "translation": "对象进入："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "all object entry check",
+              "attributes": {
+                "label": {
+                  "source": "Everyone",
+                  "translation": "所有人"
+                },
+                "tool_tip": {
+                  "source": "If checked, Residents can move existing objects from other parcels onto this parcel.",
+                  "translation": "如果勾选，居民可以将现有对象从其他地块移入此地块。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "group object entry check",
+              "attributes": {
+                "label": {
+                  "source": "Group",
+                  "translation": "群组"
+                },
+                "tool_tip": {
+                  "source": "If checked, parcel group members can move existing objects from other parcels onto this parcel.",
+                  "translation": "如果勾选，地块群组成员可以将现有对象从其他地块移入此地块。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "allow_label4",
+              "body": [
+                {
+                  "source": "\n                Run Scripts:\n            ",
+                  "translation": "运行脚本："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "check other scripts",
+              "attributes": {
+                "label": {
+                  "source": "Everyone",
+                  "translation": "所有人"
+                },
+                "tool_tip": {
+                  "source": "If checked, Residents can run scripts on your parcel, including attachments.",
+                  "translation": "如果勾选，居民可以在你的地块上运行脚本，包括附件。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "check group scripts",
+              "attributes": {
+                "label": {
+                  "source": "Group",
+                  "translation": "群组"
+                },
+                "tool_tip": {
+                  "source": "If checked, parcel group members can run scripts on your parcel, including attachments.",
+                  "translation": "如果勾选，地块群组成员可以在你的地块上运行脚本，包括附件。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "check safe",
+              "attributes": {
+                "label": {
+                  "source": "Safe (no damage)",
+                  "translation": "安全（无伤害）"
+                },
+                "tool_tip": {
+                  "source": "If checked, sets the land to Safe, disabling damage combat. If cleared, damage combat is enabled.",
+                  "translation": "如果勾选，将地块设为安全，禁用伤害战斗。如果清除，则启用伤害战斗。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PushRestrictCheck",
+              "attributes": {
+                "label": {
+                  "source": "No Pushing",
+                  "translation": "禁止推撞"
+                },
+                "tool_tip": {
+                  "source": "Prevents scripts from pushing. Checking this option may be useful for preventing disruptive behavior on your land.",
+                  "translation": "防止脚本进行推撞。勾选此选项有助于防止你的土地上出现滋扰行为。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ShowDirectoryCheck",
+              "attributes": {
+                "label": {
+                  "source": "Show Place in Search (L$30/week)",
+                  "translation": "在搜索中显示此地点（$30/周）"
+                },
+                "tool_tip": {
+                  "source": "Let people see this parcel in search results",
+                  "translation": "允许他人在搜索结果中看到此地块"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "land category",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "item0",
+                  "attributes": {
+                    "label": {
+                      "source": "Any Category",
+                      "translation": "任何类别"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item1",
+                  "attributes": {
+                    "label": {
+                      "source": "Linden Location",
+                      "translation": "Linden Location"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item3",
+                  "attributes": {
+                    "label": {
+                      "source": "Arts & Culture",
+                      "translation": "艺术 & 文化"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item4",
+                  "attributes": {
+                    "label": {
+                      "source": "Business",
+                      "translation": "商业"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item5",
+                  "attributes": {
+                    "label": {
+                      "source": "Educational",
+                      "translation": "教育"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item6",
+                  "attributes": {
+                    "label": {
+                      "source": "Gaming",
+                      "translation": "游戏"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item7",
+                  "attributes": {
+                    "label": {
+                      "source": "Hangout",
+                      "translation": "聚会"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item8",
+                  "attributes": {
+                    "label": {
+                      "source": "Newcomer Friendly",
+                      "translation": "适合新手"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item9",
+                  "attributes": {
+                    "label": {
+                      "source": "Parks & Nature",
+                      "translation": "公园与自然景观 &"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item10",
+                  "attributes": {
+                    "label": {
+                      "source": "Residential",
+                      "translation": "住宅"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item11",
+                  "attributes": {
+                    "label": {
+                      "source": "Shopping",
+                      "translation": "购物"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item13",
+                  "attributes": {
+                    "label": {
+                      "source": "Rental",
+                      "translation": "出租"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "item12",
+                  "attributes": {
+                    "label": {
+                      "source": "Other",
+                      "translation": "其他"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "MatureCheck",
+              "attributes": {
+                "label": {
+                  "source": "Moderate Content",
+                  "translation": "中度内容"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Snapshot:",
+              "body": [
+                {
+                  "source": "\n                Snapshot:\n            ",
+                  "translation": "快照："
+                }
+              ]
+            },
+            {
+              "tag": "texture_picker",
+              "name": "snapshot_ctrl",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "allow_see_label",
+              "body": [
+                {
+                  "source": "\n              Avatars on other parcels can see and chat with avatars on this parcel\n            ",
+                  "translation": "其他地块的角色可以看到此地块上的角色，并与他们聊天"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "SeeAvatarsCheck",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Allows avatars on other parcels to see and chat with avatars on this parcel, and you to see and chat with them.",
+                  "translation": "允许其他地块的角色看到此地块上的角色并与其聊天，同时也允许你看到他们并与他们聊天。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "landing_point",
+              "body": [
+                {
+                  "source": "\n                Landing Point: [LANDING]\n            ",
+                  "translation": "着陆点：[LANDING]"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Set",
+              "attributes": {
+                "label": {
+                  "source": "Set",
+                  "translation": "设置"
+                },
+                "label_selected": {
+                  "source": "Set",
+                  "translation": "设置"
+                },
+                "tool_tip": {
+                  "source": "Sets the landing point where visitors arrive. Sets to your avatar's location inside this parcel.",
+                  "translation": "设置访客到达的着陆点。设置为你的角色在该地块内的位置。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "Clear",
+              "attributes": {
+                "label": {
+                  "source": "Clear",
+                  "translation": "清除"
+                },
+                "label_selected": {
+                  "source": "Clear",
+                  "translation": "清除"
+                },
+                "tool_tip": {
+                  "source": "Clear the landing point",
+                  "translation": "清除着陆点"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "teleport_to_landing_point",
+              "attributes": {
+                "label": {
+                  "source": "Teleport",
+                  "translation": "传送"
+                },
+                "label_selected": {
+                  "source": "Teleport",
+                  "translation": "传送"
+                },
+                "tool_tip": {
+                  "source": "Teleport to the landing point",
+                  "translation": "传送到着陆点"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Teleport Routing: ",
+              "body": [
+                {
+                  "source": "\n                Teleport Routing:\n            ",
+                  "translation": "传送路由："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "landing type",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Teleport Routing -- select how to handle teleports onto your land",
+                  "translation": "传送路由 -- 选择如何处理传送到你的土地上的传送请求"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Blocked",
+                  "attributes": {
+                    "label": {
+                      "source": "Blocked",
+                      "translation": "禁止"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "LandingPoint",
+                  "attributes": {
+                    "label": {
+                      "source": "Landing Point",
+                      "translation": "着陆点"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Anywhere",
+                  "attributes": {
+                    "label": {
+                      "source": "Anywhere",
+                      "translation": "任意位置"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "land_media_panel",
+          "attributes": {
+            "label": {
+              "source": "Media",
+              "translation": "媒体"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "with media:",
+              "body": [
+                {
+                  "source": "\n                Type:\n            ",
+                  "translation": "类型："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "media type",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Specify if the URL is a movie, web page, or other media",
+                  "translation": "指定该 URL 是电影、网页还是其他媒体"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "at URL:",
+              "body": [
+                {
+                  "source": "\n                Home Page:\n            ",
+                  "translation": "主页："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "set_media_url",
+              "attributes": {
+                "label": {
+                  "source": "Set",
+                  "translation": "设置"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Description:",
+              "body": [
+                {
+                  "source": "\n                Description:\n            ",
+                  "translation": "描述："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "url_description",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Text displayed next to play/load button",
+                  "translation": "显示在播放/加载按钮旁边的文字"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Media texture:",
+              "body": [
+                {
+                  "source": "\n                Replace Texture:\n            ",
+                  "translation": "替换纹理："
+                }
+              ]
+            },
+            {
+              "tag": "texture_picker",
+              "name": "media texture",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Click to choose a picture",
+                  "translation": "点击选择图片"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "replace_texture_help",
+              "body": [
+                {
+                  "source": "\n             Objects using this texture will show the movie or web page after you click the play arrow.  Select the thumbnail to choose a different texture.\n            ",
+                  "translation": "使用此纹理的物体会在你点击播放箭头后显示电影或网页。选择缩略图可选取其他纹理。"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "media_auto_scale",
+              "attributes": {
+                "label": {
+                  "source": "Auto scale",
+                  "translation": "自动缩放"
+                },
+                "tool_tip": {
+                  "source": "Checking this option will scale the content for this parcel automatically. It may be slightly slower and lower quality visually but no other texture scaling or alignment will be required.",
+                  "translation": "勾选此选项将自动缩放此地块的媒体内容。速度可能稍慢、画质可能降低，但无需再进行其他纹理缩放或对齐。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "media_size",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Size to render Web media, leave 0 for default.",
+                  "translation": "Web 媒体的渲染尺寸，留 0 表示使用默认值。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n                Size:\n            ",
+                  "translation": "尺寸："
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "media_size_width",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Size to render Web media, leave 0 for default.",
+                  "translation": "Web 媒体的渲染尺寸，留 0 表示使用默认值。"
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "media_size_height",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Size to render Web media, leave 0 for default.",
+                  "translation": "Web 媒体的渲染尺寸，留 0 表示使用默认值。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "pixels",
+              "body": [
+                {
+                  "source": "\n                pixels\n            ",
+                  "translation": "像素"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Options:",
+              "body": [
+                {
+                  "source": "\n                Options:\n            ",
+                  "translation": "选项："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "media_loop",
+              "attributes": {
+                "label": {
+                  "source": "Loop",
+                  "translation": "循环"
+                },
+                "tool_tip": {
+                  "source": "Play media in a loop.  When the media has finished playing, it will restart from the beginning.",
+                  "translation": "循环播放媒体。媒体播放结束后将从开头重新播放。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "land_audio_panel",
+          "attributes": {
+            "label": {
+              "source": "Sound",
+              "translation": "声音"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "MusicURL:",
+              "body": [
+                {
+                  "source": "\n                Music URL:\n            ",
+                  "translation": "音乐 URL："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "stream_add_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Add Music Stream URL to saved stream list",
+                  "translation": "将音乐流 URL 添加到已保存的流列表"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "stream_delete_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Remove Music Stream URL from saved stream list",
+                  "translation": "从已保存的流列表中移除音乐流 URL"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "stream_copy_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Copy Music Stream URL to clipboard",
+                  "translation": "将音乐流 URL 复制到剪贴板"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Sound:",
+              "body": [
+                {
+                  "source": "\n                Sound:\n            ",
+                  "translation": "声音："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "check sound local",
+              "attributes": {
+                "label": {
+                  "source": "Restrict gesture and object sounds to this parcel",
+                  "translation": "将手势和物体声音限制在此地块"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Avatar Sounds:",
+              "body": [
+                {
+                  "source": "\n               Avatar Sounds:\n          ",
+                  "translation": "角色声音："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "all av sound check",
+              "attributes": {
+                "label": {
+                  "source": "Everyone",
+                  "translation": "所有人"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "group av sound check",
+              "attributes": {
+                "label": {
+                  "source": "Group",
+                  "translation": "群组"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Voice settings:",
+              "body": [
+                {
+                  "source": "\n                Voice:\n            ",
+                  "translation": "语音："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "parcel_enable_voice_channel",
+              "attributes": {
+                "label": {
+                  "source": "Enable Voice",
+                  "translation": "启用语音"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "parcel_enable_voice_channel_is_estate_disabled",
+              "attributes": {
+                "label": {
+                  "source": "Enable Voice (established by the Estate)",
+                  "translation": "启用语音（由领地设定）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "parcel_enable_voice_channel_local",
+              "attributes": {
+                "label": {
+                  "source": "Restrict Voice to this parcel",
+                  "translation": "将语音限制于此地块"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "media",
+              "body": [
+                {
+                  "source": "\n                Media:\n            ",
+                  "translation": "媒体："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "obscure_moap",
+              "attributes": {
+                "label": {
+                  "source": "Restrict MOAP to this parcel",
+                  "translation": "将对象表面媒体限制于此地块"
+                },
+                "tool_tip": {
+                  "source": "Media on a prim located outside the parcel should not play automatically for an agent within this parcel and vice versa.",
+                  "translation": "地块外的对象表面媒体不会在本地块内的角色附近自动播放，反之亦然。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "land_access_panel",
+          "attributes": {
+            "label": {
+              "source": "Access",
+              "translation": "访问权限"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "access_estate_defined",
+              "body": [
+                {
+                  "source": "\n\t\t\t\t(Defined by the Estate)\n\t\t\t",
+                  "translation": "（由领地定义）"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "estate_override",
+              "body": [
+                {
+                  "source": "\n                One or more of these options is set at the estate level\n            ",
+                  "translation": "其中一个或多个选项已在领地级别设置"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "public_access",
+              "attributes": {
+                "label": {
+                  "source": "Anyone can visit (Unchecking this will create ban lines)",
+                  "translation": "任何人可访问（取消勾选将设置禁入线）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "limit_age_verified",
+              "attributes": {
+                "label": {
+                  "source": "Must be 18+ [ESTATE_AGE_LIMIT]",
+                  "translation": "必须年满 18 岁 [ESTATE_AGE_LIMIT]"
+                },
+                "tool_tip": {
+                  "source": "Residents must be age 18 or older to access this parcel. See the [SUPPORT_SITE] for more information.",
+                  "translation": "居民必须年满 18 岁才能访问此地块。详情请参阅[SUPPORT_SITE]。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "limit_payment",
+              "attributes": {
+                "label": {
+                  "source": "Must have payment info on file [ESTATE_PAYMENT_LIMIT]",
+                  "translation": "必须登记付款信息 [ESTATE_PAYMENT_LIMIT]"
+                },
+                "tool_tip": {
+                  "source": "Residents must have payment information on file to access this parcel.  See the [SUPPORT_SITE] for more information.",
+                  "translation": "居民必须登记付款信息才能访问此地块。详情请参阅[SUPPORT_SITE]。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "GroupCheck",
+              "attributes": {
+                "label": {
+                  "source": "Allow group [GROUP] with no restrictions",
+                  "translation": "允许群组[GROUP]无限制访问"
+                },
+                "tool_tip": {
+                  "source": "Set group in the General tab.",
+                  "translation": "请在“常规”选项卡中设置群组。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "PassCheck",
+              "attributes": {
+                "label": {
+                  "source": "Sell passes to:",
+                  "translation": "出售通行证给："
+                },
+                "tool_tip": {
+                  "source": "Allows temporary access to this parcel",
+                  "translation": "允许临时访问此地块"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "pass_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Anyone",
+                  "attributes": {
+                    "label": {
+                      "source": "Anyone",
+                      "translation": "任何人"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Group",
+                  "attributes": {
+                    "label": {
+                      "source": "Group",
+                      "translation": "群组"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "PriceSpin",
+              "attributes": {
+                "label": {
+                  "source": "Price in L$:",
+                  "translation": "以 L$ 计价："
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "HoursSpin",
+              "attributes": {
+                "label": {
+                  "source": "Hours of access:",
+                  "translation": "访问时长："
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "OwnerLimited",
+              "body": [
+                {
+                  "source": "\n                (The estate owner may have limited these choices)\n            ",
+                  "translation": "（领地所有者可能已限制这些选项）"
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "Allowed_layout_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "AllowedText",
+                  "attributes": {
+                    "label": {
+                      "source": "Always Allow",
+                      "translation": "始终允许"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n                Always allowed ([COUNT]/[MAX])\n            ",
+                      "translation": "始终允许（[COUNT]/[MAX]）"
+                    }
+                  ]
+                },
+                {
+                  "tag": "name_list",
+                  "name": "AccessList",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "([LISTED] listed, [MAX] max)",
+                      "translation": "（已列出 [LISTED] 个，上限 [MAX] 个）"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "add_allowed",
+                  "attributes": {
+                    "label": {
+                      "source": "Add",
+                      "translation": "添加"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "remove_allowed",
+                  "attributes": {
+                    "label": {
+                      "source": "Remove",
+                      "translation": "移除"
+                    },
+                    "label_selected": {
+                      "source": "Remove",
+                      "translation": "移除"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "export_allowed",
+                  "attributes": {
+                    "label": {
+                      "source": "Export",
+                      "translation": "导出"
+                    },
+                    "label_selected": {
+                      "source": "Export",
+                      "translation": "导出"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "import_allowed",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Import a CSV file containing only valid UUIDs - one per line, no extra characters or formatting.",
+                      "translation": "导入仅包含有效 UUID 的 CSV 文件——每行一个，不能有多余字符或格式。"
+                    },
+                    "label": {
+                      "source": "Import",
+                      "translation": "导入"
+                    },
+                    "label_selected": {
+                      "source": "Import",
+                      "translation": "导入"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "Banned_layout_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "BanCheck",
+                  "attributes": {
+                    "label": {
+                      "source": "Ban",
+                      "translation": "禁止"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n                Banned ([COUNT]/[MAX])\n            ",
+                      "translation": "已禁止（[COUNT]/[MAX]）"
+                    }
+                  ]
+                },
+                {
+                  "tag": "name_list",
+                  "name": "BannedList",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "([LISTED] listed, [MAX] max)",
+                      "translation": "（已列出 [LISTED] 个，最多 [MAX] 个）"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "columns",
+                      "name": "name",
+                      "attributes": {
+                        "label": {
+                          "source": "Name",
+                          "translation": "名称"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "columns",
+                      "name": "duration",
+                      "attributes": {
+                        "label": {
+                          "source": "Duration",
+                          "translation": "持续时间"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "add_banned",
+                  "attributes": {
+                    "label": {
+                      "source": "Add",
+                      "translation": "添加"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "remove_banned",
+                  "attributes": {
+                    "label": {
+                      "source": "Remove",
+                      "translation": "移除"
+                    },
+                    "label_selected": {
+                      "source": "Remove",
+                      "translation": "移除"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "export_banned",
+                  "attributes": {
+                    "label": {
+                      "source": "Export",
+                      "translation": "导出"
+                    },
+                    "label_selected": {
+                      "source": "Export",
+                      "translation": "导出"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "import_banned",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Import a CSV file containing only valid UUIDs - one per line, no extra characters or formatting.",
+                      "translation": "导入仅包含有效 UUID 的 CSV 文件——每行一个，无多余字符或格式。"
+                    },
+                    "label": {
+                      "source": "Import",
+                      "translation": "导入"
+                    },
+                    "label_selected": {
+                      "source": "Import",
+                      "translation": "导入"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "land_experiences_panel",
+          "attributes": {
+            "label": {
+              "source": "Experiences",
+              "translation": "体验"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "land_environment_panel",
+          "attributes": {
+            "label": {
+              "source": "Environment",
+              "translation": "环境"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

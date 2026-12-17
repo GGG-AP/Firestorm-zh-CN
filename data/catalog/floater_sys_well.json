@@ -1,0 +1,32 @@
+{
+  "tag": "floater",
+  "name": "sys_well_window",
+  "attributes": {
+    "title": {
+      "source": "Notifications",
+      "translation": "通知"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "title_im_well_window",
+      "body": [
+        {
+          "source": "\n        Conversations\n    ",
+          "translation": "会话"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_notification_well_window",
+      "body": [
+        {
+          "source": "\n        Notifications\n    ",
+          "translation": "通知"
+        }
+      ]
+    }
+  ]
+}

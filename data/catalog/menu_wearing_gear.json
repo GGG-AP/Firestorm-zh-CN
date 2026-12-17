@@ -1,0 +1,56 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Gear Wearing",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "touch",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit_item",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "takeoff",
+      "attributes": {
+        "label": {
+          "source": "Take Off",
+          "translation": "脱下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit_outfit",
+      "attributes": {
+        "label": {
+          "source": "Edit Outfit",
+          "translation": "编辑装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy",
+      "attributes": {
+        "label": {
+          "source": "Copy outfit list to clipboard",
+          "translation": "复制装扮列表到剪贴板"
+        }
+      }
+    }
+  ]
+}

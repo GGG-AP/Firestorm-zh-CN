@@ -1,0 +1,78 @@
+{
+  "tag": "panel",
+  "name": "edit_hair_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "avatar_hair_color_panel",
+      "children": [
+        {
+          "tag": "texture_picker",
+          "name": "Texture",
+          "attributes": {
+            "label": {
+              "source": "Texture",
+              "translation": "纹理"
+            },
+            "tool_tip": {
+              "source": "Click to choose a picture",
+              "translation": "点击选择图片"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "accordion_panel",
+      "children": [
+        {
+          "tag": "accordion",
+          "name": "wearable_accordion",
+          "children": [
+            {
+              "tag": "accordion_tab",
+              "name": "hair_color_tab",
+              "attributes": {
+                "title": {
+                  "source": "Color",
+                  "translation": "颜色"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "hair_style_tab",
+              "attributes": {
+                "title": {
+                  "source": "Style",
+                  "translation": "风格"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "hair_eyebrows_tab",
+              "attributes": {
+                "title": {
+                  "source": "Eyebrows",
+                  "translation": "眉毛"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "hair_facial_tab",
+              "attributes": {
+                "title": {
+                  "source": "Facial",
+                  "translation": "面部"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

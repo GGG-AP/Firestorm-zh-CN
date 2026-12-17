@@ -1,0 +1,270 @@
+{
+  "tag": "floater",
+  "name": "camera_floater",
+  "attributes": {
+    "title": {
+      "source": "Camera Controls",
+      "translation": "相机控制"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "rotate_tooltip",
+      "body": [
+        {
+          "source": "\n        Rotate Camera Around Focus\n  ",
+          "translation": "围绕焦点旋转相机"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "zoom_tooltip",
+      "body": [
+        {
+          "source": "\n        Zoom Camera Towards Focus\n  ",
+          "translation": "将相机向焦点缩放"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "move_tooltip",
+      "body": [
+        {
+          "source": "\n        Move Camera Up and Down, Left and Right\n  ",
+          "translation": "上下左右移动相机"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "free_mode_title",
+      "body": [
+        {
+          "source": "\n        View Object\n  ",
+          "translation": "查看物件"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "inactive_combo_text",
+      "body": [
+        {
+          "source": "Use preset",
+          "translation": "使用预设"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "buttons_panel",
+      "children": [
+        {
+          "tag": "panel_camera_item",
+          "name": "front_view",
+          "attributes": {
+            "tool_tip": {
+              "source": "Front View",
+              "translation": "前视图"
+            }
+          }
+        },
+        {
+          "tag": "panel_camera_item",
+          "name": "group_view",
+          "attributes": {
+            "tool_tip": {
+              "source": "Side View",
+              "translation": "侧视图"
+            }
+          }
+        },
+        {
+          "tag": "panel_camera_item",
+          "name": "rear_view",
+          "attributes": {
+            "tool_tip": {
+              "source": "Rear View",
+              "translation": "后视图"
+            }
+          }
+        },
+        {
+          "tag": "panel_camera_item",
+          "name": "tpp_view",
+          "attributes": {
+            "tool_tip": {
+              "source": "TPP View",
+              "translation": "第三人称视角"
+            }
+          }
+        },
+        {
+          "tag": "panel_camera_item",
+          "name": "object_view",
+          "attributes": {
+            "tool_tip": {
+              "source": "Object View",
+              "translation": "物件视角"
+            }
+          }
+        },
+        {
+          "tag": "panel_camera_item",
+          "name": "mouselook_view",
+          "attributes": {
+            "tool_tip": {
+              "source": "Mouselook View",
+              "translation": "鼠标视角"
+            }
+          }
+        },
+        {
+          "tag": "panel_camera_item",
+          "name": "reset_view",
+          "attributes": {
+            "tool_tip": {
+              "source": "Reset view",
+              "translation": "重置视图"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "zoom",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "camera_view_layout_stack",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "camera_rotate_layout_panel",
+              "children": [
+                {
+                  "tag": "joystick_rotate",
+                  "name": "cam_rotate_stick",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Orbit camera around focus",
+                      "translation": "围绕焦点旋转相机"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "roll_left",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Roll camera Left",
+                      "translation": "向左倾斜相机"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "roll_right",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Roll camera Right",
+                      "translation": "向右倾斜相机"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "camera_zoom_layout_panel",
+              "children": [
+                {
+                  "tag": "slider_bar",
+                  "name": "zoom_slider",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Zoom camera toward focus",
+                      "translation": "将相机向焦点缩放"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "panel_track",
+              "children": [
+                {
+                  "tag": "joystick_track",
+                  "name": "cam_track_stick",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Move camera up and down, left and right",
+                      "translation": "上下左右移动相机"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "preset_buttons_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "camera_position_btn",
+          "attributes": {
+            "label": {
+              "source": "Position...",
+              "translation": "位置…"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "save_preset_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Save as Preset",
+              "translation": "另存为预设"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "preset_combo",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "Use preset",
+              "attributes": {
+                "label": {
+                  "source": "Use preset",
+                  "translation": "使用预设"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "gear_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera Presets",
+              "translation": "相机预设"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

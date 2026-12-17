@@ -1,0 +1,42 @@
+{
+  "tag": "floater",
+  "name": "simple_snapshot",
+  "attributes": {
+    "title": {
+      "source": "Item Snapshot",
+      "translation": "物品快照"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "new_snapshot_btn",
+      "attributes": {
+        "label": {
+          "source": "Take photo",
+          "translation": "拍摄照片"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "save_btn",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

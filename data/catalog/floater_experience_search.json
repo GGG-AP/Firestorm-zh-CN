@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "experiencepicker",
+  "attributes": {
+    "title": {
+      "source": "Choose Experience",
+      "translation": "选择体验"
+    }
+  }
+}

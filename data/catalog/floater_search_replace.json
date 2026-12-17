@@ -1,0 +1,94 @@
+{
+  "tag": "floater",
+  "name": "search replace",
+  "attributes": {
+    "title": {
+      "source": "Search / Replace",
+      "translation": "搜索 / 替换"
+    }
+  },
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "case_text",
+      "attributes": {
+        "label": {
+          "source": "Case Insensitive",
+          "translation": "忽略大小写"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "find_previous",
+      "attributes": {
+        "label": {
+          "source": "Search Up",
+          "translation": "向上搜索"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "search_btn",
+      "attributes": {
+        "label": {
+          "source": "Search",
+          "translation": "搜索"
+        },
+        "label_selected": {
+          "source": "Search",
+          "translation": "搜索"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "replace_btn",
+      "attributes": {
+        "label": {
+          "source": "Replace",
+          "translation": "替换"
+        },
+        "label_selected": {
+          "source": "Replace",
+          "translation": "替换"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "replace_all_btn",
+      "attributes": {
+        "label": {
+          "source": "Replace All",
+          "translation": "全部替换"
+        },
+        "label_selected": {
+          "source": "Replace All",
+          "translation": "全部替换"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "txt",
+      "body": [
+        {
+          "source": "\n        Search\n    ",
+          "translation": "搜索"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "txt2",
+      "body": [
+        {
+          "source": "\n        Replace\n    ",
+          "translation": "替换"
+        }
+      ]
+    }
+  ]
+}

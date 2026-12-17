@@ -1,0 +1,146 @@
+{
+  "tag": "menu",
+  "name": "hide_navbar_menu",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "ShowNavbarNavigationPanel",
+      "attributes": {
+        "label": {
+          "source": "Show Navigation and Search Bar",
+          "translation": "显示导航栏和搜索栏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "ShowSearchTopBar",
+      "attributes": {
+        "label": {
+          "source": "Show Search Bar",
+          "translation": "显示搜索栏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "ShowNavbarFavoritesPanel",
+      "attributes": {
+        "label": {
+          "source": "Show Favorites Bar",
+          "translation": "显示收藏夹栏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "ShowMenuBarLocation",
+      "attributes": {
+        "label": {
+          "source": "Show Location",
+          "translation": "显示位置"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSStatusbarShowSimulatorVersion",
+      "attributes": {
+        "label": {
+          "source": "Show Simulator Version",
+          "translation": "显示模拟器版本"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSOmnifilterControls",
+      "attributes": {
+        "label": {
+          "source": "Show Omnifilter Controls",
+          "translation": "显示全能筛选控件"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSMenuSearch",
+      "attributes": {
+        "label": {
+          "source": "Show Menu Search",
+          "translation": "显示菜单搜索"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSShowCurrencyBalanceInStatusbar",
+      "attributes": {
+        "label": {
+          "source": "Show Currency Balance",
+          "translation": "显示货币余额"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSEnableVolumeControls",
+      "attributes": {
+        "label": {
+          "source": "Show Media Controls",
+          "translation": "显示媒体控件"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSStatusBarShowFPS",
+      "attributes": {
+        "label": {
+          "source": "Show Frames per Second",
+          "translation": "显示每秒帧数"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "FSStatusBarShowFPSColors",
+      "attributes": {
+        "label": {
+          "source": "Show Color Indicator for Frames per Second",
+          "translation": "显示每秒帧数颜色指示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "ShowNetStats",
+      "attributes": {
+        "label": {
+          "source": "Show Traffic Indicator",
+          "translation": "显示流量指示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Coordinates",
+      "attributes": {
+        "label": {
+          "source": "Show Coordinates",
+          "translation": "显示坐标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Parcel Properties",
+      "attributes": {
+        "label": {
+          "source": "Show Parcel Permissions",
+          "translation": "显示地块权限"
+        }
+      }
+    }
+  ]
+}

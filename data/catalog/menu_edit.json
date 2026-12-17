@@ -1,0 +1,92 @@
+{
+  "tag": "menu",
+  "name": "Edit",
+  "attributes": {
+    "label": {
+      "source": "Edit",
+      "translation": "编辑"
+    }
+  },
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Undo",
+      "attributes": {
+        "label": {
+          "source": "Undo",
+          "translation": "撤销"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Redo",
+      "attributes": {
+        "label": {
+          "source": "Redo",
+          "translation": "重做"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Cut",
+      "attributes": {
+        "label": {
+          "source": "Cut",
+          "translation": "剪切"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Select All",
+      "attributes": {
+        "label": {
+          "source": "Select All",
+          "translation": "全选"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Deselect",
+      "attributes": {
+        "label": {
+          "source": "Deselect",
+          "translation": "取消选择"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "tag": "floater",
+  "name": "floater_test_spinner",
+  "children": [
+    {
+      "tag": "spinner",
+      "name": "generic_spinner",
+      "attributes": {
+        "label": {
+          "source": "Generic Spinner",
+          "translation": "通用微调框"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "callback_spinner",
+      "attributes": {
+        "label": {
+          "source": "Callback Spinner",
+          "translation": "回调微调框"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "colorful_spinner",
+      "attributes": {
+        "label": {
+          "source": "Colorful Spinner",
+          "translation": "彩色微调框"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "value_spinner",
+      "attributes": {
+        "label": {
+          "source": "Value Spinner",
+          "translation": "数值微调框"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "mini_spinner_1",
+      "attributes": {
+        "label": {
+          "source": "Mini Spinner 1",
+          "translation": "迷你微调框 1"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "mini_spinner_2",
+      "attributes": {
+        "label": {
+          "source": "Mini Spinner 2",
+          "translation": "迷你微调框 2"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "control_spinner",
+      "attributes": {
+        "label": {
+          "source": "Control Spinner",
+          "translation": "控件微调框"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "follows_left",
+      "attributes": {
+        "label": {
+          "source": "Follows Left",
+          "translation": "跟随左侧"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "follows_right",
+      "attributes": {
+        "label": {
+          "source": "Follows Right",
+          "translation": "跟随右侧"
+        }
+      }
+    }
+  ]
+}

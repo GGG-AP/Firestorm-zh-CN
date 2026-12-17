@@ -1,0 +1,63 @@
+"""Prepare a deterministic, explicitly allowlisted Windows artifact."""
+from io import BytesIO
+import re
+import zipfile
+
+from .core import ROOT, compile_catalog, digest, encode, read_json
+from .update import PATCHES
+
+
+def fingerprint(files):
+    lines = ''.join(f'{name}:{digest(data)}\n' for name, data in sorted(files.items()))
+    return digest(lines.encode())
+
+
+def windows_text(path, bom=False):
+    text = path.read_text(encoding='utf-8-sig').replace('\n', '\r\n')
+    return text.encode('utf-8-sig' if bom else 'utf-8')
+
+
+def package(data, out, revision):
+    if not re.fullmatch(r'[a-z0-9][a-z0-9.-]{0,31}', revision):
+        raise ValueError('修订号只能使用小写字母、数字、短横线和点')
+    baseline = read_json(data / 'baseline.json')
+    version = baseline['version']
+    if not re.fullmatch(r'\d+\.\d+\.\d+\.\d+', version):
+        raise ValueError('版本号错误')
+    if [p['file'] for p in baseline['patches']] != list(PATCHES):
+        raise ValueError('语言注册文件清单不匹配')
+    result, stats = compile_catalog(data)
+    manifest = {
+        'format': 1, 'viewer': version, 'revision': revision,
+        'fingerprint': fingerprint(result), 'files': len(result),
+        'patches': baseline['patches'],
+    }
+    parts = {'zh-CN/' + name: body for name, body in result.items()}
+    parts['manifest.json'] = encode(manifest)
+    for name in ['Firestorm-zh-CN.cmd', 'Setup.ps1', '使用说明.txt']:
+        parts[name] = windows_text(ROOT / 'installer' / name, name.endswith('.ps1'))
+    parts['NOTICE.md'] = windows_text(ROOT / 'NOTICE.md')
+    # The zip does not include the repository, local state, or any viewer executables.
+    stream = BytesIO()
+    stem = f'Firestorm-zh-CN-{version}-{revision}'
+    with zipfile.ZipFile(stream, 'w') as archive:
+        for name, payload in sorted(parts.items()):
+            entry = zipfile.ZipInfo(stem + '/' + name, (2000, 1, 1, 0, 0, 0))
+            entry.create_system = 0
+            entry.external_attr = 0x20
+            archive.writestr(entry, payload, zipfile.ZIP_DEFLATED, compresslevel=9)
+    out.mkdir(exist_ok=True, parents=True)
+    blob = stream.getvalue()
+    target = out / (stem + '.zip')
+    checksum = target.with_suffix('.zip.sha256')
+    stamp = f'{digest(blob)}  {target.name}\n'.encode()
+    for path, content in [(target, blob), (checksum, stamp)]:
+        if path.exists() and path.read_bytes() != content:
+            raise ValueError(f'{path.name} 已存在且内容不同，请更换 --revision 或 --out')
+    for path, content in [(target, blob), (checksum, stamp)]:
+        if not path.exists():
+            with path.open('xb') as file:
+                file.write(content)
+    print(target, stats['entries'], '条', len(result), '个 XML')
+    print('SHA-256', digest(blob))
+    return target

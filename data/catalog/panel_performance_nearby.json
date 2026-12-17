@@ -1,0 +1,182 @@
+{
+  "tag": "panel",
+  "name": "panel_performance_nearby",
+  "children": [
+    {
+      "tag": "text",
+      "name": "back_lbl",
+      "body": [
+        {
+          "source": "\n    Back\n  ",
+          "translation": "返回"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "av_nearby_title",
+      "body": [
+        {
+          "source": "\n    Avatars nearby\n  ",
+          "translation": "附近的虚拟形象"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "av_nearby_desc",
+      "body": [
+        {
+          "source": "\n    Hide the most complex avatars to boost speed.\n  ",
+          "translation": "隐藏最复杂的角色以提高运行速度。"
+        }
+      ]
+    },
+    {
+      "tag": "slider",
+      "name": "RenderAvatarMaxART",
+      "attributes": {
+        "tool_tip": {
+          "source": "Controls when a visually complex avatar is considered to be taking too long to render (unit: microseconds)",
+          "translation": "设置视觉复杂的角色被视为渲染耗时过长的阈值（单位：微秒）"
+        },
+        "label": {
+          "source": "Maximum render time (μs)",
+          "translation": "最长渲染时间（μs）"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "RenderAvatarMaxARTText",
+      "body": [
+        {
+          "source": "\n    no limit\n  ",
+          "translation": "不限制"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "av_nearby_desc2",
+      "body": [
+        {
+          "source": "\n     You can also right-click on an avatar in-world to control display.\n  ",
+          "translation": "也可以在世界中右键单击角色来控制其显示。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "exceptions_btn",
+      "attributes": {
+        "label": {
+          "source": "Exceptions...",
+          "translation": "例外..."
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "AvatarComplexityModeLabel",
+      "body": [
+        {
+          "source": "\n      Avatar display:\n  ",
+          "translation": "角色显示："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "AvatarComplexityMode",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "0",
+          "attributes": {
+            "label": {
+              "source": "Limit by complexity",
+              "translation": "按复杂度限制"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1",
+          "attributes": {
+            "label": {
+              "source": "Always show friends",
+              "translation": "始终显示好友"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "2",
+          "attributes": {
+            "label": {
+              "source": "Only show friends",
+              "translation": "仅显示好友"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "hide_avatars",
+      "attributes": {
+        "label": {
+          "source": "Hide avatars completely (good for landscape photos)",
+          "translation": "完全隐藏角色（适合景观拍照）"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "name_tags_textbox",
+      "body": [
+        {
+          "source": "\n    Name tags:\n  ",
+          "translation": "姓名标签："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "name_tag_mode",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "radio",
+          "attributes": {
+            "label": {
+              "source": "Off",
+              "translation": "关闭"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio2",
+          "attributes": {
+            "label": {
+              "source": "On",
+              "translation": "开启"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio3",
+          "attributes": {
+            "label": {
+              "source": "Show briefly",
+              "translation": "短暂显示"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "inventory_panel",
+  "name": "Unassociated Items",
+  "attributes": {
+    "label": {
+      "source": "Unassociated",
+      "translation": "未关联"
+    }
+  }
+}

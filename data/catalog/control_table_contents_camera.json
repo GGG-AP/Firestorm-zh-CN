@@ -1,0 +1,117 @@
+{
+  "tag": "contents",
+  "children": [
+    {
+      "tag": "rows",
+      "name": "camera_actions",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "label": {
+              "source": "Camera",
+              "translation": "镜头"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "spin_around_ccw",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera spin around counterclockwise",
+              "translation": "镜头逆时针环绕"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "spin_around_cw",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera spin around clockwise",
+              "translation": "镜头顺时针环绕"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "roll_left",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera roll left",
+              "translation": "镜头向左翻滚"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "roll_right",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera roll right",
+              "translation": "镜头向右翻滚"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "spin_around_ccw_sitting",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera spin around counterclockwise sitting",
+              "translation": "镜头逆时针环绕（坐姿）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "rows",
+      "name": "spin_around_cw_sitting",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "tool_tip": {
+              "source": "Camera spin around clockwise sitting",
+              "translation": "镜头顺时针环绕（坐姿）"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "tag": "floater",
+  "name": "floater_test_checkbox",
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "show_location_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Oh look it's a checkbox!",
+          "translation": "看，这是个复选框！"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "minimal_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Minimal Checkbox",
+          "translation": "最小复选框"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "disabled_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Disabled Checkbox",
+          "translation": "已禁用的复选框"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "text_enabled_color_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Text Enabled Color",
+          "translation": "文本启用颜色"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "text_disabled_color_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Text Disabled Color",
+          "translation": "文本禁用颜色"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "initial_value_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Initial Value Checked",
+          "translation": "初始值已选中"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "font_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Font Monospace",
+          "translation": "等宽字体"
+        }
+      }
+    }
+  ]
+}

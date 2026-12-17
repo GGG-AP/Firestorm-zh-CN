@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "Item Properties",
+  "attributes": {
+    "title": {
+      "source": "Item Properties",
+      "translation": "物品属性"
+    }
+  }
+}

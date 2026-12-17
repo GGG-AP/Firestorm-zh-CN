@@ -1,0 +1,56 @@
+{
+  "tag": "context_menu",
+  "name": "media ctrl context menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Cut",
+      "attributes": {
+        "label": {
+          "source": "Cut",
+          "translation": "剪切"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "open_webinspector",
+      "attributes": {
+        "label": {
+          "source": "Open Web Inspector",
+          "translation": "打开网页检查器"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_page_source",
+      "attributes": {
+        "label": {
+          "source": "Show Source",
+          "translation": "显示源代码"
+        }
+      }
+    }
+  ]
+}

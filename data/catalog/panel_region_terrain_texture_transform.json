@@ -1,0 +1,134 @@
+{
+  "tag": "panel",
+  "name": "Terrain",
+  "attributes": {
+    "label": {
+      "source": "Terrain",
+      "translation": "地形"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "region_text_lbl",
+      "body": [
+        {
+          "source": "\n        Region:\n    ",
+          "translation": "区域："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_text",
+      "body": [
+        {
+          "source": "\n        unknown\n    ",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "detail_texture_text",
+      "body": [
+        {
+          "source": "\n        Terrain Textures\n    ",
+          "translation": "地形纹理"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "detail_material_text",
+      "body": [
+        {
+          "source": "\n        Terrain Materials\n    ",
+          "translation": "地形材质"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "terrain_material_type",
+      "attributes": {
+        "label": {
+          "source": "PBR Metallic Roughness",
+          "translation": "PBR 金属粗糙度"
+        },
+        "tool_tip": {
+          "source": "If checked, use PBR Metallic Roughness materials for terrain. Otherwise, use textures.",
+          "translation": "勾选后，地形将使用 PBR 金属粗糙度材质；否则使用纹理。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "height_text_lbl",
+      "body": [
+        {
+          "source": "\n        1 (Low)\n    ",
+          "translation": "1（低）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "height_text_lbl4",
+      "body": [
+        {
+          "source": "\n        4 (High)\n    ",
+          "translation": "4（高）"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "terrain_features_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "frame_settings_terrain",
+          "children": [
+            {
+              "tag": "tab_container",
+              "name": "terrain_tabs",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "terrain_elevation_panel",
+                  "attributes": {
+                    "label": {
+                      "source": "Elevation",
+                      "translation": "海拔"
+                    }
+                  }
+                },
+                {
+                  "tag": "panel",
+                  "name": "terrain_transform_panel",
+                  "attributes": {
+                    "label": {
+                      "source": "Transforms",
+                      "translation": "变换"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "apply_btn",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        }
+      }
+    }
+  ]
+}

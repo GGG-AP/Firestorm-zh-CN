@@ -1,0 +1,46 @@
+{
+  "tag": "menu",
+  "name": "menu_topinfobar",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "Show Coordinates",
+      "attributes": {
+        "label": {
+          "source": "Show Coordinates",
+          "translation": "显示坐标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Show Parcel Properties",
+      "attributes": {
+        "label": {
+          "source": "Show Parcel Properties",
+          "translation": "显示地块属性"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Landmark",
+      "attributes": {
+        "label": {
+          "source": "Landmark",
+          "translation": "地标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    }
+  ]
+}

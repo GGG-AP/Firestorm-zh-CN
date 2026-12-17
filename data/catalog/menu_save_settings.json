@@ -1,0 +1,66 @@
+{
+  "tag": "toggleable_menu",
+  "name": "save_settings_menu",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "save_settings",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "save_as_new_settings",
+      "attributes": {
+        "label": {
+          "source": "Save As",
+          "translation": "另存为"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "commit_changes",
+      "attributes": {
+        "label": {
+          "source": "Commit",
+          "translation": "提交"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "apply_local",
+      "attributes": {
+        "label": {
+          "source": "Apply Only To Myself",
+          "translation": "仅应用到我自己"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "apply_parcel",
+      "attributes": {
+        "label": {
+          "source": "Apply To Parcel",
+          "translation": "应用到地块"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "apply_region",
+      "attributes": {
+        "label": {
+          "source": "Apply To Region",
+          "translation": "应用到区域"
+        }
+      }
+    }
+  ]
+}

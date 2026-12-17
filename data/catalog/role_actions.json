@@ -1,0 +1,845 @@
+{
+  "tag": "role_actions",
+  "children": [
+    {
+      "tag": "action_set",
+      "name": "Membership",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to add and remove group Members, and allow new Members to join without an invitation.",
+          "translation": "这些权限包括添加和移除群组成员，以及允许新成员无需邀请即可加入。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "member invite",
+          "attributes": {
+            "description": {
+              "source": "Invite People to this Group",
+              "translation": "邀请他人加入此群组"
+            },
+            "longdescription": {
+              "source": "Invite People to this Group using the 'Invite' button in the Members & Roles section > Members tab.",
+              "translation": "在“成员 & 角色”部分的“成员”选项卡中使用“邀请”按钮，邀请他人加入此群组。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "member eject",
+          "attributes": {
+            "description": {
+              "source": "Eject Members belonging to the 'Everyone' role from this Group",
+              "translation": "将属于“所有人”角色的成员移出此群组"
+            },
+            "longdescription": {
+              "source": "Eject Members from this Group using the 'Eject' button in the Members & Roles section > Members tab. An Owner can eject anyone except another Owner. If you're not an Owner, a Member can be ejected from a group if, and only if, they're only in the Everyone Role, and NO other Roles. To remove Members from Roles, you need to have the 'Remove Members from Roles' Ability.",
+              "translation": "在“成员 & 角色”部分的“成员”选项卡中使用“移出”按钮，将成员移出此群组。所有者可以移出除其他所有者以外的任何人。如果您不是所有者，则只有在某成员仅属于“所有人”角色且不属于任何其他角色时，才能将其移出群组。要从角色中移除成员，您需要拥有“从角色中移除成员”权限。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "allow ban",
+          "attributes": {
+            "description": {
+              "source": "Manage ban list",
+              "translation": "管理封禁名单"
+            },
+            "longdescription": {
+              "source": "Allows the group member to ban / un-ban Residents from this group.",
+              "translation": "允许群组成员封禁或解除封禁居民访问此群组。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "member options",
+          "attributes": {
+            "description": {
+              "source": "Toggle 'Open Enrollment' and change 'Enrollment fee'",
+              "translation": "切换“开放加入”设置并更改“加入费”"
+            },
+            "longdescription": {
+              "source": "Toggle 'Open Enrollment' to let new Members join without an invitation, and change the 'Enrollment fee' in the General section.",
+              "translation": "切换“开放加入”设置，允许新成员无需邀请即可加入，并在“常规”部分更改“加入费”。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Roles",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to add, remove, and change group Roles, add and remove Members in Roles, and assign Abilities to Roles.",
+          "translation": "这些权限包括添加、移除和更改群组角色，在角色中添加和移除成员，以及为角色分配权限。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "role create",
+          "attributes": {
+            "description": {
+              "source": "Create new Roles",
+              "translation": "创建新角色"
+            },
+            "longdescription": {
+              "source": "Create new Roles in the Members & Roles section > Roles tab.",
+              "translation": "在“成员 & 角色”部分的“角色”选项卡中创建新角色。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "role delete",
+          "attributes": {
+            "description": {
+              "source": "Delete Roles",
+              "translation": "删除角色"
+            },
+            "longdescription": {
+              "source": "Delete Roles in the Members & Roles section > Roles tab.",
+              "translation": "在“成员 & 角色”部分的“角色”选项卡中删除角色。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "role properties",
+          "attributes": {
+            "description": {
+              "source": "Change Role names, titles, descriptions, and whether Role members are publicly revealed",
+              "translation": "更改角色名称、头衔、描述，以及是否公开显示角色成员"
+            },
+            "longdescription": {
+              "source": "Change Role names, titles, descriptions, and whether Role members are publicly revealed. This is done at the bottom of the the Members & Roles section > Roles tab after selecting a Role.",
+              "translation": "更改角色名称、头衔、描述，以及是否公开显示角色成员。选择角色后，在“成员 & 角色”部分底部的“角色”选项卡中完成此操作。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "role assign member limited",
+          "attributes": {
+            "description": {
+              "source": "Assign Members to Assigner's Roles",
+              "translation": "将成员分配到分配者所属的角色"
+            },
+            "longdescription": {
+              "source": "Assign Members to Roles in the list of Assigned Roles (Members & Roles section > Members tab). A Member with this Ability can only add Members to a Role that the assigner is already in.",
+              "translation": "在已分配角色列表（“成员 & 角色”部分 >“成员”选项卡）中将成员分配到角色。拥有此权限的成员只能将成员添加到分配者已经所属的角色。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "role assign member",
+          "attributes": {
+            "description": {
+              "source": "Assign Members to Any Role",
+              "translation": "将成员分配到任意角色"
+            },
+            "longdescription": {
+              "source": "Assign Members to Any Role in the list of Assigned Roles (Members & Roles section > Members tab). *WARNING* Any Member in a Role with this Ability can assign themselves--and any other non-Owner Member--to Roles that have more powers than they currently have, potentially elevating themselves to near-Owner power. Be sure you know what you're doing before assigning this Ability.",
+              "translation": "在已分配角色列表（“成员 & 角色”部分 >“成员”选项卡）中将成员分配到任意角色。*警告* 任何拥有此权限的角色的成员都可以将自己及其他非所有者成员分配到拥有更多权限的角色，可能使自身获得接近所有者的权限。分配此权限前请务必确认您的操作。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "role remove member",
+          "attributes": {
+            "description": {
+              "source": "Remove Members from Roles",
+              "translation": "从角色中移除成员"
+            },
+            "longdescription": {
+              "source": "Remove Members from Roles in the list of Assigned Roles (Members & Roles section > Members tab). Owners can't be removed.",
+              "translation": "在已分配角色列表（“成员 & 角色”部分 >“成员”选项卡）中从角色中移除成员。所有者不能被移除。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "role change actions",
+          "attributes": {
+            "description": {
+              "source": "Assign and Remove Abilities in Roles",
+              "translation": "分配和移除角色中的权限"
+            },
+            "longdescription": {
+              "source": "Assign and Remove Abilities for each Role in the list of Allowed Abilities (Members & Roles section > Roles tab). *WARNING* Any Member in a Role with this Ability can assign themselves--and any other non-Owner Member--all Abilities, potentially elevating themselves to near-Owner power. Be sure you know what you're doing before assigning this Ability.",
+              "translation": "在“允许的能力”列表中为每个角色分配或移除能力（成员 & 角色部分 > 角色选项卡）。*警告* 拥有此能力的角色中的任何成员都可以为自己以及其他任何非所有者成员分配所有能力，可能将自己提升到接近所有者的权限。分配此能力前请务必确认自己的操作。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Group Identity",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to modify this group's identity, such as changing public visibility, charter, and insignia.",
+          "translation": "这些能力包括修改本群组身份信息的权限，例如更改公开可见性、章程和徽章。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "group change identity",
+          "attributes": {
+            "description": {
+              "source": "Change Charter, Insignia, and 'Show in search'",
+              "translation": "更改章程、徽章和“在搜索中显示”"
+            },
+            "longdescription": {
+              "source": "Change Charter, Insignia, and 'Show in search'. This is done in the General section.",
+              "translation": "更改章程、徽章和“在搜索中显示”。可在“基本信息”部分完成。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Parcel Management",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to deed, modify, and sell land in this group's land holdings. To get to the About Land window, right-click the ground and select 'About Land', or click the 'i' icon in the Navigation Bar.",
+          "translation": "这些能力包括转让、修改和出售本群组所拥有土地的权限。要打开“土地信息”窗口，请右键单击地面并选择“土地信息”，或单击导航栏中的“i”图标。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "land deed",
+          "attributes": {
+            "description": {
+              "source": "Deed land and buy land for group",
+              "translation": "转让土地并为群组购买土地"
+            },
+            "longdescription": {
+              "source": "Deed land and buy land for group. This is done in About Land > General tab.",
+              "translation": "转让土地并为群组购买土地。可在“土地信息”>“基本”选项卡中完成。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land release",
+          "attributes": {
+            "description": {
+              "source": "Abandon land to Governor Linden",
+              "translation": "放弃土地，将其归还给 Governor Linden"
+            },
+            "longdescription": {
+              "source": "Abandon land to Governor Linden. *WARNING* Any Member in a Role with this Ability can abandon group-owned land in About Land > General tab, reverting it to Linden ownership without a sale! Be sure you know what you're doing before assigning this Ability.",
+              "translation": "放弃土地，将其归还给 Governor Linden。*警告* 拥有此能力的角色中的任何成员都可以在“土地信息”>“基本”选项卡中放弃群组拥有的土地，无需出售即可将其归还给 Linden！分配此能力前请务必确认自己的操作。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land set sale info",
+          "attributes": {
+            "description": {
+              "source": "Set land for sale info",
+              "translation": "设置待售土地信息"
+            },
+            "longdescription": {
+              "source": "Set land for sale info. *WARNING* Any Member in a Role with this Ability can sell group-owned land in About Land > General tab as they wish! Be sure you know what you're doing before assigning this Ability.",
+              "translation": "设置待售土地信息。*警告* 拥有此能力的角色中的任何成员都可以在“土地信息”>“基本”选项卡中随意出售群组拥有的土地！分配此能力前请务必确认自己的操作。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land divide join",
+          "attributes": {
+            "description": {
+              "source": "Subdivide and join parcels",
+              "translation": "分割和合并地块"
+            },
+            "longdescription": {
+              "source": "Subdivide and join parcels. This is done by right-clicking the ground, 'Edit Terrain', and dragging your mouse on the land to make a selection. To subdivide, select what you want to split and click 'Subdivide'. To join, select two or more contiguous parcels and click 'Join'. ",
+              "translation": "分割和合并地块。操作方式：右键单击地面，选择“编辑地形”，然后在地面上拖动鼠标进行选择。要分割，请选择要分割的部分并单击“分割”。要合并，请选择两块或更多相邻地块并单击“合并”。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Parcel Identity",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to change the parcel name and publish settings, Find directory visibility, and landing point & TP routing options.",
+          "translation": "这些能力包括更改地块名称和发布设置、查找目录可见性，以及着陆点和 & 传送路径选项的权限。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "land find places",
+          "attributes": {
+            "description": {
+              "source": "Toggle 'Show Place in Search' and set category",
+              "translation": "切换“在搜索中显示地点”并设置类别"
+            },
+            "longdescription": {
+              "source": "Toggle 'Show Place in Search' and setting a parcel's category in About Land > Options tab.",
+              "translation": "在“土地信息”>“选项”选项卡中切换“在搜索中显示地点”并设置地块类别。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land change identity",
+          "attributes": {
+            "description": {
+              "source": "Change parcel name, description, and 'Moderate Content' settings",
+              "translation": "更改地块名称、描述和“适度内容”设置"
+            },
+            "longdescription": {
+              "source": "Change parcel name, description, and 'Moderate Content' settings. This is done in About Land > Options tab.",
+              "translation": "更改地块名称、描述和“适度内容”设置。可在“土地信息”>“选项”选项卡中完成。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land set landing point",
+          "attributes": {
+            "description": {
+              "source": "Set landing point and set teleport routing",
+              "translation": "设置着陆点和传送路径"
+            },
+            "longdescription": {
+              "source": "On a group-owned parcel, Members in a Role with this Ability can set a landing point to specify where incoming teleports arrive, and also set teleport routing for further control. This is done in About Land > Options tab.",
+              "translation": "在群组拥有的地块上，拥有此能力的角色中的成员可以设置着陆点，指定传入传送的到达位置，还可以设置传送路径以进一步控制。可在“土地信息”>“选项”选项卡中完成。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Parcel Settings",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers which affect parcel options, such as 'Create Objects', 'Edit Terrain', and music & media settings.",
+          "translation": "这些权限包括影响地块选项的能力，例如“创建物体”、“编辑地形”以及音乐&媒体设置。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "land change media",
+          "attributes": {
+            "description": {
+              "source": "Change music & media settings",
+              "translation": "更改音乐&媒体设置"
+            },
+            "longdescription": {
+              "source": "Change streaming music and movie settings in About Land > Media tab.",
+              "translation": "在“关于土地”>“媒体”选项卡中更改流媒体音乐和电影设置。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land edit",
+          "attributes": {
+            "description": {
+              "source": "Toggle 'Edit Terrain'",
+              "translation": "切换“编辑地形”"
+            },
+            "longdescription": {
+              "source": "Toggle 'Edit Terrain'. *WARNING* About Land > Options tab > Edit Terrain allows anyone to terraform your land's shape, and place and move Linden plants. Be sure you know what you're doing before assigning this Ability. Editing terrain is toggled in About Land > Options tab.",
+              "translation": "切换“编辑地形”。*警告*：“关于土地”>“选项”选项卡中的“编辑地形”允许任何人改变你的土地形状，并放置和移动 Linden 植物。在分配此权限前，请务必明确自己的操作。编辑地形可在“关于土地”>“选项”选项卡中切换。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land options",
+          "attributes": {
+            "description": {
+              "source": "Toggle various About Land > Options settings",
+              "translation": "切换“关于土地”>“选项”中的各项设置"
+            },
+            "longdescription": {
+              "source": "Toggle 'Safe (no damage)', 'Fly', and allow other Residents to: 'Edit Terrain', 'Build', 'Create Landmarks', and 'Run Scripts' on group-owned land in About Land > Options tab.",
+              "translation": "在“关于土地”>“选项”选项卡中切换“安全（无伤害）”、“飞行”，并允许其他居民在群组所有的土地上“编辑地形”、“建造”、“创建地标”和“运行脚本”。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land change environment",
+          "attributes": {
+            "description": {
+              "source": "Modify environment settings and day cycle.",
+              "translation": "修改环境设置和昼夜循环。"
+            },
+            "longdescription": {
+              "source": "Change the environment settings and day cycle from the About Land > Environment tab.",
+              "translation": "在“关于土地”>“环境”选项卡中更改环境设置和昼夜循环。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Parcel Powers",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers which allow Members to bypass restrictions on group-owned parcels.",
+          "translation": "这些权限包括允许成员绕过群组所有地块限制的能力。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "land allow edit land",
+          "attributes": {
+            "description": {
+              "source": "Always allow 'Edit Terrain'",
+              "translation": "始终允许“编辑地形”"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can edit terrain on a group-owned parcel, even if it's turned off in About Land > Options tab.",
+              "translation": "拥有此权限的角色的成员可以在群组所有的地块上编辑地形，即使在“关于土地”>“选项”选项卡中已关闭该功能。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land allow fly",
+          "attributes": {
+            "description": {
+              "source": "Always allow 'Fly'",
+              "translation": "始终允许“飞行”"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can fly on a group-owned parcel, even if it's turned off in About Land > Options tab.",
+              "translation": "拥有此权限的角色的成员可以在群组所有的地块上飞行，即使在“关于土地”>“选项”选项卡中已关闭该功能。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land allow create",
+          "attributes": {
+            "description": {
+              "source": "Always allow 'Create Objects'",
+              "translation": "始终允许“创建物体”"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can create objects on a group-owned parcel, even if it's turned off in About Land > Options tab.",
+              "translation": "拥有此权限的角色的成员可以在群组所有的地块上创建物体，即使在“关于土地”>“选项”选项卡中已关闭该功能。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land allow direct teleport",
+          "attributes": {
+            "description": {
+              "source": "Ignore landing point",
+              "translation": "忽略降落点"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can direct teleport to a group-owned parcel, even if a landing point is set in About Land > Options tab.",
+              "translation": "拥有此权限的角色的成员可以直接传送到群组所有的地块，即使在“关于土地”>“选项”选项卡中设置了降落点。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land allow set home",
+          "attributes": {
+            "description": {
+              "source": "Allow 'Set Home to Here' on group land",
+              "translation": "允许在群组土地上“将家设置在此处”"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can use World menu > Set Home to Here on a parcel deeded to this group.",
+              "translation": "拥有此权限的角色的成员可以在转让给此群组的地块上使用“世界”菜单 >“将家设置在此处”。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land allow host event",
+          "attributes": {
+            "description": {
+              "source": "Allow 'Event Hosting' on group land",
+              "translation": "允许在群组土地上“举办活动”"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can select group owned parcels as venus when hosting an event.",
+              "translation": "拥有此权限的角色的成员在举办活动时可以选择群组所有的地块作为场地。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Parcel Access",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to allow or restrict access to group-owned parcels, including freezing and ejecting Residents.",
+          "translation": "这些权限包括允许或限制他人进入群组所有的地块，以及冻结和驱逐居民的能力。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "land manage allowed",
+          "attributes": {
+            "description": {
+              "source": "Manage parcel Access lists",
+              "translation": "管理地块访问名单"
+            },
+            "longdescription": {
+              "source": "Manage parcel Access lists in About Land > Access tab.",
+              "translation": "在“关于土地”>“访问”选项卡中管理地块访问名单。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land manage banned",
+          "attributes": {
+            "description": {
+              "source": "Manage parcel Ban lists",
+              "translation": "管理地块封禁名单"
+            },
+            "longdescription": {
+              "source": "Manage parcel Ban lists in About Land > Access tab.",
+              "translation": "在“关于土地”>“访问”选项卡中管理地块封禁名单。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land manage passes",
+          "attributes": {
+            "description": {
+              "source": "Change parcel 'Sell passes to' settings",
+              "translation": "更改地块的“出售通行证给”设置"
+            },
+            "longdescription": {
+              "source": "Change parcel 'Sell passes to' settings in About Land > Access tab.",
+              "translation": "在“关于土地”>“访问”选项卡中更改地块的“出售通行证给”设置。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land admin",
+          "attributes": {
+            "description": {
+              "source": "Eject and freeze Residents on parcels",
+              "translation": "驱逐并冻结地块中的居民"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can handle an unwelcome Resident on a group-owned parcel by right-clicking them, then selecting 'Eject' or 'Freeze'.",
+              "translation": "具有此能力角色的成员可以处理群组所有地块上不受欢迎的居民：右键点击该居民，然后选择“驱逐”或“冻结”。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Parcel Content",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to allow members to return objects and place and move Linden plants. This is useful for Members to clean up litter and do landscaping, but it should also be used with care, because there's no undo for returning objects.",
+          "translation": "这些能力包括允许成员归还对象，以及放置和移动林登植物的权限。成员可借此清理杂物、布置景观，但也应谨慎使用，因为归还对象无法撤销。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "land return group owned",
+          "attributes": {
+            "description": {
+              "source": "Return objects owned by group",
+              "translation": "归还群组拥有的对象"
+            },
+            "longdescription": {
+              "source": "Return objects on group-owned parcels that are owned by the group in About Land > Objects tab.",
+              "translation": "在“关于土地”>“对象”选项卡中归还群组所有地块上归群组所有的对象。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land return group set",
+          "attributes": {
+            "description": {
+              "source": "Return objects set to group",
+              "translation": "归还设置为群组的对象"
+            },
+            "longdescription": {
+              "source": "Return objects on group-owned parcels that are set to the group in About Land > Objects tab.",
+              "translation": "在“关于土地”>“对象”选项卡中归还群组所有地块上设置为群组的对象。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land return non group",
+          "attributes": {
+            "description": {
+              "source": "Return non-group objects",
+              "translation": "归还非群组对象"
+            },
+            "longdescription": {
+              "source": "Return objects on group-owned parcels that are non-group in About Land > Objects tab.",
+              "translation": "在“关于土地”>“对象”选项卡中归还群组所有地块上的非群组对象。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "land gardening",
+          "attributes": {
+            "description": {
+              "source": "Landscaping using Linden plants",
+              "translation": "使用林登植物布置景观"
+            },
+            "longdescription": {
+              "source": "Landscaping ability to place and move Linden trees, plants, and grasses. These items can be found in your inventory's Library > Objects folder, or they can be created via the Build menu.",
+              "translation": "用于布置景观的权限，可放置和移动林登树木、植物和草丛。这些物品可在物品栏的“资源库”>“对象”文件夹中找到，也可通过“建造”菜单创建。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Object Management",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to deed, modify, and sell group-owned objects. These changes are done in the Build Tools > General tab. Right-click an object and Edit to see its settings. ",
+          "translation": "这些能力包括将群组拥有的对象捐赠给群组、修改和出售这些对象的权限。这些更改在“建造工具”>“常规”选项卡中完成。右键点击对象并选择“编辑”可查看其设置。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "object deed",
+          "attributes": {
+            "description": {
+              "source": "Deed objects to group",
+              "translation": "将对象捐赠给群组"
+            },
+            "longdescription": {
+              "source": "Deed objects to group in the Build Tools > General tab.",
+              "translation": "在“建造工具”>“常规”选项卡中将对象捐赠给群组。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "object manipulate",
+          "attributes": {
+            "description": {
+              "source": "Manipulate (move, copy, modify) group-owned objects",
+              "translation": "操作（移动、复制、修改）群组拥有的对象"
+            },
+            "longdescription": {
+              "source": "Manipulate (move, copy, modify) group-owned objects in the Build Tools > General tab.",
+              "translation": "在“建造工具”>“常规”选项卡中操作（移动、复制、修改）群组拥有的对象。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "object set sale",
+          "attributes": {
+            "description": {
+              "source": "Set group-owned objects for sale",
+              "translation": "将群组拥有的对象设置为出售"
+            },
+            "longdescription": {
+              "source": "Set group-owned objects for sale in the Build Tools > General tab.",
+              "translation": "在“建造工具”>“常规”选项卡中将群组拥有的对象设置为出售。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Accounting",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers which require Members to pay group liabilities and receive group dividends, and restrict access to group account history.",
+          "translation": "这些能力包括要求成员支付群组债务和收取群组分红的权限，以及限制访问群组账户历史的权限。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "accounting accountable",
+          "attributes": {
+            "description": {
+              "source": "Pay group liabilities and receive group dividends",
+              "translation": "支付群组债务并收取群组分红"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability will automatically pay group liabilities and receive group dividends. This means they will receive a portion of group-owned land sales which are distributed daily, as well as contribute towards things like parcel listing fees. ",
+              "translation": "具有此能力角色的成员将自动支付群组债务并收取群组分红。这意味着他们将获得每天分配的群组所有土地销售收入的一部分，同时分担地块刊登费等费用。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Notices",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to allow Members to send, receive, and view group Notices.",
+          "translation": "这些能力包括允许成员发送、接收和查看群组通知的权限。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "notices send",
+          "attributes": {
+            "description": {
+              "source": "Send Notices",
+              "translation": "发送通知"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can send Notices via the Group > Notices section.",
+              "translation": "具有此能力角色的成员可以通过“群组”>“通知”部分发送通知。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "notices receive",
+          "attributes": {
+            "description": {
+              "source": "Receive Notices and view past Notices",
+              "translation": "接收通知并查看过往通知"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can receive Notices and view past Notices in Group > Notices section.",
+              "translation": "拥有此权限的角色成员可以在“群组”>“通知”区域接收通知并查看过往通知。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "Chat",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include powers to allow or restrict access to group chat sessions and group voice chat.",
+          "translation": "这些权限包括允许或限制加入群组聊天会话和群组语音聊天。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "join group chat",
+          "attributes": {
+            "description": {
+              "source": "Join Group Chat",
+              "translation": "加入群组聊天"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can join group chat sessions, for text and voice.",
+              "translation": "拥有此权限的角色成员可以加入群组的文字和语音聊天会话。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "join voice chat",
+          "attributes": {
+            "description": {
+              "source": "Join Group Voice Chat",
+              "translation": "加入群组语音聊天"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can join group voice chat sessions.  NOTE: The Join Group Chat ability is required to access the voice chat session.",
+              "translation": "拥有此权限的角色成员可以加入群组语音聊天会话。注意：加入语音聊天会话还需要“加入群组聊天”权限。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "moderate group chat",
+          "attributes": {
+            "description": {
+              "source": "Moderate Group Chat",
+              "translation": "管理群组聊天"
+            },
+            "longdescription": {
+              "source": "Members in a Role with this Ability can control access and participation in group voice and text chat sessions.",
+              "translation": "拥有此权限的角色成员可以控制群组语音和文字聊天会话的访问与参与。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "action_set",
+      "name": "experience_tools_experience",
+      "attributes": {
+        "description": {
+          "source": "These Abilities include power to modify experiences owned by this group.",
+          "translation": "这些权限包括修改本群组所拥有的体验。"
+        }
+      },
+      "children": [
+        {
+          "tag": "action",
+          "name": "experience admin",
+          "attributes": {
+            "description": {
+              "source": "Experience Admin",
+              "translation": "体验管理"
+            },
+            "longdescription": {
+              "source": "Members in a role with this ability can edit the meta-data for an experience.",
+              "translation": "拥有此权限的角色成员可以编辑体验的元数据。"
+            }
+          }
+        },
+        {
+          "tag": "action",
+          "name": "experience contributor",
+          "attributes": {
+            "description": {
+              "source": "Experience Contributor",
+              "translation": "体验贡献者"
+            },
+            "longdescription": {
+              "source": "Members in a role with this ability can contribute scripts for an experience.",
+              "translation": "拥有此权限的角色成员可以为体验贡献脚本。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

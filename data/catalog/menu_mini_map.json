@@ -1,0 +1,642 @@
+{
+  "tag": "menu",
+  "name": "Popup",
+  "attributes": {
+    "label": {
+      "source": "Mini-Map",
+      "translation": "小地图"
+    }
+  },
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "View Profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "View Profiles",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set Multiple",
+      "attributes": {
+        "label": {
+          "source": "Add to Set",
+          "translation": "添加到联系人分组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Cam",
+      "attributes": {
+        "label": {
+          "source": "Cam",
+          "translation": "聚焦"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Face towards avatar",
+      "attributes": {
+        "label": {
+          "source": "Face towards avatar",
+          "translation": "朝向该角色"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "MarkAvatar",
+      "attributes": {
+        "label": {
+          "source": "Mark...",
+          "translation": "标记..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "MarkRed",
+          "attributes": {
+            "label": {
+              "source": "Red",
+              "translation": "红色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkGreen",
+          "attributes": {
+            "label": {
+              "source": "Green",
+              "translation": "绿色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkBlue",
+          "attributes": {
+            "label": {
+              "source": "Blue",
+              "translation": "蓝色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkPurple",
+          "attributes": {
+            "label": {
+              "source": "Purple",
+              "translation": "紫色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkYellow",
+          "attributes": {
+            "label": {
+              "source": "Yellow",
+              "translation": "黄色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Clear Mark",
+          "attributes": {
+            "label": {
+              "source": "Clear Mark(s)",
+              "translation": "清除标记"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Clear Marks",
+          "attributes": {
+            "label": {
+              "source": "Clear all Marks",
+              "translation": "清除所有标记"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "More Options",
+      "attributes": {
+        "label": {
+          "source": "More Options...",
+          "translation": "更多选项..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Add Friend",
+          "attributes": {
+            "label": {
+              "source": "Add Friend",
+              "translation": "添加好友"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Add to Set",
+          "attributes": {
+            "label": {
+              "source": "Add to Set",
+              "translation": "添加到联系人分组"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Remove Friend",
+          "attributes": {
+            "label": {
+              "source": "Remove Friend",
+              "translation": "移除好友"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "IM",
+          "attributes": {
+            "label": {
+              "source": "IM",
+              "translation": "私聊"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Call",
+          "attributes": {
+            "label": {
+              "source": "Call",
+              "translation": "呼叫"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Map",
+          "attributes": {
+            "label": {
+              "source": "Map",
+              "translation": "地图"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Share",
+          "attributes": {
+            "label": {
+              "source": "Share",
+              "translation": "分享"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Pay",
+          "attributes": {
+            "label": {
+              "source": "Pay",
+              "translation": "支付"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "teleport",
+          "attributes": {
+            "label": {
+              "source": "Offer Teleport",
+              "translation": "发送传送邀请"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "request_teleport",
+          "attributes": {
+            "label": {
+              "source": "Request Teleport",
+              "translation": "请求传送"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "teleport_to",
+          "attributes": {
+            "label": {
+              "source": "Teleport To",
+              "translation": "传送到"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "GroupInvite",
+          "attributes": {
+            "label": {
+              "source": "Invite To Group",
+              "translation": "邀请加入群组"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ScriptInfo",
+          "attributes": {
+            "label": {
+              "source": "Get Script Info",
+              "translation": "获取脚本信息"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Block/Unblock",
+          "attributes": {
+            "label": {
+              "source": "Block/Unblock",
+              "translation": "屏蔽/取消屏蔽"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "report",
+          "attributes": {
+            "label": {
+              "source": "Report",
+              "translation": "举报"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "freeze",
+          "attributes": {
+            "label": {
+              "source": "Freeze",
+              "translation": "冻结"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "eject",
+          "attributes": {
+            "label": {
+              "source": "Parcel Eject",
+              "translation": "从地块踢出"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "kick",
+          "attributes": {
+            "label": {
+              "source": "Estate Kick",
+              "translation": "从区域踢出"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "teleport_home",
+          "attributes": {
+            "label": {
+              "source": "Estate Teleport Home",
+              "translation": "区域传送回家"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "estate_ban",
+          "attributes": {
+            "label": {
+              "source": "Estate Ban",
+              "translation": "区域封禁"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "derender",
+          "attributes": {
+            "label": {
+              "source": "Derender",
+              "translation": "隐藏"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "derender_permanent",
+          "attributes": {
+            "label": {
+              "source": "Derender + Blacklist",
+              "translation": "隐藏并加入黑名单"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Start Tracking",
+      "attributes": {
+        "label": {
+          "source": "Start Tracking",
+          "translation": "开始追踪"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Stop Tracking",
+      "attributes": {
+        "label": {
+          "source": "Stop Tracking",
+          "translation": "停止追踪"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "Minimap Zoom",
+      "attributes": {
+        "label": {
+          "source": "Zoom",
+          "translation": "缩放"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "Zoom very close",
+          "attributes": {
+            "label": {
+              "source": "Very close",
+              "translation": "非常近"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Zoom close",
+          "attributes": {
+            "label": {
+              "source": "Close",
+              "translation": "近"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Zoom medium",
+          "attributes": {
+            "label": {
+              "source": "Medium (Default)",
+              "translation": "中等（默认）"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Zoom far",
+          "attributes": {
+            "label": {
+              "source": "Far",
+              "translation": "远"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Minimap Show",
+      "attributes": {
+        "label": {
+          "source": "Show",
+          "translation": "显示"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "Objects",
+          "attributes": {
+            "label": {
+              "source": "Objects",
+              "translation": "物体"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Physical Objects",
+          "attributes": {
+            "label": {
+              "source": "Physical Objects",
+              "translation": "物理物件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Scripted Objects",
+          "attributes": {
+            "label": {
+              "source": "Scripted Objects",
+              "translation": "脚本物件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Temp On Rez Objects",
+          "attributes": {
+            "label": {
+              "source": "Temp On Rez Objects",
+              "translation": "临时放置物件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Property Lines",
+          "attributes": {
+            "label": {
+              "source": "Property Lines",
+              "translation": "地块边界"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Parcels for Sale",
+          "attributes": {
+            "label": {
+              "source": "Parcels for Sale",
+              "translation": "待售地块"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "North at top",
+      "attributes": {
+        "label": {
+          "source": "North at top",
+          "translation": "北方朝上"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Camera at top",
+      "attributes": {
+        "label": {
+          "source": "Camera at top",
+          "translation": "镜头方向朝上"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Auto-center map",
+      "attributes": {
+        "label": {
+          "source": "Auto-center map",
+          "translation": "地图自动居中"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Re-center map",
+      "attributes": {
+        "label": {
+          "source": "Re-center map",
+          "translation": "地图重新居中"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "Chat Distance Rings Menu",
+      "attributes": {
+        "label": {
+          "source": "Chat Distance Rings",
+          "translation": "聊天距离圈"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "Chat Distance Rings",
+          "attributes": {
+            "label": {
+              "source": "Show Chat Distance Rings",
+              "translation": "显示聊天距离圈"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Whisper Distance Ring",
+          "attributes": {
+            "label": {
+              "source": "Show Whisper Distance Ring",
+              "translation": "显示耳语距离圈"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Chat Distance Ring",
+          "attributes": {
+            "label": {
+              "source": "Show Chat Distance Ring",
+              "translation": "显示聊天距离圈"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Shout Distance Ring",
+          "attributes": {
+            "label": {
+              "source": "Show Shout Distance Ring",
+              "translation": "显示呼喊距离圈"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "About Land",
+      "attributes": {
+        "label": {
+          "source": "About Land",
+          "translation": "关于地块"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Place Profile",
+      "attributes": {
+        "label": {
+          "source": "Place Profile",
+          "translation": "地点资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "World Map",
+      "attributes": {
+        "label": {
+          "source": "World Map",
+          "translation": "世界地图"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "tag": "panel",
+  "name": "panel_performance_autoadjustments",
+  "children": [
+    {
+      "tag": "text",
+      "name": "back_lbl",
+      "body": [
+        {
+          "source": "\n    Back\n  ",
+          "translation": "返回"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "settings_title",
+      "body": [
+        {
+          "source": "\n    Auto-adjust settings\n  ",
+          "translation": "自动调整设置"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "defaults_btn",
+      "attributes": {
+        "label": {
+          "source": "Reset to recommended settings",
+          "translation": "重置为推荐设置"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "targetfps_desc",
+      "body": [
+        {
+          "source": "\n    Desired frame rate\n  ",
+          "translation": "目标帧率"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "target_fps",
+      "attributes": {
+        "tool_tip": {
+          "source": "The viewer will attempt to achieve this by adjusting your graphics settings.",
+          "translation": "查看器将通过调整图形设置来尝试达到此帧率。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "display_desc",
+      "body": [
+        {
+          "source": "\n  Your display supports up to [FPS_LIMIT] fps.\n  ",
+          "translation": "您的显示器最高支持 [FPS_LIMIT] fps。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "settings_desc",
+      "body": [
+        {
+          "source": "\n    Settings affect\n  ",
+          "translation": "设置影响范围"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "TuningFPSStrategy",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "av_only",
+          "attributes": {
+            "label": {
+              "source": "Avatars Only",
+              "translation": "仅限虚拟形象"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "av_and_scene",
+          "attributes": {
+            "label": {
+              "source": "Avatars and World",
+              "translation": "虚拟形象和世界"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "scene_only",
+          "attributes": {
+            "label": {
+              "source": "World Only",
+              "translation": "仅限世界"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "start_autotune",
+      "attributes": {
+        "label": {
+          "source": "Auto-adjust now",
+          "translation": "立即自动调整"
+        },
+        "tool_tip": {
+          "source": "The viewer will attempt to adjust settings to meet the target FPS then stop.",
+          "translation": "查看器将尝试调整设置以达到目标 FPS，然后停止。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "stop_autotune",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "tool_tip": {
+          "source": "Stop adjusting settings.",
+          "translation": "停止调整设置。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "wip_desc",
+      "body": [
+        {
+          "source": "\n  Working on it...\n  ",
+          "translation": "正在处理…"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "AutoTuneContinuous",
+      "attributes": {
+        "label": {
+          "source": "Adjust continuously",
+          "translation": "持续调整"
+        },
+        "tool_tip": {
+          "source": "The viewer will continually adapt the settings to meet the target FPS until stopped even with the floater closed.",
+          "translation": "查看器将持续调整设置以达到目标 FPS，即使关闭窗口也不会停止，直到手动停止。"
+        }
+      }
+    },
+    {
+      "tag": "radio_group",
+      "name": "autotune_lock_type",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "one_session_lock",
+          "attributes": {
+            "label": {
+              "source": "This login session only",
+              "translation": "仅本次登录"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "next_session_lock",
+          "attributes": {
+            "label": {
+              "source": "Future login sessions",
+              "translation": "以后的登录会话"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "vsync",
+      "attributes": {
+        "label": {
+          "source": "Enable VSync",
+          "translation": "启用垂直同步"
+        },
+        "tool_tip": {
+          "source": "Enable Vertical synchronization to reduce screen tearing and stuttering.",
+          "translation": "启用垂直同步以减少画面撕裂和卡顿。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "vsync_desc",
+      "body": [
+        {
+          "source": "\n    Matches monitor refresh rate with frame rate.\n  ",
+          "translation": "使帧率与显示器刷新率匹配。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "vsync_desc_limit",
+      "body": [
+        {
+          "source": "\n    Note: Turning on VSync limits frame rate to [FPS_LIMIT] fps.\n  ",
+          "translation": "注意：启用垂直同步会将帧率限制为 [FPS_LIMIT] fps。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "simplify_dist_desc",
+      "body": [
+        {
+          "source": "\n    Reducing detail shown on avatars that are far away will improve graphics speed.\n  ",
+          "translation": "减少远处角色的细节显示可提高图形性能。"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "AutoTuneImpostorByDistEnabled",
+      "attributes": {
+        "label": {
+          "source": "Simplify avatars beyond",
+          "translation": "简化超出此距离的角色"
+        },
+        "tool_tip": {
+          "source": "When enabled the viewer will adjust the MaxNonImpostors setting to limit fully rendered avatars to those within the defined radius.",
+          "translation": "启用后，查看器会调整 MaxNonImpostors 设置，仅对指定半径内的角色进行完整渲染。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "dist_meters",
+      "body": [
+        {
+          "source": "\n    meters\n  ",
+          "translation": "米"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "dist_limits_desc",
+      "body": [
+        {
+          "source": "\n    Choose the distance range that automatic settings will affect.\n  ",
+          "translation": "选择自动设置影响的距离范围。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "min_dist_lbl",
+      "body": [
+        {
+          "source": "\n    Minimum distance\n  ",
+          "translation": "最小距离"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "pref_dist_lbl",
+      "body": [
+        {
+          "source": "\n    Maximum distance\n  ",
+          "translation": "最大距离"
+        }
+      ]
+    }
+  ]
+}

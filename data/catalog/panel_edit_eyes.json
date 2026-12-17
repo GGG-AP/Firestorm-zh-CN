@@ -1,0 +1,48 @@
+{
+  "tag": "panel",
+  "name": "edit_eyes_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "avatar_eye_color_panel",
+      "children": [
+        {
+          "tag": "texture_picker",
+          "name": "Iris",
+          "attributes": {
+            "label": {
+              "source": "Iris",
+              "translation": "虹膜"
+            },
+            "tool_tip": {
+              "source": "Click to choose a picture",
+              "translation": "点击选择图片"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "accordion_panel",
+      "children": [
+        {
+          "tag": "accordion",
+          "name": "wearable_accordion",
+          "children": [
+            {
+              "tag": "accordion_tab",
+              "name": "eyes_main_tab",
+              "attributes": {
+                "title": {
+                  "source": "Eyes",
+                  "translation": "眼睛"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

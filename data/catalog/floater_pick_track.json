@@ -1,0 +1,120 @@
+{
+  "tag": "floater",
+  "name": "track picker",
+  "attributes": {
+    "title": {
+      "source": "Pick Track",
+      "translation": "选择踪迹"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "adjuster",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "pnl_desc",
+          "children": [
+            {
+              "tag": "text",
+              "name": "select_description",
+              "body": [
+                {
+                  "source": "\n                Select source sky:\n            ",
+                  "translation": "选择来源天空："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "pnl_traks",
+          "children": [
+            {
+              "tag": "radio_group",
+              "name": "track_selection",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "radio_sky4",
+                  "attributes": {
+                    "label": {
+                      "source": "Sky4 [ALT]",
+                      "translation": "天空4 [ALT]"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio_sky3",
+                  "attributes": {
+                    "label": {
+                      "source": "Sky3 [ALT]",
+                      "translation": "天空3 [ALT]"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio_sky2",
+                  "attributes": {
+                    "label": {
+                      "source": "Sky2 [ALT]",
+                      "translation": "天空2 [ALT]"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio_sky1",
+                  "attributes": {
+                    "label": {
+                      "source": "Ground",
+                      "translation": "地面"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "pnl_ok_cancel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "btn_select",
+              "attributes": {
+                "label": {
+                  "source": "OK",
+                  "translation": "确定"
+                },
+                "label_selected": {
+                  "source": "OK",
+                  "translation": "确定"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "btn_cancel",
+              "attributes": {
+                "label": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                },
+                "label_selected": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

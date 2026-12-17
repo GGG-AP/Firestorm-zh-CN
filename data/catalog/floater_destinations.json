@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "Destinations",
+  "attributes": {
+    "title": {
+      "source": "Destinations",
+      "translation": "目的地"
+    }
+  }
+}

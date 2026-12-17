@@ -1,0 +1,137 @@
+{
+  "tag": "panel",
+  "name": "script_experience",
+  "attributes": {
+    "title": {
+      "source": "Experience",
+      "translation": "体验"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "Expand Experience",
+      "attributes": {
+        "label": {
+          "source": "Experience",
+          "translation": "体验"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "enable_xp",
+      "attributes": {
+        "label": {
+          "source": "Uses Experience",
+          "translation": "使用体验"
+        }
+      }
+    },
+    {
+      "tag": "layout_stack",
+      "name": "xp_details",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "xp_layout_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "lbl_script",
+              "body": [
+                {
+                  "source": "\n        Script:\n      ",
+                  "translation": "脚本："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "lbl_associated",
+              "body": [
+                {
+                  "source": "\n        Associated with:\n      ",
+                  "translation": "关联到："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "lbl_contribute",
+              "body": [
+                {
+                  "source": "\n        You can contribute:\n      ",
+                  "translation": "可贡献至："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "lbl_associate",
+              "body": [
+                {
+                  "source": "\n        Associate with:\n      ",
+                  "translation": "关联到："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "xp_choose_panel",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "\n        EasySit Animator 1.2.4\n      ",
+                  "translation": "EasySit Animator 1.2.4"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "\n        Kyle's Superhero RPG\n      ",
+                  "translation": "Kyle's Superhero RPG"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "\n        Yes\n      ",
+                  "translation": "是"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "Experiences...",
+              "attributes": {
+                "label": {
+                  "source": "Choose Experience...",
+                  "translation": "选择体验…"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "No Experiences",
+      "body": [
+        {
+          "source": "\n    You are not a contributor to any experiences.\n  ",
+          "translation": "你不是任何体验的贡献者。"
+        }
+      ]
+    }
+  ]
+}

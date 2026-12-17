@@ -1,0 +1,206 @@
+{
+  "tag": "floater",
+  "name": "inventory_settings",
+  "attributes": {
+    "title": {
+      "source": "Inventory Settings",
+      "translation": "物品栏设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "multi_folder_txt",
+      "body": [
+        {
+          "source": "\n   Double-click on folder in multi-folder view:\n ",
+          "translation": "在多文件夹视图中双击文件夹："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "multi_double_click_setting",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "0",
+          "attributes": {
+            "label": {
+              "source": "Expands & collapses folder",
+              "translation": "展开&折叠文件夹"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "1",
+          "attributes": {
+            "label": {
+              "source": "Opens a new window",
+              "translation": "打开新窗口"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "2",
+          "attributes": {
+            "label": {
+              "source": "Switches view",
+              "translation": "切换视图"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "single_folder_txt",
+      "body": [
+        {
+          "source": "\n   Double-click on folder in single-folder view:\n ",
+          "translation": "在单文件夹视图中双击文件夹："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "single_double_click_setting",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "false",
+          "attributes": {
+            "label": {
+              "source": "Stays in current window",
+              "translation": "保持在当前窗口"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "true",
+          "attributes": {
+            "label": {
+              "source": "Opens a new window",
+              "translation": "打开新窗口"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "find_original_txt",
+      "body": [
+        {
+          "source": "\n   Clicking on \"Show in inventory\" or \"Find original\"\n ",
+          "translation": "点击“在物品栏中显示”或“查找原件”时："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "find_original_settings",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "false",
+          "attributes": {
+            "label": {
+              "source": "Shows item in main inventory window",
+              "translation": "在主物品栏窗口中显示"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "true",
+          "attributes": {
+            "label": {
+              "source": "Opens a new single-folder window",
+              "translation": "打开新的单文件夹窗口"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "favorites_txt",
+      "body": [
+        {
+          "source": "\n   Favorites\n  ",
+          "translation": "收藏"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "favorite_star",
+      "attributes": {
+        "label": {
+          "source": "Star on favorite items",
+          "translation": "在收藏物品上显示星标"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "favorite_hollow_star",
+      "attributes": {
+        "label": {
+          "source": "Star on folders containing a favorite",
+          "translation": "在包含收藏内容的文件夹上显示空心星标"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "favorites_color",
+      "attributes": {
+        "label": {
+          "source": "Colored text",
+          "translation": "彩色文字"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "attachment_return_txt",
+      "body": [
+        {
+          "source": "\n   Pressing enter or double clicking on an avatar attachment\n  ",
+          "translation": "按回车键或双击角色附件时："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "attach_combo",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "1",
+          "attributes": {
+            "label": {
+              "source": "Adds attachment (recommended)",
+              "translation": "添加附件（推荐）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "0",
+          "attributes": {
+            "label": {
+              "source": "Wear (removes attachment at that point)",
+              "translation": "穿戴（移除该位置的附件）"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

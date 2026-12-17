@@ -1,0 +1,206 @@
+{
+  "tag": "panel",
+  "name": "place_profile",
+  "children": [
+    {
+      "tag": "string",
+      "name": "can_resell",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region may be resold.\n    ",
+          "translation": "此区域中购买的土地可以转售。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "can_not_resell",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region may not be resold.\n    ",
+          "translation": "此区域中购买的土地不可转售。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "can_change",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region may be joined or subdivided.\n    ",
+          "translation": "此区域中购买的土地可以合并或分割。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "can_not_change",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region may not be joined or subdivided.\n    ",
+          "translation": "此区域中购买的土地不可合并或分割。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "server_update_text",
+      "body": [
+        {
+          "source": "\n        Place information not available without server update.\n    ",
+          "translation": "无服务器更新时无法获取地点信息。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "server_error_text",
+      "body": [
+        {
+          "source": "\n        Information about this location is unavailable at this time, please try again later.\n    ",
+          "translation": "目前无法获取此位置的信息，请稍后重试。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "server_forbidden_text",
+      "body": [
+        {
+          "source": "\n        Information about this location is unavailable due to access restrictions.  Please check your permissions with the parcel owner.\n    ",
+          "translation": "由于访问限制，无法获取此位置的信息。请向地块所有者确认您的权限。"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "place_info_sidetray_main",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "header_container",
+          "children": [
+            {
+              "tag": "button",
+              "name": "back_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Back",
+                  "translation": "返回"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "place_info_content",
+          "children": [
+            {
+              "tag": "text",
+              "name": "region_title",
+              "body": [
+                {
+                  "source": "\n              Region: [REGIONAMEPOS]\n            ",
+                  "translation": "区域：[REGIONAMEPOS]"
+                }
+              ]
+            },
+            {
+              "tag": "accordion",
+              "name": "advanced_info_accordion",
+              "children": [
+                {
+                  "tag": "accordion_tab",
+                  "name": "parcel_characteristics_tab",
+                  "attributes": {
+                    "title": {
+                      "source": "Parcel",
+                      "translation": "地块"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "parcel_characteristics_panel",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "about_land_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "About Land",
+                              "translation": "土地信息"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "accordion_tab",
+                  "name": "region_information_tab",
+                  "attributes": {
+                    "title": {
+                      "source": "Region",
+                      "translation": "区域"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "region_information_panel",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "region_group",
+                          "body": [
+                            {
+                              "source": "\n                            The Mighty Moose of mooseville soundvillemoose\n                        ",
+                              "translation": "The Mighty Moose of mooseville soundvillemoose"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "region_info_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Region/Estate",
+                              "translation": "区域/领地"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "accordion_tab",
+                  "name": "estate_information_tab",
+                  "attributes": {
+                    "title": {
+                      "source": "Estate",
+                      "translation": "领地"
+                    }
+                  }
+                },
+                {
+                  "tag": "accordion_tab",
+                  "name": "sales_tab",
+                  "attributes": {
+                    "title": {
+                      "source": "For Sale",
+                      "translation": "待售"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

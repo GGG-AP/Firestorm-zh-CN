@@ -1,0 +1,10 @@
+{
+  "tag": "multi_floater",
+  "name": "floater_im_box",
+  "attributes": {
+    "title": {
+      "source": "Conversations",
+      "translation": "会话"
+    }
+  }
+}

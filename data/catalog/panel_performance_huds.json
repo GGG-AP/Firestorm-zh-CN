@@ -1,0 +1,90 @@
+{
+  "tag": "panel",
+  "name": "panel_performance_huds",
+  "children": [
+    {
+      "tag": "text",
+      "name": "back_lbl",
+      "body": [
+        {
+          "source": "\n    Back\n  ",
+          "translation": "返回"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "huds_title",
+      "body": [
+        {
+          "source": "\n    Your active HUDs\n  ",
+          "translation": "当前活动的 HUD"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "huds_desc1",
+      "body": [
+        {
+          "source": "\n    Detaching HUDs you aren't using saves memory and can make the viewer run faster.\n  ",
+          "translation": "卸下不使用的 HUD 可节省内存，并提高查看器的运行速度。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "huds_desc2",
+      "body": [
+        {
+          "source": "\n    HUDs are often heavily scripted and also contribute to server-side lag.\n  ",
+          "translation": "HUD 通常包含大量脚本，也会导致服务器端延迟。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "huds_desc3",
+      "body": [
+        {
+          "source": "\n    Note: Using a HUD's minimize button does not detach it. Use the X to remove it.\n  ",
+          "translation": "注意：使用 HUD 的最小化按钮不会将其卸下。要移除它，请单击“X”。"
+        }
+      ]
+    },
+    {
+      "tag": "name_list",
+      "name": "hud_list",
+      "children": [
+        {
+          "tag": "name_list.columns",
+          "name": "art_value",
+          "attributes": {
+            "label": {
+              "source": "Time (μs)",
+              "translation": "时间（μs）"
+            },
+            "tool_tip": {
+              "source": "Time taken to render this HUD (microseconds)",
+              "translation": "渲染此 HUD 所需时间（微秒）"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            },
+            "tool_tip": {
+              "source": "Click the 'X' to detach",
+              "translation": "单击“X”卸下"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

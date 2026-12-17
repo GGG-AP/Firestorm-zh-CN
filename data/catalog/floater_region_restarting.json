@@ -1,0 +1,90 @@
+{
+  "tag": "floater",
+  "name": "region_restarting",
+  "attributes": {
+    "title": {
+      "source": "Region Restart",
+      "translation": "区域重启"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "RegionName",
+      "body": [
+        {
+          "source": "\n    The region you are in now ([NAME]) is about to restart.\n\nIf you stay in this region you will be logged out.\n    ",
+          "translation": "你所在的区域（[NAME]）即将重启。\n\n如果留在此区域，你将被登出。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "RestartSeconds",
+      "body": [
+        {
+          "source": "\n     Seconds until restart\n[SECONDS]\n    ",
+          "translation": "距重启剩余秒数\n[SECONDS]"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "layout_panel_1",
+      "children": [
+        {
+          "tag": "text",
+          "name": "region_name",
+          "body": [
+            {
+              "source": "\n    The region you are in now (-The longest region name-) is about to restart.\n\nIf you stay in this region you will be logged out.\n    ",
+              "translation": "你所在的区域（-最长区域名-）即将重启。\n\n如果留在此区域，你将被登出。"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "restart_seconds",
+          "body": [
+            {
+              "source": "\n     Seconds until restart\n     32767\n    ",
+              "translation": "距重启剩余秒数\n     32767"
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "landmark combo",
+          "attributes": {
+            "label": {
+              "source": "My Landmarks",
+              "translation": "我的地标"
+            }
+          },
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "item1",
+              "attributes": {
+                "label": {
+                  "source": "My Landmarks",
+                  "translation": "我的地标"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "teleport_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Teleport to Landmark",
+              "translation": "传送到地标"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

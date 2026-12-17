@@ -1,0 +1,36 @@
+{
+  "tag": "menu",
+  "name": "IMChiclet Group Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Show Profile",
+      "attributes": {
+        "label": {
+          "source": "Group Info",
+          "translation": "群组信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Chat",
+      "attributes": {
+        "label": {
+          "source": "Show Session",
+          "translation": "显示会话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "End Session",
+      "attributes": {
+        "label": {
+          "source": "End Session",
+          "translation": "结束会话"
+        }
+      }
+    }
+  ]
+}

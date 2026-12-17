@@ -1,0 +1,146 @@
+{
+  "tag": "context_menu",
+  "name": "Object List popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "script_info",
+      "attributes": {
+        "label": {
+          "source": "Script Info",
+          "translation": "脚本信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "touch_object",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "sit_on_object",
+      "attributes": {
+        "label": {
+          "source": "Sit",
+          "translation": "坐下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport_to_object",
+      "attributes": {
+        "label": {
+          "source": "Teleport to",
+          "translation": "传送到"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "look_at_object",
+      "attributes": {
+        "label": {
+          "source": "Zoom",
+          "translation": "缩放"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "inspect_object",
+      "attributes": {
+        "label": {
+          "source": "Inspect",
+          "translation": "检查"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit_object",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "return_object",
+      "attributes": {
+        "label": {
+          "source": "Return",
+          "translation": "退回"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "delete_object",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "blacklist_object",
+      "attributes": {
+        "label": {
+          "source": "Blacklist",
+          "translation": "加入黑名单"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "object_buy",
+      "attributes": {
+        "label": {
+          "source": "Buy object",
+          "translation": "购买物体"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "filter_my_objects",
+      "attributes": {
+        "label": {
+          "source": "Filter My Objects",
+          "translation": "筛选我的物体"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "select_all",
+      "attributes": {
+        "label": {
+          "source": "Select All",
+          "translation": "全选"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "clear_selection",
+      "attributes": {
+        "label": {
+          "source": "Clear Selection",
+          "translation": "取消选择"
+        }
+      }
+    }
+  ]
+}

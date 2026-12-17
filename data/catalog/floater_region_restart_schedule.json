@@ -1,0 +1,232 @@
+{
+  "tag": "floater",
+  "name": "floater_region_restart_schedule",
+  "attributes": {
+    "title": {
+      "source": "Region Restart Schedule",
+      "translation": "区域重启计划"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "am_string",
+      "body": [
+        {
+          "source": "am",
+          "translation": "上午"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pm_string",
+      "body": [
+        {
+          "source": "pm",
+          "translation": "下午"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "days_general",
+      "body": [
+        {
+          "source": "\n     Restart the region on following days:\n  ",
+          "translation": "在以下日期重启区域："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "s_chk",
+      "attributes": {
+        "tool_tip": {
+          "source": "Sunday",
+          "translation": "周日"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "m_chk",
+      "attributes": {
+        "tool_tip": {
+          "source": "Monday",
+          "translation": "周一"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "t_chk",
+      "attributes": {
+        "tool_tip": {
+          "source": "Tuesday",
+          "translation": "周二"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "w_chk",
+      "attributes": {
+        "tool_tip": {
+          "source": "Wednesday",
+          "translation": "周三"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "r_chk",
+      "attributes": {
+        "tool_tip": {
+          "source": "Thursday",
+          "translation": "周四"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "f_chk",
+      "attributes": {
+        "tool_tip": {
+          "source": "Friday",
+          "translation": "周五"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "a_chk",
+      "attributes": {
+        "tool_tip": {
+          "source": "Saturday",
+          "translation": "周六"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "su_label",
+      "body": [
+        {
+          "source": "\n     Su\n  ",
+          "translation": "日"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "mo_label",
+      "body": [
+        {
+          "source": "\n     Mo\n  ",
+          "translation": "一"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "tu_label",
+      "body": [
+        {
+          "source": "\n     Tu\n  ",
+          "translation": "二"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "we_label",
+      "body": [
+        {
+          "source": "\n     We\n  ",
+          "translation": "三"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "th_label",
+      "body": [
+        {
+          "source": "\n     Th\n  ",
+          "translation": "四"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "fr_label",
+      "body": [
+        {
+          "source": "\n     Fr\n  ",
+          "translation": "五"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "sa_label",
+      "body": [
+        {
+          "source": "\n     Sa\n  ",
+          "translation": "六"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "at_label",
+      "body": [
+        {
+          "source": "\n     at\n  ",
+          "translation": "时间"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "am_pm_btn",
+      "attributes": {
+        "label": {
+          "source": "am",
+          "translation": "上午"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "utc_label",
+      "body": [
+        {
+          "source": "\n     UTC\n  ",
+          "translation": "UTC"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "save_btn",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

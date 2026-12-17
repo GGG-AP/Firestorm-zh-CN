@@ -1,0 +1,338 @@
+{
+  "tag": "panel",
+  "name": "General",
+  "attributes": {
+    "label": {
+      "source": "Region",
+      "translation": "区域"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "region_text_lbl",
+      "body": [
+        {
+          "source": "\n        Region:\n    ",
+          "translation": "区域："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_text",
+      "body": [
+        {
+          "source": "\n        unknown\n    ",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_id_lbl",
+      "body": [
+        {
+          "source": "\n        Estate ID:\n    ",
+          "translation": "领地 ID："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_type_lbl",
+      "body": [
+        {
+          "source": "\n        Type:\n    ",
+          "translation": "类型："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_type",
+      "body": [
+        {
+          "source": "\n        unknown\n    ",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "grid_position_lbl",
+      "body": [
+        {
+          "source": "\n        Grid Position:\n    ",
+          "translation": "网格位置："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "grid_position_x",
+      "attributes": {
+        "default_text": {
+          "source": "n/a",
+          "translation": "n/a"
+        }
+      }
+    },
+    {
+      "tag": "line_editor",
+      "name": "grid_position_y",
+      "attributes": {
+        "default_text": {
+          "source": "n/a",
+          "translation": "n/a"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "version_channel_text_lbl",
+      "body": [
+        {
+          "source": "\n        Version:\n    ",
+          "translation": "版本："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "version_channel_text",
+      "body": [
+        {
+          "source": "\n        unknown\n    ",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "block_terraform_check",
+      "attributes": {
+        "label": {
+          "source": "Block Terraform",
+          "translation": "禁止地形塑造"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "block_fly_check",
+      "attributes": {
+        "label": {
+          "source": "Block Fly",
+          "translation": "禁止飞行"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "block_fly_over_check",
+      "attributes": {
+        "label": {
+          "source": "Block Parcel Fly Over",
+          "translation": "禁止飞越地块"
+        },
+        "tool_tip": {
+          "source": "Extend access checks upwards to prevent flying over a parcel",
+          "translation": "将访问检查向上延伸，防止飞越地块"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "allow_damage_check",
+      "attributes": {
+        "label": {
+          "source": "Allow Damage",
+          "translation": "允许伤害"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "restrict_pushobject",
+      "attributes": {
+        "label": {
+          "source": "Restrict Pushing",
+          "translation": "限制推撞"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "allow_land_resell_check",
+      "attributes": {
+        "label": {
+          "source": "Allow Land Resell",
+          "translation": "允许土地转售"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "allow_parcel_changes_check",
+      "attributes": {
+        "label": {
+          "source": "Allow Land Join/Divide",
+          "translation": "允许土地合并/分割"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "block_parcel_search_check",
+      "attributes": {
+        "label": {
+          "source": "Block Land Show in Search",
+          "translation": "禁止在搜索中显示土地"
+        },
+        "tool_tip": {
+          "source": "Let people see this region and its parcels in search results",
+          "translation": "让人们可以在搜索结果中看到此区域及其地块"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "agent_limit_spin",
+      "attributes": {
+        "label": {
+          "source": "Agent Limit",
+          "translation": "角色数量上限"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "object_bonus_spin",
+      "attributes": {
+        "label": {
+          "source": "Object Bonus",
+          "translation": "对象数量加成"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "access_text",
+      "attributes": {
+        "label": {
+          "source": "Maturity",
+          "translation": "分级"
+        }
+      },
+      "body": [
+        {
+          "source": "\n        Rating:\n    ",
+          "translation": "分级："
+        }
+      ]
+    },
+    {
+      "tag": "icons_combo_box",
+      "name": "access_combo",
+      "attributes": {
+        "label": {
+          "source": "Moderate",
+          "translation": "中度"
+        }
+      },
+      "children": [
+        {
+          "tag": "icons_combo_box.item",
+          "name": "Adult",
+          "attributes": {
+            "label": {
+              "source": "Adult",
+              "translation": "成人"
+            }
+          }
+        },
+        {
+          "tag": "icons_combo_box.item",
+          "name": "Mature",
+          "attributes": {
+            "label": {
+              "source": "Moderate",
+              "translation": "中度"
+            }
+          }
+        },
+        {
+          "tag": "icons_combo_box.item",
+          "name": "PG",
+          "attributes": {
+            "label": {
+              "source": "General",
+              "translation": "普通"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "apply_btn",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "kick_btn",
+      "attributes": {
+        "label": {
+          "source": "Teleport Home One Resident...",
+          "translation": "传送一名居民回家..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "kick_all_btn",
+      "attributes": {
+        "label": {
+          "source": "Teleport Home All Residents...",
+          "translation": "传送所有居民回家..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "im_btn",
+      "attributes": {
+        "label": {
+          "source": "Send Message To Region...",
+          "translation": "向区域发送消息..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "manage_telehub_btn",
+      "attributes": {
+        "label": {
+          "source": "Manage Telehub...",
+          "translation": "管理传送中心..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "manage_restart_btn",
+      "attributes": {
+        "label": {
+          "source": "Manage Restart Schedule...",
+          "translation": "管理重启计划..."
+        }
+      }
+    }
+  ]
+}

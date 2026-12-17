@@ -1,0 +1,88 @@
+{
+  "tag": "panel",
+  "name": "edit_physics_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "accordion_panel",
+      "children": [
+        {
+          "tag": "accordion",
+          "name": "physics_accordion",
+          "children": [
+            {
+              "tag": "accordion_tab",
+              "name": "physics_breasts_updown_tab",
+              "attributes": {
+                "title": {
+                  "source": "Breasts Bounce",
+                  "translation": "胸部弹跳"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "physics_breasts_inout_tab",
+              "attributes": {
+                "title": {
+                  "source": "Breasts Cleavage",
+                  "translation": "胸部乳沟"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "physics_breasts_leftright_tab",
+              "attributes": {
+                "title": {
+                  "source": "Breasts Sway",
+                  "translation": "胸部摆动"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "physics_belly_tab",
+              "attributes": {
+                "title": {
+                  "source": "Belly Bounce",
+                  "translation": "腹部弹跳"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "physics_butt_tab",
+              "attributes": {
+                "title": {
+                  "source": "Butt Bounce",
+                  "translation": "臀部弹跳"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "physics_butt_leftright_tab",
+              "attributes": {
+                "title": {
+                  "source": "Butt Sway",
+                  "translation": "臀部摆动"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "physics_advanced_tab",
+              "attributes": {
+                "title": {
+                  "source": "Advanced Parameters",
+                  "translation": "高级参数"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

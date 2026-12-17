@@ -1,0 +1,106 @@
+{
+  "tag": "panel",
+  "name": "edit_skin_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "avatar_skin_color_panel",
+      "children": [
+        {
+          "tag": "texture_picker",
+          "name": "Head",
+          "attributes": {
+            "label": {
+              "source": "Head",
+              "translation": "头部"
+            },
+            "tool_tip": {
+              "source": "Click to choose a picture",
+              "translation": "点击选择图片"
+            }
+          }
+        },
+        {
+          "tag": "texture_picker",
+          "name": "Upper Body",
+          "attributes": {
+            "label": {
+              "source": "Upper body",
+              "translation": "上半身"
+            },
+            "tool_tip": {
+              "source": "Click to choose a picture",
+              "translation": "点击选择图片"
+            }
+          }
+        },
+        {
+          "tag": "texture_picker",
+          "name": "Lower Body",
+          "attributes": {
+            "label": {
+              "source": "Lower body",
+              "translation": "下半身"
+            },
+            "tool_tip": {
+              "source": "Click to choose a picture",
+              "translation": "点击选择图片"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "accordion_panel",
+      "children": [
+        {
+          "tag": "accordion",
+          "name": "wearable_accordion",
+          "children": [
+            {
+              "tag": "accordion_tab",
+              "name": "skin_color_tab",
+              "attributes": {
+                "title": {
+                  "source": "Skin Color",
+                  "translation": "肤色"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "skin_face_tab",
+              "attributes": {
+                "title": {
+                  "source": "Face Detail",
+                  "translation": "脸部细节"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "skin_makeup_tab",
+              "attributes": {
+                "title": {
+                  "source": "Makeup",
+                  "translation": "妆容"
+                }
+              }
+            },
+            {
+              "tag": "accordion_tab",
+              "name": "skin_body_tab",
+              "attributes": {
+                "title": {
+                  "source": "Body Detail",
+                  "translation": "身体细节"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

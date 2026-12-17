@@ -1,0 +1,72 @@
+{
+  "tag": "floater",
+  "name": "floater_add_payment_method",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "wrapper_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "title_txt",
+          "body": [
+            {
+              "source": "\n      Add a payment method to buy Linden dollars and enjoy more of Second Life.\n    ",
+              "translation": "添加付款方式以购买 Linden 币，享受更多 Second Life 乐趣。"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "continue_btn",
+          "attributes": {
+            "label": {
+              "source": "Get started",
+              "translation": "开始"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "close_btn",
+          "attributes": {
+            "label": {
+              "source": "Later",
+              "translation": "稍后"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "image_left_desc",
+          "body": [
+            {
+              "source": "\n      Create an avatar you love. Choose from millions of items in stores and the Second Life Marketplace. Your style is here.\n    ",
+              "translation": "打造你喜爱的角色。从商店和 Second Life 游戏商城的数百万件商品中挑选，你的风格就在这里。"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "image_center_desc",
+          "body": [
+            {
+              "source": "\n      Donate to your favorite performers and hosts. Your support helps them create great experiences.\n    ",
+              "translation": "为你喜爱的表演者和主持人捐款。你的支持能帮助他们带来精彩体验。"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "image_right_desc",
+          "body": [
+            {
+              "source": "\n      Make the home of your dreams. With millions of items available to purchase, you can make your retreat unique.\n    ",
+              "translation": "打造梦想中的家。数百万件商品可供购买，让你的休憩之所独一无二。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

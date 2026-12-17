@@ -1,0 +1,298 @@
+{
+  "tag": "panel",
+  "name": "opensim_panel",
+  "attributes": {
+    "label": {
+      "source": "Opensim",
+      "translation": "OpenSim"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Opensim",
+          "translation": "OpenSim"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "grid_management_panel",
+          "attributes": {
+            "label": {
+              "source": "Grid Manager",
+              "translation": "网格管理"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "add_grid_text",
+              "body": [
+                {
+                  "source": "\n      Add new grid\n    ",
+                  "translation": "添加新网格"
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "add_grid",
+              "attributes": {
+                "label": {
+                  "source": "Enter a LoginURI",
+                  "translation": "输入登录 URI"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "clear_grid",
+              "attributes": {
+                "label": {
+                  "source": "Clear",
+                  "translation": "清除"
+                },
+                "label_selected": {
+                  "source": "Clear",
+                  "translation": "清除"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "apply_new_grid",
+              "attributes": {
+                "label": {
+                  "source": "Apply",
+                  "translation": "应用"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "add_grid_text",
+              "body": [
+                {
+                  "source": "\n      Manage Grids\n    ",
+                  "translation": "管理网格"
+                }
+              ]
+            },
+            {
+              "tag": "scroll_list",
+              "name": "grid_list",
+              "children": [
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "grid_label",
+                  "attributes": {
+                    "label": {
+                      "source": "Grid name",
+                      "translation": "网格名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "login_uri",
+                  "attributes": {
+                    "label": {
+                      "source": "Login URI",
+                      "translation": "登录 URI"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "refresh_grid",
+              "attributes": {
+                "label": {
+                  "source": "Refresh",
+                  "translation": "刷新"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "remove_grid",
+              "attributes": {
+                "label": {
+                  "source": "Remove",
+                  "translation": "移除"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "advanced_grid_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "grid_name_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Grid Name:\n\t\t  ",
+                      "translation": "网格名称："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "grid_uri_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Grid URI:\n\t\t  ",
+                      "translation": "网格 URI："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "login_page_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Login Page:\n\t\t  ",
+                      "translation": "登录页面："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "helper_uri_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Helper URI:\n\t\t  ",
+                      "translation": "辅助 URI："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "website_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Grid Website:\n\t\t  ",
+                      "translation": "网格网站："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "support_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Grid Support:\n\t\t  ",
+                      "translation": "网格支持："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "register_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Grid Registration:\n\t\t  ",
+                      "translation": "网格注册："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "password_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Grid Password URI:\n\t\t  ",
+                      "translation": "网格密码 URI："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "search_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Grid Search:\n\t\t  ",
+                      "translation": "网格搜索："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "message_text",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t  Grid Message URI:\n\t\t  ",
+                      "translation": "网格消息 URI："
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "opensim_misc_panel",
+          "attributes": {
+            "label": {
+              "source": "Miscellaneous",
+              "translation": "其他"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "DebugSearch",
+              "attributes": {
+                "label": {
+                  "source": "Debug Search",
+                  "translation": "调试搜索"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "search_url_debug_text",
+              "body": [
+                {
+                  "source": "\n\t\t  Override current search url: (no override if empty)\n\t  ",
+                  "translation": "覆盖当前搜索 URL：（留空则不覆盖）"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "clear_search_url_debug",
+              "attributes": {
+                "label": {
+                  "source": "Clear",
+                  "translation": "清除"
+                },
+                "label_selected": {
+                  "source": "Clear",
+                  "translation": "清除"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "pick_current_search_url",
+              "attributes": {
+                "label": {
+                  "source": "Pick",
+                  "translation": "选取"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

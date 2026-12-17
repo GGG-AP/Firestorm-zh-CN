@@ -1,0 +1,152 @@
+{
+  "tag": "panel",
+  "name": "panel_experience_info",
+  "children": [
+    {
+      "tag": "scroll_container",
+      "name": "xp_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "scrolling_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "ls1",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "location panel",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "Location",
+                      "body": [
+                        {
+                          "source": "\n            Location:\n          ",
+                          "translation": "位置："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "LocationTextText",
+                      "body": [
+                        {
+                          "source": "\n            someplace\n          ",
+                          "translation": "某地"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "name": "teleport_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Teleport",
+                          "translation": "传送"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "map_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Map",
+                          "translation": "地图"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "marketplace panel",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "Location",
+                      "body": [
+                        {
+                          "source": "\n            Marketplace store:\n          ",
+                          "translation": "商店市场："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "LocationTextText",
+                      "body": [
+                        {
+                          "source": "\n            someplace\n          ",
+                          "translation": "某地"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "details panel",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "ContentRating",
+                      "body": [
+                        {
+                          "source": "\n            Rating:\n          ",
+                          "translation": "分级："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "ContentRatingText",
+                      "body": [
+                        {
+                          "source": "\n            Adult\n          ",
+                          "translation": "成人"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "Owner",
+                      "body": [
+                        {
+                          "source": "\n            Owner:\n          ",
+                          "translation": "所有者："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "OwnerText",
+                      "body": [
+                        {
+                          "source": "\n            Kyle\n          ",
+                          "translation": "Kyle"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "name": "edit_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Edit",
+                          "translation": "编辑"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

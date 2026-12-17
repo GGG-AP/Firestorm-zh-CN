@@ -1,0 +1,36 @@
+{
+  "tag": "menu",
+  "name": "Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "about_url",
+      "attributes": {
+        "label": {
+          "source": "About URL",
+          "translation": "关于 URL"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport_to_url",
+      "attributes": {
+        "label": {
+          "source": "Teleport to URL",
+          "translation": "传送至 URL"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_on_map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    }
+  ]
+}

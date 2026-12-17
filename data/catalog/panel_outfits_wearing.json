@@ -1,0 +1,58 @@
+{
+  "tag": "panel",
+  "name": "Wearing",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "no_attachments",
+      "body": [
+        {
+          "source": "\n    No attachments worn.\n   ",
+          "translation": "未穿戴任何附件。"
+        }
+      ]
+    },
+    {
+      "tag": "accordion",
+      "name": "wearables_accordion",
+      "children": [
+        {
+          "tag": "accordion_tab",
+          "name": "tab_wearables",
+          "attributes": {
+            "title": {
+              "source": "Wearables",
+              "translation": "已穿装扮"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "tab_temp_attachments",
+          "attributes": {
+            "title": {
+              "source": "Temporary attachments",
+              "translation": "临时附件"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "avatar_complexity_label",
+          "body": [
+            {
+              "source": "\n            Complexity: [WEIGHT]\n        ",
+              "translation": "复杂度：[WEIGHT]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

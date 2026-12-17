@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_blocked_view",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_name_desc",
+      "attributes": {
+        "label": {
+          "source": "Sort by name (descending)",
+          "translation": "按名称排序（降序）"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_type",
+      "attributes": {
+        "label": {
+          "source": "Sort by type",
+          "translation": "按类型排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_type_desc",
+      "attributes": {
+        "label": {
+          "source": "Sort by type (descending)",
+          "translation": "按类型排序（降序）"
+        }
+      }
+    }
+  ]
+}

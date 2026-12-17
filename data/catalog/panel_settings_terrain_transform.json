@@ -1,0 +1,262 @@
+{
+  "tag": "panel",
+  "name": "panel_settings_terrain_transform",
+  "attributes": {
+    "label": {
+      "source": "Samping",
+      "translation": "采样"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "terrain0ScaleU_label",
+      "body": [
+        {
+          "source": "\n      Scale u\n  ",
+          "translation": "缩放 u"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain0ScaleU",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "缩放 u"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain1ScaleU",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "缩放 u"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain2ScaleU",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "缩放 u"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain3ScaleU",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "缩放 u"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "terrain0ScaleV_label",
+      "body": [
+        {
+          "source": "\n      Scale v\n  ",
+          "translation": "缩放 v"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain0ScaleV",
+      "attributes": {
+        "label": {
+          "source": "Scale v",
+          "translation": "缩放 v"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain1ScaleV",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "缩放 v"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain2ScaleV",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "缩放 v"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain3ScaleV",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "缩放 v"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "terrain0Rotation_label",
+      "body": [
+        {
+          "source": "\n      Rotation\n  ",
+          "translation": "旋转"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain0Rotation",
+      "attributes": {
+        "label": {
+          "source": "Rotation",
+          "translation": "旋转"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain1Rotation",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "旋转"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain2Rotation",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "旋转"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain3Rotation",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "旋转"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "terrain0OffsetU_label",
+      "body": [
+        {
+          "source": "\n      Offset u\n  ",
+          "translation": "偏移 u"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain0OffsetU",
+      "attributes": {
+        "label": {
+          "source": "Offset u",
+          "translation": "偏移 u"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain1OffsetU",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "偏移 u"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain2OffsetU",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "偏移 u"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain3OffsetU",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "偏移 u"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "terrain0OffsetV_label",
+      "body": [
+        {
+          "source": "\n      Offset v\n  ",
+          "translation": "偏移 v"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain0OffsetV",
+      "attributes": {
+        "label": {
+          "source": "Offset v",
+          "translation": "偏移 v"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain1OffsetV",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "偏移 v"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain2OffsetV",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "偏移 v"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "terrain3OffsetV",
+      "attributes": {
+        "label": {
+          "source": "Scale u",
+          "translation": "偏移 v"
+        }
+      }
+    }
+  ]
+}

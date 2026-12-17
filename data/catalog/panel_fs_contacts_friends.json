@@ -1,0 +1,250 @@
+{
+  "tag": "panel",
+  "name": "friends",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "ls_friend_list",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "lp_search",
+          "children": [
+            {
+              "tag": "filter_editor",
+              "name": "friend_filter_input",
+              "attributes": {
+                "label": {
+                  "source": "Filter Friends",
+                  "translation": "筛选好友"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_friend_list",
+          "children": [
+            {
+              "tag": "fs_scroll_list",
+              "name": "friend_list",
+              "children": [
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "icon_online_status",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Online status",
+                      "translation": "在线状态"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "user_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Username",
+                      "translation": "用户名"
+                    },
+                    "tool_tip": {
+                      "source": "This contact's username.",
+                      "translation": "该好友的用户名。"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "display_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Display name",
+                      "translation": "显示名"
+                    },
+                    "tool_tip": {
+                      "source": "This contact's display name.",
+                      "translation": "该好友的显示名。"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "full_name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    },
+                    "tool_tip": {
+                      "source": "This contact's chosen name.",
+                      "translation": "该好友选择的名称。"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "icon_visible_online",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Friend can see when you're online",
+                      "translation": "好友可以看到你在线"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "icon_visible_map",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Friend can locate you on the map",
+                      "translation": "好友可以在地图上找到你"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "icon_edit_mine",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Friend can edit, delete or take objects",
+                      "translation": "好友可以编辑、删除或拿取物体"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "icon_visible_map_theirs",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "You can locate them on the map",
+                      "translation": "你可以在地图上找到对方"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.column",
+                  "name": "icon_edit_theirs",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "You can edit this friend's objects",
+                      "translation": "你可以编辑该好友的物体"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "im_btn",
+      "attributes": {
+        "label": {
+          "source": "IM/Call",
+          "translation": "私聊/通话"
+        },
+        "tool_tip": {
+          "source": "Open Instant Message session",
+          "translation": "打开即时消息会话"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "profile_btn",
+      "attributes": {
+        "label": {
+          "source": "Profile",
+          "translation": "个人资料"
+        },
+        "tool_tip": {
+          "source": "Show picture, groups, and other information",
+          "translation": "显示照片、群组及其他信息"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "offer_teleport_btn",
+      "attributes": {
+        "label": {
+          "source": "Teleport...",
+          "translation": "传送..."
+        },
+        "tool_tip": {
+          "source": "Offer this friend a teleport to your current location",
+          "translation": "向该好友发送传送到你当前位置的邀请"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "map_btn",
+      "attributes": {
+        "label": {
+          "source": "Map...",
+          "translation": "地图..."
+        },
+        "tool_tip": {
+          "source": "Show current location of friend on the map",
+          "translation": "在地图上显示该好友的当前位置"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "pay_btn",
+      "attributes": {
+        "label": {
+          "source": "Pay...",
+          "translation": "付款..."
+        },
+        "tool_tip": {
+          "source": "Give Linden dollars (L$) to this friend",
+          "translation": "向该好友支付林登币 (L$)"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_btn",
+      "attributes": {
+        "label": {
+          "source": "Remove...",
+          "translation": "移除…"
+        },
+        "tool_tip": {
+          "source": "Remove this person from your friends list",
+          "translation": "将该用户从好友列表中移除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "add_btn",
+      "attributes": {
+        "label": {
+          "source": "Add...",
+          "translation": "添加…"
+        },
+        "tool_tip": {
+          "source": "Offer friendship to a resident",
+          "translation": "向居民发出好友邀请"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "friend_count",
+      "body": [
+        {
+          "source": "\n\t Friends: [COUNT]\n\t",
+          "translation": "好友：[COUNT]"
+        }
+      ]
+    }
+  ]
+}

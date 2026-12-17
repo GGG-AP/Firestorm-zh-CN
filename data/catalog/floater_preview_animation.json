@@ -1,0 +1,104 @@
+{
+  "tag": "floater",
+  "name": "preview_anim",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n        Animation: [NAME]\n    ",
+          "translation": "动画：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "basic_info_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "desc txt",
+          "body": [
+            {
+              "source": "\n        Description:\n    ",
+              "translation": "描述："
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "Inworld",
+          "attributes": {
+            "label": {
+              "source": "Play Inworld",
+              "translation": "在虚拟世界中播放"
+            },
+            "label_selected": {
+              "source": "Stop",
+              "translation": "停止"
+            },
+            "tool_tip": {
+              "source": "Play this animation so that others can see it",
+              "translation": "播放此动画，让他人也能看到"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "Locally",
+          "attributes": {
+            "label": {
+              "source": "Play Locally",
+              "translation": "在本地播放"
+            },
+            "label_selected": {
+              "source": "Stop",
+              "translation": "停止"
+            },
+            "tool_tip": {
+              "source": "Play this animation so that only you can see it",
+              "translation": "播放此动画，仅自己可见"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "btn_expand",
+          "attributes": {
+            "tool_tip": {
+              "source": "Expand to see advanced information about this animation",
+              "translation": "展开以查看有关此动画的高级信息"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "advanced_info_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "AdvancedStatsLeft",
+          "body": [
+            {
+              "source": "\nPriority: [PRIORITY]\nDuration: [DURATION]s\nLoop: [IS_LOOP]\n    ",
+              "translation": "优先级：[PRIORITY]\n持续时间：[DURATION]秒\n循环：[IS_LOOP]"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "AdvancedStatsRight",
+          "body": [
+            {
+              "source": "\nEase In: [EASE_IN]s\nEase Out: [EASE_OUT]s\nJoints: [NUM_JOINTS]\n    ",
+              "translation": "淡入：[EASE_IN]秒\n淡出：[EASE_OUT]秒\n关节：[NUM_JOINTS]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

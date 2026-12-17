@@ -1,0 +1,54 @@
+{
+  "tag": "floater",
+  "name": "media_settings",
+  "attributes": {
+    "title": {
+      "source": "Media Settings",
+      "translation": "媒体设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "OK",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Apply",
+      "attributes": {
+        "label": {
+          "source": "Apply",
+          "translation": "应用"
+        },
+        "label_selected": {
+          "source": "Apply",
+          "translation": "应用"
+        }
+      }
+    }
+  ]
+}

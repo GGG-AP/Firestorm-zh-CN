@@ -1,0 +1,72 @@
+{
+  "tag": "panel",
+  "name": "panel_profile_firstlife",
+  "attributes": {
+    "label": {
+      "source": "Profile",
+      "translation": "个人资料"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "fl_upload_image",
+      "attributes": {
+        "label": {
+          "source": "Upload Photo",
+          "translation": "上传照片"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "fl_change_image",
+      "attributes": {
+        "label": {
+          "source": "Change Photo",
+          "translation": "更换照片"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "fl_remove_image",
+      "attributes": {
+        "label": {
+          "source": "Remove Photo",
+          "translation": "移除照片"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btn_preview",
+      "attributes": {
+        "tool_tip": {
+          "source": "Toggle preview of your first life introduction",
+          "translation": "切换现实生活介绍的预览"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "fl_save_changes",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "fl_discard_changes",
+      "attributes": {
+        "label": {
+          "source": "Discard",
+          "translation": "放弃"
+        }
+      }
+    }
+  ]
+}

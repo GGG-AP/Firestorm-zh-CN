@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "myscripts",
+  "attributes": {
+    "title": {
+      "source": "Scripts",
+      "translation": "脚本"
+    }
+  }
+}

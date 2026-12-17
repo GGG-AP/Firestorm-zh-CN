@@ -1,0 +1,10 @@
+{
+  "tag": "accordion_tab",
+  "name": "Mockup Tab",
+  "attributes": {
+    "title": {
+      "source": "MOCKUP TAB",
+      "translation": "模型标签页"
+    }
+  }
+}

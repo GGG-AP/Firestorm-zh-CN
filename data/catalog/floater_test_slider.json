@@ -1,0 +1,86 @@
+{
+  "tag": "floater",
+  "name": "floater_test_slider",
+  "children": [
+    {
+      "tag": "slider",
+      "name": "generic_slider",
+      "attributes": {
+        "label": {
+          "source": "Generic Slider",
+          "translation": "通用滑块"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "callback_slider",
+      "attributes": {
+        "label": {
+          "source": "Callback Slider",
+          "translation": "回调滑块"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "value_slider",
+      "attributes": {
+        "label": {
+          "source": "Value Slider",
+          "translation": "数值滑块"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "mini_slider_1",
+      "attributes": {
+        "label": {
+          "source": "Mini Slider 1",
+          "translation": "迷你滑块 1"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "mini_slider_2",
+      "attributes": {
+        "label": {
+          "source": "Mini Slider 2",
+          "translation": "迷你滑块 2"
+        }
+      }
+    },
+    {
+      "tag": "slider_bar",
+      "name": "slider_bar",
+      "attributes": {
+        "label": {
+          "source": "Slider Bar",
+          "translation": "滑动条"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "red_slider",
+      "attributes": {
+        "label": {
+          "source": "Red Slider",
+          "translation": "红色滑块"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "red_slider_vertical",
+      "attributes": {
+        "label": {
+          "source": "Red Slider Vertical",
+          "translation": "垂直红色滑块"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+name: 译文或排版
+description: 标明界面位置、原文和建议，方便其他人复现。
+title: "[译文] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 客户端和汉化包版本
+      placeholder: 7.2.5.81788 / r1-beta.1
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 界面位置
+      placeholder: 首选项 → 常规 → 语言
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 当前显示和预期效果
+      description: 请附英文原文或建议译法。截图请遮盖用户名、群聊及其他隐私。
+    validations:
+      required: true

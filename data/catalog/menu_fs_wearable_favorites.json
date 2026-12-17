@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_wearable_favorites",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by name...",
+          "translation": "按名称排序..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_most_recent",
+      "attributes": {
+        "label": {
+          "source": "Sort by most recent...",
+          "translation": "按最近使用排序..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_type_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by type name...",
+          "translation": "按类型名称排序..."
+        }
+      }
+    }
+  ]
+}

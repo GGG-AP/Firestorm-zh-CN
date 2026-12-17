@@ -1,0 +1,76 @@
+{
+  "tag": "context_menu",
+  "name": "Bump List Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "show_agent",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "send_im",
+      "attributes": {
+        "label": {
+          "source": "Send IM...",
+          "translation": "发送即时消息..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_agent",
+      "attributes": {
+        "label": {
+          "source": "Zoom at Resident",
+          "translation": "缩放到居民"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleportto_agent",
+      "attributes": {
+        "label": {
+          "source": "Teleport to Resident",
+          "translation": "传送到居民"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Block",
+      "attributes": {
+        "label": {
+          "source": "Block",
+          "translation": "屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "report",
+      "attributes": {
+        "label": {
+          "source": "Report",
+          "translation": "举报"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    }
+  ]
+}

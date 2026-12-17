@@ -1,0 +1,40 @@
+{
+  "tag": "floater",
+  "name": "groups",
+  "attributes": {
+    "title": {
+      "source": "REMEMBERED USERNAMES",
+      "translation": "已记住的用户名"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "forget",
+      "attributes": {
+        "label": {
+          "source": "Forget",
+          "translation": "忘记"
+        },
+        "label_selected": {
+          "source": "Forget",
+          "translation": "关闭此用户"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "delete_data",
+      "attributes": {
+        "label": {
+          "source": "Also delete local data for this username",
+          "translation": "同时删除该用户名的本地数据"
+        },
+        "tool_tip": {
+          "source": "Deletes local files: chat history, last session screenshot, browser cookies, teleport history, toolbar settings, e t c. Some of local files are shared between grids.",
+          "translation": "删除本地文件：聊天记录、上次会话截图、浏览器 Cookie、传送历史、工具栏设置等。部分本地文件在不同网格间共享。"
+        }
+      }
+    }
+  ]
+}

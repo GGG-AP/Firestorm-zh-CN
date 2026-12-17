@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Copy Paste Rotation Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "psr_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy all",
+          "translation": "复制全部"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rot_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy rotation",
+          "translation": "复制旋转"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "psr_paste",
+      "attributes": {
+        "label": {
+          "source": "Paste all",
+          "translation": "粘贴全部"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rot_paste",
+      "attributes": {
+        "label": {
+          "source": "Paste rotation",
+          "translation": "粘贴旋转"
+        }
+      }
+    }
+  ]
+}

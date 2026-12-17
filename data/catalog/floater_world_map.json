@@ -1,0 +1,374 @@
+{
+  "tag": "floater",
+  "name": "worldmap",
+  "attributes": {
+    "title": {
+      "source": "World Map",
+      "translation": "世界地图"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "UnnamedParcel",
+      "body": [
+        {
+          "source": "\n    (Unnamed Parcel)\n  ",
+          "translation": "（未命名地块）"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "resizing_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "map_details_panel",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "layout_panel_1",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "events_label",
+                  "body": [
+                    {
+                      "source": "\n        Legend\n    ",
+                      "translation": "图例"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "layout_panel_2",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "Show My Location",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Center map on my avatar's location",
+                      "translation": "将地图居中到我的角色所在位置"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "me_label",
+                  "body": [
+                    {
+                      "source": "\n        Me\n    ",
+                      "translation": "我"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "person_label",
+                  "body": [
+                    {
+                      "source": "\n        Person\n    ",
+                      "translation": "其他人"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "infohub_label",
+                  "body": [
+                    {
+                      "source": "\n        Infohub\n    ",
+                      "translation": "信息中心"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "land_sale_label",
+                  "body": [
+                    {
+                      "source": "\n        Land Sale\n    ",
+                      "translation": "土地出售"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "auction_label",
+                  "body": [
+                    {
+                      "source": "\n        land auction\n    ",
+                      "translation": "土地拍卖"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "by_owner_label",
+                  "body": [
+                    {
+                      "source": "\n       by owner\n    ",
+                      "translation": "所有者出售"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Go Home",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Teleport to my home location",
+                      "translation": "传送到我的家"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "Home_label",
+                  "body": [
+                    {
+                      "source": "\n        Go Home\n    ",
+                      "translation": "回家"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "events_label",
+                  "body": [
+                    {
+                      "source": "\n        Events:\n    ",
+                      "translation": "活动："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "pg_label",
+                  "body": [
+                    {
+                      "source": "\n        General\n    ",
+                      "translation": "普通"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "events_mature_label",
+                  "body": [
+                    {
+                      "source": "\n        Moderate\n    ",
+                      "translation": "中度"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "events_adult_label",
+                  "body": [
+                    {
+                      "source": "\n        Adult\n    ",
+                      "translation": "成人"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "layout_panel_3",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "find_on_map_label",
+                  "body": [
+                    {
+                      "source": "\n        Find on Map\n    ",
+                      "translation": "在地图上查找"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "layout_panel_4",
+              "children": [
+                {
+                  "tag": "combo_box",
+                  "name": "friend combo",
+                  "attributes": {
+                    "label": {
+                      "source": "Online Friends",
+                      "translation": "在线好友"
+                    },
+                    "tool_tip": {
+                      "source": "Show friends on map",
+                      "translation": "在地图上显示好友"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "item1",
+                      "attributes": {
+                        "label": {
+                          "source": "My Friends Online",
+                          "translation": "我的在线好友"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "landmark combo",
+                  "attributes": {
+                    "label": {
+                      "source": "My Landmarks",
+                      "translation": "我的地标"
+                    },
+                    "tool_tip": {
+                      "source": "Landmark to show on map",
+                      "translation": "要在活动地图上显示的地标"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "item1",
+                      "attributes": {
+                        "label": {
+                          "source": "My Landmarks",
+                          "translation": "我的地标"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "search_editor",
+                  "name": "location",
+                  "attributes": {
+                    "label": {
+                      "source": "Regions by Name",
+                      "translation": "按区域名称"
+                    },
+                    "tool_tip": {
+                      "source": "Type the name of a region",
+                      "translation": "输入区域名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "DoSearch",
+                  "attributes": {
+                    "label": {
+                      "source": "Find",
+                      "translation": "查找"
+                    },
+                    "tool_tip": {
+                      "source": "Search for region",
+                      "translation": "搜索区域"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "layout_panel_7",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "events_label",
+                  "body": [
+                    {
+                      "source": "\n      Location:\n      ",
+                      "translation": "位置："
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Teleport",
+                  "attributes": {
+                    "label": {
+                      "source": "Teleport",
+                      "translation": "传送"
+                    },
+                    "tool_tip": {
+                      "source": "Teleport to selected location",
+                      "translation": "传送到所选位置"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "copy_slurl",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy SLurl",
+                      "translation": "复制 SLurl"
+                    },
+                    "tool_tip": {
+                      "source": "Copies current location as SLurl to be used on the web.",
+                      "translation": "将当前位置复制为 SLurl，以便在网页中使用。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Clear",
+                  "attributes": {
+                    "label": {
+                      "source": "Clear",
+                      "translation": "清除"
+                    },
+                    "tool_tip": {
+                      "source": "Clear tracking lines and reset map",
+                      "translation": "清除追踪线并重置地图"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "Show Destination",
+                  "attributes": {
+                    "label": {
+                      "source": "Show Selection",
+                      "translation": "显示所选位置"
+                    },
+                    "tool_tip": {
+                      "source": "Center map on selected location",
+                      "translation": "将地图居中到所选位置"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "track_region",
+                  "attributes": {
+                    "label": {
+                      "source": "Track Region",
+                      "translation": "追踪区域"
+                    },
+                    "tool_tip": {
+                      "source": "Add the region to the region tracker",
+                      "translation": "将该区域添加到区域追踪器"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

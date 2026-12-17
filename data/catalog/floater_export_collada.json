@@ -1,0 +1,200 @@
+{
+  "tag": "floater",
+  "name": "floater_export_collada",
+  "attributes": {
+    "title": {
+      "source": "Save as Collada...",
+      "translation": "另存为 Collada..."
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "texture_progress",
+      "body": [
+        {
+          "source": "\n\tSave [OBJECT] Collada: Saving textures ([COUNT] remaining)\n  ",
+          "translation": "保存 [OBJECT] 为 Collada：正在保存纹理（剩余 [COUNT] 个）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "floater_title",
+      "body": [
+        {
+          "source": "\n\tSave [OBJECT] as Collada...\n  ",
+          "translation": "将 [OBJECT] 另存为 Collada..."
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "resizing_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "control_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "ObjectInfoText",
+              "body": [
+                {
+                  "source": "\n\t\tObject Info\n\t",
+                  "translation": "对象信息"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "NameText",
+              "body": [
+                {
+                  "source": "\n\t\tName: [NAME]\n\t",
+                  "translation": "名称：[NAME]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "exportable_prims",
+              "body": [
+                {
+                  "source": "\n\t\tExportable prims: [COUNT]/[TOTAL]\n\t",
+                  "translation": "可导出的图元：[COUNT]/[TOTAL]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "exportable_textures",
+              "body": [
+                {
+                  "source": "\n\t\tExportable textures: [COUNT]/[TOTAL]\n\t",
+                  "translation": "可导出的纹理：[COUNT]/[TOTAL]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "OptionsText",
+              "body": [
+                {
+                  "source": "\n\t\tOptions:\n\t",
+                  "translation": "选项："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "export_textures_check",
+              "attributes": {
+                "label": {
+                  "source": "Save textures",
+                  "translation": "保存纹理"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "consolidate_check",
+              "attributes": {
+                "label": {
+                  "source": "Consolidate textures",
+                  "translation": "合并纹理"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "skip_transparent_check",
+              "attributes": {
+                "label": {
+                  "source": "Skip transparent",
+                  "translation": "跳过透明纹理"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "texture_params_check",
+              "attributes": {
+                "label": {
+                  "source": "Apply texture params",
+                  "translation": "应用纹理参数"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "single_uv_map_check",
+              "attributes": {
+                "label": {
+                  "source": "Single UV Map",
+                  "translation": "单一 UV 映射"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "TextureFormatText",
+              "body": [
+                {
+                  "source": "\n\t\tTexture Format:\n\t",
+                  "translation": "纹理格式："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "texture_type_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "tga",
+                  "attributes": {
+                    "label": {
+                      "source": "TARGA",
+                      "translation": "TARGA"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "png",
+                  "attributes": {
+                    "label": {
+                      "source": "PNG",
+                      "translation": "PNG"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "j2c",
+                  "attributes": {
+                    "label": {
+                      "source": "JPEG2000",
+                      "translation": "JPEG2000"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "export_btn",
+              "attributes": {
+                "label": {
+                  "source": "Save as...",
+                  "translation": "另存为…"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

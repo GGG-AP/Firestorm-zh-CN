@@ -1,0 +1,6810 @@
+{
+  "tag": "menu_bar",
+  "name": "Main Menu",
+  "children": [
+    {
+      "tag": "menu",
+      "name": "Me",
+      "attributes": {
+        "label": {
+          "source": "Avatar",
+          "translation": "角色"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Manage Account",
+          "attributes": {
+            "label": {
+              "source": "Account",
+              "translation": "账户"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarketplaceListings",
+          "attributes": {
+            "label": {
+              "source": "Marketplace listings...",
+              "translation": "市场刊登..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Buy and Sell L$",
+          "attributes": {
+            "label": {
+              "source": "Buy L$",
+              "translation": "购买 L$"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Inventory",
+          "attributes": {
+            "label": {
+              "source": "Inventory",
+              "translation": "物品栏"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "NewInventoryWindow",
+          "attributes": {
+            "label": {
+              "source": "New Inventory Window",
+              "translation": "新建物品栏窗口"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Protected Folders",
+          "attributes": {
+            "label": {
+              "source": "Protected Folders",
+              "translation": "受保护的文件夹"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "WearableFavorites",
+          "attributes": {
+            "label": {
+              "source": "Favorite Wearables",
+              "translation": "收藏的装扮"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Picks",
+          "attributes": {
+            "label": {
+              "source": "Picks",
+              "translation": "精选"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Experiences",
+          "attributes": {
+            "label": {
+              "source": "Experiences",
+              "translation": "体验"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Profile",
+          "attributes": {
+            "label": {
+              "source": "Profile",
+              "translation": "个人资料"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "NowWearing",
+          "attributes": {
+            "label": {
+              "source": "Now wearing...",
+              "translation": "当前穿戴..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "ChangeOutfit",
+          "attributes": {
+            "label": {
+              "source": "Outfits",
+              "translation": "装扮"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Take Off >",
+          "attributes": {
+            "label": {
+              "source": "Take off",
+              "translation": "脱下"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu",
+              "name": "Clothes >",
+              "attributes": {
+                "label": {
+                  "source": "Clothes",
+                  "translation": "服装"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_call",
+                  "name": "Shirt",
+                  "attributes": {
+                    "label": {
+                      "source": "Shirt",
+                      "translation": "衬衫"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Pants",
+                  "attributes": {
+                    "label": {
+                      "source": "Pants",
+                      "translation": "裤子"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Skirt",
+                  "attributes": {
+                    "label": {
+                      "source": "Skirt",
+                      "translation": "裙子"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Shoes",
+                  "attributes": {
+                    "label": {
+                      "source": "Shoes",
+                      "translation": "鞋子"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Socks",
+                  "attributes": {
+                    "label": {
+                      "source": "Socks",
+                      "translation": "袜子"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Jacket",
+                  "attributes": {
+                    "label": {
+                      "source": "Jacket",
+                      "translation": "夹克"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Gloves",
+                  "attributes": {
+                    "label": {
+                      "source": "Gloves",
+                      "translation": "手套"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Self Undershirt",
+                  "attributes": {
+                    "label": {
+                      "source": "Undershirt",
+                      "translation": "内衣"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Self Underpants",
+                  "attributes": {
+                    "label": {
+                      "source": "Underpants",
+                      "translation": "内裤"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Self Tattoo",
+                  "attributes": {
+                    "label": {
+                      "source": "Tattoo",
+                      "translation": "纹身"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Self Physics",
+                  "attributes": {
+                    "label": {
+                      "source": "Physics",
+                      "translation": "物理效果"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Self Alpha",
+                  "attributes": {
+                    "label": {
+                      "source": "Alpha",
+                      "translation": "Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "All Clothes",
+                  "attributes": {
+                    "label": {
+                      "source": "All Clothes",
+                      "translation": "全部服装"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "menu",
+              "name": "Avatar Detach HUD",
+              "attributes": {
+                "label": {
+                  "source": "HUD",
+                  "translation": "HUD"
+                }
+              }
+            },
+            {
+              "tag": "menu",
+              "name": "Avatar Detach",
+              "attributes": {
+                "label": {
+                  "source": "Detach",
+                  "translation": "卸下"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Detach All",
+              "attributes": {
+                "label": {
+                  "source": "Detach All",
+                  "translation": "全部卸下"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Remove Selected Attachments",
+          "attributes": {
+            "label": {
+              "source": "Remove selected attachments",
+              "translation": "移除选定的附件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Avatar Welcome Pack",
+          "attributes": {
+            "label": {
+              "source": "Avatar Welcome Pack...",
+              "translation": "角色欢迎礼包..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "HoverHeight",
+          "attributes": {
+            "label": {
+              "source": "Hover Height",
+              "translation": "悬浮高度"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Movement",
+          "attributes": {
+            "label": {
+              "source": "Movement",
+              "translation": "移动"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Sit Down Here",
+              "attributes": {
+                "label": {
+                  "source": "Sit Down",
+                  "translation": "坐下"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Stand up",
+              "attributes": {
+                "label": {
+                  "source": "Stand Up",
+                  "translation": "站起"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Fly",
+              "attributes": {
+                "label": {
+                  "source": "Fly",
+                  "translation": "飞行"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Stop flying",
+              "attributes": {
+                "label": {
+                  "source": "Stop flying",
+                  "translation": "停止飞行"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Always Run",
+              "attributes": {
+                "label": {
+                  "source": "Always Run",
+                  "translation": "始终奔跑"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Force Toggle Sitting",
+              "attributes": {
+                "label": {
+                  "source": "Force Ground Sit",
+                  "translation": "强制坐下"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Move Lock",
+              "attributes": {
+                "label": {
+                  "source": "Movelock",
+                  "translation": "移动锁定"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Avatar Ignore Prejump",
+              "attributes": {
+                "label": {
+                  "source": "Quickjump",
+                  "translation": "快速跳跃"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "AvatarFaceNearest",
+              "attributes": {
+                "label": {
+                  "source": "Face nearest avatar",
+                  "translation": "面向最近的虚拟形象"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "AvatarAlign",
+              "attributes": {
+                "label": {
+                  "source": "Avatar alignment",
+                  "translation": "虚拟形象对齐"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Movement Controls",
+          "attributes": {
+            "label": {
+              "source": "Move Controls",
+              "translation": "移动控制"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Camera Controls",
+          "attributes": {
+            "label": {
+              "source": "Camera Controls",
+              "translation": "相机控制"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "avhealth",
+          "attributes": {
+            "label": {
+              "source": "Avatar Health",
+              "translation": "虚拟形象状态"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Stop Animating My Avatar",
+              "attributes": {
+                "label": {
+                  "source": "Stop Avatar Animations",
+                  "translation": "停止角色动画"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Stop Animating My Avatar With Revoke",
+              "attributes": {
+                "label": {
+                  "source": "Stop Avatar Animations & Revoke Permissions",
+                  "translation": "停止角色动画 & 撤销权限"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "undeform_avatar",
+              "attributes": {
+                "label": {
+                  "source": "Undeform Avatar",
+                  "translation": "恢复角色形态"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Reset Skeleton",
+              "attributes": {
+                "label": {
+                  "source": "Reset skeleton",
+                  "translation": "重置骨架"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Reset Skeleton And Animations",
+              "attributes": {
+                "label": {
+                  "source": "Reset skeleton and animations",
+                  "translation": "重置骨架和动画"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Rebake Texture",
+              "attributes": {
+                "label": {
+                  "source": "Force Appearance Update (Rebake)",
+                  "translation": "强制更新外观（重新烘焙）"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Refresh Attachments",
+              "attributes": {
+                "label": {
+                  "source": "Refresh Attachments",
+                  "translation": "刷新附件"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "ResetDefaultAvM",
+              "attributes": {
+                "label": {
+                  "source": "Reset Default Male Avatar (Character Test)",
+                  "translation": "重置默认男性角色（角色测试）"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "ResetDefaultAvF",
+              "attributes": {
+                "label": {
+                  "source": "Reset Default Female Avatar (Character Test)",
+                  "translation": "重置默认女性角色（角色测试）"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Avatar Draw Info",
+              "attributes": {
+                "label": {
+                  "source": "Show Avatar Complexity Information",
+                  "translation": "显示角色复杂度信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "MyScripts",
+              "attributes": {
+                "label": {
+                  "source": "Scripts",
+                  "translation": "脚本"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Lag Meter",
+              "attributes": {
+                "label": {
+                  "source": "Lag Meter",
+                  "translation": "延迟计量器"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Recreate LSL Bridge",
+              "attributes": {
+                "label": {
+                  "source": "Recreate LSL Bridge",
+                  "translation": "重建 LSL 桥接"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Take Snapshot",
+          "attributes": {
+            "label": {
+              "source": "Snapshot",
+              "translation": "快照"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Capture 360",
+          "attributes": {
+            "label": {
+              "source": "360° Snapshot",
+              "translation": "360° 快照"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "money_tracker",
+          "attributes": {
+            "label": {
+              "source": "Money Tracker",
+              "translation": "资金追踪"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "pose_stand",
+          "attributes": {
+            "label": {
+              "source": "Pose Stand...",
+              "translation": "摆姿势站立…"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Poser",
+          "attributes": {
+            "label": {
+              "source": "Poser",
+              "translation": "姿势编辑器"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Preferences",
+          "attributes": {
+            "label": {
+              "source": "Preferences",
+              "translation": "首选项"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Toolbar Buttons",
+          "attributes": {
+            "label": {
+              "source": "Toolbar Buttons",
+              "translation": "工具栏按钮"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Show HUD Attachments",
+          "attributes": {
+            "label": {
+              "source": "Show HUD Attachments",
+              "translation": "显示 HUD 附件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Show User Interface",
+          "attributes": {
+            "label": {
+              "source": "Show User Interface",
+              "translation": "显示用户界面"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Request Admin Options",
+          "attributes": {
+            "label": {
+              "source": "Request Admin Status",
+              "translation": "请求管理员身份"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Leave Admin Options",
+          "attributes": {
+            "label": {
+              "source": "Leave Admin Status",
+              "translation": "取消管理员身份"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Quit",
+          "attributes": {
+            "label": {
+              "source": "Exit [APP_NAME]",
+              "translation": "退出 [APP_NAME]"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Communicate",
+      "attributes": {
+        "label": {
+          "source": "Comm",
+          "translation": "通信"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu",
+          "name": "Status",
+          "attributes": {
+            "label": {
+              "source": "Online Status",
+              "translation": "在线状态"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Away",
+              "attributes": {
+                "label": {
+                  "source": "Away",
+                  "translation": "离开"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Do Not Disturb",
+              "attributes": {
+                "label": {
+                  "source": "Unavailable",
+                  "translation": "不可用"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Set Autorespond",
+              "attributes": {
+                "label": {
+                  "source": "Autorespond",
+                  "translation": "自动回复"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Set Autorespond to non-friends",
+              "attributes": {
+                "label": {
+                  "source": "Autorespond to non-friends",
+                  "translation": "自动回复非好友"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Automatically reject teleport offers",
+              "attributes": {
+                "label": {
+                  "source": "Reject teleport offers and requests",
+                  "translation": "拒绝传送邀约和请求"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Reject all group invites",
+              "attributes": {
+                "label": {
+                  "source": "Reject all group invites",
+                  "translation": "拒绝所有群组邀请"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Reject all friendship requests",
+              "attributes": {
+                "label": {
+                  "source": "Reject all friendship requests",
+                  "translation": "拒绝所有好友请求"
+                }
+              }
+            },
+            {
+              "tag": "menu",
+              "name": "Ad-hoc conferences",
+              "attributes": {
+                "label": {
+                  "source": "Ad-hoc conferences",
+                  "translation": "临时会议"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_check",
+                  "name": "FSIgnoreAdHocSessions",
+                  "attributes": {
+                    "label": {
+                      "source": "Automatically ignore and leave all",
+                      "translation": "全部自动忽略并离开"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "FSReportIgnoredAdHocSession",
+                  "attributes": {
+                    "label": {
+                      "source": "Report ignored in nearby chat",
+                      "translation": "在附近聊天中报告已忽略的会话"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "FSDontIgnoreAdHocFromFriends",
+                  "attributes": {
+                    "label": {
+                      "source": "Don't ignore from my friends",
+                      "translation": "不忽略好友的会话"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "My Friends",
+          "attributes": {
+            "label": {
+              "source": "Friends",
+              "translation": "好友"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Contacts",
+          "attributes": {
+            "label": {
+              "source": "Contacts",
+              "translation": "联系人"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Contact Sets",
+          "attributes": {
+            "label": {
+              "source": "Contact Sets",
+              "translation": "联系人分组"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "My Groups",
+          "attributes": {
+            "label": {
+              "source": "Groups",
+              "translation": "群组"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Nearby Chat",
+          "attributes": {
+            "label": {
+              "source": "Chat...",
+              "translation": "聊天..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "People",
+          "attributes": {
+            "label": {
+              "source": "People",
+              "translation": "人员"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Conversations",
+          "attributes": {
+            "label": {
+              "source": "Conversations",
+              "translation": "会话"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Omnifilter",
+          "attributes": {
+            "label": {
+              "source": "Omnifilter",
+              "translation": "Omnifilter"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Gestures",
+          "attributes": {
+            "label": {
+              "source": "Gestures",
+              "translation": "手势"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Flickr",
+          "attributes": {
+            "label": {
+              "source": "Flickr...",
+              "translation": "Flickr..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Primfeed",
+          "attributes": {
+            "label": {
+              "source": "Primfeed...",
+              "translation": "Primfeed..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Discord",
+          "attributes": {
+            "label": {
+              "source": "Discord...",
+              "translation": "Discord..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Conversation Log...",
+          "attributes": {
+            "label": {
+              "source": "Conversation Log...",
+              "translation": "会话记录..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Nearby Voice",
+          "attributes": {
+            "label": {
+              "source": "Nearby Voice",
+              "translation": "附近语音"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Block List",
+          "attributes": {
+            "label": {
+              "source": "Block List",
+              "translation": "黑名单"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Show On-screen Console",
+          "attributes": {
+            "label": {
+              "source": "Show On-screen Chat Console",
+              "translation": "显示屏幕聊天控制台"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "World",
+      "attributes": {
+        "label": {
+          "source": "World",
+          "translation": "世界"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Resync Animations",
+          "attributes": {
+            "label": {
+              "source": "Resync Animations",
+              "translation": "重新同步动画"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Active Speakers",
+          "attributes": {
+            "label": {
+              "source": "Nearby Avatars",
+              "translation": "附近角色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Radar",
+          "attributes": {
+            "label": {
+              "source": "Radar",
+              "translation": "雷达"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Teleport History",
+          "attributes": {
+            "label": {
+              "source": "Teleport History",
+              "translation": "传送历史"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Places",
+          "attributes": {
+            "label": {
+              "source": "Places",
+              "translation": "地点"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Destinations",
+          "attributes": {
+            "label": {
+              "source": "Destinations",
+              "translation": "目的地"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Events",
+          "attributes": {
+            "label": {
+              "source": "Events",
+              "translation": "活动"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Mini-Map",
+          "attributes": {
+            "label": {
+              "source": "Mini-Map",
+              "translation": "小地图"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "World Map",
+          "attributes": {
+            "label": {
+              "source": "World Map",
+              "translation": "世界地图"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Region Tracker",
+          "attributes": {
+            "label": {
+              "source": "Region Tracker",
+              "translation": "区域追踪"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Stream Title",
+          "attributes": {
+            "label": {
+              "source": "Stream Title",
+              "translation": "媒体流标题"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Create Landmark Here",
+          "attributes": {
+            "label": {
+              "source": "Landmark this Place",
+              "translation": "将此处设为地标"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Place Profile",
+          "attributes": {
+            "label": {
+              "source": "Location Profile",
+              "translation": "地点资料"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "About Land",
+          "attributes": {
+            "label": {
+              "source": "Parcel Details",
+              "translation": "地块详情"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "RegionEstate",
+          "attributes": {
+            "label": {
+              "source": "Region Details",
+              "translation": "区域详情"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Set Home to Here",
+          "attributes": {
+            "label": {
+              "source": "Set Home to Here",
+              "translation": "将此处设为家"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Buy Land",
+          "attributes": {
+            "label": {
+              "source": "Buy this Land",
+              "translation": "购买这块土地"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "My Land",
+          "attributes": {
+            "label": {
+              "source": "Show Owned Land",
+              "translation": "显示我的土地"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Linden Home",
+          "attributes": {
+            "label": {
+              "source": "My Linden Home...",
+              "translation": "我的 Linden Home…"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "LandShow",
+          "attributes": {
+            "label": {
+              "source": "Show More",
+              "translation": "显示更多"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Hide Ban Lines",
+              "attributes": {
+                "label": {
+                  "source": "Hide Ban Lines",
+                  "translation": "隐藏禁入线"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Ban Lines On Collision",
+              "attributes": {
+                "label": {
+                  "source": "Show Ban Lines On Collision",
+                  "translation": "碰撞时显示禁入线"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Ban Lines On Proximity",
+              "attributes": {
+                "label": {
+                  "source": "Show Ban Lines On Proximity",
+                  "translation": "接近时显示禁入线"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "beacons",
+              "attributes": {
+                "label": {
+                  "source": "Beacons",
+                  "translation": "信标"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Property Lines",
+              "attributes": {
+                "label": {
+                  "source": "Property Lines",
+                  "translation": "地产边界"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Land Owners",
+              "attributes": {
+                "label": {
+                  "source": "Land Owners",
+                  "translation": "土地所有者"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Coordinates",
+              "attributes": {
+                "label": {
+                  "source": "Coordinates",
+                  "translation": "坐标"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Parcel Properties",
+              "attributes": {
+                "label": {
+                  "source": "Parcel Permissions",
+                  "translation": "地块权限"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Advanced Menu",
+              "attributes": {
+                "label": {
+                  "source": "Advanced Menu",
+                  "translation": "高级菜单"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Performance",
+          "attributes": {
+            "label": {
+              "source": "Improve graphics speed...",
+              "translation": "提高图形性能…"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Teleport Home",
+          "attributes": {
+            "label": {
+              "source": "Teleport Home",
+              "translation": "传送回家"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Environment",
+          "attributes": {
+            "label": {
+              "source": "Environment",
+              "translation": "环境"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Sunrise",
+              "attributes": {
+                "label": {
+                  "source": "Sunrise",
+                  "translation": "日出"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Noon",
+              "attributes": {
+                "label": {
+                  "source": "Midday",
+                  "translation": "正午"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "legacy noon",
+              "attributes": {
+                "label": {
+                  "source": "Midday (Legacy)",
+                  "translation": "正午（旧版）"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Sunset",
+              "attributes": {
+                "label": {
+                  "source": "Sunset",
+                  "translation": "日落"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Midnight",
+              "attributes": {
+                "label": {
+                  "source": "Midnight",
+                  "translation": "午夜"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Use Shared Environment",
+              "attributes": {
+                "label": {
+                  "source": "Use Shared Environment",
+                  "translation": "使用共享环境"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "my_environs",
+              "attributes": {
+                "label": {
+                  "source": "My Environments...",
+                  "translation": "我的环境..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "adjustment_tool",
+              "attributes": {
+                "label": {
+                  "source": "Personal Lighting...",
+                  "translation": "个人光照..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "pause_clouds",
+              "attributes": {
+                "label": {
+                  "source": "Pause Clouds",
+                  "translation": "暂停云层"
+                }
+              }
+            },
+            {
+              "tag": "menu",
+              "name": "WL Bulk Import",
+              "attributes": {
+                "label": {
+                  "source": "Bulk Import",
+                  "translation": "批量导入"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_call",
+                  "name": "WL Bulk Import Days",
+                  "attributes": {
+                    "label": {
+                      "source": "Days...",
+                      "translation": "天数..."
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "WL Bulk Import Skies",
+                  "attributes": {
+                    "label": {
+                      "source": "Skies...",
+                      "translation": "天空..."
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "WL Bulk Import Water",
+                  "attributes": {
+                    "label": {
+                      "source": "Water...",
+                      "translation": "水体..."
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "photo_and_video",
+          "attributes": {
+            "label": {
+              "source": "Photo and Video",
+              "translation": "照片和视频"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "phototools_item_call",
+              "attributes": {
+                "label": {
+                  "source": "Phototools",
+                  "translation": "摄影工具"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "cameratools_item_call",
+              "attributes": {
+                "label": {
+                  "source": "Cameratools",
+                  "translation": "相机工具"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "lock_focus_point",
+              "attributes": {
+                "label": {
+                  "source": "Depth of Field Focus lock",
+                  "translation": "锁定景深焦点"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "render_focus_point",
+              "attributes": {
+                "label": {
+                  "source": "Draw DoF Focus crosshair",
+                  "translation": "显示景深焦点十字线"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "area_search",
+          "attributes": {
+            "label": {
+              "source": "Area Search",
+              "translation": "区域搜索"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Sound Explorer",
+          "attributes": {
+            "label": {
+              "source": "Sound Explorer",
+              "translation": "声音浏览器"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Animation Explorer",
+          "attributes": {
+            "label": {
+              "source": "Animation Explorer",
+              "translation": "动画浏览器"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "asset_blacklist",
+          "attributes": {
+            "label": {
+              "source": "Asset Blacklist",
+              "translation": "资源黑名单"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Avatar Render Settings",
+          "attributes": {
+            "label": {
+              "source": "Avatar Render Settings",
+              "translation": "角色渲染设置"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "AvatarComplexityMode",
+          "attributes": {
+            "label": {
+              "source": "Avatar Display",
+              "translation": "角色显示"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "complexity_limit_everone",
+              "attributes": {
+                "label": {
+                  "source": "Limit by Complexity",
+                  "translation": "按复杂度限制"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "complexity_always_show_friends",
+              "attributes": {
+                "label": {
+                  "source": "Always show Friends",
+                  "translation": "始终显示好友"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "complexity_only_show_friends",
+              "attributes": {
+                "label": {
+                  "source": "Only show Friends",
+                  "translation": "仅显示好友"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Render Friends Only",
+          "attributes": {
+            "label": {
+              "source": "Show Friends only",
+              "translation": "仅显示好友"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "BuildTools",
+      "attributes": {
+        "label": {
+          "source": "Build",
+          "translation": "建造"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "Show Build Tools",
+          "attributes": {
+            "label": {
+              "source": "Build",
+              "translation": "显示建造工具"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Select Tool",
+          "attributes": {
+            "label": {
+              "source": "Select Build Tool",
+              "translation": "选择建造工具"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Focus",
+              "attributes": {
+                "label": {
+                  "source": "Focus Tool",
+                  "translation": "聚焦工具"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Move",
+              "attributes": {
+                "label": {
+                  "source": "Move Tool",
+                  "translation": "移动工具"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Edit",
+              "attributes": {
+                "label": {
+                  "source": "Edit Tool",
+                  "translation": "编辑工具"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Create",
+              "attributes": {
+                "label": {
+                  "source": "Create Tool",
+                  "translation": "创建工具"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Land",
+              "attributes": {
+                "label": {
+                  "source": "Land Tool",
+                  "translation": "地形工具"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Link",
+          "attributes": {
+            "label": {
+              "source": "Link",
+              "translation": "链接"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Unlink",
+          "attributes": {
+            "label": {
+              "source": "Unlink",
+              "translation": "取消链接"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Edit Linked Parts",
+          "attributes": {
+            "label": {
+              "source": "Edit Linked Parts",
+              "translation": "编辑已链接部件"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Select Elements",
+          "attributes": {
+            "label": {
+              "source": "Select Elements",
+              "translation": "选择元素"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Select Next Part or Face",
+              "attributes": {
+                "label": {
+                  "source": "Select Next Part or Face",
+                  "translation": "选择下一个部件或面"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Select Previous Part or Face",
+              "attributes": {
+                "label": {
+                  "source": "Select Previous Part or Face",
+                  "translation": "选择上一个部件或面"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Include Next Part or Face",
+              "attributes": {
+                "label": {
+                  "source": "Include Next Part or Face",
+                  "translation": "包含下一个部件或面"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Include Previous Part or Face",
+              "attributes": {
+                "label": {
+                  "source": "Include Previous Part or Face",
+                  "translation": "包含上一个部件或面"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Focus on Selection",
+          "attributes": {
+            "label": {
+              "source": "Focus on Selection",
+              "translation": "聚焦所选对象"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Zoom to Selection",
+          "attributes": {
+            "label": {
+              "source": "Zoom to Selection",
+              "translation": "缩放至所选对象"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Object",
+          "attributes": {
+            "label": {
+              "source": "Object",
+              "translation": "物体"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Menu Object Buy",
+              "attributes": {
+                "label": {
+                  "source": "Buy",
+                  "translation": "购买"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Menu Object Take",
+              "attributes": {
+                "label": {
+                  "source": "Take",
+                  "translation": "拿取"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Take Copy",
+              "attributes": {
+                "label": {
+                  "source": "Take Copy",
+                  "translation": "拿取副本"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Duplicate",
+              "attributes": {
+                "label": {
+                  "source": "Duplicate",
+                  "translation": "创建副本"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Menu Object Edit Particles",
+              "attributes": {
+                "label": {
+                  "source": "Edit Particles",
+                  "translation": "编辑粒子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Save Object Back to Object Contents",
+              "attributes": {
+                "label": {
+                  "source": "Save Back to Object Contents",
+                  "translation": "保存回对象内容"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Return Object back to Owner",
+              "attributes": {
+                "label": {
+                  "source": "Return Object",
+                  "translation": "退回对象"
+                }
+              }
+            },
+            {
+              "tag": "menu",
+              "name": "Export Menu",
+              "attributes": {
+                "label": {
+                  "source": "Save as",
+                  "translation": "另存为"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_call",
+                  "name": "Backup",
+                  "attributes": {
+                    "label": {
+                      "source": "Backup",
+                      "translation": "备份"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Collada",
+                  "attributes": {
+                    "label": {
+                      "source": "Collada",
+                      "translation": "Collada"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Scripts",
+          "attributes": {
+            "label": {
+              "source": "Scripts",
+              "translation": "脚本"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Script Debug",
+              "attributes": {
+                "label": {
+                  "source": "Show Script Warnings/Errors",
+                  "translation": "显示脚本警告/错误"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Script Info",
+              "attributes": {
+                "label": {
+                  "source": "Script Info (Counter)",
+                  "translation": "脚本信息（计数器）"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Mono",
+              "attributes": {
+                "label": {
+                  "source": "Recompile Scripts (Mono)",
+                  "translation": "重新编译脚本（Mono）"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "LSL",
+              "attributes": {
+                "label": {
+                  "source": "Recompile Scripts (LSL)",
+                  "translation": "重新编译脚本（LSL）"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Reset Scripts",
+              "attributes": {
+                "label": {
+                  "source": "Reset Scripts",
+                  "translation": "重置脚本"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Set Scripts to Running",
+              "attributes": {
+                "label": {
+                  "source": "Set Scripts to Running",
+                  "translation": "将脚本设为运行"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Set Scripts to Not Running",
+              "attributes": {
+                "label": {
+                  "source": "Set Scripts to Not Running",
+                  "translation": "将脚本设为不运行"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Remove Scripts From Selection",
+              "attributes": {
+                "label": {
+                  "source": "Remove Scripts From Selection",
+                  "translation": "从选择中移除脚本"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Pathfinding",
+          "attributes": {
+            "label": {
+              "source": "Pathfinding",
+              "translation": "寻路"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "pathfinding_linksets_menu_item",
+              "attributes": {
+                "label": {
+                  "source": "Region Objects",
+                  "translation": "区域物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "pathfinding_characters_menu_item",
+              "attributes": {
+                "label": {
+                  "source": "Characters...",
+                  "translation": "角色..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "pathfinding_console_menu_item",
+              "attributes": {
+                "label": {
+                  "source": "View / test...",
+                  "translation": "查看/测试..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "pathfinding_rebake_navmesh_item",
+              "attributes": {
+                "label": {
+                  "source": "Rebake region",
+                  "translation": "重新烘焙区域"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Options",
+          "attributes": {
+            "label": {
+              "source": "Options",
+              "translation": "选项"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "DebugPermissions",
+              "attributes": {
+                "label": {
+                  "source": "Show Advanced Permissions",
+                  "translation": "显示高级权限"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Select Only My Objects",
+              "attributes": {
+                "label": {
+                  "source": "Select Only My Objects",
+                  "translation": "仅选择我的物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Select Only Movable Objects",
+              "attributes": {
+                "label": {
+                  "source": "Select Only Movable Objects",
+                  "translation": "仅选择可移动物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Select Only Locked Objects",
+              "attributes": {
+                "label": {
+                  "source": "Select Only Locked Objects",
+                  "translation": "仅选择已锁定物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Select Only Copyable Objects",
+              "attributes": {
+                "label": {
+                  "source": "Select Only Copyable Objects",
+                  "translation": "仅选择可复制物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Select Invisible Objects",
+              "attributes": {
+                "label": {
+                  "source": "Select Invisible Objects",
+                  "translation": "选择不可见物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Select Reflection Probes",
+              "attributes": {
+                "label": {
+                  "source": "Select Reflection Probes",
+                  "translation": "选择反射探针"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Select By Surrounding",
+              "attributes": {
+                "label": {
+                  "source": "Select By Surrounding",
+                  "translation": "按周围物体选择"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Include Group-Owned Objects",
+              "attributes": {
+                "label": {
+                  "source": "Include Group-Owned Objects",
+                  "translation": "包括群组所有的物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Physics Shape",
+              "attributes": {
+                "label": {
+                  "source": "Show Physics Shape When Editing",
+                  "translation": "编辑时显示物理形状"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Selection Outlines",
+              "attributes": {
+                "label": {
+                  "source": "Show Selection Outlines",
+                  "translation": "显示选择轮廓"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Hidden Selection",
+              "attributes": {
+                "label": {
+                  "source": "Show Hidden Selection",
+                  "translation": "显示隐藏的选择"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Light Radius for Selection",
+              "attributes": {
+                "label": {
+                  "source": "Show Light Radius for Selection",
+                  "translation": "显示选择的光源半径"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Reflection Probe Volumes",
+              "attributes": {
+                "label": {
+                  "source": "Show Reflection Probe Volumes",
+                  "translation": "显示反射探针体积"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Selection Beam",
+              "attributes": {
+                "label": {
+                  "source": "Show Selection Beam",
+                  "translation": "显示选择光束"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Highlight Transparent",
+              "attributes": {
+                "label": {
+                  "source": "Highlight Transparent",
+                  "translation": "高亮透明物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Include Transparent Rigged",
+              "attributes": {
+                "label": {
+                  "source": "- include Rigged Transparent",
+                  "translation": "- 包括已绑定骨骼的透明物体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Highlight Transparent Probes",
+              "attributes": {
+                "label": {
+                  "source": "Highlight Transparent Probes",
+                  "translation": "高亮透明探针"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "No Post",
+              "attributes": {
+                "label": {
+                  "source": "No Post-processing",
+                  "translation": "无后期处理"
+                }
+              }
+            },
+            {
+              "tag": "menu",
+              "name": "Selection level of detail",
+              "attributes": {
+                "label": {
+                  "source": "Selection level of detail",
+                  "translation": "选择细节层次"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_check",
+                  "name": "Default lod setting",
+                  "attributes": {
+                    "label": {
+                      "source": "Default",
+                      "translation": "默认"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "High lod setting",
+                  "attributes": {
+                    "label": {
+                      "source": "High",
+                      "translation": "高"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Medium lod setting",
+                  "attributes": {
+                    "label": {
+                      "source": "Medium",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Low lod setting",
+                  "attributes": {
+                    "label": {
+                      "source": "Low",
+                      "translation": "低"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Lowest lod setting",
+                  "attributes": {
+                    "label": {
+                      "source": "Lowest",
+                      "translation": "最低"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Snap to Grid",
+              "attributes": {
+                "label": {
+                  "source": "Snap to Grid",
+                  "translation": "对齐到网格"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Snap Object XY to Grid",
+              "attributes": {
+                "label": {
+                  "source": "Snap Object XY to Grid",
+                  "translation": "将物件XY对齐到网格"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Use Selection for Grid",
+              "attributes": {
+                "label": {
+                  "source": "Use Selection for Grid",
+                  "translation": "使用所选对象为网格"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Grid Options",
+              "attributes": {
+                "label": {
+                  "source": "Grid Options...",
+                  "translation": "网格选项..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Set default permissions",
+              "attributes": {
+                "label": {
+                  "source": "Set Default Permissions...",
+                  "translation": "设置默认权限..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Upload",
+          "attributes": {
+            "label": {
+              "source": "Upload",
+              "translation": "上传"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Upload Image",
+              "attributes": {
+                "label": {
+                  "source": "Image...",
+                  "translation": "图像..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Upload Sound",
+              "attributes": {
+                "label": {
+                  "source": "Sound (L$[COST])...",
+                  "translation": "声音 (L$[COST])..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Upload Animation",
+              "attributes": {
+                "label": {
+                  "source": "Animation (L$[COST])...",
+                  "translation": "动画 (L$[COST])..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Upload Model",
+              "attributes": {
+                "label": {
+                  "source": "Mesh Model...",
+                  "translation": "网格模型..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Upload Material",
+              "attributes": {
+                "label": {
+                  "source": "Material...",
+                  "translation": "材质..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Bulk Upload",
+              "attributes": {
+                "label": {
+                  "source": "Bulk...",
+                  "translation": "批量..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "import linkset",
+              "attributes": {
+                "label": {
+                  "source": "Import Linkset...",
+                  "translation": "导入链接集..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "local_mesh",
+          "attributes": {
+            "label": {
+              "source": "Local Mesh",
+              "translation": "本地网格模型"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Undo",
+          "attributes": {
+            "label": {
+              "source": "Undo",
+              "translation": "撤销"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Redo",
+          "attributes": {
+            "label": {
+              "source": "Redo",
+              "translation": "重做"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Content",
+      "attributes": {
+        "label": {
+          "source": "Content",
+          "translation": "内容"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "Search",
+          "attributes": {
+            "label": {
+              "source": "Search",
+              "translation": "搜索"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "SL Marketplace",
+          "attributes": {
+            "label": {
+              "source": "SL Marketplace",
+              "translation": "SL 市场"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "LindenXchange",
+          "attributes": {
+            "label": {
+              "source": "L$ Market Data",
+              "translation": "L$ 市场数据"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Script Library",
+          "attributes": {
+            "label": {
+              "source": "Script Library",
+              "translation": "脚本库"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "SL Community Pages",
+          "attributes": {
+            "label": {
+              "source": "SL Community (blogs, forums, news)",
+              "translation": "SL 社区（博客、论坛、新闻）"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Blog",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Blog",
+              "translation": "Firestorm 博客"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Primfeed",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Primfeed",
+              "translation": "Firestorm Primfeed"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Flickr",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Flickr",
+              "translation": "Firestorm Flickr"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm YouTube",
+          "attributes": {
+            "label": {
+              "source": "Firestorm YouTube",
+              "translation": "Firestorm YouTube"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Twitter",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Twitter",
+              "translation": "Firestorm Twitter"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Plurk",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Plurk",
+              "translation": "Firestorm Plurk"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm MoTD",
+          "attributes": {
+            "label": {
+              "source": "Message of the day",
+              "translation": "每日消息"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Help",
+      "attributes": {
+        "label": {
+          "source": "Help",
+          "translation": "帮助"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "Enable Hints",
+          "attributes": {
+            "label": {
+              "source": "Enable Viewer UI Hints",
+              "translation": "启用查看器界面提示"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Wiki",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Wiki",
+              "translation": "Firestorm Wiki"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Troubleshooting",
+          "attributes": {
+            "label": {
+              "source": "Troubleshooting",
+              "translation": "疑难解答"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "firestorm_support_group",
+          "attributes": {
+            "label": {
+              "source": "Join Firestorm Support Group",
+              "translation": "加入 Firestorm 支持群组"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Classes Schedule",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Classes Schedule",
+              "translation": "Firestorm 课程安排"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Firestorm Events Calendar",
+          "attributes": {
+            "label": {
+              "source": "Firestorm Events Calendar",
+              "translation": "Firestorm 活动日历"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "How To",
+          "attributes": {
+            "label": {
+              "source": "Guidebook",
+              "translation": "指南"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "current_grid_help",
+          "attributes": {
+            "label": {
+              "source": "[CURRENT_GRID] Help",
+              "translation": "[CURRENT_GRID] 帮助"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "current_grid_about",
+          "attributes": {
+            "label": {
+              "source": "About [CURRENT_GRID]",
+              "translation": "关于 [CURRENT_GRID]"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "whitelist_folders",
+          "attributes": {
+            "label": {
+              "source": "Whitelist adviser",
+              "translation": "白名单顾问"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Grid Status",
+          "attributes": {
+            "label": {
+              "source": "Check Grid status",
+              "translation": "检查网格状态"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Report Abuse",
+          "attributes": {
+            "label": {
+              "source": "Report Abuse",
+              "translation": "举报违规行为"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Report Bug",
+          "attributes": {
+            "label": {
+              "source": "Report Problem",
+              "translation": "报告问题"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Bumps, Pushes &amp; Hits",
+          "attributes": {
+            "label": {
+              "source": "Bumps, Pushes & Hits",
+              "translation": "碰撞、推挤与&打击"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Enable Sysinfo Button",
+          "attributes": {
+            "label": {
+              "source": "Enable Sysinfo Button",
+              "translation": "启用系统信息按钮"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "About Second Life",
+          "attributes": {
+            "label": {
+              "source": "About [APP_NAME]",
+              "translation": "关于 [APP_NAME]"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "RLVa Main",
+      "attributes": {
+        "label": {
+          "source": "RLVa",
+          "translation": "RLVa"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu",
+          "name": "Debug",
+          "attributes": {
+            "label": {
+              "source": "Debug",
+              "translation": "调试"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Show Top-level RLVa Menu",
+              "attributes": {
+                "label": {
+                  "source": "Show Top-level RLVa Menu",
+                  "translation": "显示顶级 RLVa 菜单"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Debug Messages",
+              "attributes": {
+                "label": {
+                  "source": "Show Debug Messages",
+                  "translation": "显示调试消息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Hide Unset or Duplicate Messages",
+              "attributes": {
+                "label": {
+                  "source": "Hide Unset or Duplicate Messages",
+                  "translation": "隐藏未设置或重复的消息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Assertion Failures",
+              "attributes": {
+                "label": {
+                  "source": "Show Assertion Failures",
+                  "translation": "显示断言失败"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Hide Locked Layers",
+              "attributes": {
+                "label": {
+                  "source": "Hide Locked Layers",
+                  "translation": "隐藏锁定的层"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Hide Locked Attachments",
+              "attributes": {
+                "label": {
+                  "source": "Hide Locked Attachments",
+                  "translation": "隐藏锁定的附件"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Enable Legacy Naming",
+              "attributes": {
+                "label": {
+                  "source": "Enable Legacy Naming",
+                  "translation": "启用旧版命名"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Enable Shared Wear",
+              "attributes": {
+                "label": {
+                  "source": "Enable Shared Wear",
+                  "translation": "启用共享穿戴"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rename Shared Items on Wear",
+              "attributes": {
+                "label": {
+                  "source": "Rename Shared Items on Wear",
+                  "translation": "穿戴时重命名共享物品"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Locks",
+              "attributes": {
+                "label": {
+                  "source": "Locks...",
+                  "translation": "锁定..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Allow OOC Chat",
+          "attributes": {
+            "label": {
+              "source": "Allow OOC Chat",
+              "translation": "允许角色外聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Show Filtered Chat",
+          "attributes": {
+            "label": {
+              "source": "Show Filtered Chat",
+              "translation": "显示已过滤的聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Show Redirected Chat Typing",
+          "attributes": {
+            "label": {
+              "source": "Show Redirected Chat Typing",
+              "translation": "显示重定向聊天的输入状态"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Split Long Redirected Chat",
+          "attributes": {
+            "label": {
+              "source": "Split Long Redirected Chat",
+              "translation": "拆分较长的重定向聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Allow Temporary Attachments",
+          "attributes": {
+            "label": {
+              "source": "Allow Temporary Attachments",
+              "translation": "允许临时附件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Forbid Give to #RLV",
+          "attributes": {
+            "label": {
+              "source": "Forbid Give to #RLV",
+              "translation": "禁止给予 #RLV"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Wear Replaces Unlocked",
+          "attributes": {
+            "label": {
+              "source": "Wear Replaces Unlocked",
+              "translation": "穿戴时替换未锁定物品"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Console",
+          "attributes": {
+            "label": {
+              "source": "Console...",
+              "translation": "控制台..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Restrictions",
+          "attributes": {
+            "label": {
+              "source": "Restrictions...",
+              "translation": "限制..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Strings",
+          "attributes": {
+            "label": {
+              "source": "Strings...",
+              "translation": "字符串..."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Advanced",
+      "attributes": {
+        "label": {
+          "source": "Advanced",
+          "translation": "高级"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Rebake Texture",
+          "attributes": {
+            "label": {
+              "source": "Rebake Textures",
+              "translation": "重新烘焙纹理"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Refresh Attachments",
+          "attributes": {
+            "label": {
+              "source": "Refresh Attachments",
+              "translation": "刷新附件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Set UI Size to Default",
+          "attributes": {
+            "label": {
+              "source": "Set UI Size to Default",
+              "translation": "将界面大小设为默认值"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Set Window Size...",
+          "attributes": {
+            "label": {
+              "source": "Set Window Size...",
+              "translation": "设置窗口大小..."
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Limit Select Distance",
+          "attributes": {
+            "label": {
+              "source": "Limit Select Distance",
+              "translation": "限制选择距离"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Disable Camera Distance",
+          "attributes": {
+            "label": {
+              "source": "Disable Camera Constraints",
+              "translation": "禁用镜头限制"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "HighResSnapshot",
+          "attributes": {
+            "label": {
+              "source": "High-res Snapshot",
+              "translation": "高分辨率快照"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "QuietSnapshotsToDisk",
+          "attributes": {
+            "label": {
+              "source": "Quiet Snapshots",
+              "translation": "静默保存快照"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Performance Tools",
+          "attributes": {
+            "label": {
+              "source": "Performance Tools",
+              "translation": "性能工具"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Lag Meter",
+              "attributes": {
+                "label": {
+                  "source": "Lag Meter",
+                  "translation": "延迟计量器"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Statistics Bar",
+              "attributes": {
+                "label": {
+                  "source": "Statistics Bar",
+                  "translation": "统计栏"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Scene Load Statistics",
+              "attributes": {
+                "label": {
+                  "source": "Scene Load Statistics",
+                  "translation": "场景加载统计"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Performance",
+              "attributes": {
+                "label": {
+                  "source": "Improve graphics speed...",
+                  "translation": "提高图形性能…"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Avatar Draw Info",
+              "attributes": {
+                "label": {
+                  "source": "Show avatar complexity information",
+                  "translation": "显示角色复杂度信息"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Highlighting and Visibility",
+          "attributes": {
+            "label": {
+              "source": "Highlighting and Visibility",
+              "translation": "高亮和可见性"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Cheesy Beacon",
+              "attributes": {
+                "label": {
+                  "source": "Cheesy Beacon",
+                  "translation": "醒目信标"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Hide Particles",
+              "attributes": {
+                "label": {
+                  "source": "Hide Particles",
+                  "translation": "隐藏粒子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Hide Selected",
+              "attributes": {
+                "label": {
+                  "source": "Hide Selected",
+                  "translation": "隐藏所选对象"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "ShowCrosshairs",
+              "attributes": {
+                "label": {
+                  "source": "Show Mouselook Crosshairs",
+                  "translation": "显示鼠标视角准星"
+                }
+              }
+            },
+            {
+              "tag": "menu",
+              "name": "Hover Tips",
+              "attributes": {
+                "label": {
+                  "source": "Hover Tips",
+                  "translation": "悬停提示"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_check",
+                  "name": "Show Tips",
+                  "attributes": {
+                    "label": {
+                      "source": "Show Tips",
+                      "translation": "显示提示"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Land Tips",
+                  "attributes": {
+                    "label": {
+                      "source": "Show Land Tooltips",
+                      "translation": "显示土地提示"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Tips On All Objects",
+                  "attributes": {
+                    "label": {
+                      "source": "Show Tips On All Objects",
+                      "translation": "在所有对象上显示提示"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Rendering Types",
+          "attributes": {
+            "label": {
+              "source": "Rendering Types",
+              "translation": "渲染类型"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Simple",
+              "attributes": {
+                "label": {
+                  "source": "Simple",
+                  "translation": "简单"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Materials",
+              "attributes": {
+                "label": {
+                  "source": "Materials",
+                  "translation": "材质"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Alpha Mask",
+              "attributes": {
+                "label": {
+                  "source": "Alpha Mask",
+                  "translation": "Alpha 遮罩"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Fullbright Alpha Mask",
+              "attributes": {
+                "label": {
+                  "source": "Fullbright Alpha Mask",
+                  "translation": "全亮 Alpha 遮罩"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Glow",
+              "attributes": {
+                "label": {
+                  "source": "Glow",
+                  "translation": "发光"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Fullbright",
+              "attributes": {
+                "label": {
+                  "source": "Fullbright",
+                  "translation": "全亮"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Alpha",
+                  "translation": "Alpha"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Tree",
+              "attributes": {
+                "label": {
+                  "source": "Tree",
+                  "translation": "树木"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Character",
+              "attributes": {
+                "label": {
+                  "source": "Avatars",
+                  "translation": "角色"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Control Avatar",
+              "attributes": {
+                "label": {
+                  "source": "Animeshes",
+                  "translation": "动画网格"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Surface Patch",
+              "attributes": {
+                "label": {
+                  "source": "Surface Patch",
+                  "translation": "表面面片"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Sky",
+              "attributes": {
+                "label": {
+                  "source": "Sky",
+                  "translation": "天空"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Water",
+              "attributes": {
+                "label": {
+                  "source": "Water",
+                  "translation": "水"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Volume",
+              "attributes": {
+                "label": {
+                  "source": "Volume",
+                  "translation": "体积"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Grass",
+              "attributes": {
+                "label": {
+                  "source": "Grass",
+                  "translation": "草地"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Clouds",
+              "attributes": {
+                "label": {
+                  "source": "Clouds",
+                  "translation": "云层"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Particles",
+              "attributes": {
+                "label": {
+                  "source": "Particles",
+                  "translation": "粒子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type Bump",
+              "attributes": {
+                "label": {
+                  "source": "Bump",
+                  "translation": "凹凸"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Rendering Type PBR",
+              "attributes": {
+                "label": {
+                  "source": "PBR",
+                  "translation": "PBR"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Rendering Features",
+          "attributes": {
+            "label": {
+              "source": "Rendering Features",
+              "translation": "渲染功能"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "ToggleUI",
+              "attributes": {
+                "label": {
+                  "source": "UI",
+                  "translation": "界面"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Selected",
+              "attributes": {
+                "label": {
+                  "source": "Selected",
+                  "translation": "已选中"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Highlighted",
+              "attributes": {
+                "label": {
+                  "source": "Highlighted",
+                  "translation": "高亮显示"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Dynamic Textures",
+              "attributes": {
+                "label": {
+                  "source": "Dynamic Textures",
+                  "translation": "动态纹理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Foot Shadows",
+              "attributes": {
+                "label": {
+                  "source": "Foot Shadows",
+                  "translation": "脚部阴影"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Fog",
+              "attributes": {
+                "label": {
+                  "source": "Fog",
+                  "translation": "雾气"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Test FRInfo",
+              "attributes": {
+                "label": {
+                  "source": "Test FRInfo",
+                  "translation": "测试 FRInfo"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Flexible Objects",
+              "attributes": {
+                "label": {
+                  "source": "Flexible Objects",
+                  "translation": "摆动物体"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "RLVa Embedded",
+          "attributes": {
+            "label": {
+              "source": "RLVa",
+              "translation": "RLVa"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "media_stream_import_export",
+          "attributes": {
+            "label": {
+              "source": "Media Streams Backup",
+              "translation": "媒体流备份"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "media_stream_import",
+              "attributes": {
+                "label": {
+                  "source": "Import Stream List XML...",
+                  "translation": "导入媒体流列表 XML..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "media_stream_export",
+              "attributes": {
+                "label": {
+                  "source": "Export Stream List XML...",
+                  "translation": "导出媒体流列表 XML..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Use Plugin Read Thread",
+          "attributes": {
+            "label": {
+              "source": "Use Plugin Read Thread",
+              "translation": "使用插件读取线程"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ClearGroupCache",
+          "attributes": {
+            "label": {
+              "source": "Clear Group Cache",
+              "translation": "清除群组缓存"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Mouse Smoothing",
+          "attributes": {
+            "label": {
+              "source": "Mouse Smoothing",
+              "translation": "鼠标平滑"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Release Keys",
+          "attributes": {
+            "label": {
+              "source": "Release Keys",
+              "translation": "释放按键"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Shortcuts",
+          "attributes": {
+            "label": {
+              "source": "Shortcuts",
+              "translation": "快捷键"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Search",
+              "attributes": {
+                "label": {
+                  "source": "Search",
+                  "translation": "搜索"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "DoubleClick Teleport",
+              "attributes": {
+                "label": {
+                  "source": "DoubleClick Teleport",
+                  "translation": "双击传送"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Always Run",
+              "attributes": {
+                "label": {
+                  "source": "Always Run",
+                  "translation": "始终奔跑"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Fly",
+              "attributes": {
+                "label": {
+                  "source": "Fly",
+                  "translation": "飞行"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Close Window",
+              "attributes": {
+                "label": {
+                  "source": "Close Window",
+                  "translation": "关闭窗口"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Close Window Group",
+              "attributes": {
+                "label": {
+                  "source": "Close Window Group",
+                  "translation": "关闭窗口组"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Close All Windows",
+              "attributes": {
+                "label": {
+                  "source": "Close All Windows",
+                  "translation": "关闭所有窗口"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Snapshot to Disk",
+              "attributes": {
+                "label": {
+                  "source": "Snapshot to Disk",
+                  "translation": "保存快照到磁盘"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Mouselook",
+              "attributes": {
+                "label": {
+                  "source": "Mouselook",
+                  "translation": "第一人称视角"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Joystick Flycam",
+              "attributes": {
+                "label": {
+                  "source": "Joystick Flycam",
+                  "translation": "摇杆控制相机飞行"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Reset View",
+              "attributes": {
+                "label": {
+                  "source": "Reset View",
+                  "translation": "重置视角"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Reset Camera Angles",
+              "attributes": {
+                "label": {
+                  "source": "Reset Camera Angles",
+                  "translation": "重置相机角度"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Look at Last Chatter",
+              "attributes": {
+                "label": {
+                  "source": "Look at Last Chatter",
+                  "translation": "查看最后发言者"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Zoom In",
+              "attributes": {
+                "label": {
+                  "source": "Zoom In",
+                  "translation": "放大"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Zoom Default",
+              "attributes": {
+                "label": {
+                  "source": "Zoom Default",
+                  "translation": "恢复默认缩放"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Zoom Out",
+              "attributes": {
+                "label": {
+                  "source": "Zoom Out",
+                  "translation": "缩小"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Fly Override",
+          "attributes": {
+            "label": {
+              "source": "Fly Override",
+              "translation": "无视飞行限制"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "RLV API",
+          "attributes": {
+            "label": {
+              "source": "RestrainedLove API",
+              "translation": "RestrainedLove API"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Debug Settings",
+          "attributes": {
+            "label": {
+              "source": "Show Debug Settings",
+              "translation": "显示调试设置"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Debug Mode",
+          "attributes": {
+            "label": {
+              "source": "Show Developer Menu",
+              "translation": "显示开发者菜单"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Develop",
+      "attributes": {
+        "label": {
+          "source": "Developer",
+          "translation": "开发者"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu",
+          "name": "Consoles",
+          "attributes": {
+            "label": {
+              "source": "Consoles",
+              "translation": "控制台"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Texture Console",
+              "attributes": {
+                "label": {
+                  "source": "Texture Console",
+                  "translation": "纹理控制台"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Console",
+              "attributes": {
+                "label": {
+                  "source": "Debug Console",
+                  "translation": "调试控制台"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Notifications",
+              "attributes": {
+                "label": {
+                  "source": "Notifications Console",
+                  "translation": "通知控制台"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Fast Timers",
+              "attributes": {
+                "label": {
+                  "source": "Fast Timers",
+                  "translation": "快速计时器"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Scene Statistics",
+              "attributes": {
+                "label": {
+                  "source": "Scene Statistics",
+                  "translation": "场景统计数据"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Scene Loading Monitor",
+              "attributes": {
+                "label": {
+                  "source": "Scene Loading Monitor",
+                  "translation": "场景加载监视器"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Region Debug Console",
+              "attributes": {
+                "label": {
+                  "source": "Region Debug Console",
+                  "translation": "区域调试控制台"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Region Info to Debug Console",
+              "attributes": {
+                "label": {
+                  "source": "Region Info to Debug Console",
+                  "translation": "区域信息发送到调试控制台"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Group Info to Debug Console",
+              "attributes": {
+                "label": {
+                  "source": "Group Info to Debug Console",
+                  "translation": "群组信息发送到调试控制台"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Capabilities Info to Debug Console",
+              "attributes": {
+                "label": {
+                  "source": "Capabilities Info to Debug Console",
+                  "translation": "功能信息发送到调试控制台"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Camera",
+              "attributes": {
+                "label": {
+                  "source": "Camera",
+                  "translation": "相机"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Wind",
+              "attributes": {
+                "label": {
+                  "source": "Wind",
+                  "translation": "风力"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "FOV",
+              "attributes": {
+                "label": {
+                  "source": "FOV",
+                  "translation": "视场角"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Badge",
+              "attributes": {
+                "label": {
+                  "source": "Badge",
+                  "translation": "徽章"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Cookies",
+              "attributes": {
+                "label": {
+                  "source": "Cookies",
+                  "translation": "Cookies"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Display Info",
+          "attributes": {
+            "label": {
+              "source": "Show Info",
+              "translation": "显示信息"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Show Time",
+              "attributes": {
+                "label": {
+                  "source": "Show Time",
+                  "translation": "显示时间"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Upload Transaction",
+              "attributes": {
+                "label": {
+                  "source": "Show Upload Transaction",
+                  "translation": "显示上传费用"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Texture Info",
+              "attributes": {
+                "label": {
+                  "source": "Show Texture Info",
+                  "translation": "显示纹理信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "VRAM usage per object",
+              "attributes": {
+                "label": {
+                  "source": "VRAM usage per object",
+                  "translation": "各对象的显存占用"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Avatar Render Info",
+              "attributes": {
+                "label": {
+                  "source": "Show Avatar Render Info",
+                  "translation": "显示角色渲染信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Render Info",
+              "attributes": {
+                "label": {
+                  "source": "Show Render Info",
+                  "translation": "显示渲染信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Matrices",
+              "attributes": {
+                "label": {
+                  "source": "Show Matrices",
+                  "translation": "显示矩阵"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Color Under Cursor",
+              "attributes": {
+                "label": {
+                  "source": "Show Color Under Cursor",
+                  "translation": "显示光标下的颜色"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Memory",
+              "attributes": {
+                "label": {
+                  "source": "Show Memory",
+                  "translation": "显示内存"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Updates",
+              "attributes": {
+                "label": {
+                  "source": "Show Updates to Objects",
+                  "translation": "显示对象更新"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Enable / Disable telemetry capture",
+          "attributes": {
+            "label": {
+              "source": "Profiling/Telemetry",
+              "translation": "性能分析/遥测"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Profiling",
+              "attributes": {
+                "label": {
+                  "source": "Profiling",
+                  "translation": "性能分析"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Start when telemetry client connects",
+              "attributes": {
+                "label": {
+                  "source": "Start when connected",
+                  "translation": "连接时启动"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Force Errors",
+          "attributes": {
+            "label": {
+              "source": "Force an Error",
+              "translation": "强制触发错误"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Force Breakpoint",
+              "attributes": {
+                "label": {
+                  "source": "Force Breakpoint",
+                  "translation": "强制断点"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force LLError And Crash",
+              "attributes": {
+                "label": {
+                  "source": "Force LLError And Crash",
+                  "translation": "强制触发 LLError 并崩溃"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force LLError Message And Crash",
+              "attributes": {
+                "label": {
+                  "source": "Force LLError, Message And Crash",
+                  "translation": "强制触发 LLError、消息并崩溃"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Bad Memory Access",
+              "attributes": {
+                "label": {
+                  "source": "Force Bad Memory Access",
+                  "translation": "强制触发错误内存访问"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Bad Memory Access in Coroutine",
+              "attributes": {
+                "label": {
+                  "source": "Force Bad Memory Access in Coroutine",
+                  "translation": "强制触发协程中的错误内存访问"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Image Allocation Failure",
+              "attributes": {
+                "label": {
+                  "source": "Force Image Allocation Failure",
+                  "translation": "强制触发图像分配失败"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Infinite Loop",
+              "attributes": {
+                "label": {
+                  "source": "Force Infinite Loop",
+                  "translation": "强制无限循环"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Driver Carsh",
+              "attributes": {
+                "label": {
+                  "source": "Force Driver Crash",
+                  "translation": "强制驱动程序崩溃"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Software Exception",
+              "attributes": {
+                "label": {
+                  "source": "Force Software Exception",
+                  "translation": "强制触发软件异常"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force OS Exception",
+              "attributes": {
+                "label": {
+                  "source": "Force OS Exception",
+                  "translation": "强制触发操作系统异常"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Software Exception in Coroutine",
+              "attributes": {
+                "label": {
+                  "source": "Force Software Exception in Coroutine",
+                  "translation": "强制触发协程中的软件异常"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force a Crash in a Coroprocedure",
+              "attributes": {
+                "label": {
+                  "source": "Force a Crash in a Coroprocedure",
+                  "translation": "强制触发协程过程崩溃"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force a Crash in a Work Queue",
+              "attributes": {
+                "label": {
+                  "source": "Force a Crash in a Work Queue",
+                  "translation": "强制触发工作队列崩溃"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force an LLError Crash in a Thread",
+              "attributes": {
+                "label": {
+                  "source": "Force an LLError Crash in a Thread",
+                  "translation": "强制触发线程中的 LLError 崩溃"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force an Exception Crash in a Thread",
+              "attributes": {
+                "label": {
+                  "source": "Force an Exception Crash in a Thread",
+                  "translation": "强制触发线程中的异常崩溃"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Disconnect Viewer",
+              "attributes": {
+                "label": {
+                  "source": "Force Disconnect Viewer",
+                  "translation": "强制断开查看器连接"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Memory Leaking Simulation",
+              "attributes": {
+                "label": {
+                  "source": "Simulate a Memory Leak",
+                  "translation": "模拟内存泄漏"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "GLTF",
+          "attributes": {
+            "label": {
+              "source": "GLTF",
+              "translation": "GLTF"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Open...",
+              "attributes": {
+                "label": {
+                  "source": "Open...",
+                  "translation": "打开..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Save As...",
+              "attributes": {
+                "label": {
+                  "source": "Save As...",
+                  "translation": "另存为..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Upload...",
+              "attributes": {
+                "label": {
+                  "source": "Upload...",
+                  "translation": "上传..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Edit...",
+              "attributes": {
+                "label": {
+                  "source": "Edit...",
+                  "translation": "编辑..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Video",
+          "attributes": {
+            "label": {
+              "source": "Video",
+              "translation": "视频"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "1080x1920",
+              "attributes": {
+                "label": {
+                  "source": "1080x1920",
+                  "translation": "1080x1920"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "1920x1080",
+              "attributes": {
+                "label": {
+                  "source": "1920x1080",
+                  "translation": "1920x1080"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "1280x720",
+              "attributes": {
+                "label": {
+                  "source": "1280x720",
+                  "translation": "1280x720"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "720x1280",
+              "attributes": {
+                "label": {
+                  "source": "720x1280",
+                  "translation": "720x1280"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Render Tests",
+          "attributes": {
+            "label": {
+              "source": "Render Tests",
+              "translation": "渲染测试"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Camera Offset",
+              "attributes": {
+                "label": {
+                  "source": "Camera Offset",
+                  "translation": "相机偏移"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Randomize Framerate",
+              "attributes": {
+                "label": {
+                  "source": "Randomize Framerate",
+                  "translation": "随机帧率"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Periodic Slow Frame",
+              "attributes": {
+                "label": {
+                  "source": "Periodic Slow Frame",
+                  "translation": "周期性慢帧"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Frame Profile",
+              "attributes": {
+                "label": {
+                  "source": "Frame Profile",
+                  "translation": "帧性能分析"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Benchmark",
+              "attributes": {
+                "label": {
+                  "source": "Benchmark",
+                  "translation": "基准测试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "HDRI Preview",
+              "attributes": {
+                "label": {
+                  "source": "HDRI Preview",
+                  "translation": "HDRI 预览"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Render Metadata",
+          "attributes": {
+            "label": {
+              "source": "Render Metadata",
+              "translation": "渲染元数据"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Bounding Boxes",
+              "attributes": {
+                "label": {
+                  "source": "Bounding Boxes",
+                  "translation": "边界框"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Avatar Hitboxes",
+              "attributes": {
+                "label": {
+                  "source": "Avatar Hitboxes",
+                  "translation": "角色碰撞箱"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Normals",
+              "attributes": {
+                "label": {
+                  "source": "Normals",
+                  "translation": "法线"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Octree",
+              "attributes": {
+                "label": {
+                  "source": "Octree",
+                  "translation": "八叉树"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "GLTF Nodes",
+              "attributes": {
+                "label": {
+                  "source": "GLTF Nodes",
+                  "translation": "GLTF 节点"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Shadow Frusta",
+              "attributes": {
+                "label": {
+                  "source": "Shadow Frusta",
+                  "translation": "阴影视锥体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Physics Shapes",
+              "attributes": {
+                "label": {
+                  "source": "Physics Shapes",
+                  "translation": "物理形状"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Occlusion",
+              "attributes": {
+                "label": {
+                  "source": "Occlusion",
+                  "translation": "遮挡"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Render Batches",
+              "attributes": {
+                "label": {
+                  "source": "Render Batches",
+                  "translation": "渲染批次"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Update Type",
+              "attributes": {
+                "label": {
+                  "source": "Update Type",
+                  "translation": "更新类型"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Texture Anim",
+              "attributes": {
+                "label": {
+                  "source": "Texture Anim",
+                  "translation": "纹理动画"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Texture Priority",
+              "attributes": {
+                "label": {
+                  "source": "Texture Priority",
+                  "translation": "纹理优先级"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Texture Area",
+              "attributes": {
+                "label": {
+                  "source": "Texture Area",
+                  "translation": "纹理区域"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Face Area",
+              "attributes": {
+                "label": {
+                  "source": "Face Area",
+                  "translation": "面区域"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "LOD Info",
+              "attributes": {
+                "label": {
+                  "source": "LOD Info",
+                  "translation": "LOD 信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Triangle Count",
+              "attributes": {
+                "label": {
+                  "source": "Triangle Count",
+                  "translation": "三角形数量"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Lights",
+              "attributes": {
+                "label": {
+                  "source": "Lights",
+                  "translation": "灯光"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Reflection Probes",
+              "attributes": {
+                "label": {
+                  "source": "Reflection Probes",
+                  "translation": "反射探针"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Probe Updates",
+              "attributes": {
+                "label": {
+                  "source": "Probe Updates",
+                  "translation": "探针更新"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Particles",
+              "attributes": {
+                "label": {
+                  "source": "Particles",
+                  "translation": "粒子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Collision Skeleton",
+              "attributes": {
+                "label": {
+                  "source": "Collision Skeleton",
+                  "translation": "碰撞骨架"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Joints",
+              "attributes": {
+                "label": {
+                  "source": "Joints",
+                  "translation": "关节"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Raycast",
+              "attributes": {
+                "label": {
+                  "source": "Raycast",
+                  "translation": "射线投射"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Wind Vectors",
+              "attributes": {
+                "label": {
+                  "source": "Wind Vectors",
+                  "translation": "风力向量"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Sculpt",
+              "attributes": {
+                "label": {
+                  "source": "Sculpt",
+                  "translation": "雕刻"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Texture Size",
+              "attributes": {
+                "label": {
+                  "source": "Texture Size",
+                  "translation": "纹理大小"
+                }
+              }
+            },
+            {
+              "tag": "menu",
+              "name": "Texture Density",
+              "attributes": {
+                "label": {
+                  "source": "Texture Density",
+                  "translation": "纹理密度"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_check",
+                  "name": "None",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Current",
+                  "attributes": {
+                    "label": {
+                      "source": "Current",
+                      "translation": "当前"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Desired",
+                  "attributes": {
+                    "label": {
+                      "source": "Desired",
+                      "translation": "期望值"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Full",
+                  "attributes": {
+                    "label": {
+                      "source": "Full",
+                      "translation": "完全"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Rendering",
+          "attributes": {
+            "label": {
+              "source": "Rendering",
+              "translation": "渲染"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Axes",
+              "attributes": {
+                "label": {
+                  "source": "Axes",
+                  "translation": "坐标轴"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Tangent Basis",
+              "attributes": {
+                "label": {
+                  "source": "Tangent Basis",
+                  "translation": "切线基础"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Selected Texture Info Basis",
+              "attributes": {
+                "label": {
+                  "source": "Selected Texture Info Basis",
+                  "translation": "所选纹理信息基础"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Selected Material Info",
+              "attributes": {
+                "label": {
+                  "source": "Selected Material Info",
+                  "translation": "所选材质信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Wireframe",
+              "attributes": {
+                "label": {
+                  "source": "Wireframe",
+                  "translation": "线框"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Object-Object Occlusion",
+              "attributes": {
+                "label": {
+                  "source": "Object-Object Occlusion",
+                  "translation": "对象间遮挡"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Shadows from Sun/Moon/Projectors",
+              "attributes": {
+                "label": {
+                  "source": "   Shadows from Sun/Moon/Projectors",
+                  "translation": "太阳/月亮/投影器阴影"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "SSAO and Shadow Smoothing",
+              "attributes": {
+                "label": {
+                  "source": "   SSAO and Shadow Smoothing",
+                  "translation": "SSAO 与阴影平滑"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug GL",
+              "attributes": {
+                "label": {
+                  "source": "Start Debug GL on next run",
+                  "translation": "下次运行时启动 GL 调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Pipeline",
+              "attributes": {
+                "label": {
+                  "source": "Debug Pipeline",
+                  "translation": "调试管线"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Automatic Alpha Masks (deferred)",
+              "attributes": {
+                "label": {
+                  "source": "Automatic Alpha Masks",
+                  "translation": "自动 Alpha 遮罩"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Animation Textures",
+              "attributes": {
+                "label": {
+                  "source": "Animation Textures",
+                  "translation": "动画纹理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Disable Textures",
+              "attributes": {
+                "label": {
+                  "source": "Disable Textures",
+                  "translation": "禁用纹理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Derender Animesh",
+              "attributes": {
+                "label": {
+                  "source": "Derender all animesh",
+                  "translation": "取消渲染所有 Animesh"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Full Res Textures",
+              "attributes": {
+                "label": {
+                  "source": "Full Res Textures (dangerous)",
+                  "translation": "全分辨率纹理（危险）"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Render Attached Lights",
+              "attributes": {
+                "label": {
+                  "source": "Render Attached Lights",
+                  "translation": "渲染附着光源"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Render Attached Particles",
+              "attributes": {
+                "label": {
+                  "source": "Render Attached Particles",
+                  "translation": "渲染附着粒子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Render Avatar Cloth",
+              "attributes": {
+                "label": {
+                  "source": "Render Animated Avatar System Cloth",
+                  "translation": "渲染带动画的角色系统服装"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Reduce Draw Distance when VRAM is full",
+              "attributes": {
+                "label": {
+                  "source": "Reduce Draw Distance when VRAM is full",
+                  "translation": "显存占满时缩短绘制距离"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Collect Font Vertex Buffers",
+              "attributes": {
+                "label": {
+                  "source": "Collect Font Vertex Buffers",
+                  "translation": "合并字体顶点缓冲区"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Enable Shader Cache",
+              "attributes": {
+                "label": {
+                  "source": "Enable Shader Cache",
+                  "translation": "启用着色器缓存"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Shader Cache Clear",
+              "attributes": {
+                "label": {
+                  "source": "Clear Shader Cache",
+                  "translation": "清除着色器缓存"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Network",
+          "attributes": {
+            "label": {
+              "source": "Network",
+              "translation": "网络"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "AgentPause",
+              "attributes": {
+                "label": {
+                  "source": "Pause Agent",
+                  "translation": "暂停代理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Enable Message Log",
+              "attributes": {
+                "label": {
+                  "source": "Enable Message Log",
+                  "translation": "启用消息日志"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Disable Message Log",
+              "attributes": {
+                "label": {
+                  "source": "Disable Message Log",
+                  "translation": "禁用消息日志"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Velocity Interpolate Objects",
+              "attributes": {
+                "label": {
+                  "source": "Velocity Interpolate Objects",
+                  "translation": "对象速度插值"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Ping Interpolate Object Positions",
+              "attributes": {
+                "label": {
+                  "source": "Ping Interpolate Object Positions",
+                  "translation": "Ping 插值对象位置"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Drop a Packet",
+              "attributes": {
+                "label": {
+                  "source": "Drop a Packet",
+                  "translation": "丢包"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Cache",
+          "attributes": {
+            "label": {
+              "source": "Cache",
+              "translation": "缓存"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Purge Disk Cache",
+              "attributes": {
+                "label": {
+                  "source": "Purge Disk Cache",
+                  "translation": "清除磁盘缓存"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Dump Scripted Camera",
+          "attributes": {
+            "label": {
+              "source": "Dump Scripted Camera",
+              "translation": "转储脚本化相机"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Recorder",
+          "attributes": {
+            "label": {
+              "source": "Recorder",
+              "translation": "录制器"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Start event recording",
+              "attributes": {
+                "label": {
+                  "source": "Start event recording",
+                  "translation": "开始事件录制"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Stop event recording",
+              "attributes": {
+                "label": {
+                  "source": "Stop event recording",
+                  "translation": "停止事件录制"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Playback event recording",
+              "attributes": {
+                "label": {
+                  "source": "Playback event recording",
+                  "translation": "回放事件录制"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Start Playback",
+              "attributes": {
+                "label": {
+                  "source": "Start Playback",
+                  "translation": "开始回放"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Stop Playback",
+              "attributes": {
+                "label": {
+                  "source": "Stop Playback",
+                  "translation": "停止回放"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Loop Playback",
+              "attributes": {
+                "label": {
+                  "source": "Loop Playback",
+                  "translation": "循环回放"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Start Record",
+              "attributes": {
+                "label": {
+                  "source": "Start Record",
+                  "translation": "开始录制"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Stop Record",
+              "attributes": {
+                "label": {
+                  "source": "Stop Record",
+                  "translation": "停止录制"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "DevelopWorld",
+          "attributes": {
+            "label": {
+              "source": "World",
+              "translation": "世界"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Sim Sun Override",
+              "attributes": {
+                "label": {
+                  "source": "Sim Sun Override",
+                  "translation": "覆盖模拟器太阳设置"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Fixed Weather",
+              "attributes": {
+                "label": {
+                  "source": "Fixed Weather",
+                  "translation": "固定天气"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Region Object Cache",
+              "attributes": {
+                "label": {
+                  "source": "Dump Region Object Cache",
+                  "translation": "转储区域对象缓存"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Stats Recorder File",
+              "attributes": {
+                "label": {
+                  "source": "Record Stats to File",
+                  "translation": "将统计数据记录到文件"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Interest List: 360 Mode",
+              "attributes": {
+                "label": {
+                  "source": "Interest Lists 360 Mode",
+                  "translation": "兴趣列表：360 模式"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Reset Interest Lists",
+              "attributes": {
+                "label": {
+                  "source": "Reset Interest Lists",
+                  "translation": "重置兴趣列表"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "DumpSimFeaturesToChat",
+              "attributes": {
+                "label": {
+                  "source": "Dump Simulator Features to Nearby Chat",
+                  "translation": "转储模拟器功能到附近聊天"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "DevelopTerrain",
+          "attributes": {
+            "label": {
+              "source": "Terrain",
+              "translation": "地形"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Rebuild Terrain",
+              "attributes": {
+                "label": {
+                  "source": "Rebuild Terrain",
+                  "translation": "重建地形"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Create Local Paintmap",
+              "attributes": {
+                "label": {
+                  "source": "Create Local Paintmap",
+                  "translation": "创建本地绘制图"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Delete Local Paintmap",
+              "attributes": {
+                "label": {
+                  "source": "Delete Local Paintmap",
+                  "translation": "删除本地绘制图"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "UI",
+          "attributes": {
+            "label": {
+              "source": "UI",
+              "translation": "界面"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Web Browser Test",
+              "attributes": {
+                "label": {
+                  "source": "Media Browser Test",
+                  "translation": "媒体浏览器测试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Region Restart Test",
+              "attributes": {
+                "label": {
+                  "source": "Region Restart Test...",
+                  "translation": "区域重启测试..."
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Web Content Browser",
+              "attributes": {
+                "label": {
+                  "source": "Web Content Browser",
+                  "translation": "网页内容浏览器"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Inventory Thumbnails Helper",
+              "attributes": {
+                "label": {
+                  "source": "Inventory Thumbnails Helper",
+                  "translation": "物品栏缩略图助手"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Fonts",
+              "attributes": {
+                "label": {
+                  "source": "Dump Fonts",
+                  "translation": "转储字体"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Font Textures",
+              "attributes": {
+                "label": {
+                  "source": "Dump Font Textures",
+                  "translation": "转储字体纹理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump SelectMgr",
+              "attributes": {
+                "label": {
+                  "source": "Dump SelectMgr",
+                  "translation": "转储 SelectMgr"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Inventory",
+              "attributes": {
+                "label": {
+                  "source": "Dump Inventory",
+                  "translation": "转储物品栏"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Timers",
+              "attributes": {
+                "label": {
+                  "source": "Dump Timers",
+                  "translation": "转储计时器"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Focus Holder",
+              "attributes": {
+                "label": {
+                  "source": "Dump Focus Holder",
+                  "translation": "转储焦点容器"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Print Selected Object Info",
+              "attributes": {
+                "label": {
+                  "source": "Print Selected Object Info",
+                  "translation": "打印所选对象信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Print Agent Info",
+              "attributes": {
+                "label": {
+                  "source": "Print Agent Info",
+                  "translation": "打印代理信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Double-ClickAuto-Pilot",
+              "attributes": {
+                "label": {
+                  "source": "Double-Click Auto-Pilot",
+                  "translation": "双击自动导航"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "DoubleClick Teleport",
+              "attributes": {
+                "label": {
+                  "source": "Double-Click Teleport",
+                  "translation": "双击传送"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug SelectMgr",
+              "attributes": {
+                "label": {
+                  "source": "Debug SelectMgr",
+                  "translation": "SelectMgr 调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Clicks",
+              "attributes": {
+                "label": {
+                  "source": "Debug Clicks",
+                  "translation": "点击调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Views",
+              "attributes": {
+                "label": {
+                  "source": "Debug Views",
+                  "translation": "视图调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Unicode",
+              "attributes": {
+                "label": {
+                  "source": "Debug Unicode",
+                  "translation": "Unicode 调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Camera Controls",
+              "attributes": {
+                "label": {
+                  "source": "Debug Camera Controls",
+                  "translation": "相机控制调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Name Tooltips",
+              "attributes": {
+                "label": {
+                  "source": "Debug Name Tooltips",
+                  "translation": "名称工具提示调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Mouse Events",
+              "attributes": {
+                "label": {
+                  "source": "Debug Mouse Events",
+                  "translation": "鼠标事件调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Keys",
+              "attributes": {
+                "label": {
+                  "source": "Debug Keys",
+                  "translation": "按键调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug WindowProc",
+              "attributes": {
+                "label": {
+                  "source": "Debug Window Process",
+                  "translation": "窗口过程调试"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "XUI",
+          "attributes": {
+            "label": {
+              "source": "XUI",
+              "translation": "XUI"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Color Settings",
+              "attributes": {
+                "label": {
+                  "source": "Show Color settings",
+                  "translation": "显示颜色设置"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Reload Color Settings",
+              "attributes": {
+                "label": {
+                  "source": "Reload Color Settings",
+                  "translation": "重新加载颜色设置"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Show Font Test",
+              "attributes": {
+                "label": {
+                  "source": "Show Font Test",
+                  "translation": "显示字体测试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Show SLapps Test",
+              "attributes": {
+                "label": {
+                  "source": "Show SLapps Test",
+                  "translation": "显示 SLapps 测试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Load from XML",
+              "attributes": {
+                "label": {
+                  "source": "Load from XML",
+                  "translation": "从 XML 加载"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Save to XML",
+              "attributes": {
+                "label": {
+                  "source": "Save to XML",
+                  "translation": "保存到 XML"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show XUI Names",
+              "attributes": {
+                "label": {
+                  "source": "Show XUI Names",
+                  "translation": "显示 XUI 名称"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "DebugViews",
+              "attributes": {
+                "label": {
+                  "source": "Show debugging info for views",
+                  "translation": "显示视图的调试信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "UI Preview Tool",
+              "attributes": {
+                "label": {
+                  "source": "XUI Preview Tool",
+                  "translation": "XUI 预览工具"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Send Test IMs",
+              "attributes": {
+                "label": {
+                  "source": "Send Test IMs",
+                  "translation": "发送测试即时消息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Flush Names Caches",
+              "attributes": {
+                "label": {
+                  "source": "Flush Names Caches",
+                  "translation": "清空名称缓存"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Character",
+          "attributes": {
+            "label": {
+              "source": "Avatar",
+              "translation": "虚拟形象"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu",
+              "name": "Grab Baked Texture",
+              "attributes": {
+                "label": {
+                  "source": "Grab Baked Texture",
+                  "translation": "抓取烘焙纹理"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_call",
+                  "name": "Grab Iris",
+                  "attributes": {
+                    "label": {
+                      "source": "Iris",
+                      "translation": "虹膜"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Grab Head",
+                  "attributes": {
+                    "label": {
+                      "source": "Head",
+                      "translation": "头部"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Grab Upper Body",
+                  "attributes": {
+                    "label": {
+                      "source": "Upper Body",
+                      "translation": "上半身"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Grab Lower Body",
+                  "attributes": {
+                    "label": {
+                      "source": "Lower Body",
+                      "translation": "下半身"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Grab Skirt",
+                  "attributes": {
+                    "label": {
+                      "source": "Skirt",
+                      "translation": "裙子"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "menu",
+              "name": "Character Tests",
+              "attributes": {
+                "label": {
+                  "source": "Character Tests",
+                  "translation": "角色测试"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_call",
+                  "name": "Appearance To XML",
+                  "attributes": {
+                    "label": {
+                      "source": "Appearance To XML",
+                      "translation": "导出外观为 XML"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Toggle Character Geometry",
+                  "attributes": {
+                    "label": {
+                      "source": "Toggle Character Geometry",
+                      "translation": "切换角色几何显示"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Test Male",
+                  "attributes": {
+                    "label": {
+                      "source": "Test Male",
+                      "translation": "测试男性"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Test Female",
+                  "attributes": {
+                    "label": {
+                      "source": "Test Female",
+                      "translation": "测试女性"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Allow Select Avatar",
+                  "attributes": {
+                    "label": {
+                      "source": "Allow Select Avatar",
+                      "translation": "允许选择虚拟形象"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Disable Look At Animation",
+                  "attributes": {
+                    "label": {
+                      "source": "Disable Look At Animation",
+                      "translation": "禁用注视动画"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Render Only Friends",
+                  "attributes": {
+                    "label": {
+                      "source": "Render Only Friends",
+                      "translation": "仅渲染好友"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "menu",
+              "name": "Animation Speed",
+              "attributes": {
+                "label": {
+                  "source": "Animation Speed",
+                  "translation": "动画速度"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_call",
+                  "name": "All Animations 10 Faster",
+                  "attributes": {
+                    "label": {
+                      "source": "All Animations 10% Faster",
+                      "translation": "所有动画加快 10% F"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "All Animations 10 Slower",
+                  "attributes": {
+                    "label": {
+                      "source": "All Animations 10% Slower",
+                      "translation": "所有动画放慢 10% S"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Reset All Animation Speed",
+                  "attributes": {
+                    "label": {
+                      "source": "Reset All Animation Speed",
+                      "translation": "重置所有动画速度"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_check",
+                  "name": "Slow Motion Animations",
+                  "attributes": {
+                    "label": {
+                      "source": "Slow Motion Animations",
+                      "translation": "慢动作动画"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Params to Default",
+              "attributes": {
+                "label": {
+                  "source": "Force Params to Default",
+                  "translation": "强制参数恢复默认"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Animation Info",
+              "attributes": {
+                "label": {
+                  "source": "Animation Info",
+                  "translation": "动画信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Look At",
+              "attributes": {
+                "label": {
+                  "source": "Show Look At",
+                  "translation": "显示注视目标"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Point At",
+              "attributes": {
+                "label": {
+                  "source": "Show Point At",
+                  "translation": "显示指向目标"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Joint Updates",
+              "attributes": {
+                "label": {
+                  "source": "Debug Joint Updates",
+                  "translation": "调试关节更新"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Disable LOD",
+              "attributes": {
+                "label": {
+                  "source": "Disable LOD",
+                  "translation": "禁用 LOD"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Character Vis",
+              "attributes": {
+                "label": {
+                  "source": "Debug Character Vis",
+                  "translation": "调试角色可见性"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Debug Character Rez State",
+              "attributes": {
+                "label": {
+                  "source": "Debug Character Rez State",
+                  "translation": "调试角色 Rez 状态"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Collision Skeleton",
+              "attributes": {
+                "label": {
+                  "source": "Show Collision Skeleton",
+                  "translation": "显示碰撞骨架"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Bones",
+              "attributes": {
+                "label": {
+                  "source": "Show Bones",
+                  "translation": "显示骨骼"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Display Agent Target",
+              "attributes": {
+                "label": {
+                  "source": "Display Agent Target",
+                  "translation": "显示代理目标"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Show Impostor Extents",
+              "attributes": {
+                "label": {
+                  "source": "Show Impostor Extents",
+                  "translation": "显示替代模型范围"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Attachments",
+              "attributes": {
+                "label": {
+                  "source": "Dump Attachments",
+                  "translation": "转储附件"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Debug Avatar Textures",
+              "attributes": {
+                "label": {
+                  "source": "Debug Avatar Textures",
+                  "translation": "调试角色纹理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Local Textures",
+              "attributes": {
+                "label": {
+                  "source": "Dump Local Textures",
+                  "translation": "转储本地纹理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Reload Avatar Cloud Particle",
+              "attributes": {
+                "label": {
+                  "source": "Reload Avatar Cloud Particle",
+                  "translation": "重新加载角色云粒子"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "HTTP Textures",
+          "attributes": {
+            "label": {
+              "source": "HTTP Textures",
+              "translation": "HTTP 纹理"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "HTTP Inventory",
+          "attributes": {
+            "label": {
+              "source": "HTTP Inventory",
+              "translation": "HTTP 物品栏"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Compress Images",
+          "attributes": {
+            "label": {
+              "source": "Compress Images",
+              "translation": "压缩图像"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Compress File Test",
+          "attributes": {
+            "label": {
+              "source": "Compress File Test",
+              "translation": "压缩文件测试"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "primfeed_auth_test",
+          "attributes": {
+            "label": {
+              "source": "Primfeed Auth Test",
+              "translation": "Primfeed 身份验证测试"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "primfeed_auth_clear",
+          "attributes": {
+            "label": {
+              "source": "Primfeed Auth Reset",
+              "translation": "重置 Primfeed 身份验证"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Enable Visual Leak Detector",
+          "attributes": {
+            "label": {
+              "source": "Enable Visual Leak Detector",
+              "translation": "启用 Visual Leak Detector"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Output Debug Minidump",
+          "attributes": {
+            "label": {
+              "source": "Output Debug Minidump",
+              "translation": "输出调试小型转储"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Console Window",
+          "attributes": {
+            "label": {
+              "source": "Console Window on next Run",
+              "translation": "下次运行时显示控制台窗口"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Set Logging Level",
+          "attributes": {
+            "label": {
+              "source": "Set Logging Level",
+              "translation": "设置日志级别"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_check",
+              "name": "Debug",
+              "attributes": {
+                "label": {
+                  "source": "Debug",
+                  "translation": "调试"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Info",
+              "attributes": {
+                "label": {
+                  "source": "Info",
+                  "translation": "信息"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Warning",
+              "attributes": {
+                "label": {
+                  "source": "Warning",
+                  "translation": "警告"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "Error",
+              "attributes": {
+                "label": {
+                  "source": "Error",
+                  "translation": "错误"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_check",
+              "name": "None",
+              "attributes": {
+                "label": {
+                  "source": "None",
+                  "translation": "无"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Request Admin Options",
+          "attributes": {
+            "label": {
+              "source": "Request Admin Status",
+              "translation": "请求管理员身份"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Leave Admin Options",
+          "attributes": {
+            "label": {
+              "source": "Leave Admin Status",
+              "translation": "取消管理员身份"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "View Admin Options",
+          "attributes": {
+            "label": {
+              "source": "Show Admin Menu",
+              "translation": "显示管理员菜单"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Admin",
+      "attributes": {
+        "label": {
+          "source": "Admin",
+          "translation": "管理员"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu",
+          "name": "AdminObject",
+          "attributes": {
+            "label": {
+              "source": "Object",
+              "translation": "物体"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Admin Take Copy",
+              "attributes": {
+                "label": {
+                  "source": "Take Copy",
+                  "translation": "取得副本"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Owner To Me",
+              "attributes": {
+                "label": {
+                  "source": "Force Owner To Me",
+                  "translation": "强制设所有者为我"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Force Owner Permissive",
+              "attributes": {
+                "label": {
+                  "source": "Force Owner Permissive",
+                  "translation": "强制设为允许所有者"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Delete",
+              "attributes": {
+                "label": {
+                  "source": "Delete",
+                  "translation": "删除"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Lock",
+              "attributes": {
+                "label": {
+                  "source": "Lock",
+                  "translation": "锁定"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Get Assets IDs",
+              "attributes": {
+                "label": {
+                  "source": "Get Assets IDs",
+                  "translation": "获取资源 ID"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Parcel",
+          "attributes": {
+            "label": {
+              "source": "Parcel",
+              "translation": "地块"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Owner To Me",
+              "attributes": {
+                "label": {
+                  "source": "Force Owner To Me",
+                  "translation": "强制设所有者为我"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Set to Linden Content",
+              "attributes": {
+                "label": {
+                  "source": "Set to Linden Content",
+                  "translation": "设为 Linden 内容"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Claim Public Land",
+              "attributes": {
+                "label": {
+                  "source": "Claim Public Land",
+                  "translation": "认领公共土地"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "Region",
+          "attributes": {
+            "label": {
+              "source": "Region",
+              "translation": "区域"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Dump Temp Asset Data",
+              "attributes": {
+                "label": {
+                  "source": "Dump Temp Asset Data",
+                  "translation": "转储临时资源数据"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Save Region State",
+              "attributes": {
+                "label": {
+                  "source": "Save Region State",
+                  "translation": "保存区域状态"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "God Tools",
+          "attributes": {
+            "label": {
+              "source": "God Tools",
+              "translation": "神之工具"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Deprecated",
+      "attributes": {
+        "label": {
+          "source": "Admin",
+          "translation": "管理"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu",
+          "name": "Attach Object",
+          "attributes": {
+            "label": {
+              "source": "Attach Object",
+              "translation": "附加对象"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Detach Object",
+          "attributes": {
+            "label": {
+              "source": "Detach Object",
+              "translation": "卸下对象"
+            }
+          }
+        },
+        {
+          "tag": "menu",
+          "name": "Take Off Clothing",
+          "attributes": {
+            "label": {
+              "source": "Take Off Clothing",
+              "translation": "脱下服装"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Shirt",
+              "attributes": {
+                "label": {
+                  "source": "Shirt",
+                  "translation": "衬衫"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Pants",
+              "attributes": {
+                "label": {
+                  "source": "Pants",
+                  "translation": "裤子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Shoes",
+              "attributes": {
+                "label": {
+                  "source": "Shoes",
+                  "translation": "鞋子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Socks",
+              "attributes": {
+                "label": {
+                  "source": "Socks",
+                  "translation": "袜子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Jacket",
+              "attributes": {
+                "label": {
+                  "source": "Jacket",
+                  "translation": "夹克"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Gloves",
+              "attributes": {
+                "label": {
+                  "source": "Gloves",
+                  "translation": "手套"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Menu Undershirt",
+              "attributes": {
+                "label": {
+                  "source": "Undershirt",
+                  "translation": "内衣"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Menu Underpants",
+              "attributes": {
+                "label": {
+                  "source": "Underpants",
+                  "translation": "内裤"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Skirt",
+              "attributes": {
+                "label": {
+                  "source": "Skirt",
+                  "translation": "裙子"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Alpha",
+              "attributes": {
+                "label": {
+                  "source": "Alpha",
+                  "translation": "Alpha"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Tattoo",
+              "attributes": {
+                "label": {
+                  "source": "Tattoo",
+                  "translation": "纹身"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Universal",
+              "attributes": {
+                "label": {
+                  "source": "Universal",
+                  "translation": "通用"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Physics",
+              "attributes": {
+                "label": {
+                  "source": "Physics",
+                  "translation": "物理"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "All Clothes",
+              "attributes": {
+                "label": {
+                  "source": "All Clothes",
+                  "translation": "全部服装"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "menu",
+          "name": "DeprecatedHelp",
+          "attributes": {
+            "label": {
+              "source": "Help",
+              "translation": "帮助"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "Official Linden Blog",
+              "attributes": {
+                "label": {
+                  "source": "Official Linden Blog",
+                  "translation": "Linden 官方博客"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "Scripting Portal",
+              "attributes": {
+                "label": {
+                  "source": "Scripting Portal",
+                  "translation": "脚本门户"
+                }
+              }
+            },
+            {
+              "tag": "menu",
+              "name": "Bug Reporting",
+              "attributes": {
+                "label": {
+                  "source": "Bug Reporting",
+                  "translation": "错误报告"
+                }
+              },
+              "children": [
+                {
+                  "tag": "menu_item_call",
+                  "name": "Public Issue Tracker",
+                  "attributes": {
+                    "label": {
+                      "source": "Public Issue Tracker",
+                      "translation": "公共问题跟踪器"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Publc Issue Tracker Help",
+                  "attributes": {
+                    "label": {
+                      "source": "Public Issue Tracker Help",
+                      "translation": "公共问题跟踪器帮助"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Bug Reporing 101",
+                  "attributes": {
+                    "label": {
+                      "source": "Bug Reporting 101",
+                      "translation": "错误报告入门"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "Security Issues",
+                  "attributes": {
+                    "label": {
+                      "source": "Security Issues",
+                      "translation": "安全问题"
+                    }
+                  }
+                },
+                {
+                  "tag": "menu_item_call",
+                  "name": "QA Wiki",
+                  "attributes": {
+                    "label": {
+                      "source": "QA Wiki",
+                      "translation": "QA Wiki"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "tag": "floater",
+  "name": "Inventory Finder",
+  "attributes": {
+    "title": {
+      "source": "Inventory Recent Items",
+      "translation": "物品栏最近物品"
+    }
+  },
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "check_animation",
+      "attributes": {
+        "label": {
+          "source": "Animation",
+          "translation": "动画"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_calling_card",
+      "attributes": {
+        "label": {
+          "source": "Calling Cards",
+          "translation": "名片"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_clothing",
+      "attributes": {
+        "label": {
+          "source": "Clothing",
+          "translation": "服装"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_gesture",
+      "attributes": {
+        "label": {
+          "source": "Gestures",
+          "translation": "手势"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_landmark",
+      "attributes": {
+        "label": {
+          "source": "Landmarks",
+          "translation": "地标"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_material",
+      "attributes": {
+        "label": {
+          "source": "Materials",
+          "translation": "材质"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_notecard",
+      "attributes": {
+        "label": {
+          "source": "Notecards",
+          "translation": "记事卡"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_object",
+      "attributes": {
+        "label": {
+          "source": "Objects",
+          "translation": "物体"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_script",
+      "attributes": {
+        "label": {
+          "source": "Scripts",
+          "translation": "脚本"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_sound",
+      "attributes": {
+        "label": {
+          "source": "Sounds",
+          "translation": "声音"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_texture",
+      "attributes": {
+        "label": {
+          "source": "Textures",
+          "translation": "纹理"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_snapshot",
+      "attributes": {
+        "label": {
+          "source": "Snapshots",
+          "translation": "快照"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_settings",
+      "attributes": {
+        "label": {
+          "source": "Settings",
+          "translation": "设置"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "All",
+      "attributes": {
+        "label": {
+          "source": "All",
+          "translation": "全选"
+        },
+        "label_selected": {
+          "source": "All",
+          "translation": "全选"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "None",
+      "attributes": {
+        "label": {
+          "source": "None",
+          "translation": "全不选"
+        },
+        "label_selected": {
+          "source": "None",
+          "translation": "全不选"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_modify",
+      "attributes": {
+        "label": {
+          "source": "Mod",
+          "translation": "可修改"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "可复制"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_transfer",
+      "attributes": {
+        "label": {
+          "source": "Trans",
+          "translation": "转让"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_show_empty",
+      "attributes": {
+        "label": {
+          "source": "Always show folders",
+          "translation": "始终显示文件夹"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_only_coalesced",
+      "attributes": {
+        "label": {
+          "source": "Only Coalesced",
+          "translation": "仅合并显示的物品"
+        }
+      }
+    },
+    {
+      "tag": "combo_box",
+      "name": "inventory_filter_show_links_combo",
+      "attributes": {
+        "tool_tip": {
+          "source": "Filters linked objects",
+          "translation": "筛选带链接的对象"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "show_links",
+          "attributes": {
+            "label": {
+              "source": "Show Links",
+              "translation": "显示链接"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "show_links_only",
+          "attributes": {
+            "label": {
+              "source": "Show Links Only",
+              "translation": "仅显示链接"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "hide_links",
+          "attributes": {
+            "label": {
+              "source": "Hide Links",
+              "translation": "隐藏链接"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "check_created_by_me",
+      "attributes": {
+        "label": {
+          "source": "Created by me",
+          "translation": "我创建的"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_created_by_others",
+      "attributes": {
+        "label": {
+          "source": "Created by others",
+          "translation": "其他人创建的"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "check_since_logoff",
+      "attributes": {
+        "label": {
+          "source": "Since Logoff",
+          "translation": "自上次登出以来"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "- OR -",
+      "body": [
+        {
+          "source": "\n        - OR -\n    ",
+          "translation": "- 或 -"
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "date_search_direction",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "newer",
+          "attributes": {
+            "label": {
+              "source": "Newer than",
+              "translation": "晚于"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "older",
+          "attributes": {
+            "label": {
+              "source": "Older than",
+              "translation": "早于"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "label_hours",
+      "body": [
+        {
+          "source": "\n        Hours\n    ",
+          "translation": "小时"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "label_days",
+      "body": [
+        {
+          "source": "\n        Days\n    ",
+          "translation": "天"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "btnReset",
+      "attributes": {
+        "label": {
+          "source": "Reset",
+          "translation": "重置"
+        },
+        "label_selected": {
+          "source": "Reset",
+          "translation": "重置"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Close",
+      "attributes": {
+        "label": {
+          "source": "Close",
+          "translation": "关闭"
+        },
+        "label_selected": {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "tag": "floater",
+  "name": "Preferences",
+  "attributes": {
+    "title": {
+      "source": "Preferences",
+      "translation": "首选项"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "OK",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "search_panel",
+      "children": [
+        {
+          "tag": "search_editor",
+          "name": "search_prefs_edit",
+          "attributes": {
+            "label": {
+              "source": "Search Settings",
+              "translation": "搜索设置"
+            },
+            "tool_tip": {
+              "source": "Type the search term you are interested in here. Results will be displayed for partial fulltext matches within the setting's name or comment.",
+              "translation": "在此输入要搜索的关键词。将显示设置名称或注释中包含该关键词的全文匹配结果。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "copy_search_slurl_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Copy search query as SLURL",
+              "translation": "将搜索查询复制为 SLURL"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "pref core",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "general",
+          "attributes": {
+            "label": {
+              "source": "General",
+              "translation": "常规"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "chat",
+          "attributes": {
+            "label": {
+              "source": "Chat",
+              "translation": "聊天"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "colors",
+          "attributes": {
+            "label": {
+              "source": "Colors",
+              "translation": "颜色"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "display",
+          "attributes": {
+            "label": {
+              "source": "Graphics",
+              "translation": "图形"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "audio",
+          "attributes": {
+            "label": {
+              "source": "Sound & Media",
+              "translation": "声音 & 媒体"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "input",
+          "attributes": {
+            "label": {
+              "source": "Network & Files",
+              "translation": "网络 & 文件"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "move",
+          "attributes": {
+            "label": {
+              "source": "Move & View",
+              "translation": "移动 & 视角"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "controls",
+          "attributes": {
+            "label": {
+              "source": "Controls",
+              "translation": "控制"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "msgs",
+          "attributes": {
+            "label": {
+              "source": "Notifications",
+              "translation": "通知"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "im",
+          "attributes": {
+            "label": {
+              "source": "Privacy",
+              "translation": "隐私"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "advanced1",
+          "attributes": {
+            "label": {
+              "source": "Advanced",
+              "translation": "高级"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "ui",
+          "attributes": {
+            "label": {
+              "source": "User Interface",
+              "translation": "用户界面"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "skins",
+          "attributes": {
+            "label": {
+              "source": "Skins",
+              "translation": "皮肤"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "crashreports",
+          "attributes": {
+            "label": {
+              "source": "Crash Reports",
+              "translation": "崩溃报告"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "opensim",
+          "attributes": {
+            "label": {
+              "source": "Opensim",
+              "translation": "OpenSim"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "backup",
+          "attributes": {
+            "label": {
+              "source": "Backup & Restore",
+              "translation": "备份 & 恢复"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

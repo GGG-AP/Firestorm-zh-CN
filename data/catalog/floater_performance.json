@@ -1,0 +1,190 @@
+{
+  "tag": "floater",
+  "name": "performance",
+  "attributes": {
+    "title": {
+      "source": "IMPROVE GRAPHICS SPEED",
+      "translation": "提升图形速度"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_top",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "fps_subpanel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "fps_lbl",
+              "body": [
+                {
+                  "source": "\n          frames per second\n      ",
+                  "translation": "帧/秒"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "fps_desc1_lbl",
+              "body": [
+                {
+                  "source": "\n        Allow 5-10 seconds for\n      ",
+                  "translation": "请等待 5-10 秒，"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "fps_desc2_lbl",
+              "body": [
+                {
+                  "source": "\n        changes to take full effect.\n      ",
+                  "translation": "让更改完全生效。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_performance_main",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "autoadjustments_subpanel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "auto_adj_lbl",
+              "body": [
+                {
+                  "source": "\n         Auto-adjust settings (recommended)\n        ",
+                  "translation": "自动调整设置（推荐）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "auto_adj_desc",
+              "body": [
+                {
+                  "source": "\n         Allow automatic adjustments to reach your preferred frame rate.\n        ",
+                  "translation": "允许自动调整以达到你偏好的帧率。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "settings_subpanel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "settings_lbl",
+              "body": [
+                {
+                  "source": "\n          Graphics settings\n        ",
+                  "translation": "图形设置"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "settings_desc",
+              "body": [
+                {
+                  "source": "\n          Choose settings for distance, water, lighting and more.\n        ",
+                  "translation": "选择绘制距离、水面、光照等设置。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "nearby_subpanel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "avatars_nearby_lbl",
+              "body": [
+                {
+                  "source": "\n          Avatars nearby\n      ",
+                  "translation": "附近的角色"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "avatars_nearby_desc",
+              "body": [
+                {
+                  "source": "\n          Manage which nearby avatars are fully displayed.\n      ",
+                  "translation": "管理哪些附近的角色完全显示。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "complexity_subpanel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "complexity_lbl",
+              "body": [
+                {
+                  "source": "\n          Your avatar complexity\n      ",
+                  "translation": "你的角色复杂度"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "complexity_info",
+              "body": [
+                {
+                  "source": "\n          Reduce the complexity of your avatar if you aren't satisfied with current FPS.\n      ",
+                  "translation": "如果对当前帧率不满意，请降低角色复杂度。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "huds_subpanel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "huds_lbl",
+              "body": [
+                {
+                  "source": "\n          Your active HUDs\n      ",
+                  "translation": "你当前使用的 HUD"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "huds_desc",
+              "body": [
+                {
+                  "source": "\n          Removing HUDs you are not using can improve speed.\n      ",
+                  "translation": "移除未使用的 HUD 可以提高速度。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

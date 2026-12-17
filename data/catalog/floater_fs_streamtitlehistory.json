@@ -1,0 +1,58 @@
+{
+  "tag": "floater",
+  "name": "stream_history",
+  "attributes": {
+    "title": {
+      "source": "Recently playing:",
+      "translation": "最近播放："
+    }
+  },
+  "children": [
+    {
+      "tag": "fs_scroll_list",
+      "name": "history",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "title",
+          "attributes": {
+            "label": {
+              "source": "Title",
+              "translation": "标题"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "clear_history",
+      "attributes": {
+        "label": {
+          "source": "Clear",
+          "translation": "清除"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "max_entries_label",
+      "body": [
+        {
+          "source": "\n\t\t\tMax. Entries:\n\t\t",
+          "translation": "最大条目数："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "copy_to_clipboard",
+      "attributes": {
+        "label": {
+          "source": "Copy to Clipboard",
+          "translation": "复制到剪贴板"
+        }
+      }
+    }
+  ]
+}

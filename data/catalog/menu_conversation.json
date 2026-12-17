@@ -1,0 +1,318 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_conversation_participant",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "close_conversation",
+      "attributes": {
+        "label": {
+          "source": "Close conversation",
+          "translation": "关闭会话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "open_voice_conversation",
+      "attributes": {
+        "label": {
+          "source": "Open voice conversation",
+          "translation": "开启语音会话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "disconnect_from_voice",
+      "attributes": {
+        "label": {
+          "source": "Disconnect from voice",
+          "translation": "断开语音连接"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "close_selected_conversations",
+      "attributes": {
+        "label": {
+          "source": "Close Selected",
+          "translation": "关闭所选"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "view_profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "im",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "私聊"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "offer_teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer teleport",
+          "translation": "发出传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "request_teleport",
+      "attributes": {
+        "label": {
+          "source": "Request teleport",
+          "translation": "请求传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "voice_call",
+      "attributes": {
+        "label": {
+          "source": "Voice call",
+          "translation": "语音通话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "chat_history",
+      "attributes": {
+        "label": {
+          "source": "Chat transcript...",
+          "translation": "聊天记录..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_friend",
+      "attributes": {
+        "label": {
+          "source": "Add friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friend",
+      "attributes": {
+        "label": {
+          "source": "Remove friend",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friends",
+      "attributes": {
+        "label": {
+          "source": "Remove friends",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "invite_to_group",
+      "attributes": {
+        "label": {
+          "source": "Invite to group...",
+          "translation": "邀请加入群组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "report_abuse",
+      "attributes": {
+        "label": {
+          "source": "Report Abuse",
+          "translation": "举报违规行为"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "block_unblock",
+      "attributes": {
+        "label": {
+          "source": "Block Voice",
+          "translation": "屏蔽语音"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "MuteText",
+      "attributes": {
+        "label": {
+          "source": "Block Text",
+          "translation": "屏蔽文字"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "group_profile",
+      "attributes": {
+        "label": {
+          "source": "Group Profile",
+          "translation": "群组资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "activate_group",
+      "attributes": {
+        "label": {
+          "source": "Activate Group",
+          "translation": "启用群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "leave_group",
+      "attributes": {
+        "label": {
+          "source": "Leave Group",
+          "translation": "退出群组"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Moderator Options",
+      "attributes": {
+        "label": {
+          "source": "Moderator Options",
+          "translation": "管理员选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "AllowTextChat",
+          "attributes": {
+            "label": {
+              "source": "Allow text chat",
+              "translation": "允许文字聊天"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceMuteSelected",
+          "attributes": {
+            "label": {
+              "source": "Mute this participant",
+              "translation": "将此参与者静音"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceUnMuteSelected",
+          "attributes": {
+            "label": {
+              "source": "Unmute this participant",
+              "translation": "取消此参与者的静音"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceMute",
+          "attributes": {
+            "label": {
+              "source": "Mute everyone",
+              "translation": "将所有人静音"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ModerateVoiceUnmute",
+          "attributes": {
+            "label": {
+              "source": "Unmute everyone",
+              "translation": "取消所有人的静音"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "BanMember",
+      "attributes": {
+        "label": {
+          "source": "Ban member",
+          "translation": "屏蔽成员"
+        }
+      }
+    }
+  ]
+}

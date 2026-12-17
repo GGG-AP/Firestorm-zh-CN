@@ -1,0 +1,902 @@
+{
+  "tag": "floater",
+  "name": "phototools_camera_floater",
+  "attributes": {
+    "title": {
+      "source": "Cameratools",
+      "translation": "相机工具"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "rotate_tooltip",
+      "body": [
+        {
+          "source": "\n\t\tRotate Camera Around Focus\n\t",
+          "translation": "围绕焦点旋转相机"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "zoom_tooltip",
+      "body": [
+        {
+          "source": "\n\t\tZoom Camera Towards Focus\n\t",
+          "translation": "朝焦点缩放相机"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "move_tooltip",
+      "body": [
+        {
+          "source": "\n\t\tMove Camera Up and Down, Left and Right\n\t",
+          "translation": "上下左右移动相机"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "free_mode_title",
+      "body": [
+        {
+          "source": "\n\t\tView Object\n\t",
+          "translation": "查看对象"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "inactive_combo_text",
+      "body": [
+        {
+          "source": "Use preset",
+          "translation": "使用预设"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "P_Cam_Controls_1",
+          "attributes": {
+            "label": {
+              "source": "Cam Controls 1",
+              "translation": "相机控制 1"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "cameracontrolspanel",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "controls1",
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "preset_views_list",
+                      "children": [
+                        {
+                          "tag": "panel_camera_item",
+                          "name": "front_view",
+                          "children": [
+                            {
+                              "tag": "panel_camera_item.text",
+                              "name": "front_view_text",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tFront View\n\t\t\t\t\t\t\t",
+                                  "translation": "前视图"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "panel_camera_item",
+                          "name": "group_view",
+                          "children": [
+                            {
+                              "tag": "panel_camera_item.text",
+                              "name": "side_view_text",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tSide View\n\t\t\t\t\t\t\t",
+                                  "translation": "侧视图"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "panel_camera_item",
+                          "name": "rear_view",
+                          "children": [
+                            {
+                              "tag": "panel_camera_item.text",
+                              "name": "rear_view_text",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tRear View\n\t\t\t\t\t\t\t",
+                                  "translation": "后视图"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "panel_camera_item",
+                          "name": "tpp_view",
+                          "children": [
+                            {
+                              "tag": "panel_camera_item.text",
+                              "name": "tpp_view_text",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tTPP View\n\t\t\t\t\t\t\t",
+                                  "translation": "第三人称视角"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_box",
+                          "name": "preset_combo",
+                          "children": [
+                            {
+                              "tag": "combo_box.item",
+                              "name": "Use preset",
+                              "attributes": {
+                                "label": {
+                                  "source": "Use preset",
+                                  "translation": "使用预设"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "gear_btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Camera Presets",
+                              "translation": "相机预设"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "camera_position_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Position...",
+                              "translation": "位置..."
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "camera_modes_list",
+                      "children": [
+                        {
+                          "tag": "panel_camera_item",
+                          "name": "object_view",
+                          "children": [
+                            {
+                              "tag": "panel_camera_item.text",
+                              "name": "object_view_text",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tObject View\n\t\t\t\t\t\t\t",
+                                  "translation": "对象视图"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "panel_camera_item",
+                          "name": "mouselook_view",
+                          "children": [
+                            {
+                              "tag": "panel_camera_item.text",
+                              "name": "mouselook_view_text",
+                              "body": [
+                                {
+                                  "source": "\n\t\t\t\t\t\t\t\tMouselook View\n\t\t\t\t\t\t\t",
+                                  "translation": "鼠标视角"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "zoom",
+                      "children": [
+                        {
+                          "tag": "joystick_rotate",
+                          "name": "cam_rotate_stick",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Orbit camera around focus",
+                              "translation": "围绕焦点旋转相机"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "roll_left",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Roll camera Left",
+                              "translation": "向左滚动相机"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "button",
+                          "name": "roll_right",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Roll camera Right",
+                              "translation": "向右滚动相机"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "slider_bar",
+                          "name": "zoom_slider",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "This simply moves the camera in and out. NOTE: It does not make the camera ZOOM in RL terms! It has no effect on the FOV. Use the 'View angle' slider for real zooming.",
+                              "translation": "此滑块仅控制相机的前后移动。注意：这并非现实意义上的变焦，不会影响视野。如需真正的变焦，请使用“视角”滑块。"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "joystick_track",
+                          "name": "cam_track_stick",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Move camera up and down, left and right.",
+                              "translation": "上下左右移动相机。"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "buttons",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "presets_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Preset Views",
+                          "translation": "预设视角"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "pan_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Orbit Zoom Pan",
+                          "translation": "旋转、缩放、平移"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "avatarview_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Camera modes",
+                          "translation": "相机模式"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "store_camera_view_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Store current camera view",
+                          "translation": "保存当前相机视图"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "load_camera_view_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Load stored camera view",
+                          "translation": "载入已保存的相机视图"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Cam_Mov_Settings",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Cam_Mov_Settings",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tCamera Movement Settings\n\t\t\t\t",
+                      "translation": "相机移动设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Zoom",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Zoom",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "In real world terms this is a Zoom feature. This will change the field of view in your viewer window. It is the same as hitting Ctrl + 0 or Ctrl+8. NOTE: This will not function if you have flycam enabled (3D SpaceNavigator).",
+                      "translation": "按现实意义来说，这是变焦功能，会改变查看器窗口中的视野，效果相当于按 Ctrl + 0 或 Ctrl+8。注意：启用飞行相机（3D SpaceNavigator）时，此功能不起作用。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tView angle\n\t\t\t\t",
+                      "translation": "视角"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Camera_Angle",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Zoom_Speed",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls how fast/slow the camera will zoom in and out. Higher values produce slower and smother zoom.",
+                      "translation": "控制相机放大和缩小的速度快慢。数值越高，缩放越慢、越平滑。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tZoom Speed\n\t\t\t\t",
+                      "translation": "缩放速度"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Zoom_Time",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Camera_Lag",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Amount camera lags behind avatar motion (0 = none, 30 = avatar velocity).",
+                      "translation": "设置相机跟随角色移动的延迟程度（0 = 无延迟，30 = 角色移动速度）。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tCamera Lag\n\t\t\t\t",
+                      "translation": "相机延迟"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Camera_Lag",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Camera_Offset",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls how far the camera is offset/distance from the default point of view.",
+                      "translation": "控制相机相对于默认视角的偏移距离。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tCamera Offset\n\t\t\t\t",
+                      "translation": "相机偏移"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Camera_Offset",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "T_Camera_Smoothing",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls how smoothly the camera starts and stops. Higher values produce smoother (and somewhat slower) movement.",
+                      "translation": "控制相机启动和停止的平滑程度。数值越高，移动越平滑（也略慢）。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tCam. Smoothing\n\t\t\t\t",
+                      "translation": "相机平滑度"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Camera_Smoothing",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "P_Cam_Controls_2",
+          "attributes": {
+            "label": {
+              "source": "Cam Controls 2",
+              "translation": "相机控制 2"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "P_Mouse_Movement",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Mouse_Movement",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tMouse Movement Settings\n\t\t\t\t",
+                      "translation": "鼠标移动设置"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Mouse_Movement_Settings",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Mouse_Sensitivity",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls responsiveness of mouse when in mouselook mode.",
+                      "translation": "控制鼠标在鼠标视角模式下的响应灵敏度。"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tMouse Sensitivity\n\t\t\t\t",
+                      "translation": "鼠标灵敏度"
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "Reset_Mouse_Sensitivity",
+                  "attributes": {
+                    "label": {
+                      "source": "D",
+                      "translation": "D"
+                    },
+                    "tool_tip": {
+                      "source": "Reset to the default value.",
+                      "translation": "重置为默认值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "first_person_avatar_visible",
+                  "attributes": {
+                    "label": {
+                      "source": "Display avatar in mouselook",
+                      "translation": "在鼠标视角下显示角色"
+                    },
+                    "tool_tip": {
+                      "source": "Display avatar and attachments below neck while in mouselook. Default is OFF.",
+                      "translation": "在鼠标视角模式下显示颈部以下的角色和附件。默认关闭。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "MouseSmooth",
+                  "attributes": {
+                    "label": {
+                      "source": "Smooth Mouselook Movements",
+                      "translation": "平滑鼠标视角移动"
+                    },
+                    "tool_tip": {
+                      "source": "Smooths out motion of mouse when in mouselook mode.",
+                      "translation": "在鼠标视角模式下平滑鼠标移动。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Additional_Camera_Options",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "T_Additional_Camera_Options",
+                  "body": [
+                    {
+                      "source": "\n\t\t\t\t\tAddtional Camera Options\n\t\t\t\t",
+                      "translation": "更多相机选项"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_Add_Cam_Opt_Settings",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "clickonavatarkeepscamera",
+                  "attributes": {
+                    "label": {
+                      "source": "Clicking your avatar keeps camera position",
+                      "translation": "点击角色时保持相机位置"
+                    },
+                    "tool_tip": {
+                      "source": "Normally, clicking on your avatar resets the camera position. This option removes this behavior.",
+                      "translation": "通常情况下，点击自己的角色会重设相机位置。此选项会禁用该行为。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "FSResetCameraOnTP",
+                  "attributes": {
+                    "label": {
+                      "source": "Reset camera position after teleport",
+                      "translation": "传送后重置相机位置"
+                    },
+                    "tool_tip": {
+                      "source": "Normally, the camera position gets reset when teleporting (within a region). This option prevents this behavior.",
+                      "translation": "通常传送后会重置相机位置（同一区域内）。启用此选项可禁止该行为。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "ignorecameraconstraints",
+                  "attributes": {
+                    "label": {
+                      "source": "Allow the camera to move w/o constraints",
+                      "translation": "允许相机不受限制地移动"
+                    },
+                    "tool_tip": {
+                      "source": "Ignores the 'push' the simulator applies to your camera to keep it out of objects. REQUIRES RESTART!",
+                      "translation": "忽略模拟器向相机施加的“推力”（用于防止相机穿入物体）。需要重新启动！"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "resetcameraonmovement",
+                  "attributes": {
+                    "label": {
+                      "source": "Reset camera position on avatar movement",
+                      "translation": "角色移动时重置相机位置"
+                    },
+                    "tool_tip": {
+                      "source": "Resets the camera to its default position when you move the avatar",
+                      "translation": "移动角色时将相机重置到默认位置"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "P_3D_Mouse",
+          "attributes": {
+            "label": {
+              "source": "3D Mouse",
+              "translation": "3D 鼠标"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "P_3D_Mouse_Settings1",
+              "children": [
+                {
+                  "tag": "slider",
+                  "name": "FlycamAxisScale1b",
+                  "attributes": {
+                    "label": {
+                      "source": "Move L/R",
+                      "translation": "左/右移动"
+                    },
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity of the Left/Right movement. If you find it difficult to move with precision, use lower scale values.",
+                      "translation": "调整左右移动的灵敏度。如果难以精确移动，请使用较小的值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "FlycamAxisScale2b",
+                  "attributes": {
+                    "label": {
+                      "source": "Move U/D",
+                      "translation": "上/下移动"
+                    },
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity of the Up/Down movement. If you find it difficult to move with precision, use lower scale values.",
+                      "translation": "调整上下移动的灵敏度。如果难以精确移动，请使用较小的值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "FlycamAxisScale0b",
+                  "attributes": {
+                    "label": {
+                      "source": "Move I/O",
+                      "translation": "前/后移动"
+                    },
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity of the In/Out movement. If you find it difficult to move with precision, use lower scale values.",
+                      "translation": "调整前后移动的灵敏度。如果难以精确移动，请使用较小的值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "FlycamAxisScale4",
+                  "attributes": {
+                    "label": {
+                      "source": "Pitch",
+                      "translation": "俯仰"
+                    },
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity of the Pitch movement. If you find it difficult to move with precision, use lower scale values.",
+                      "translation": "调整俯仰的灵敏度。如果难以精确控制，请使用较小的值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "FlycamAxisScale5",
+                  "attributes": {
+                    "label": {
+                      "source": "Yaw",
+                      "translation": "偏航"
+                    },
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity of the Yaw movement. If you find it difficult to move with precision, use lower scale values.",
+                      "translation": "调整偏航的灵敏度。如果难以精确控制，请使用较小的值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "FlycamAxisScale3",
+                  "attributes": {
+                    "label": {
+                      "source": "Roll",
+                      "translation": "翻滚"
+                    },
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity of the Roll movement. If you find it difficult to move with precision, use lower scale values.",
+                      "translation": "调整翻滚的灵敏度。如果难以精确控制，请使用较小的值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "FlycamAxisScale6",
+                  "attributes": {
+                    "label": {
+                      "source": "Zoom Speed",
+                      "translation": "缩放速度"
+                    },
+                    "tool_tip": {
+                      "source": "Adjusts the sensitivity of the Zoom speed. If you find it difficult to zoom with precision, use lower scale values.",
+                      "translation": "调整缩放速度的灵敏度。如果难以精确缩放，请使用较小的值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "slider",
+                  "name": "FlycamFeathering",
+                  "attributes": {
+                    "label": {
+                      "source": "Feather",
+                      "translation": "缓动"
+                    },
+                    "tool_tip": {
+                      "source": "Setting the slider all the way to the right will make the camera very rigid, giving complete control to the joystick. Setting the slider all the way to the left will make the camera very fluid like the camera weighs a lot; good for fly-by shots, not good for framing.",
+                      "translation": "将滑块移到最右端会使相机非常生硬，完全由操纵杆控制；移到最左端会使相机非常柔和，仿佛相机很重，适合掠过拍摄，但不利于构图。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "P_3D_Mouse_Settings2",
+              "children": [
+                {
+                  "tag": "spinner",
+                  "name": "JoystickAxis6",
+                  "attributes": {
+                    "label": {
+                      "source": "Zoom Axis Mapping",
+                      "translation": "缩放轴映射"
+                    },
+                    "tool_tip": {
+                      "source": "Controls which mouse axis the zooming function is mapped to (set to work with).",
+                      "translation": "控制缩放功能映射到哪个鼠标轴。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "enable_joystick",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable 3D Mouse",
+                      "translation": "启用 3D 鼠标"
+                    },
+                    "tool_tip": {
+                      "source": "This turns on the 3D Mouse.",
+                      "translation": "开启 3D 鼠标。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CB_Zoom_Control",
+                  "attributes": {
+                    "label": {
+                      "source": "Enable Zoom Control (See Tool Tip!)",
+                      "translation": "启用缩放控制（参见工具提示！）"
+                    },
+                    "tool_tip": {
+                      "source": "In order for the zooming control to work, you must set the 'Zoom Axis Mapping' above to '4'.",
+                      "translation": "要使缩放控制生效，必须将上方的“缩放轴映射”设为“4”。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CB_Auto_Leveling",
+                  "attributes": {
+                    "label": {
+                      "source": "Auto Leveling (Prevents Camera Roll)",
+                      "translation": "自动水平（防止相机翻滚）"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CB_3D_Mouse_Avatar",
+                  "attributes": {
+                    "label": {
+                      "source": "Use 3D Mouse to move the avatar",
+                      "translation": "使用 3D 鼠标移动角色"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "CB_3D_Mouse_Build",
+                  "attributes": {
+                    "label": {
+                      "source": "Use 3D Mouse to move objects (building)",
+                      "translation": "使用 3D 鼠标移动对象（建筑）"
+                    },
+                    "tool_tip": {
+                      "source": "Uses the 3D mouse to move objects when building and editing.",
+                      "translation": "在建造和编辑时使用 3D 鼠标移动对象。"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

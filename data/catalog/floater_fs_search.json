@@ -1,0 +1,284 @@
+{
+  "tag": "floater",
+  "name": "floater_fs_search",
+  "attributes": {
+    "title": {
+      "source": "Firestorm Search",
+      "translation": "Firestorm 搜索"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "string.location",
+      "body": [
+        {
+          "source": "\n\t\tLocation: [LOCATION]\n\t",
+          "translation": "位置：[LOCATION]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.traffic",
+      "body": [
+        {
+          "source": "\n\t\tTraffic: [DWELL]\n\t",
+          "translation": "流量：[DWELL]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.area",
+      "body": [
+        {
+          "source": "\n\t\tArea: [AREA]\n\t",
+          "translation": "面积：[AREA]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.members",
+      "body": [
+        {
+          "source": "\n\t\tMembers: [MEMBER_COUNT]\n\t",
+          "translation": "成员：[MEMBER_COUNT]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.founder",
+      "body": [
+        {
+          "source": "\n\t\tFounder: [FOUNDER]\n\t",
+          "translation": "创始人：[FOUNDER]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.age",
+      "body": [
+        {
+          "source": "\n\t\tAge: [AGE]\n\t",
+          "translation": "年龄：[AGE]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.partner",
+      "body": [
+        {
+          "source": "\n\t\tPartner: [PARTNER]\n\t",
+          "translation": "伙伴：[PARTNER]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.listing_price",
+      "body": [
+        {
+          "source": "\n\t\tListing Price: [LISTING_PRICE]\n\t",
+          "translation": "标价：[LISTING_PRICE]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.duration",
+      "body": [
+        {
+          "source": "\n\t\tDuration: [DURATION]\n\t",
+          "translation": "时长：[DURATION]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "string.covercharge",
+      "body": [
+        {
+          "source": "\n\t\tCover: [COVERCHARGE]\n\t",
+          "translation": "门票：[COVERCHARGE]"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "ls_tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "panel_ls_web",
+          "attributes": {
+            "label": {
+              "source": "Websearch",
+              "translation": "网络搜索"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_ls_people",
+          "attributes": {
+            "label": {
+              "source": "People",
+              "translation": "人物"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_ls_groups",
+          "attributes": {
+            "label": {
+              "source": "Groups",
+              "translation": "群组"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_ls_places",
+          "attributes": {
+            "label": {
+              "source": "Places",
+              "translation": "地点"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_ls_land",
+          "attributes": {
+            "label": {
+              "source": "Land Sales",
+              "translation": "土地出售"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_ls_events",
+          "attributes": {
+            "label": {
+              "source": "Events",
+              "translation": "活动"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "panel_ls_classifieds",
+          "attributes": {
+            "label": {
+              "source": "Classifieds",
+              "translation": "分类广告"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_ls_details",
+      "children": [
+        {
+          "tag": "button",
+          "name": "people_profile_btn",
+          "attributes": {
+            "label": {
+              "source": "Open Profile",
+              "translation": "打开资料"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "people_message_btn",
+          "attributes": {
+            "label": {
+              "source": "Send Message",
+              "translation": "发送消息"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "people_friend_btn",
+          "attributes": {
+            "label": {
+              "source": "Add Friend",
+              "translation": "添加好友"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "group_profile_btn",
+          "attributes": {
+            "label": {
+              "source": "Open Profile",
+              "translation": "打开资料"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "group_message_btn",
+          "attributes": {
+            "label": {
+              "source": "Join Chat",
+              "translation": "加入聊天"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "group_join_btn",
+          "attributes": {
+            "label": {
+              "source": "Join Group",
+              "translation": "加入群组"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "teleport_btn",
+          "attributes": {
+            "label": {
+              "source": "Teleport",
+              "translation": "传送"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "map_btn",
+          "attributes": {
+            "label": {
+              "source": "Show on Map",
+              "translation": "在地图上显示"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "event_reminder_btn",
+          "attributes": {
+            "label": {
+              "source": "Remind me",
+              "translation": "提醒我"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

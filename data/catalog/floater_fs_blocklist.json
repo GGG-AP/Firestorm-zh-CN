@@ -1,0 +1,22 @@
+{
+  "tag": "floater",
+  "name": "floater_blocklist",
+  "attributes": {
+    "title": {
+      "source": "Blocked Residents & Objects",
+      "translation": "已屏蔽的角色 & 物件"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_block_list_sidetray",
+      "attributes": {
+        "label": {
+          "source": "Blocked Residents & Objects",
+          "translation": "已屏蔽的角色 & 物件"
+        }
+      }
+    }
+  ]
+}

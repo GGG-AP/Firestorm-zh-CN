@@ -1,0 +1,66 @@
+{
+  "tag": "menu",
+  "name": "Object Icon Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Object Profile",
+      "attributes": {
+        "label": {
+          "source": "Object Profile...",
+          "translation": "对象资料..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Block",
+      "attributes": {
+        "label": {
+          "source": "Block...",
+          "translation": "屏蔽..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Unblock",
+      "attributes": {
+        "label": {
+          "source": "Unblock",
+          "translation": "取消屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom in",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_on_map",
+      "attributes": {
+        "label": {
+          "source": "Show on Map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport_to_object",
+      "attributes": {
+        "label": {
+          "source": "Teleport to Object Location",
+          "translation": "传送到物体位置"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "tag": "panel",
+  "name": "backup",
+  "attributes": {
+    "label": {
+      "source": "Backup",
+      "translation": "备份"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "backup_path_label",
+      "body": [
+        {
+          "source": "\nBackup Path:\n    ",
+          "translation": "备份路径："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "set_backup_settings_path",
+      "attributes": {
+        "label": {
+          "source": "Set",
+          "translation": "设置"
+        }
+      }
+    },
+    {
+      "tag": "layout_stack",
+      "name": "ls_account_specific_label",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "lp_account_specific_label",
+          "children": [
+            {
+              "tag": "text",
+              "name": "account_specific_label",
+              "body": [
+                {
+                  "source": "\nYou are currently logged out. Be aware that your account specific settings can only be backed up and restored when you are logged in. However, settings that apply to all user accounts can be backed up without being logged in.\n    ",
+                  "translation": "您当前处于离线状态。请注意，账户专属设置只有在登录时才能备份和恢复；不过，适用于所有用户账户的设置可在未登录时备份。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_buttons",
+          "children": [
+            {
+              "tag": "text",
+              "name": "settings_restored_label",
+              "body": [
+                {
+                  "source": "\nSettings groups to be restored (backup will always save all):\n    ",
+                  "translation": "要恢复的设置组（备份始终会保存全部）："
+                }
+              ]
+            },
+            {
+              "tag": "layout_stack",
+              "name": "ls_list_view_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_restore_global_files",
+                  "children": [
+                    {
+                      "tag": "scroll_list",
+                      "name": "restore_global_files_list",
+                      "children": [
+                        {
+                          "tag": "column",
+                          "name": "restore_global_files_label",
+                          "attributes": {
+                            "label": {
+                              "source": "Global Files:",
+                              "translation": "全局文件："
+                            }
+                          }
+                        },
+                        {
+                          "tag": "column",
+                          "name": "value",
+                          "attributes": {
+                            "label": {
+                              "source": "Value",
+                              "translation": "值"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_restore_per_account_files",
+                  "children": [
+                    {
+                      "tag": "scroll_list",
+                      "name": "restore_per_account_files_list",
+                      "children": [
+                        {
+                          "tag": "column",
+                          "name": "restore_per_account_files_label",
+                          "attributes": {
+                            "label": {
+                              "source": "Per Account Files:",
+                              "translation": "各账户文件："
+                            }
+                          }
+                        },
+                        {
+                          "tag": "column",
+                          "name": "value",
+                          "attributes": {
+                            "label": {
+                              "source": "Value",
+                              "translation": "值"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_restore_folders",
+                  "children": [
+                    {
+                      "tag": "scroll_list",
+                      "name": "restore_global_folders_list",
+                      "children": [
+                        {
+                          "tag": "column",
+                          "name": "restore_global_folders_label",
+                          "attributes": {
+                            "label": {
+                              "source": "Folders:",
+                              "translation": "文件夹："
+                            }
+                          }
+                        },
+                        {
+                          "tag": "column",
+                          "name": "value",
+                          "attributes": {
+                            "label": {
+                              "source": "Value",
+                              "translation": "值"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "select_all_button",
+              "attributes": {
+                "label": {
+                  "source": "Select all",
+                  "translation": "全选"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "deselect_all_button",
+              "attributes": {
+                "label": {
+                  "source": "Deselect All",
+                  "translation": "取消全选"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "restore_global_settings_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Restore global settings",
+                  "translation": "恢复全局设置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "restore_per_account_settings_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Restore per account settings",
+                  "translation": "恢复各账户设置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "backup_settings",
+              "attributes": {
+                "label": {
+                  "source": "Backup Settings",
+                  "translation": "备份设置"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "restore_settings",
+              "attributes": {
+                "label": {
+                  "source": "Restore Settings",
+                  "translation": "恢复设置"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

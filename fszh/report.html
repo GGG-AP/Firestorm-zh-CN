@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>译文审阅 · Firestorm 简体中文</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f6f1;color:#19332e;font:15px/1.6 system-ui,"Microsoft Yahei",sans-serif;margin:0}
+main{max-width:1140px;margin:auto;padding:38px 4vw}header{border-top:4px solid #156557;padding:20px 0 14px}
+small,footer,#count{color:#566f68;font-size:13px}small{letter-spacing:1.3px}h1{margin:8px 0;font-size:30px}
+nav{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:0;background:#f6f6f1;padding:12px 0}
+input,button,select{border:1px solid #b6c8c1;border-radius:6px;background:white;font:inherit;padding:8px 12px;color:inherit}
+button{cursor:pointer}button:hover{background:#ebf4ef}button[aria-pressed=true]{background:#155f51;color:white}
+input{flex:1;min-width:16em}#list{margin:10px 0}details{border-bottom:1px solid #dbe4dc;background:#fff;padding:12px 16px}
+summary{cursor:pointer;overflow-wrap:anywhere}b{margin-right:14px}span{display:inline-block;padding:1px 8px;background:#eff5f0;margin:2px;color:#21554a;border-radius:4px}
+section{border-left:3px solid #d8e6df;padding:6px 12px;margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}code{display:block;color:#65746e;font-size:13px}footer{margin-top:16px}
+</style>
+<main>
+<header><small>FIRESTORM　 /　 简体中文</small><h1>译文审阅</h1>
+相同原文可以有不同含义。展开条目核对文件与控件，再决定是否改译。</header>
+<nav><input type="search" placeholder="搜索原文、译文、文件或控件" aria-label="搜索"><select aria-label="类型"><option>同文异译</option><option>保留原文</option><option>空缺</option><option>全部候选</option></select><button id="reset">清除</button></nav>
+<div id="count" aria-live="polite"></div><div id="list"></div>
+<button id="more">再看 40 组</button>
+<footer>离线快照 · 仅供审阅。改译请编辑 data/catalog 下对应的 JSON 文件。<br>
+<details><summary>术语在英文原文中的出现位置数</summary><div id="terms"></div></details></footer>
+</main>
+<script>
+const [rows,terms]=/*DATA*/;
+const el=s=>document.querySelector(s), search=el('input'), filter=el('select');
+const add=(p,type,text)=>{const n=document.createElement(type);n.textContent=text;p.append(n);return n};
+for(const [term,n] of Object.entries(terms))add(el('#terms'),'span',term+' · '+n);
+const searchIndex=rows.map(([s,,v,items])=>[s,...Object.keys(v),...items.map(r=>r.slice(1,4).join(' '))].join('\n').toLowerCase());
+let limit=40;
+function render(){
+ const query=search.value.trim().toLowerCase(), list=el('#list');
+ const selected=rows.filter((r,i)=>(filter.selectedIndex===3||r[1].includes(filter.value))&&searchIndex[i].includes(query));
+ list.replaceChildren();
+ el('#count').textContent=selected.length+' 组 · 已显示 '+Math.min(selected.length,limit)+' 组';
+ for(const [source,flags,variants,items] of selected.slice(0,limit)){
+   const d=add(list,'details',''), head=add(d,'summary','');
+   add(head,'b',source);
+   for(const [v,n] of Object.entries(variants))add(head,'span',(v||'空缺')+' × '+n);
+   d.addEventListener('toggle',()=>{
+     if(!d.open||d.childElementCount>1)return;
+     for(const [v,file,context,key,checked] of items){
+       const line=add(d,'section',v||'空缺');
+       add(line,'code',file+'.json · '+context+' · '+key+(checked?' · 已复核':''));
+     }
+   });
+ }
+ el('#more').hidden=selected.length<=limit;
+}
+search.oninput=filter.onchange=()=>{limit=40;render()};
+el('#reset').onclick=()=>{search.value='';filter.selectedIndex=0;search.oninput()};
+el('#more').onclick=()=>{limit+=40;render()};render();
+</script>
+</html>

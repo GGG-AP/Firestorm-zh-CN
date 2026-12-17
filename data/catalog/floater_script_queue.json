@@ -1,0 +1,146 @@
+{
+  "tag": "floater",
+  "name": "queue",
+  "attributes": {
+    "title": {
+      "source": "Reset Progress",
+      "translation": "重置进度"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Starting",
+      "body": [
+        {
+          "source": "\n        Starting [START] of [COUNT] items.\n    ",
+          "translation": "正在开始 [START]/[COUNT] 项。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Done",
+      "body": [
+        {
+          "source": "\n        Done.\n    ",
+          "translation": "完成。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Resetting",
+      "body": [
+        {
+          "source": "\n        Resetting\n    ",
+          "translation": "正在重置"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Running",
+      "body": [
+        {
+          "source": "\n        Running\n    ",
+          "translation": "运行中"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "NotRunning",
+      "body": [
+        {
+          "source": "\n        Not running\n    ",
+          "translation": "未运行"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Timeout",
+      "body": [
+        {
+          "source": "\n        Timeout: [OBJECT_NAME]\n    ",
+          "translation": "超时：[OBJECT_NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "LoadingObjInv",
+      "body": [
+        {
+          "source": "\n        Loading inventory for: [OBJECT_NAME]\n    ",
+          "translation": "正在加载物品栏：[OBJECT_NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Deleting",
+      "body": [
+        {
+          "source": "\n      Deleting\n    ",
+          "translation": "正在删除"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "SkippingPermissions",
+      "body": [
+        {
+          "source": "\n      Skipping: [OBJECT_NAME] (Permissions)\n    ",
+          "translation": "跳过：[OBJECT_NAME]（权限）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Compiling",
+      "body": [
+        {
+          "source": "\n      Compiling \"[OBJECT_NAME]\"...\n    ",
+          "translation": "正在编译“[OBJECT_NAME]”..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "CompileSuccess",
+      "body": [
+        {
+          "source": "\n      Compilation of \"[OBJECT_NAME]\" succeeded\n    ",
+          "translation": "“[OBJECT_NAME]”编译成功"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "CompileFailure",
+      "body": [
+        {
+          "source": "\n      Compilation of \"[OBJECT_NAME]\" failed:\n    ",
+          "translation": "“[OBJECT_NAME]”编译失败："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "close",
+      "attributes": {
+        "label": {
+          "source": "Close",
+          "translation": "关闭"
+        },
+        "label_selected": {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      }
+    }
+  ]
+}

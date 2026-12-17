@@ -1,0 +1,218 @@
+{
+  "tag": "panel",
+  "name": "panel_settings_water",
+  "attributes": {
+    "label": {
+      "source": "Water",
+      "translation": "水体"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "water_stack1",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "lp_top",
+          "children": [
+            {
+              "tag": "text",
+              "name": "water_fog_label",
+              "body": [
+                {
+                  "source": "\n                Water Fog:\n            ",
+                  "translation": "水体雾效："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "color_label",
+              "body": [
+                {
+                  "source": "\n                Color:\n            ",
+                  "translation": "颜色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "density_exponent_label",
+              "body": [
+                {
+                  "source": "\n                Density Exponent:\n            ",
+                  "translation": "密度指数："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "underwater_modifier_label",
+              "body": [
+                {
+                  "source": "\n                Underwater Modifier:",
+                  "translation": "水下修正："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FresnelScaleText",
+              "body": [
+                {
+                  "source": "\n                        Fresnel Scale:\n                    ",
+                  "translation": "菲涅尔缩放："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "FresnelOffsetText",
+              "body": [
+                {
+                  "source": "\n                        Fresnel Offset:\n                    ",
+                  "translation": "菲涅尔偏移："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "lp_bottom",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "water_stack2",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_left",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "normal_map_label",
+                      "body": [
+                        {
+                          "source": "\n                        Normal Map\n                    ",
+                          "translation": "法线贴图"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "large_wave_speed_label",
+                      "body": [
+                        {
+                          "source": "\n                        Large Wave Speed\n                    ",
+                          "translation": "大波浪速度"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "small_wave_speed_label",
+                      "body": [
+                        {
+                          "source": "\n                        Small Wave Speed\n                    ",
+                          "translation": "小波浪速度"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "reflection_wavelet_scale_label",
+                      "body": [
+                        {
+                          "source": "\n                        Reflection Wavelet Scale\n                    ",
+                          "translation": "反射小波缩放"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "slider",
+                      "name": "water_normal_scale_x",
+                      "attributes": {
+                        "label": {
+                          "source": "X:",
+                          "translation": "X："
+                        }
+                      }
+                    },
+                    {
+                      "tag": "slider",
+                      "name": "water_normal_scale_y",
+                      "attributes": {
+                        "label": {
+                          "source": "Y:",
+                          "translation": "Y："
+                        }
+                      }
+                    },
+                    {
+                      "tag": "slider",
+                      "name": "water_normal_scale_z",
+                      "attributes": {
+                        "label": {
+                          "source": "Z:",
+                          "translation": "Z："
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_right",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "refraction_and_blur_label",
+                      "body": [
+                        {
+                          "source": "\n                        Refraction And Blur:\n                    ",
+                          "translation": "折射和模糊："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "refraction_scale_above_label",
+                      "body": [
+                        {
+                          "source": "\n                        Refraction Scale (Above)\n                    ",
+                          "translation": "折射缩放（水面之上）"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "refraction_scale_below_label",
+                      "body": [
+                        {
+                          "source": "\n                        Refraction Scale (Below)\n                    ",
+                          "translation": "折射缩放（水面之下）"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "blur_multiplier_label",
+                      "body": [
+                        {
+                          "source": "\n                        Blur Multiplier\n                    ",
+                          "translation": "模糊倍数"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

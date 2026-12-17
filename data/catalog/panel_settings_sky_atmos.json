@@ -1,0 +1,224 @@
+{
+  "tag": "panel",
+  "name": "panel_settings_sky_atmos",
+  "attributes": {
+    "label": {
+      "source": "Atmosphere & Lighting",
+      "translation": "大气 & 照明"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "hdr_string",
+      "body": [
+        {
+          "source": "HDR Scale:",
+          "translation": "HDR 比例："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "brightness_string",
+      "body": [
+        {
+          "source": "Brightness:",
+          "translation": "亮度："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "hdr_tooltip",
+      "body": [
+        {
+          "source": "Intensity of lighting effects such as realistically bright skies and dynamic exposure. 1.0 is the default, 0 is off, values between 0 and 1 are mixing Ambient with HDR.",
+          "translation": "照明效果的强度，例如真实明亮的天空和动态曝光。1.0 为默认值，0 为关闭，0 到 1 之间的值为环境光与 HDR 的混合。"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "main_ls",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "top_lp",
+          "children": [
+            {
+              "tag": "text",
+              "name": "ambient_color_label",
+              "body": [
+                {
+                  "source": "\n                Ambient Color:\n            ",
+                  "translation": "环境光颜色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "blue_horizon_label",
+              "body": [
+                {
+                  "source": "\n                Blue Horizon:\n            ",
+                  "translation": "蓝色地平线："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "blue_density_label",
+              "body": [
+                {
+                  "source": "\n                Blue Density:\n            ",
+                  "translation": "蓝色浓度："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "bottom_lp",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "atmosphere1",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "left_lp",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "haze_horizon_label",
+                      "body": [
+                        {
+                          "source": "\n                        Haze Horizon:\n                    ",
+                          "translation": "地平线雾霾："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "haze_density_label",
+                      "body": [
+                        {
+                          "source": "\n                        Haze Density:\n                    ",
+                          "translation": "雾霾浓度："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "moisture_level_label",
+                      "body": [
+                        {
+                          "source": "\n                        Moisture Level:\n                    ",
+                          "translation": "湿度："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "droplet_radius_label",
+                      "body": [
+                        {
+                          "source": "\n                        Droplet Radius:\n                    ",
+                          "translation": "液滴半径："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "ice_level_label",
+                      "body": [
+                        {
+                          "source": "\n                        Ice Level:\n                    ",
+                          "translation": "冰层等级："
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "right_lp",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "density_multiplier_label",
+                      "body": [
+                        {
+                          "source": "\n                        Density Multiplier:\n                    ",
+                          "translation": "密度倍数："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "distance_multiplier_label",
+                      "body": [
+                        {
+                          "source": "\n                        Distance Multiplier:\n                    ",
+                          "translation": "距离倍数："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "maximum_altitude_label",
+                      "body": [
+                        {
+                          "source": "\n                        Maximum Altitude:\n                    ",
+                          "translation": "最大高度："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "probe_ambiance_label",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Irradiance control. When not zero, enables HDR lighting model.",
+                          "translation": "辐照度控制。非零时启用 HDR 照明模型。"
+                        }
+                      },
+                      "body": [
+                        {
+                          "source": "\n                    Reflection Probe Ambiance (HDR):\n                  ",
+                          "translation": "反射探针环境光（HDR）："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "slider",
+                      "name": "probe_ambiance",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Intensity of environment based indirect lighting. At zero HDR scale becomes Brightness",
+                          "translation": "基于环境的间接照明强度。设为 0 时，HDR 比例改为使用亮度值"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "scene_gamma_label",
+                      "body": [
+                        {
+                          "source": "\n                        Brightness:\n                    ",
+                          "translation": "亮度："
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

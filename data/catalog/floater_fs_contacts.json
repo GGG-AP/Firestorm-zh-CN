@@ -1,0 +1,48 @@
+{
+  "tag": "floater",
+  "name": "imcontacts",
+  "attributes": {
+    "title": {
+      "source": "Contacts",
+      "translation": "联系人"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "friends_and_groups",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "friends_panel",
+          "attributes": {
+            "label": {
+              "source": "Friends",
+              "translation": "好友"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "groups_panel",
+          "attributes": {
+            "label": {
+              "source": "Groups",
+              "translation": "群组"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "contact_sets_panel",
+          "attributes": {
+            "label": {
+              "source": "Contact Sets",
+              "translation": "联系人分组"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

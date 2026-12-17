@@ -1,0 +1,188 @@
+{
+  "tag": "panel",
+  "name": "panel_login",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "main_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "center_stage",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "ui_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "ui_container",
+                  "children": [
+                    {
+                      "tag": "combo_box",
+                      "name": "username_combo",
+                      "attributes": {
+                        "label": {
+                          "source": "Username",
+                          "translation": "用户名"
+                        },
+                        "tool_tip": {
+                          "source": "The username you chose when you registered, like bobsmith12 or Steller Sunshine",
+                          "translation": "注册时选择的用户名，例如 bobsmith12 或 Steller Sunshine"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "check_box",
+                      "name": "remember_name",
+                      "attributes": {
+                        "label": {
+                          "source": "Remember username",
+                          "translation": "记住用户名"
+                        },
+                        "tool_tip": {
+                          "source": "Already remembered user can be forgotten from Me > Preferences > Advanced > Remembered Usernames.",
+                          "translation": "已记住的用户可在“我 > 首选项 > 高级 > 已记住的用户名”中移除。"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "line_editor",
+                      "name": "password_edit",
+                      "attributes": {
+                        "label": {
+                          "source": "Password",
+                          "translation": "密码"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "check_box",
+                      "name": "remember_password",
+                      "attributes": {
+                        "label": {
+                          "source": "Remember password",
+                          "translation": "记住密码"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "location_text",
+                      "body": [
+                        {
+                          "source": "\n           Start here\n          ",
+                          "translation": "从这里开始"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_box",
+                      "name": "start_location_combo",
+                      "attributes": {
+                        "label": {
+                          "source": "My favorite places",
+                          "translation": "我收藏的地点"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "combo_box.item",
+                          "name": "MyLastLocation",
+                          "attributes": {
+                            "label": {
+                              "source": "My last location",
+                              "translation": "我上次所在的位置"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "MyHome",
+                          "attributes": {
+                            "label": {
+                              "source": "My home",
+                              "translation": "我的家"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_stack",
+                      "name": "login_stack",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "grid_panel",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "grid_text",
+                              "body": [
+                                {
+                                  "source": "\n               Grid\n              ",
+                                  "translation": "网格"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "combo_box",
+                              "name": "server_combo",
+                              "attributes": {
+                                "label": {
+                                  "source": "Select grid",
+                                  "translation": "选择网格"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "login_panel",
+                          "children": [
+                            {
+                              "tag": "button",
+                              "name": "connect_btn",
+                              "attributes": {
+                                "label": {
+                                  "source": "Log in",
+                                  "translation": "登录"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "text",
+                              "name": "forgot_password_text",
+                              "body": [
+                                {
+                                  "source": "\n               Need help logging in?\n              ",
+                                  "translation": "登录遇到问题？"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "sign_btn",
+                              "attributes": {
+                                "label": {
+                                  "source": "Create account",
+                                  "translation": "创建账户"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

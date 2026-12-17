@@ -1,0 +1,114 @@
+{
+  "tag": "floater",
+  "name": "preview notecard",
+  "attributes": {
+    "title": {
+      "source": "Notecard:",
+      "translation": "记事卡："
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "no_object",
+      "body": [
+        {
+          "source": "\n        Unable to find object containing this notecard.\n    ",
+          "translation": "找不到包含此记事卡的对象。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "not_allowed",
+      "body": [
+        {
+          "source": "\n        You do not have permission to view this notecard.\n    ",
+          "translation": "你没有权限查看此记事卡。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n        Notecard: [NAME]\n    ",
+          "translation": "记事卡：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "desc txt",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "name": "Notecard Editor",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Search",
+      "attributes": {
+        "tool_tip": {
+          "source": "Search & Replace",
+          "translation": "搜索 & 替换"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Edit",
+      "attributes": {
+        "label": {
+          "source": "Edit...",
+          "translation": "编辑..."
+        },
+        "label_selected": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Save",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        },
+        "label_selected": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        },
+        "label_selected": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    }
+  ]
+}

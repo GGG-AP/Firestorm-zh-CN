@@ -1,0 +1,228 @@
+{
+  "tag": "floater",
+  "name": "Image Preview",
+  "children": [
+    {
+      "tag": "text",
+      "name": "name_label",
+      "body": [
+        {
+          "source": "\n        Name:\n    ",
+          "translation": "名称："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "description_label",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "preview_label",
+      "body": [
+        {
+          "source": "\n        Preview image as:\n    ",
+          "translation": "预览图像为："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "clothing_type_combo",
+      "attributes": {
+        "label": {
+          "source": "Clothing Type",
+          "translation": "服装类型"
+        }
+      },
+      "children": [
+        {
+          "tag": "item",
+          "name": "Image",
+          "attributes": {
+            "label": {
+              "source": "Image",
+              "translation": "图像"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Hair",
+          "attributes": {
+            "label": {
+              "source": "Hair",
+              "translation": "头发"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "FemaleHead",
+          "attributes": {
+            "label": {
+              "source": "Female Head",
+              "translation": "女性头部"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "FemaleUpperBody",
+          "attributes": {
+            "label": {
+              "source": "Female Upper Body",
+              "translation": "女性上半身"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "FemaleLowerBody",
+          "attributes": {
+            "label": {
+              "source": "Female Lower Body",
+              "translation": "女性下半身"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "MaleHead",
+          "attributes": {
+            "label": {
+              "source": "Male Head",
+              "translation": "男性头部"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "MaleUpperBody",
+          "attributes": {
+            "label": {
+              "source": "Male Upper Body",
+              "translation": "男性上半身"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "MaleLowerBody",
+          "attributes": {
+            "label": {
+              "source": "Male Lower Body",
+              "translation": "男性下半身"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Skirt",
+          "attributes": {
+            "label": {
+              "source": "Skirt",
+              "translation": "裙子"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "SculptedPrim",
+          "attributes": {
+            "label": {
+              "source": "Sculpted Prim",
+              "translation": "造型图元"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "image_alpha_warning",
+      "children": [
+        {
+          "tag": "check_box",
+          "name": "strip_alpha_check",
+          "attributes": {
+            "label": {
+              "source": "Empty alpha channel will be removed",
+              "translation": "移除空白 Alpha 通道"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "bad_image_text",
+      "body": [
+        {
+          "source": "\n        Unable to read image.\n\nTry saving image as 24 bit Targa (.tga).\n    ",
+          "translation": "无法读取图像。\n\n请尝试将图像保存为 24 位 Targa（.tga）格式。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "uploaded_size_text",
+      "body": [
+        {
+          "source": "\nUploaded Size: [X_RES]x[Y_RES], [ALPHA]\n    ",
+          "translation": "上传大小：[X_RES]x[Y_RES]，[ALPHA]"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "lossless_check",
+      "attributes": {
+        "label": {
+          "source": "Use lossless compres.",
+          "translation": "使用无损压缩"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "temp_check",
+      "attributes": {
+        "label": {
+          "source": "Temporary (Free)",
+          "translation": "临时（免费）"
+        },
+        "tool_tip": {
+          "source": "Sets the asset to be temporary, meaning its free, but in return, only good for a short time before it ceases to exist.",
+          "translation": "将资源设为临时，这意味着免费，但代价是它只能存在很短时间，之后就会消失。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "Upload (L$[AMOUNT])",
+          "translation": "上传（L$[AMOUNT]）"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

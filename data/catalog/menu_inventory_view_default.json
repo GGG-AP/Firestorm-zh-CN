@@ -1,0 +1,106 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_view_default",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by Name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_recent",
+      "attributes": {
+        "label": {
+          "source": "Sort by Most Recent",
+          "translation": "按最近时间排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_folders_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort Folders Always by Name",
+          "translation": "文件夹始终按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_system_folders_to_top",
+      "attributes": {
+        "label": {
+          "source": "Sort System Folders to Top",
+          "translation": "系统文件夹置顶"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "list_view",
+      "attributes": {
+        "label": {
+          "source": "List view",
+          "translation": "列表视图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "gallery_view",
+      "attributes": {
+        "label": {
+          "source": "Gallery view",
+          "translation": "画廊视图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "combination_view",
+      "attributes": {
+        "label": {
+          "source": "Combination view",
+          "translation": "组合视图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "recent_tab",
+      "attributes": {
+        "label": {
+          "source": "Recent tab",
+          "translation": "最近标签页"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "worn_tab",
+      "attributes": {
+        "label": {
+          "source": "Worn tab",
+          "translation": "已穿戴标签页"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "favorites_tab",
+      "attributes": {
+        "label": {
+          "source": "Favorites tab",
+          "translation": "收藏夹标签页"
+        }
+      }
+    }
+  ]
+}

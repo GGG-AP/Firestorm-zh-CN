@@ -1,0 +1,52 @@
+{
+  "tag": "panel",
+  "name": "contact_sets_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "contact_sets_buttons_panel",
+      "children": [
+        {
+          "tag": "menu_button",
+          "name": "contact_sets_gear_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Actions on selected person or group",
+              "translation": "对所选人员或群组的操作"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "contact_sets_plus_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Add a group or resident",
+              "translation": "添加群组或居民"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "contact_sets_remove_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Remove a group or resident",
+              "translation": "移除群组或居民"
+            }
+          }
+        },
+        {
+          "tag": "filter_editor",
+          "name": "contact_sets_filter_input",
+          "attributes": {
+            "label": {
+              "source": "Filter People",
+              "translation": "筛选人员"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

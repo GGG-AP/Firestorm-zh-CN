@@ -1,0 +1,2552 @@
+{
+  "tag": "floater",
+  "name": "Model Preview",
+  "attributes": {
+    "title": {
+      "source": "Upload Model",
+      "translation": "上传模型"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "status_parse_error",
+      "body": [
+        {
+          "source": "Error: Model parsing issue - see log for details.",
+          "translation": "错误：模型解析出现问题，请查看日志了解详情。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_bind_shape_orientation",
+      "body": [
+        {
+          "source": "Warning: bind shape matrix is not in standard X-forward orientation.",
+          "translation": "警告：绑定形状矩阵未处于标准的 X 轴向前方位。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_material_mismatch",
+      "body": [
+        {
+          "source": "Error: Material of model is not a subset of reference model.",
+          "translation": "错误：模型的材质不是参考模型的子集。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_lod_model_mismatch",
+      "body": [
+        {
+          "source": "Error: LOD Model has no parent.",
+          "translation": "错误：LOD 模型没有父模型。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_reading_file",
+      "body": [
+        {
+          "source": "Loading...",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_generating_meshes",
+      "body": [
+        {
+          "source": "Generating Meshes...",
+          "translation": "正在生成网格..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "status_vertex_number_overflow",
+      "body": [
+        {
+          "source": "Error: Vertex number is more than 65535, aborted!",
+          "translation": "错误：顶点数超过 65535，已中止！"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "bad_element",
+      "body": [
+        {
+          "source": "Error: element is invalid",
+          "translation": "错误：元素无效"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "high",
+      "body": [
+        {
+          "source": "High",
+          "translation": "高"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "medium",
+      "body": [
+        {
+          "source": "Medium",
+          "translation": "中"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "low",
+      "body": [
+        {
+          "source": "Low",
+          "translation": "低"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "lowest",
+      "body": [
+        {
+          "source": "Lowest",
+          "translation": "最低"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "mesh_status_good",
+      "body": [
+        {
+          "source": "Ship it!",
+          "translation": "可以直接发布！"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "mesh_status_na",
+      "body": [
+        {
+          "source": "N/A",
+          "translation": "不适用"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "mesh_status_none",
+      "body": [
+        {
+          "source": "None",
+          "translation": "无"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "mesh_status_submesh_mismatch",
+      "body": [
+        {
+          "source": "Levels of detail have a different number of textureable faces.",
+          "translation": "各级别细节的可贴图面数不一致。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "mesh_status_mesh_mismatch",
+      "body": [
+        {
+          "source": "Levels of detail have a different number of mesh instances.",
+          "translation": "各级别细节的网格实例数不一致。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "mesh_status_too_many_vertices",
+      "body": [
+        {
+          "source": "Level of detail has too many vertices.",
+          "translation": "该级别细节的顶点数过多。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "mesh_status_missing_lod",
+      "body": [
+        {
+          "source": "Missing required level of detail.",
+          "translation": "缺少所需的级别细节。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "mesh_status_invalid_material_list",
+      "body": [
+        {
+          "source": "LOD materials are not a subset of reference model.",
+          "translation": "LOD 材质不是参考模型的子集。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "phys_status_vertex_limit_exceeded",
+      "body": [
+        {
+          "source": "Some physical hulls exceed the vertex limit (256); try an alternative 'Analyze Method'.",
+          "translation": "部分物理凸包超过顶点数限制（256）；请尝试其他“分析方法”。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "phys_status_hull_limit_exceeded",
+      "body": [
+        {
+          "source": "Some models exceed the hull limit (256); try 'simplify'.",
+          "translation": "部分模型超过凸包数量限制（256）；请尝试“简化”。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "phys_status_degenerate_triangles",
+      "body": [
+        {
+          "source": "The physics mesh is too dense or contains degenerate triangles. Use Analyze/Simplify to resolve.",
+          "translation": "物理网格过于密集或包含退化三角形。请使用“分析/简化”解决。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "phys_status_too_thin",
+      "body": [
+        {
+          "source": "One or more dimensions is less than 0.5m, only hull-based (analyzed) physics shapes will work correctly.",
+          "translation": "一个或多个维度小于 0.5 米，只有基于凸包（已分析）的物理形状才能正常工作。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "phys_status_unknown_error",
+      "body": [
+        {
+          "source": "An unrecognized error was detected.",
+          "translation": "检测到无法识别的错误。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "layer_all",
+      "body": [
+        {
+          "source": "All",
+          "translation": "全部"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "decomposing",
+      "body": [
+        {
+          "source": "Analyzing...",
+          "translation": "正在分析…"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "simplifying",
+      "body": [
+        {
+          "source": "Simplifying...",
+          "translation": "正在简化…"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "tbd",
+      "body": [
+        {
+          "source": "TBD",
+          "translation": "待定"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ModelTextureScaling",
+      "body": [
+        {
+          "source": "One or more textures in this model were scaled to be within the allowed limits.",
+          "translation": "此模型中的一个或多个纹理已被缩放至允许范围内。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "TooManyJoint",
+      "body": [
+        {
+          "source": "Skinning disabled due to too many joints: [JOINTS], maximum: [MAX]",
+          "translation": "关节过多，已禁用蒙皮：[JOINTS]，上限：[MAX]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "UnrecognizedJoint",
+      "body": [
+        {
+          "source": "Rigged to unrecognized joint name [NAME]",
+          "translation": "绑定到了无法识别的关节名 [NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "UnknownJoints",
+      "body": [
+        {
+          "source": "Skinning disabled due to [COUNT] unknown joints",
+          "translation": "由于存在 [COUNT] 个未知关节，已禁用蒙皮"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ModelLoaded",
+      "body": [
+        {
+          "source": "Model [MODEL_NAME] loaded",
+          "translation": "模型 [MODEL_NAME] 已加载"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "InvBindCountMismatch",
+      "body": [
+        {
+          "source": "Bind matrices count mismatch joints count",
+          "translation": "绑定矩阵数量与关节数量不匹配"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "IncompleteTC",
+      "body": [
+        {
+          "source": "Texture coordinates data is not complete.",
+          "translation": "纹理坐标数据不完整。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "PositionNaN",
+      "body": [
+        {
+          "source": "Found NaN while loading position data from DAE-Model, invalid model.",
+          "translation": "从 DAE 模型加载位置数据时遇到 NaN，模型无效。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "NormalsNaN",
+      "body": [
+        {
+          "source": "Found NaN while loading normals from DAE-Model, invalid model.",
+          "translation": "从 DAE 模型加载法线时遇到 NaN，模型无效。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "NegativeScaleTrans",
+      "body": [
+        {
+          "source": "Negative scale detected, unsupported transform. domInstance_geometry: [LABEL]",
+          "translation": "检测到负缩放，不支持的变换。domInstance_geometry：[LABEL]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "NegativeScaleNormTrans",
+      "body": [
+        {
+          "source": "Negative scale detected, unsupported post-normalization transform. domInstance_geometry: [LABEL]",
+          "translation": "检测到负缩放，不支持的法线归一化后变换。domInstance_geometry：[LABEL]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "CantResolveGeometryUrl",
+      "body": [
+        {
+          "source": "Unable to resolve geometry URL.",
+          "translation": "无法解析几何体 URL。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorBadElement",
+      "body": [
+        {
+          "source": "Bad element",
+          "translation": "元素无效"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorCantParseScene",
+      "body": [
+        {
+          "source": "Scene could not be parsed",
+          "translation": "无法解析场景"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorCorrupt",
+      "body": [
+        {
+          "source": "Error with dae - traditionally indicates a corrupt file.",
+          "translation": "DAE 出错，通常表示文件已损坏。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorNoController",
+      "body": [
+        {
+          "source": "Could not verify controller",
+          "translation": "无法验证控制器"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorNoDoc",
+      "body": [
+        {
+          "source": "Can't find internal doc",
+          "translation": "找不到内部文档"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorNoRoot",
+      "body": [
+        {
+          "source": "Document has no root",
+          "translation": "文档没有根元素"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorNoScene",
+      "body": [
+        {
+          "source": "Document has no visual_scene",
+          "translation": "文档没有 visual_scene"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorPositionInvalidModel",
+      "body": [
+        {
+          "source": "Unable to process mesh without position data. Invalid model.",
+          "translation": "无法处理没有位置数据的网格，模型无效。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "UnknownException",
+      "body": [
+        {
+          "source": "Importer crashed while processing [FILENAME], if you encounter this and file is valid, please report the issue to Second Life Support. Exception: [EXCEPTION].",
+          "translation": "导入器在处理 [FILENAME] 时崩溃。如果遇到此问题且文件有效，请将问题报告给 Second Life 支持。异常：[EXCEPTION]。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorEmptyInvBindInvalidModel",
+      "body": [
+        {
+          "source": "Unable to process rigged mesh without InvBind data. Invalid model.",
+          "translation": "无法处理没有 InvBind 数据的绑定网格，模型无效。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "NoScenesFound",
+      "body": [
+        {
+          "source": "No scenes defined in GLTF file",
+          "translation": "GLTF 文件中未定义任何场景"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "InvalidMeshReference",
+      "body": [
+        {
+          "source": "Node [NODE_NAME] references invalid mesh [MESH_INDEX] (total meshes: [TOTAL_MESHES])",
+          "translation": "节点 [NODE_NAME] 引用了无效网格 [MESH_INDEX]（网格总数：[TOTAL_MESHES]）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "InvalidGeometryNonTriangulated",
+      "body": [
+        {
+          "source": "Mesh [MESH_NAME] primitive [PRIMITIVE_INDEX]: Invalid geometry with [INDEX_COUNT] indices (must be triangulated)",
+          "translation": "网格 [MESH_NAME] 图元 [PRIMITIVE_INDEX]：几何体无效，索引数为 [INDEX_COUNT]（必须为三角形）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "EmptyVertexArray",
+      "body": [
+        {
+          "source": "Mesh [MESH_NAME] primitive [PRIMITIVE_INDEX]: Empty vertex array",
+          "translation": "网格 [MESH_NAME] 图元 [PRIMITIVE_INDEX]：顶点数组为空"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ErrorIndexLimit",
+      "body": [
+        {
+          "source": "Unable to process mesh [MESH_NAME] due to 65,534 vertex limit. Vertex count: [VERTEX_COUNT]",
+          "translation": "由于超过 65,534 个顶点的限制，无法处理网格 [MESH_NAME]。顶点数：[VERTEX_COUNT]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "TextureFound",
+      "body": [
+        {
+          "source": "Found texture: [TEXTURE_NAME] for material: [MATERIAL_NAME]",
+          "translation": "找到纹理：[TEXTURE_NAME]，用于材质：[MATERIAL_NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "IgnoredExtension",
+      "body": [
+        {
+          "source": "Model uses unsupported extension: [EXT], related material properties are ignored",
+          "translation": "模型使用了不支持的扩展：[EXT]，相关材质属性已被忽略"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "UnsupportedExtension",
+      "body": [
+        {
+          "source": "Unable to load model, unsupported extension: [EXT]",
+          "translation": "无法加载模型，不支持的扩展：[EXT]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "FailedToCreateTempFile",
+      "body": [
+        {
+          "source": "Failed to create temporary file for embedded [TEXTURE_TYPE] texture [TEXTURE_INDEX]: [TEMP_FILE]",
+          "translation": "无法为内嵌的 [TEXTURE_TYPE] 纹理 [TEXTURE_INDEX] 创建临时文件：[TEMP_FILE]"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "SkinJointsOverLimit",
+      "body": [
+        {
+          "source": "Skin [SKIN_INDEX] defines [JOINT_COUNT] compatible joints, maximum is: [MAX]. Unused joints will be stripped on per model basis.",
+          "translation": "蒙皮 [SKIN_INDEX] 定义了 [JOINT_COUNT] 个兼容关节，上限为：[MAX]。未使用的关节将按模型剔除。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "SkinUsupportedJoints",
+      "body": [
+        {
+          "source": "Skin [SKIN_INDEX] defines [JOINT_COUNT] joints, but only [LEGAL_COUNT] were recognized and are compatible",
+          "translation": "蒙皮 [SKIN_INDEX] 定义了 [JOINT_COUNT] 个关节，但仅识别出 [LEGAL_COUNT] 个兼容关节"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "SkinUnusedJoints",
+      "body": [
+        {
+          "source": "Skin [SKIN_INDEX] defines [JOINT_COUNT] compatible joints, of them only [USED_COUNT] were used",
+          "translation": "蒙皮 [SKIN_INDEX] 定义了 [JOINT_COUNT] 个兼容关节，其中仅使用了 [USED_COUNT] 个"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ModelTooManyJoints",
+      "body": [
+        {
+          "source": "Model [MODEL_NAME] uses [JOINT_COUNT], maximum: [MAX], upload might fail",
+          "translation": "模型 [MODEL_NAME] 使用了 [JOINT_COUNT] 个关节，上限：[MAX]，上传可能失败"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ModelSplitPrimitive",
+      "body": [
+        {
+          "source": "Too many vertices in primitive [MODEL_NAME], it was split into [FACE_COUNT] faces",
+          "translation": "图元 [MODEL_NAME] 的顶点过多，已拆分为 [FACE_COUNT] 个面"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ModelTooManySubmodels",
+      "body": [
+        {
+          "source": "Model [MODEL_NAME] contains [SUBMODEL_COUNT] generated mesh parts, parts were trimmed to [SUBMODEL_LIMIT]",
+          "translation": "模型 [MODEL_NAME] 包含 [SUBMODEL_COUNT] 个生成的网格部件，已裁剪至 [SUBMODEL_LIMIT] 个"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorMissingBuffer",
+      "body": [
+        {
+          "source": "Buffer is either missing or empty [BUFFER_NAME].",
+          "translation": "缓冲区缺失或为空：[BUFFER_NAME]。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorMissingBufferBin",
+      "body": [
+        {
+          "source": "Buffer is either missing or empty. Check presence of [BUFFER_URI] file.",
+          "translation": "缓冲区缺失或为空。请检查 [BUFFER_URI] 文件是否存在。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "ParsingErrorException",
+      "body": [
+        {
+          "source": "Parser failed to process [FILENAME], file might be corrupt, incomplete or protected from reading. Exception: [EXCEPTION].",
+          "translation": "解析器处理 [FILENAME] 失败，文件可能已损坏、不完整或受保护无法读取。异常：[EXCEPTION]。"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "left_panel",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "model_name_representation_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "name_label",
+              "body": [
+                {
+                  "source": "\n          Model name:\n        ",
+                  "translation": "模型名称："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "tab_container",
+          "name": "import_tab",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "lod_panel",
+              "attributes": {
+                "label": {
+                  "source": "Level of Detail",
+                  "translation": "细节层次"
+                },
+                "title": {
+                  "source": "Level of Detail",
+                  "translation": "细节层次"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box",
+                  "name": "lod_source_high",
+                  "children": [
+                    {
+                      "tag": "item",
+                      "name": "Load from file",
+                      "attributes": {
+                        "label": {
+                          "source": "Load from file",
+                          "translation": "从文件加载"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOpt Auto",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Auto",
+                          "translation": "自动生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOptCombine",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Precise",
+                          "translation": "精确生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOptSloppy",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Sloppy",
+                          "translation": "粗略生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Generate",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Reliable",
+                          "translation": "可靠生成"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "lod_browse_high",
+                  "attributes": {
+                    "label": {
+                      "source": "Browse...",
+                      "translation": "浏览…"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "lod_mode_high",
+                  "children": [
+                    {
+                      "tag": "item",
+                      "name": "Triangle Limit",
+                      "attributes": {
+                        "label": {
+                          "source": "Triangle Limit",
+                          "translation": "三角形限制"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Error Threshold",
+                      "attributes": {
+                        "label": {
+                          "source": "Error Threshold",
+                          "translation": "错误阈值"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "lod_source_medium",
+                  "children": [
+                    {
+                      "tag": "item",
+                      "name": "Load from file",
+                      "attributes": {
+                        "label": {
+                          "source": "Load from file",
+                          "translation": "从文件加载"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOpt Auto",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Auto",
+                          "translation": "自动生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOptCombine",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Precise",
+                          "translation": "精确生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOptSloppy",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Sloppy",
+                          "translation": "粗略生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Generate",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Reliable",
+                          "translation": "可靠生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Use LoD above",
+                      "attributes": {
+                        "label": {
+                          "source": "Use LoD above",
+                          "translation": "超过此距离使用细节层次"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "lod_browse_medium",
+                  "attributes": {
+                    "label": {
+                      "source": "Browse...",
+                      "translation": "浏览…"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "lod_mode_medium",
+                  "children": [
+                    {
+                      "tag": "item",
+                      "name": "Triangle Limit",
+                      "attributes": {
+                        "label": {
+                          "source": "Triangle Limit",
+                          "translation": "三角形限制"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Error Threshold",
+                      "attributes": {
+                        "label": {
+                          "source": "Error Threshold",
+                          "translation": "错误阈值"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "lod_source_low",
+                  "children": [
+                    {
+                      "tag": "item",
+                      "name": "Load from file",
+                      "attributes": {
+                        "label": {
+                          "source": "Load from file",
+                          "translation": "从文件加载"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOpt Auto",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Auto",
+                          "translation": "自动生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOptCombine",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Precise",
+                          "translation": "精确生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOptSloppy",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Sloppy",
+                          "translation": "粗略生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Generate",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Reliable",
+                          "translation": "可靠生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Use LoD above",
+                      "attributes": {
+                        "label": {
+                          "source": "Use LoD above",
+                          "translation": "超过此距离使用细节层次"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "lod_browse_low",
+                  "attributes": {
+                    "label": {
+                      "source": "Browse...",
+                      "translation": "浏览…"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "lod_mode_low",
+                  "children": [
+                    {
+                      "tag": "item",
+                      "name": "Triangle Limit",
+                      "attributes": {
+                        "label": {
+                          "source": "Triangle Limit",
+                          "translation": "三角形限制"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Error Threshold",
+                      "attributes": {
+                        "label": {
+                          "source": "Error Threshold",
+                          "translation": "错误阈值"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "lod_source_lowest",
+                  "children": [
+                    {
+                      "tag": "item",
+                      "name": "Load from file",
+                      "attributes": {
+                        "label": {
+                          "source": "Load from file",
+                          "translation": "从文件加载"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOpt Auto",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Auto",
+                          "translation": "自动生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOptCombine",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Precise",
+                          "translation": "精确生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "MeshOptSloppy",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Sloppy",
+                          "translation": "粗略生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Generate",
+                      "attributes": {
+                        "label": {
+                          "source": "Generate Reliable",
+                          "translation": "可靠生成"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Use LoD above",
+                      "attributes": {
+                        "label": {
+                          "source": "Use LoD above",
+                          "translation": "超过此距离使用细节层次"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "lod_browse_lowest",
+                  "attributes": {
+                    "label": {
+                      "source": "Browse...",
+                      "translation": "浏览…"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "lod_mode_lowest",
+                  "children": [
+                    {
+                      "tag": "item",
+                      "name": "Triangle Limit",
+                      "attributes": {
+                        "label": {
+                          "source": "Triangle Limit",
+                          "translation": "三角形限制"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "item",
+                      "name": "Error Threshold",
+                      "attributes": {
+                        "label": {
+                          "source": "Error Threshold",
+                          "translation": "错误阈值"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "gen_normals",
+                  "attributes": {
+                    "label": {
+                      "source": "Generate Normals",
+                      "translation": "生成法线"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "physics_panel",
+              "attributes": {
+                "label": {
+                  "source": "Physics",
+                  "translation": "物理"
+                }
+              },
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "physics geometry",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "first_step_name",
+                      "body": [
+                        {
+                          "source": "\n                      Step 1: Pick a physics model\n                    ",
+                          "translation": "步骤 1：选择物理模型"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_box",
+                      "name": "physics_lod_combo",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "LOD to use for physics shape",
+                          "translation": "物理形状使用的细节层次"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "combo_item",
+                          "name": "choose_one",
+                          "body": [
+                            {
+                              "source": "     Choose one...   ",
+                              "translation": "请选择…"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "physics_high",
+                          "body": [
+                            {
+                              "source": "   High   ",
+                              "translation": "高"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "physics_medium",
+                          "body": [
+                            {
+                              "source": " Medium ",
+                              "translation": "中"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "physics_low",
+                          "body": [
+                            {
+                              "source": "    Low    ",
+                              "translation": "低"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "physics_lowest",
+                          "body": [
+                            {
+                              "source": " Lowest ",
+                              "translation": "最低"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "physics_cube",
+                          "body": [
+                            {
+                              "source": " Cube ",
+                              "translation": "立方体"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "physics_hex",
+                          "body": [
+                            {
+                              "source": " Hexagon ",
+                              "translation": "六边形"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "physics_ud",
+                          "body": [
+                            {
+                              "source": " User Defined ",
+                              "translation": "用户定义"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "physics_bounding_box",
+                          "body": [
+                            {
+                              "source": " Bounding Box ",
+                              "translation": "边界框"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "load_from_file",
+                          "body": [
+                            {
+                              "source": " From file   ",
+                              "translation": "从文件"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "name": "physics_browse",
+                      "attributes": {
+                        "label": {
+                          "source": "Browse...",
+                          "translation": "浏览…"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "physics analysis havok",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "method_label",
+                      "body": [
+                        {
+                          "source": "\n                      Step 2: Convert to hulls (optional)\n                    ",
+                          "translation": "步骤 2：转换为凸包（可选）"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "analysis_method_label",
+                      "body": [
+                        {
+                          "source": "\n                      Method:\n                    ",
+                          "translation": "方法："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "quality_label",
+                      "body": [
+                        {
+                          "source": "\n                      Quality:\n                    ",
+                          "translation": "质量："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "smooth_method_label",
+                      "body": [
+                        {
+                          "source": "\n                      Smooth:\n                    ",
+                          "translation": "平滑："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "check_box",
+                      "name": "Close Holes (Slow)",
+                      "attributes": {
+                        "label": {
+                          "source": "Close Holes",
+                          "translation": "封闭孔洞"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "Decompose",
+                      "attributes": {
+                        "label": {
+                          "source": "Analyze",
+                          "translation": "分析"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "decompose_cancel",
+                      "attributes": {
+                        "label": {
+                          "source": "Cancel",
+                          "translation": "取消"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "physics analysis vhacd",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "method_label",
+                      "body": [
+                        {
+                          "source": "\n                      Step 2: Convert to hulls (optional)\n                    ",
+                          "translation": "步骤 2：转换为凸包（可选）"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "fill_mode_label",
+                      "body": [
+                        {
+                          "source": "\n                      Fill Mode:\n                    ",
+                          "translation": "填充模式："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "resolution_label",
+                      "body": [
+                        {
+                          "source": "\n                      Resolution:\n                    ",
+                          "translation": "分辨率："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "hulls_per_mesh_label",
+                      "body": [
+                        {
+                          "source": "\n                      Hulls per Mesh:\n                    ",
+                          "translation": "每个网格的凸包数："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "vertices_per_hull_label",
+                      "body": [
+                        {
+                          "source": "\n                      Vertices per hull:\n                    ",
+                          "translation": "每个凸包的顶点数："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "tolerance_label",
+                      "body": [
+                        {
+                          "source": "\n                      Error tolerance:\n                    ",
+                          "translation": "误差容限："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "name": "Analyze",
+                      "attributes": {
+                        "label": {
+                          "source": "Analyze",
+                          "translation": "分析"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "analyze_cancel",
+                      "attributes": {
+                        "label": {
+                          "source": "Cancel",
+                          "translation": "取消"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "physics simplification",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "second_step_label",
+                      "body": [
+                        {
+                          "source": "\n                      Step 3: Simplify\n                    ",
+                          "translation": "步骤 3：简化"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "simp_method_header",
+                      "body": [
+                        {
+                          "source": "\n                      Method:\n                    ",
+                          "translation": "方法："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "pass_method_header",
+                      "body": [
+                        {
+                          "source": "\n                      Passes:\n                    ",
+                          "translation": "遍历次数："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "Detail Scale label",
+                      "body": [
+                        {
+                          "source": "\n                      Detail scale:\n                    ",
+                          "translation": "细节缩放："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "Retain%_label",
+                      "body": [
+                        {
+                          "source": "\n                      Retain:\n                    ",
+                          "translation": "保留："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "name": "Simplify",
+                      "attributes": {
+                        "label": {
+                          "source": "Simplify",
+                          "translation": "简化"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "simplify_cancel",
+                      "attributes": {
+                        "label": {
+                          "source": "Cancel",
+                          "translation": "取消"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "physics info",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "results_text",
+                      "body": [
+                        {
+                          "source": "\n                      Results:\n                    ",
+                          "translation": "结果："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "physics_triangles",
+                      "body": [
+                        {
+                          "source": "\n                      Triangles: [TRIANGLES],\n                    ",
+                          "translation": "三角形：[TRIANGLES]，"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "physics_points",
+                      "body": [
+                        {
+                          "source": "\n                      Vertices: [POINTS],\n                    ",
+                          "translation": "顶点：[POINTS]，"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "physics_hulls",
+                      "body": [
+                        {
+                          "source": "\n                      Hulls: [HULLS]\n                    ",
+                          "translation": "凸包：[HULLS]"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "modifiers_panel",
+              "attributes": {
+                "label": {
+                  "source": "Upload options",
+                  "translation": "上传选项"
+                }
+              },
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "scale_label",
+                  "body": [
+                    {
+                      "source": "\n             Scale (1=no scaling):\n           ",
+                      "translation": "缩放（1=不缩放）："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "dimensions_label",
+                  "body": [
+                    {
+                      "source": "\n             Dimensions:\n           ",
+                      "translation": "尺寸："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "import_dimensions",
+                  "body": [
+                    {
+                      "source": "\n             [X] X [Y] X [Z]\n           ",
+                      "translation": "[X] X [Y] X [Z]"
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "upload_textures",
+                  "attributes": {
+                    "label": {
+                      "source": "Include textures",
+                      "translation": "包含纹理"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "rigging_panel",
+              "attributes": {
+                "label": {
+                  "source": "Overrides",
+                  "translation": "覆盖"
+                },
+                "title": {
+                  "source": "Rigging",
+                  "translation": "绑定"
+                }
+              },
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "upload_skin",
+                  "attributes": {
+                    "label": {
+                      "source": "Include skin weight",
+                      "translation": "包含蒙皮权重"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "upload_joints",
+                  "attributes": {
+                    "label": {
+                      "source": "Include joint positions",
+                      "translation": "包含关节位置"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "lock_scale_if_joint_position",
+                  "attributes": {
+                    "label": {
+                      "source": "Lock scale if joint position defined",
+                      "translation": "如果定义了关节位置，则锁定缩放"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "pelvis_offset_label",
+                  "body": [
+                    {
+                      "source": "\n          Z offset (raise or lower avatar):\n        ",
+                      "translation": "Z 偏移（升高或降低角色）："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "skin_too_many_joints",
+                  "body": [
+                    {
+                      "source": "\n          Too many skinned joints\n        ",
+                      "translation": "蒙皮关节过多"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "skin_unknown_joint",
+                  "body": [
+                    {
+                      "source": "\n          Model has an unknown joint(s)\n        ",
+                      "translation": "模型包含未知关节"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "joints_descr",
+                  "body": [
+                    {
+                      "source": "\n          Joints:\n        ",
+                      "translation": "关节："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "conflicts_description",
+                  "body": [
+                    {
+                      "source": "\n          [CONFLICTS] conflicts in [JOINTS_COUNT] joints\n        ",
+                      "translation": "[CONFLICTS] 个关节冲突，共 [JOINTS_COUNT] 个关节"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "pos_overrides_descr",
+                  "body": [
+                    {
+                      "source": "\n          Position overrides for joint '[JOINT]':\n        ",
+                      "translation": "关节“[JOINT]”的位置覆盖："
+                    }
+                  ]
+                },
+                {
+                  "tag": "scroll_list",
+                  "name": "pos_overrides_list",
+                  "children": [
+                    {
+                      "tag": "scroll_list.columns",
+                      "name": "model_name",
+                      "attributes": {
+                        "label": {
+                          "source": "Model",
+                          "translation": "模型"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "scroll_list.columns",
+                      "name": "axis_x",
+                      "attributes": {
+                        "label": {
+                          "source": "X",
+                          "translation": "X"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "scroll_list.columns",
+                      "name": "axis_y",
+                      "attributes": {
+                        "label": {
+                          "source": "Y",
+                          "translation": "Y"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "scroll_list.columns",
+                      "name": "axis_z",
+                      "attributes": {
+                        "label": {
+                          "source": "Z",
+                          "translation": "Z"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "logs_panel",
+              "attributes": {
+                "label": {
+                  "source": "Log",
+                  "translation": "日志"
+                }
+              },
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "verbose_logging",
+                  "attributes": {
+                    "label": {
+                      "source": "Show detailed logging",
+                      "translation": "显示详细日志"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "mesh_preview_settings_panel",
+              "attributes": {
+                "label": {
+                  "source": "Preview Settings",
+                  "translation": "预览设置"
+                }
+              },
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "mesh_upload_behaviour_label",
+                  "body": [
+                    {
+                      "source": "\n         Model Upload Behaviour Settings:\n       ",
+                      "translation": "模型上传行为设置："
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "mesh_preview_auto_weights",
+                  "attributes": {
+                    "label": {
+                      "source": "Auto-enable weights",
+                      "translation": "自动启用权重"
+                    },
+                    "tool_tip": {
+                      "source": "Automatically set weights enabled for meshes with rigging info",
+                      "translation": "自动为包含绑定信息的网格启用权重"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "mesh_preview_auto_show_weights",
+                  "attributes": {
+                    "label": {
+                      "source": "Auto-preview weights",
+                      "translation": "自动预览权重"
+                    },
+                    "tool_tip": {
+                      "source": "Automatically show weights in preview for meshes with rigging info",
+                      "translation": "自动在预览中显示包含绑定信息的网格的权重"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "mesh_upload_default_to_reliable",
+                  "attributes": {
+                    "label": {
+                      "source": "Default to 'Reliable' LODs",
+                      "translation": "默认使用“可靠”LOD"
+                    },
+                    "tool_tip": {
+                      "source": "Use the 'Reliable' method (GLOD) by default",
+                      "translation": "默认使用“可靠”方法（GLOD）"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "lod_suffix_label",
+                  "body": [
+                    {
+                      "source": "\n           LOD Suffixes:\n         ",
+                      "translation": "LOD 后缀："
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "lod_suffix_combo",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Pick a preset or set your own",
+                      "translation": "选择预设或自行设置"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "combo_item",
+                      "name": "choose_one",
+                      "body": [
+                        {
+                          "source": "Choose a standard or manually edit...",
+                          "translation": "选择标准或手动编辑..."
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_item",
+                      "name": "suff_sl",
+                      "body": [
+                        {
+                          "source": "SL Standard (Lowest=LOD0)",
+                          "translation": "SL 标准（最低=LOD0）"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_item",
+                      "name": "suff_unity",
+                      "body": [
+                        {
+                          "source": "Games Engine Standard (Lowest=LOD3)",
+                          "translation": "游戏引擎标准（最低=LOD3）"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_item",
+                      "name": "suff_descriptive",
+                      "body": [
+                        {
+                          "source": "Words (high,med...)",
+                          "translation": "文字说明（高、中...）"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "suf_lowest_lab",
+                  "body": [
+                    {
+                      "source": "\n          Lowest:\n        ",
+                      "translation": "最低："
+                    }
+                  ]
+                },
+                {
+                  "tag": "line_editor",
+                  "name": "suf_lowest",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "The Suffix used to identify the Lowest LOD file on disk and models within a file.",
+                      "translation": "用于标识磁盘上的最低 LOD 文件及文件内模型的后缀。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "suf_low_lab",
+                  "body": [
+                    {
+                      "source": "\n        Low:\n      ",
+                      "translation": "低："
+                    }
+                  ]
+                },
+                {
+                  "tag": "line_editor",
+                  "name": "suf_low",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "The Suffix used to identify the Low LOD file on disk and models within a file.",
+                      "translation": "用于标识磁盘上的低 LOD 文件及文件内模型的后缀。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "suf_medium_lab",
+                  "body": [
+                    {
+                      "source": "\n        Medium:\n      ",
+                      "translation": "中："
+                    }
+                  ]
+                },
+                {
+                  "tag": "line_editor",
+                  "name": "suf_medium",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "The Suffix used to identify the Medium LOD file on disk and models within a file.",
+                      "translation": "用于标识磁盘上的中 LOD 文件及文件内模型的后缀。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "suf_high_lab",
+                  "body": [
+                    {
+                      "source": "\n        High:\n      ",
+                      "translation": "高："
+                    }
+                  ]
+                },
+                {
+                  "tag": "line_editor",
+                  "name": "suf_high",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "The Suffix used to identify the High LOD file on disk and models within a file.",
+                      "translation": "用于标识磁盘上的高 LOD 文件及文件内模型的后缀。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "suf_physics_lab",
+                  "body": [
+                    {
+                      "source": "\n        Physics:\n      ",
+                      "translation": "物理："
+                    }
+                  ]
+                },
+                {
+                  "tag": "line_editor",
+                  "name": "suf_physics",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "The Suffix used to identify the Physics file on disk and models within a file.",
+                      "translation": "用于标识磁盘上的物理模型文件及文件内模型的后缀。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "mesh_preview_ud_preset_label",
+                  "body": [
+                    {
+                      "source": "\n        Physics User Defined Preset:\n      ",
+                      "translation": "自定义物理预设："
+                    }
+                  ]
+                },
+                {
+                  "tag": "line_editor",
+                  "name": "ud_physics",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Full system path to a simple Collada mesh definition to be used for physics.",
+                      "translation": "用于物理的简单 Collada 网格定义的完整系统路径。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "set_user_def_phys",
+                  "attributes": {
+                    "label": {
+                      "source": "Browse",
+                      "translation": "浏览"
+                    },
+                    "label_selected": {
+                      "source": "Browse",
+                      "translation": "浏览"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "mesh_preview_colors_label",
+                  "body": [
+                    {
+                      "source": "\n         Model Upload Preview Colors:\n       ",
+                      "translation": "模型上传预览颜色："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "user_label",
+                  "body": [
+                    {
+                      "source": "\n        General:\n       ",
+                      "translation": "通用："
+                    }
+                  ]
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "mesh_preview_canvas_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Background",
+                      "translation": "背景"
+                    },
+                    "tool_tip": {
+                      "source": "Canvas color for the Mesh uploader",
+                      "translation": "网格上传器的画布颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "mesh_preview_edge_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Model Edge",
+                      "translation": "模型边缘"
+                    },
+                    "tool_tip": {
+                      "source": "Edge color for the model in preview window on the Mesh uploader",
+                      "translation": "网格上传器预览窗口中模型的边缘颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "preview_ambient_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Ambient Light",
+                      "translation": "环境光"
+                    },
+                    "tool_tip": {
+                      "source": "Ambient light level in preview window (also affects animation preview etc)",
+                      "translation": "预览窗口中的环境光亮度（也会影响动画预览等）"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "physics_settings_label",
+                  "body": [
+                    {
+                      "source": "\n         Physics:\n        ",
+                      "translation": "物理："
+                    }
+                  ]
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "mesh_preview_physics_edge_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Physics Edge",
+                      "translation": "物理边缘"
+                    },
+                    "tool_tip": {
+                      "source": "Edge color for physics triangles in preview window on the Mesh uploader",
+                      "translation": "网格上传器预览窗口中物理三角形的边缘颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "mesh_preview_physics_fill_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Physics Fill",
+                      "translation": "物理填充"
+                    },
+                    "tool_tip": {
+                      "source": "Fill color for physics model in preview window on the Mesh uploader",
+                      "translation": "网格上传器预览窗口中物理模型的填充颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "physics_issues_setting_label",
+                  "body": [
+                    {
+                      "source": "\n        Physics Issues:\n      ",
+                      "translation": "物理问题："
+                    }
+                  ]
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "mesh_preview_degenerate_edge_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Bad Triangle Edge",
+                      "translation": "不良三角边缘"
+                    },
+                    "tool_tip": {
+                      "source": "Edge color for degenerate (thin) triangles in preview window on the Mesh uploader",
+                      "translation": "网格上传器预览窗口中退化（扁平）三角形的边缘颜色"
+                    }
+                  }
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "mesh_preview_degenerate_fill_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Bad Triangle Fill",
+                      "translation": "不良三角填充"
+                    },
+                    "tool_tip": {
+                      "source": "Fill color for degenerate (thin) triangles in preview window on the Mesh uploader",
+                      "translation": "网格上传器预览窗口中退化（扁平）三角形的填充颜色"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "weights_and_warning_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "calculate_btn",
+              "attributes": {
+                "label": {
+                  "source": "Calculate weights & fee",
+                  "translation": "计算权重 &费用"
+                },
+                "tool_tip": {
+                  "source": "Calculate weights &fee",
+                  "translation": "计算权重&费用"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "cancel_btn",
+              "attributes": {
+                "label": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ok_btn",
+              "attributes": {
+                "label": {
+                  "source": "Upload",
+                  "translation": "上传"
+                },
+                "tool_tip": {
+                  "source": "Upload to simulator",
+                  "translation": "上传到模拟器"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "reset_btn",
+              "attributes": {
+                "label": {
+                  "source": "Clear settings & reset form",
+                  "translation": "清除设置&重置表单"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "upload_fee",
+              "body": [
+                {
+                  "source": "\n         Upload fee: L$ [FEE]\n       ",
+                  "translation": "上传费用：L$ [FEE]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "prim_weight",
+              "body": [
+                {
+                  "source": "\n         Land impact: [EQ]\n       ",
+                  "translation": "土地影响：[EQ]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "download_weight",
+              "body": [
+                {
+                  "source": "\n         Download: [ST]\n       ",
+                  "translation": "下载：[ST]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "physics_weight",
+              "body": [
+                {
+                  "source": "\n         Physics: [PH]\n       ",
+                  "translation": "物理：[PH]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "server_weight",
+              "body": [
+                {
+                  "source": "\n         Server: [SIM]\n       ",
+                  "translation": "服务器：[SIM]"
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "price_breakdown_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "price_breakdown_title",
+                  "body": [
+                    {
+                      "source": "\n          Price Breakdown\n        ",
+                      "translation": "费用明细"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "price_breakdown_labels",
+                  "body": [
+                    {
+                      "source": "\nDownload:\nPhysics:\nInstances:\nTextures:\nModel:\n        ",
+                      "translation": "下载：\n物理：\n实例：\n纹理：\n模型："
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "physics_costs_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "physics_breakdown_title",
+                  "body": [
+                    {
+                      "source": "\n          Physics Costs\n        ",
+                      "translation": "物理费用"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "physics_breakdown_labels",
+                  "body": [
+                    {
+                      "source": "\nBase Hull:\nMesh:\nAnalysed:\n        ",
+                      "translation": "基础壳：\n网格：\n分析："
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "preview_controls_panel",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "preview_controls_inner_panel",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "preview_controls_title",
+                      "body": [
+                        {
+                          "source": "\n            Preview controls\n          ",
+                          "translation": "预览控制"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_box",
+                      "name": "preview_lod_combo",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "LOD to view in preview render",
+                          "translation": "在预览中显示的细节层次"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "combo_item",
+                          "name": "high",
+                          "body": [
+                            {
+                              "source": "   High   ",
+                              "translation": "高"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "medium",
+                          "body": [
+                            {
+                              "source": " Medium ",
+                              "translation": "中"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "low",
+                          "body": [
+                            {
+                              "source": "    Low    ",
+                              "translation": "低"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "combo_item",
+                          "name": "lowest",
+                          "body": [
+                            {
+                              "source": " Lowest ",
+                              "translation": "最低"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "show_edges",
+                  "attributes": {
+                    "label": {
+                      "source": "Edges",
+                      "translation": "边缘"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "show_textures",
+                  "attributes": {
+                    "label": {
+                      "source": "Textures",
+                      "translation": "纹理"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "show_uv_guide",
+                  "attributes": {
+                    "label": {
+                      "source": "UV guide",
+                      "translation": "UV 辅助"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "show_physics",
+                  "attributes": {
+                    "label": {
+                      "source": "Physics",
+                      "translation": "物理"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "exploder_label",
+                  "body": [
+                    {
+                      "source": "\n            Explode hulls\n      ",
+                      "translation": "展开外壳预览"
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "show_skin_weight",
+                  "attributes": {
+                    "label": {
+                      "source": "Weights",
+                      "translation": "权重"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "show_joint_positions",
+                  "attributes": {
+                    "label": {
+                      "source": "Joint Positions",
+                      "translation": "关节位置"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "show_joint_overrides",
+                  "attributes": {
+                    "label": {
+                      "source": "Joint Pos. Overrides",
+                      "translation": "关节位置覆盖"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "warning_title",
+              "body": [
+                {
+                  "source": "\n      NOTE:\n    ",
+                  "translation": "注意："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "warning_message",
+              "body": [
+                {
+                  "source": "\n      You don't have rights to upload mesh models. [[VURL] Find out how] to get certified.\n    ",
+                  "translation": "你无权上传网格模型。[[VURL]了解如何]获得认证。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "lod_label",
+      "body": [
+        {
+          "source": "\nPreview:\n",
+          "translation": "预览："
+        }
+      ]
+    }
+  ]
+}

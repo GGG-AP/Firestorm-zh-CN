@@ -1,0 +1,16 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_group_plus",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "Display Group Icons",
+      "attributes": {
+        "label": {
+          "source": "Display Group Icons",
+          "translation": "显示群组图标"
+        }
+      }
+    }
+  ]
+}

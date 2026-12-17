@@ -1,0 +1,212 @@
+{
+  "tag": "floater",
+  "name": "animation_overrider",
+  "attributes": {
+    "title": {
+      "source": "Animation Overrider",
+      "translation": "动画覆盖器"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "ao_no_sets_loaded",
+      "body": [
+        {
+          "source": "\nNo Sets Loaded\n\t",
+          "translation": "未加载动画集"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_no_animations_loaded",
+      "body": [
+        {
+          "source": "\nNo Animations Loaded\n\t",
+          "translation": "未加载动画"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_dnd_only_on_full_interface",
+      "body": [
+        {
+          "source": "\nYou can only drag and drop an animation notecard on the full interface window. Click on the wrench icon to open it.\n\t",
+          "translation": "只能将动画记事卡拖放到完整界面窗口中。点击扳手图标可打开该窗口。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_add_blank_label",
+      "body": [
+        {
+          "source": "\nNew empty set...\n\t",
+          "translation": "新建空白动画集..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_add_clone_label",
+      "body": [
+        {
+          "source": "\nClone current set...\n\t",
+          "translation": "克隆当前动画集..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_track_main",
+      "body": [
+        {
+          "source": "\nMain\n\t",
+          "translation": "主轨道"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_no_track_animations",
+      "body": [
+        {
+          "source": "\nEmpty Track - drop an animation here\n\t",
+          "translation": "空轨道 - 将动画拖放到此处"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_group_tooltip",
+      "body": [
+        {
+          "source": "\nAnimation group - these play together:\n\t",
+          "translation": "动画组 - 以下动画将同时播放："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_member_tooltip",
+      "body": [
+        {
+          "source": "\nAnimation group entry - plays together with the rest of its group. Double-click to preview it alone.\n\t",
+          "translation": "动画组条目 - 与其所在组的其他动画同时播放。双击可单独预览。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_cm_expand",
+      "body": [
+        {
+          "source": "\nExpand\n\t",
+          "translation": "展开"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_cm_collapse",
+      "body": [
+        {
+          "source": "\nCollapse\n\t",
+          "translation": "折叠"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_cm_rename_group",
+      "body": [
+        {
+          "source": "\nRename group...\n\t",
+          "translation": "重命名组..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_cm_move_out",
+      "body": [
+        {
+          "source": "\nMove out of group\n\t",
+          "translation": "移出组"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_cm_find_original",
+      "body": [
+        {
+          "source": "\nFind Original\n\t",
+          "translation": "查找原始动画"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_cm_delete",
+      "body": [
+        {
+          "source": "\nDelete\n\t",
+          "translation": "删除"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_dnd_merge",
+      "body": [
+        {
+          "source": "\nDrop to group with this animation\n\t",
+          "translation": "拖放到此处，与该动画组成动画组"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_dnd_add_to_group",
+      "body": [
+        {
+          "source": "\nDrop to add to this group\n\t",
+          "translation": "拖放到此处，添加到此组"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_dnd_add_to_track",
+      "body": [
+        {
+          "source": "\nDrop to add to this track\n\t",
+          "translation": "拖放到此处，添加到此轨道"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_dnd_folder_group",
+      "body": [
+        {
+          "source": "\nDrop folder to create an animation group\n\t",
+          "translation": "拖放文件夹以创建动画组"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "ao_dnd_folder_pour",
+      "body": [
+        {
+          "source": "\nDrop folder to add its animations to this track\n\t",
+          "translation": "拖放文件夹，将其中的动画添加到此轨道"
+        }
+      ]
+    }
+  ]
+}

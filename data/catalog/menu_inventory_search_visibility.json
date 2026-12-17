@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_search_visibility",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "search_outfits",
+      "attributes": {
+        "label": {
+          "source": "Search outfit folders",
+          "translation": "搜索装扮文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "search_trash",
+      "attributes": {
+        "label": {
+          "source": "Search Trash",
+          "translation": "搜索垃圾桶"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "search_library",
+      "attributes": {
+        "label": {
+          "source": "Search Library",
+          "translation": "搜索资源库"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "include_links",
+      "attributes": {
+        "label": {
+          "source": "Include links",
+          "translation": "包含链接"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "tag": "panel",
+  "name": "panel_env_info",
+  "attributes": {
+    "label": {
+      "source": "Environment",
+      "translation": "环境"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "str_label_use_default",
+      "body": [
+        {
+          "source": "Use Default Settings",
+          "translation": "使用默认设置"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_label_use_region",
+      "body": [
+        {
+          "source": "Use Region Settings",
+          "translation": "使用区域设置"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_altitude_desription",
+      "body": [
+        {
+          "source": "Sky [INDEX]([ALTITUDE]m)",
+          "translation": "天空 [INDEX]（[ALTITUDE]米）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_no_parcel",
+      "body": [
+        {
+          "source": "No parcel is selected. Environmental settings are disabled.",
+          "translation": "未选择地块。环境设置已禁用。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_cross_region",
+      "body": [
+        {
+          "source": "Environmental settings are not available across region boundaries.",
+          "translation": "跨区域边界时无法使用环境设置。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_legacy",
+      "body": [
+        {
+          "source": "Environmental settings are not available on this region.",
+          "translation": "此区域无法使用环境设置。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_disallowed",
+      "body": [
+        {
+          "source": "The estate manager does not allow changing parcel environments in this region.",
+          "translation": "领地管理员不允许在此区域更改地块环境。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_too_small",
+      "body": [
+        {
+          "source": "The parcel must be at least 128 square meters to support an environment.",
+          "translation": "地块必须至少为 128 平方米才能支持环境设置。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_empty",
+      "body": [
+        {
+          "source": "(empty)",
+          "translation": "（空）"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "str_region_env",
+      "body": [
+        {
+          "source": "(region environment)",
+          "translation": "（区域环境）"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "ls_main",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "pnl_environment_region_msg",
+          "children": [
+            {
+              "tag": "text",
+              "name": "region_text_lbl",
+              "body": [
+                {
+                  "source": "\n                Region:\n            ",
+                  "translation": "区域："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "region_text",
+              "body": [
+                {
+                  "source": "\n                unknown\n            ",
+                  "translation": "未知"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "pnl_environment_config",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "ls_environment_config",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "pnl_environment_config",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "ls_environment_config2",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "pnl_environment_current",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "select_environment_label",
+                              "body": [
+                                {
+                                  "source": "Select Environment",
+                                  "translation": "选择环境"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "name": "btn_select_inventory",
+                              "attributes": {
+                                "label": {
+                                  "source": "Use Inventory",
+                                  "translation": "从物品栏选择"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "button",
+                              "name": "btn_edit",
+                              "attributes": {
+                                "label": {
+                                  "source": "Customize Day Cycle",
+                                  "translation": "自定义昼夜循环"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "check_box",
+                              "name": "chk_allow_override",
+                              "attributes": {
+                                "label": {
+                                  "source": "Parcel Owners May Override",
+                                  "translation": "地块所有者可覆盖"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "pnl_environment_length",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "day_settings_label",
+                              "body": [
+                                {
+                                  "source": "Day Settings",
+                                  "translation": "日间设置"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "name": "day_length_label",
+                              "body": [
+                                {
+                                  "source": "\n                                Day Length (hours)\n                            ",
+                                  "translation": "日长（小时）"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "name": "day_offset_label",
+                              "body": [
+                                {
+                                  "source": "\n                                Day Offset (hours)\n                            ",
+                                  "translation": "日偏移（小时）"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "name": "apparent_time_of_day_label",
+                              "body": [
+                                {
+                                  "source": "\n                                Apparent Time of Day:\n                            ",
+                                  "translation": "表观时间："
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "pnl_environment_altitudes",
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "pnl_alt1",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "txt_alt1",
+                          "body": [
+                            {
+                              "source": "\n                            Sky [INDEX]\n[ALTITUDE]m\n                        ",
+                              "translation": "天空 [INDEX]\n[ALTITUDE]米"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "settings_drop_target",
+                          "name": "sdt_alt1",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Drag a setting from Inventory onto this target box to select it as current sky.",
+                              "translation": "将物品栏中的设置拖到此目标框，即可将其选为当前天空。"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pnl_alt2",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "txt_alt2",
+                          "body": [
+                            {
+                              "source": "\n                            Sky [INDEX]\n[ALTITUDE]m\n                        ",
+                              "translation": "天空 [INDEX]\n[ALTITUDE]米"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "settings_drop_target",
+                          "name": "sdt_alt2",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Drag a setting from Inventory onto this target box to select it as current sky.",
+                              "translation": "将物品栏中的设置拖到此目标框，即可将其选为当前天空。"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pnl_alt3",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "txt_alt3",
+                          "body": [
+                            {
+                              "source": "\n                            Sky [INDEX]\n[ALTITUDE]m\n                        ",
+                              "translation": "天空 [INDEX]\n[ALTITUDE]米"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "settings_drop_target",
+                          "name": "sdt_alt3",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Drag a setting from Inventory onto this target box to select it as current sky.",
+                              "translation": "将物品栏中的设置拖到此目标框，即可将其选为当前天空。"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "sky_altitudes_label",
+                      "body": [
+                        {
+                          "source": "Sky Altitudes",
+                          "translation": "天空高度"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pnl_ground",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "txt_ground",
+                          "body": [
+                            {
+                              "source": "\n                            Ground\n                        ",
+                              "translation": "地面高度"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "settings_drop_target",
+                          "name": "sdt_ground",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Drag a setting from Inventory onto this target box to select it as the ground level sky.",
+                              "translation": "将物品栏中的设置拖到此目标框，即可将其选为地面高度天空。"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pnl_water",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "txt_water",
+                          "body": [
+                            {
+                              "source": "\n                            Water\n                        ",
+                              "translation": "水面"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "settings_drop_target",
+                          "name": "sdt_water",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Drag a setting from Inventory onto this target box to select it as current water.",
+                              "translation": "将物品栏中的设置拖到此目标框，即可将其选为当前水体设置。"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "name": "btn_rst_altitudes",
+                      "attributes": {
+                        "label": {
+                          "source": "Reset",
+                          "translation": "重置"
+                        },
+                        "tool_tip": {
+                          "source": "Reset to default altitudes",
+                          "translation": "重置为默认高度"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

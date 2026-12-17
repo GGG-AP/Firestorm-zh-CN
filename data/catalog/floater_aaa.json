@@ -1,0 +1,66 @@
+{
+  "tag": "floater",
+  "name": "Test Floater",
+  "attributes": {
+    "title": {
+      "source": "Test Floater",
+      "translation": "测试浮窗"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\ntop\naligned",
+          "translation": "this\nis\nsome\ntext\nthat\nis\ntop\naligned"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\ncenter\naligned",
+          "translation": "this\nis\nsome\ntext\nthat\nis\ncenter\naligned"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\nbottom\naligned",
+          "translation": "this\nis\nsome\ntext\nthat\nis\nbottom\naligned"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\ntop\naligned\n  ",
+          "translation": "this\nis\nsome\ntext\nthat\nis\ntop\naligned"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\ncenter\naligned\n  ",
+          "translation": "this\nis\nsome\ntext\nthat\nis\ncenter\naligned"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\nbottom\naligned\n  ",
+          "translation": "this\nis\nsome\ntext\nthat\nis\nbottom\naligned"
+        }
+      ]
+    }
+  ]
+}

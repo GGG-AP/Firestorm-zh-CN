@@ -1,0 +1,58 @@
+{
+  "tag": "floater",
+  "name": "slapp_test",
+  "attributes": {
+    "title": {
+      "source": "SLAPP TEST",
+      "translation": "SLAPP 测试"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "trusted_txt",
+      "body": [
+        {
+          "source": "\n        Trusted source\n   ",
+          "translation": "受信任来源"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n    /wear_folder\n   ",
+          "translation": "/wear_folder"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n    /add_folder\n   ",
+          "translation": "/add_folder"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n    /remove_folder\n   ",
+          "translation": "/remove_folder"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n    Folder ID:\n   ",
+          "translation": "文件夹 ID："
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "tag": "pie_menu",
+  "name": "Attachment Pie",
+  "children": [
+    {
+      "tag": "pie_slice",
+      "name": "Profile...",
+      "attributes": {
+        "label": {
+          "source": "Profile...",
+          "translation": "个人资料…"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Drop",
+      "attributes": {
+        "label": {
+          "source": "Drop",
+          "translation": "丢弃"
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "Attachment Pie More",
+      "attributes": {
+        "label": {
+          "source": "More >",
+          "translation": "更多 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_slice",
+          "name": "Texture Refresh",
+          "attributes": {
+            "label": {
+              "source": "Tex Refresh",
+              "translation": "刷新纹理"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "ScriptInfo",
+          "attributes": {
+            "label": {
+              "source": "Script Info",
+              "translation": "脚本信息"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Attachment Object Touch",
+          "attributes": {
+            "label": {
+              "source": "Touch",
+              "translation": "触摸"
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "DerenderMenu",
+          "attributes": {
+            "label": {
+              "source": "Derender >",
+              "translation": "取消渲染 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_slice",
+              "name": "Derender",
+              "attributes": {
+                "label": {
+                  "source": "Temporary",
+                  "translation": "临时"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "DerenderPermanent",
+              "attributes": {
+                "label": {
+                  "source": "Blacklist",
+                  "translation": "黑名单"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "pie_menu",
+          "name": "ExportMenu",
+          "attributes": {
+            "label": {
+              "source": "Save as >",
+              "translation": "另存为 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_slice",
+              "name": "Backup",
+              "attributes": {
+                "label": {
+                  "source": "Backup",
+                  "translation": "备份"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Collada",
+              "attributes": {
+                "label": {
+                  "source": "Collada",
+                  "translation": "Collada"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "pie_menu",
+          "name": "Inventory",
+          "attributes": {
+            "label": {
+              "source": "Inventory >",
+              "translation": "物品栏 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_slice",
+              "name": "Add to favorites",
+              "attributes": {
+                "label": {
+                  "source": "Add Favorite",
+                  "translation": "添加收藏"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Remove from favorites",
+              "attributes": {
+                "label": {
+                  "source": "Remove Favorite",
+                  "translation": "移除收藏"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Show original",
+              "attributes": {
+                "label": {
+                  "source": "Show Original",
+                  "translation": "显示原始对象"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Avatar Inspect",
+          "attributes": {
+            "label": {
+              "source": "Inspect",
+              "translation": "检查"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Debug...",
+          "attributes": {
+            "label": {
+              "source": "Textures",
+              "translation": "纹理"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Sit Down Here",
+      "attributes": {
+        "label": {
+          "source": "Sit Here",
+          "translation": "坐在这里"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Stand Up",
+      "attributes": {
+        "label": {
+          "source": "Stand Up",
+          "translation": "站起"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Detach",
+      "attributes": {
+        "label": {
+          "source": "Detach",
+          "translation": "卸下"
+        }
+      }
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Gestures",
+      "attributes": {
+        "label": {
+          "source": "Gestures...",
+          "translation": "手势..."
+        }
+      }
+    },
+    {
+      "tag": "pie_menu",
+      "name": "Appearance >",
+      "attributes": {
+        "label": {
+          "source": "Appearance >",
+          "translation": "外观 >"
+        }
+      },
+      "children": [
+        {
+          "tag": "pie_slice",
+          "name": "Edit My Shape",
+          "attributes": {
+            "label": {
+              "source": "Edit Shape",
+              "translation": "编辑身形"
+            }
+          }
+        },
+        {
+          "tag": "pie_menu",
+          "name": "ResetMenu",
+          "attributes": {
+            "label": {
+              "source": "Reset >",
+              "translation": "重置 >"
+            }
+          },
+          "children": [
+            {
+              "tag": "pie_slice",
+              "name": "Reset Skeleton And Animations",
+              "attributes": {
+                "label": {
+                  "source": "Skel. & Anim.",
+                  "translation": "骨架 & 动画"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Reset Skeleton",
+              "attributes": {
+                "label": {
+                  "source": "Skeleton",
+                  "translation": "骨架"
+                }
+              }
+            },
+            {
+              "tag": "pie_slice",
+              "name": "Reset Mesh LOD",
+              "attributes": {
+                "label": {
+                  "source": "Mesh LOD",
+                  "translation": "网格 LOD"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Edit My Outfit",
+          "attributes": {
+            "label": {
+              "source": "Edit Outfit",
+              "translation": "编辑装扮"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Dump XML",
+          "attributes": {
+            "label": {
+              "source": "Dump XML",
+              "translation": "转储 XML"
+            }
+          }
+        },
+        {
+          "tag": "pie_slice",
+          "name": "Hover Height",
+          "attributes": {
+            "label": {
+              "source": "Hover Height",
+              "translation": "悬浮高度"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "pie_slice",
+      "name": "Edit...",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    }
+  ]
+}

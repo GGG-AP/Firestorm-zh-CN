@@ -1,0 +1,330 @@
+{
+  "tag": "floater",
+  "name": "texture picker",
+  "attributes": {
+    "title": {
+      "source": "Pick: Texture",
+      "translation": "选择：纹理"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "choose_picture",
+      "body": [
+        {
+          "source": "\n        Click to choose a picture\n    ",
+          "translation": "点击选择图片"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pick title",
+      "body": [
+        {
+          "source": "\nPick:\n    ",
+          "translation": "选取："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pick_material",
+      "body": [
+        {
+          "source": "\nPick: Material\n    ",
+          "translation": "选取：材质"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "pick_texture",
+      "body": [
+        {
+          "source": "\nPick: Texture\n    ",
+          "translation": "选取：纹理"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Multiple",
+      "body": [
+        {
+          "source": "\n        Multiple textures\n    ",
+          "translation": "多重纹理"
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "mode_selection",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "inventory",
+          "attributes": {
+            "label": {
+              "source": "Inventory",
+              "translation": "物品栏"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "local",
+          "attributes": {
+            "label": {
+              "source": "Local",
+              "translation": "本地"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "bake",
+          "attributes": {
+            "label": {
+              "source": "Bake",
+              "translation": "烘焙"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "size_lbl",
+      "body": [
+        {
+          "source": "\n        Size:\n[DIMENSIONS]\n    ",
+          "translation": "大小：\n[DIMENSIONS]"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Default",
+      "attributes": {
+        "label": {
+          "source": "Default",
+          "translation": "默认"
+        },
+        "label_selected": {
+          "source": "Default",
+          "translation": "默认"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Blank",
+      "attributes": {
+        "label": {
+          "source": "Blank",
+          "translation": "空白"
+        },
+        "label_selected": {
+          "source": "Blank",
+          "translation": "空白"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Transparent",
+      "attributes": {
+        "label": {
+          "source": "Transparent",
+          "translation": "透明"
+        },
+        "label_selected": {
+          "source": "Transparent",
+          "translation": "透明"
+        },
+        "tool_tip": {
+          "source": "Note: If transparent texture is selected, or another texture with partial transperancy, light will not project.",
+          "translation": "提示：如果选择了透明纹理或其他部分透明的纹理，则不会投射光线。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "None",
+      "attributes": {
+        "label": {
+          "source": "None",
+          "translation": "无"
+        },
+        "label_selected": {
+          "source": "None",
+          "translation": "无"
+        }
+      }
+    },
+    {
+      "tag": "filter_editor",
+      "name": "inventory search editor",
+      "attributes": {
+        "label": {
+          "source": "Filter Textures",
+          "translation": "筛选纹理"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "over_limit_lbl",
+      "body": [
+        {
+          "source": "\n        Selected texture is [TEXDIM]. Inventory image must be square, no less than [MINTEXDIM].\n    ",
+          "translation": "所选纹理为 [TEXDIM]。物品栏中的图像必须是正方形，且不小于 [MINTEXDIM]。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "l_add_btn",
+      "attributes": {
+        "label": {
+          "source": "Add",
+          "translation": "添加"
+        },
+        "label_selected": {
+          "source": "Add",
+          "translation": "添加"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "l_rem_btn",
+      "attributes": {
+        "label": {
+          "source": "Remove",
+          "translation": "移除"
+        },
+        "label_selected": {
+          "source": "Remove",
+          "translation": "移除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "l_upl_btn",
+      "attributes": {
+        "label": {
+          "source": "Upload",
+          "translation": "上传"
+        },
+        "label_selected": {
+          "source": "Upload",
+          "translation": "上传"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "l_name_list",
+      "children": [
+        {
+          "tag": "column",
+          "name": "unit_name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "l_bake_use_texture_combo_box",
+      "attributes": {
+        "tool_tip": {
+          "source": "Choose the bake texture",
+          "translation": "选择烘焙纹理"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "None",
+          "attributes": {
+            "label": {
+              "source": "None",
+              "translation": "无"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "TextureKey",
+      "attributes": {
+        "tool_tip": {
+          "source": "Texture Key",
+          "translation": "纹理 UUID"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "TextureKeyApply",
+      "attributes": {
+        "label": {
+          "source": "Apply UUID",
+          "translation": "应用 UUID"
+        },
+        "tool_tip": {
+          "source": "Apply this UUID",
+          "translation": "应用此 UUID"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "apply_immediate_check",
+      "attributes": {
+        "label": {
+          "source": "Apply now",
+          "translation": "立即应用"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Select",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

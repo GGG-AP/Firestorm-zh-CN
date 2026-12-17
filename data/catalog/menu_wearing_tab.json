@@ -1,0 +1,96 @@
+{
+  "tag": "context_menu",
+  "name": "Wearing",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "touch_attach",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit_item",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "take_off",
+      "attributes": {
+        "label": {
+          "source": "Take Off",
+          "translation": "脱下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "detach",
+      "attributes": {
+        "label": {
+          "source": "Detach",
+          "translation": "卸下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "take_off_or_detach",
+      "attributes": {
+        "label": {
+          "source": "Take Off / Detach",
+          "translation": "脱下/卸下"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "favorites_add",
+      "attributes": {
+        "label": {
+          "source": "Add to Favorites",
+          "translation": "添加到收藏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "favorites_remove",
+      "attributes": {
+        "label": {
+          "source": "Remove from Favorites",
+          "translation": "从收藏中移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_original",
+      "attributes": {
+        "label": {
+          "source": "Show Original",
+          "translation": "显示原始内容"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit_outfit",
+      "attributes": {
+        "label": {
+          "source": "Edit Outfit",
+          "translation": "编辑装扮"
+        }
+      }
+    }
+  ]
+}

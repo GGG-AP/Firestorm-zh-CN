@@ -1,0 +1,88 @@
+{
+  "tag": "floater",
+  "name": "spellcheck_floater",
+  "attributes": {
+    "title": {
+      "source": "Spell Checker Settings",
+      "translation": "拼写检查设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "spellcheck_enable",
+      "attributes": {
+        "label": {
+          "source": "Enable spell checker",
+          "translation": "启用拼写检查"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "spellcheck_main",
+      "body": [
+        {
+          "source": "\n    Main dictionary:\n  ",
+          "translation": "主词典："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "spellcheck_additional",
+      "attributes": {
+        "label": {
+          "source": "Logs:",
+          "translation": "日志："
+        }
+      },
+      "body": [
+        {
+          "source": "\n    Additional dictionaries:\n  ",
+          "translation": "附加词典："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "spellcheck_available",
+      "body": [
+        {
+          "source": "\n      Available\n  ",
+          "translation": "可用"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "spellcheck_active",
+      "body": [
+        {
+          "source": "\n      Active\n  ",
+          "translation": "已启用"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "spellcheck_remove_btn",
+      "attributes": {
+        "label": {
+          "source": "Remove",
+          "translation": "移除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "spellcheck_import_btn",
+      "attributes": {
+        "label": {
+          "source": "Import...",
+          "translation": "导入…"
+        }
+      }
+    }
+  ]
+}

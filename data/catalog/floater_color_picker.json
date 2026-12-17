@@ -1,0 +1,226 @@
+{
+  "tag": "floater",
+  "name": "ColorPicker",
+  "attributes": {
+    "title": {
+      "source": "Color Picker",
+      "translation": "颜色选择器"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "scale_type_container",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "RGB",
+          "attributes": {
+            "label": {
+              "source": "RGB",
+              "translation": "RGB"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "r_val_text",
+              "body": [
+                {
+                  "source": "\n        Red:\n    ",
+                  "translation": "红色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "g_val_text",
+              "body": [
+                {
+                  "source": "\n        Green:\n    ",
+                  "translation": "绿色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "b_val_text",
+              "body": [
+                {
+                  "source": "\n        Blue:\n    ",
+                  "translation": "蓝色："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "LSL",
+          "attributes": {
+            "label": {
+              "source": "LSL",
+              "translation": "LSL"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "r_val_text_lsl",
+              "body": [
+                {
+                  "source": "\n        Red:\n    ",
+                  "translation": "红色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "g_val_text_lsl",
+              "body": [
+                {
+                  "source": "\n        Green:\n    ",
+                  "translation": "绿色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "b_val_text_lsl",
+              "body": [
+                {
+                  "source": "\n        Blue:\n    ",
+                  "translation": "蓝色："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Hex",
+          "attributes": {
+            "label": {
+              "source": "Hex",
+              "translation": "十六进制"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "hex_text",
+              "body": [
+                {
+                  "source": "\n    Hex Code (#rrggbb):\n    ",
+                  "translation": "十六进制代码（#rrggbb）："
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "h_val_text",
+      "body": [
+        {
+          "source": "\n        Hue:\n    ",
+          "translation": "色相："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "s_val_text",
+      "body": [
+        {
+          "source": "\n        Sat:\n    ",
+          "translation": "饱和度："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "l_val_text",
+      "body": [
+        {
+          "source": "\n        Lum:\n    ",
+          "translation": "亮度："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "apply_immediate",
+      "attributes": {
+        "label": {
+          "source": "Apply now",
+          "translation": "立即应用"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "copy_lsl_btn",
+      "attributes": {
+        "label": {
+          "source": "Copy LSL",
+          "translation": "复制 LSL"
+        },
+        "tool_tip": {
+          "source": "Copies the color value into an LSL color vector in the format of <r, g, b>.",
+          "translation": "将颜色值复制为 LSL 颜色向量，格式为 <r, g, b>。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "select_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "Current color:",
+      "body": [
+        {
+          "source": "\n        ^ Current color ^\n    ",
+          "translation": "^ 当前颜色 ^"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "(Drag below to save.)",
+      "body": [
+        {
+          "source": "\n        (Drag below to save)\n    ",
+          "translation": "（拖拽到下方即可保存）"
+        }
+      ]
+    }
+  ]
+}

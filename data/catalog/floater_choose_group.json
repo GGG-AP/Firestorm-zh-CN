@@ -1,0 +1,50 @@
+{
+  "tag": "floater",
+  "name": "groups",
+  "attributes": {
+    "title": {
+      "source": "Groups",
+      "translation": "群组"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "groupdesc",
+      "body": [
+        {
+          "source": "\n        Choose a group:\n    ",
+          "translation": "选择一个群组："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "OK",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

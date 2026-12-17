@@ -1,0 +1,62 @@
+{
+  "tag": "floater",
+  "name": "delete_pref_preset",
+  "attributes": {
+    "title": {
+      "source": "Delete Pref Preset",
+      "translation": "删除首选项预设"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "title_graphic",
+      "body": [
+        {
+          "source": "Delete Graphic Preset",
+          "translation": "删除图形预设"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_camera",
+      "body": [
+        {
+          "source": "Delete Camera Preset",
+          "translation": "删除相机预设"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Preset",
+      "body": [
+        {
+          "source": "\n     Select a preset\n    ",
+          "translation": "选择预设"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

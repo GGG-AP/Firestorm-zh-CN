@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_group_plus",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_most",
+      "attributes": {
+        "label": {
+          "source": "Sort by Most Recent",
+          "translation": "按最近时间排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by Name",
+          "translation": "按名称排序"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "view_icons",
+      "attributes": {
+        "label": {
+          "source": "View People Icons",
+          "translation": "显示人物图标"
+        }
+      }
+    }
+  ]
+}

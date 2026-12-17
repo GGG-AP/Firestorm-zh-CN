@@ -1,0 +1,206 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Gear Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "view_profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "im",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "私聊"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "call",
+      "attributes": {
+        "label": {
+          "source": "Call",
+          "translation": "语音通话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "request_teleport",
+      "attributes": {
+        "label": {
+          "source": "Request Teleport",
+          "translation": "请求传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "invite_to_group",
+      "attributes": {
+        "label": {
+          "source": "Invite to Group",
+          "translation": "邀请加入群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "block",
+      "attributes": {
+        "label": {
+          "source": "Block",
+          "translation": "屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "unblock",
+      "attributes": {
+        "label": {
+          "source": "Unblock",
+          "translation": "取消屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "report",
+      "attributes": {
+        "label": {
+          "source": "Report",
+          "translation": "举报"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "freeze",
+      "attributes": {
+        "label": {
+          "source": "Freeze",
+          "translation": "冻结"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "eject",
+      "attributes": {
+        "label": {
+          "source": "Eject",
+          "translation": "逐出"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "kick",
+      "attributes": {
+        "label": {
+          "source": "Kick",
+          "translation": "踢出"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "csr",
+      "attributes": {
+        "label": {
+          "source": "CSR",
+          "translation": "CSR"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "debug",
+      "attributes": {
+        "label": {
+          "source": "Debug Textures",
+          "translation": "调试纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Dump XML",
+      "attributes": {
+        "label": {
+          "source": "Dump XML",
+          "translation": "转储 XML"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "find_on_map",
+      "attributes": {
+        "label": {
+          "source": "Find On Map",
+          "translation": "在地图上查找"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom In",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    }
+  ]
+}

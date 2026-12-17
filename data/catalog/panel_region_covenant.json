@@ -1,0 +1,272 @@
+{
+  "tag": "panel",
+  "name": "Covenant",
+  "attributes": {
+    "label": {
+      "source": "Covenant",
+      "translation": "契约"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "can_resell",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region may be resold.\n    ",
+          "translation": "此区域中已购买的土地可以转售。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "can_not_resell",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region may not be resold.\n    ",
+          "translation": "此区域中已购买的土地不可转售。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "can_change",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region may be joined or subdivided.\n    ",
+          "translation": "此区域中已购买的土地可以合并或分割。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "can_not_change",
+      "body": [
+        {
+          "source": "\n        Purchased land in this region may not be joined or subdivided.\n    ",
+          "translation": "此区域中已购买的土地不可合并或分割。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_section_lbl",
+      "body": [
+        {
+          "source": "\n        Estate\n    ",
+          "translation": "领地"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_name_lbl",
+      "body": [
+        {
+          "source": "\n        Name:\n    ",
+          "translation": "名称："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_name_text",
+      "body": [
+        {
+          "source": "\n        mainland\n    ",
+          "translation": "大陆"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_owner_lbl",
+      "body": [
+        {
+          "source": "\n        Owner:\n    ",
+          "translation": "所有者："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_owner_text",
+      "body": [
+        {
+          "source": "\n        (none)\n    ",
+          "translation": "（无）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "estate_cov_lbl",
+      "body": [
+        {
+          "source": "\n        Covenant:\n    ",
+          "translation": "契约："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "covenant_timestamp_text",
+      "body": [
+        {
+          "source": "\n        Last Modified Wed Dec 31 16:00:00 1969\n    ",
+          "translation": "上次修改 Wed Dec 31 16:00:00 1969"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "name": "covenant_editor",
+      "body": [
+        {
+          "source": "\n        There is no Covenant provided for this Estate.\n    ",
+          "translation": "此领地未提供契约。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "reset_covenant",
+      "attributes": {
+        "label": {
+          "source": "Reset",
+          "translation": "重置"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "covenant_help_text",
+      "body": [
+        {
+          "source": "\n        Changes to the covenant will show on all parcels in the estate.\n    ",
+          "translation": "契约的更改将显示在领地内所有地块上。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "covenant_instructions",
+      "body": [
+        {
+          "source": "\n        Drag and drop a notecard to change the Covenant for this estate.\n    ",
+          "translation": "拖放一张记事卡以更改此领地的契约。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_section_lbl",
+      "body": [
+        {
+          "source": "\n        Region\n    ",
+          "translation": "区域"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_name_lbl",
+      "body": [
+        {
+          "source": "\n        Name:\n    ",
+          "translation": "名称："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_name_text",
+      "body": [
+        {
+          "source": "\n        Erica\n    ",
+          "translation": "Erica"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_landtype_lbl",
+      "body": [
+        {
+          "source": "\n        Type:\n    ",
+          "translation": "类型："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_landtype_text",
+      "body": [
+        {
+          "source": "\n        Mainland / Homestead\n    ",
+          "translation": "大陆 / 家园"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_maturity_lbl",
+      "body": [
+        {
+          "source": "\n        Rating:\n    ",
+          "translation": "分级："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "region_maturity_text",
+      "body": [
+        {
+          "source": "\n        Adult\n    ",
+          "translation": "成人"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "resellable_lbl",
+      "body": [
+        {
+          "source": "\n        Resale:\n    ",
+          "translation": "转售："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "resellable_clause",
+      "body": [
+        {
+          "source": "\n        Land in this region may not be resold.\n    ",
+          "translation": "此区域的土地不可转售。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "changeable_lbl",
+      "body": [
+        {
+          "source": "\n        Subdivide:\n    ",
+          "translation": "分割："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "changeable_clause",
+      "body": [
+        {
+          "source": "\n        Land in this region may not be joined/subdivided.\n    ",
+          "translation": "此区域的土地不可合并/分割。"
+        }
+      ]
+    }
+  ]
+}

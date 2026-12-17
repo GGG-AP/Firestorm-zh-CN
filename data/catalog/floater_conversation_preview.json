@@ -1,0 +1,42 @@
+{
+  "tag": "floater",
+  "name": "preview_conversation",
+  "attributes": {
+    "title": {
+      "source": "Conversation:",
+      "translation": "对话："
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n        Conversation: [NAME]\n    ",
+          "translation": "对话：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "open_external_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Open chat transcript externally",
+          "translation": "在外部打开聊天记录"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "search_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Search this transcript",
+          "translation": "搜索此聊天记录"
+        }
+      }
+    }
+  ]
+}

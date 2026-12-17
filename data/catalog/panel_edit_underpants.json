@@ -1,0 +1,62 @@
+{
+  "tag": "panel",
+  "name": "edit_underpants_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "avatar_underpants_color_panel",
+      "children": [
+        {
+          "tag": "texture_picker",
+          "name": "Fabric",
+          "attributes": {
+            "label": {
+              "source": "Fabric",
+              "translation": "面料"
+            },
+            "tool_tip": {
+              "source": "Click to choose a picture",
+              "translation": "点击选择图片"
+            }
+          }
+        },
+        {
+          "tag": "color_swatch",
+          "name": "Color/Tint",
+          "attributes": {
+            "label": {
+              "source": "Color/Tint",
+              "translation": "颜色/色调"
+            },
+            "tool_tip": {
+              "source": "Click to open color picker",
+              "translation": "点击打开颜色选择器"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "accordion_panel",
+      "children": [
+        {
+          "tag": "accordion",
+          "name": "wearable_accordion",
+          "children": [
+            {
+              "tag": "accordion_tab",
+              "name": "underpants_main_tab",
+              "attributes": {
+                "title": {
+                  "source": "Underpants",
+                  "translation": "内裤"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

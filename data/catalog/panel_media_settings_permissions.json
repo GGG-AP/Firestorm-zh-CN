@@ -1,0 +1,138 @@
+{
+  "tag": "panel",
+  "name": "Media settings for controls",
+  "attributes": {
+    "label": {
+      "source": "Customize",
+      "translation": "自定义"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "controls_label",
+      "body": [
+        {
+          "source": "\n    Controls:\n  ",
+          "translation": "控件："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "controls",
+      "children": [
+        {
+          "tag": "combo_item",
+          "name": "Standard",
+          "body": [
+            {
+              "source": "\n      Standard\n    ",
+              "translation": "标准"
+            }
+          ]
+        },
+        {
+          "tag": "combo_item",
+          "name": "Mini",
+          "body": [
+            {
+              "source": "\n      Mini\n    ",
+              "translation": "迷你"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "owner_label",
+      "body": [
+        {
+          "source": "\n    Owner\n  ",
+          "translation": "所有者"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "perms_owner_interact",
+      "attributes": {
+        "label": {
+          "source": "Allow Navigation & Interactivity",
+          "translation": "允许导航&交互"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "perms_owner_control",
+      "attributes": {
+        "label": {
+          "source": "Show Control Bar",
+          "translation": "显示控制栏"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "group_label",
+      "body": [
+        {
+          "source": "\n    Group:\n  ",
+          "translation": "群组："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "perms_group_interact",
+      "attributes": {
+        "label": {
+          "source": "Allow Navigation & Interactivity",
+          "translation": "允许导航&交互"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "perms_group_control",
+      "attributes": {
+        "label": {
+          "source": "Show Control Bar",
+          "translation": "显示控制栏"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "anyone_label",
+      "body": [
+        {
+          "source": "\n    Anyone\n  ",
+          "translation": "任何人"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "perms_anyone_interact",
+      "attributes": {
+        "label": {
+          "source": "Allow Navigation & Interactivity",
+          "translation": "允许导航&交互"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "perms_anyone_control",
+      "attributes": {
+        "label": {
+          "source": "Show Control Bar",
+          "translation": "显示控制栏"
+        }
+      }
+    }
+  ]
+}

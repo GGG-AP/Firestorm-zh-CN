@@ -1,0 +1,182 @@
+{
+  "tag": "floater",
+  "name": "inspect",
+  "attributes": {
+    "title": {
+      "source": "Inspect Objects",
+      "translation": "检查对象"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "Group",
+      "body": [
+        {
+          "source": "\n        (Group)\n    ",
+          "translation": "（群组）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "stats_list",
+      "body": [
+        {
+          "source": "\n        Total stats:\n\n[NUM_OBJECTS] objects, [NUM_PRIMS] prims\n\nFaces: [NUM_FACES]\nVisible: [NUM_VISIBLE_FACES]\nVertices: [NUM_VERTICES]\nTriangles: [NUM_TRIANGLES]\nComplex.: [COMPLEXITY]\n\nTextures: [NUM_TEXTURES]\nTMem: [TEXTURE_MEMORY] KB\nVRAM: [VRAM_USAGE] KB\n    ",
+          "translation": "统计：\n\n[NUM_OBJECTS] 个对象，[NUM_PRIMS] 个基本体\n\n面数：[NUM_FACES]\n可见面数：[NUM_VISIBLE_FACES]\n顶点数：[NUM_VERTICES]\n三角面数：[NUM_TRIANGLES]\n复杂度：[COMPLEXITY]\n\n纹理数：[NUM_TEXTURES]\n纹理内存：[TEXTURE_MEMORY] KB\nVRAM：[VRAM_USAGE] KB"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "object_list",
+      "attributes": {
+        "tool_tip": {
+          "source": "Select an object from this list to highlight it in-world",
+          "translation": "从列表中选择对象，以便在虚拟世界中高亮显示。"
+        }
+      },
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "object_name",
+          "attributes": {
+            "label": {
+              "source": "Object Name",
+              "translation": "对象名称"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "description",
+          "attributes": {
+            "label": {
+              "source": "Description",
+              "translation": "描述"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "owner_name",
+          "attributes": {
+            "label": {
+              "source": "Owner Name",
+              "translation": "所有者名称"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "creator_name",
+          "attributes": {
+            "label": {
+              "source": "Creator Name",
+              "translation": "创建者名称"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "facecount",
+          "attributes": {
+            "label": {
+              "source": "Faces",
+              "translation": "面数"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "vertexcount",
+          "attributes": {
+            "label": {
+              "source": "Vertices",
+              "translation": "顶点数"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "trianglecount",
+          "attributes": {
+            "label": {
+              "source": "Triangles",
+              "translation": "三角面数"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "tramcount",
+          "attributes": {
+            "label": {
+              "source": "TMem",
+              "translation": "纹理内存"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "vramcount",
+          "attributes": {
+            "label": {
+              "source": "VRAM",
+              "translation": "VRAM"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "creation_date",
+          "attributes": {
+            "label": {
+              "source": "Creation Date",
+              "translation": "创建日期"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "button owner",
+      "attributes": {
+        "label": {
+          "source": "See Owner Profile...",
+          "translation": "查看所有者资料..."
+        },
+        "tool_tip": {
+          "source": "See profile of the highlighted object's owner",
+          "translation": "查看高亮对象所有者的资料"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "button creator",
+      "attributes": {
+        "label": {
+          "source": "See Creator Profile...",
+          "translation": "查看创建者资料..."
+        },
+        "tool_tip": {
+          "source": "See profile of the highlighted object's original creator",
+          "translation": "查看高亮对象的原始创建者资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_button",
+      "name": "options_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Options",
+          "translation": "选项"
+        }
+      }
+    }
+  ]
+}

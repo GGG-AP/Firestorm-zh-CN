@@ -1,0 +1,110 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Teleport History Gear Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Expand all folders",
+      "attributes": {
+        "label": {
+          "source": "Expand all folders",
+          "translation": "展开所有文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Collapse all folders",
+      "attributes": {
+        "label": {
+          "source": "Collapse all folders",
+          "translation": "折叠所有文件夹"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "TPHistoryTimeZone",
+      "attributes": {
+        "label": {
+          "source": "Select Timezone...",
+          "translation": "选择时区..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "teleport_history_tz_utc",
+          "attributes": {
+            "label": {
+              "source": "UTC",
+              "translation": "UTC"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "teleport_history_tz_slt",
+          "attributes": {
+            "label": {
+              "source": "SLT",
+              "translation": "SLT"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "teleport_history_tz_local",
+          "attributes": {
+            "label": {
+              "source": "Local",
+              "translation": "本地时间"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "Show Menu",
+      "attributes": {
+        "label": {
+          "source": "Show...",
+          "translation": "显示..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "Show Position",
+          "attributes": {
+            "label": {
+              "source": "Position",
+              "translation": "位置"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Show Date",
+          "attributes": {
+            "label": {
+              "source": "Date",
+              "translation": "日期"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Clear Teleport History",
+      "attributes": {
+        "label": {
+          "source": "Clear Teleport History",
+          "translation": "清除传送历史记录"
+        }
+      }
+    }
+  ]
+}

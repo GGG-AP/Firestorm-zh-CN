@@ -1,0 +1,204 @@
+{
+  "tag": "floater",
+  "name": "beacons",
+  "attributes": {
+    "title": {
+      "source": "Beacons",
+      "translation": "信标"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "beacons_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "label_show",
+          "body": [
+            {
+              "source": "\n            Show :\n         ",
+              "translation": "显示："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "lights_bounding_boxes",
+          "attributes": {
+            "label": {
+              "source": "Bounding boxes for lights in scene",
+              "translation": "场景中光源的边界框"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "fsregioncornerbeacons",
+          "attributes": {
+            "label": {
+              "source": "Region corners",
+              "translation": "区域角落"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSShowChatRangeSpheres",
+          "attributes": {
+            "label": {
+              "source": "Chat range spheres",
+              "translation": "聊天范围球体"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "beacons",
+          "attributes": {
+            "label": {
+              "source": "Beacons",
+              "translation": "信标"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "highlights",
+          "attributes": {
+            "label": {
+              "source": "Highlights",
+              "translation": "高亮"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSRenderBeaconText",
+          "attributes": {
+            "label": {
+              "source": "Beacon info text in viewer window",
+              "translation": "在查看器窗口中显示信标信息文字"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "beacon_width_label",
+          "attributes": {
+            "tool_tip": {
+              "source": "Beacon width",
+              "translation": "信标宽度"
+            }
+          },
+          "body": [
+            {
+              "source": "\n            Width:\n        ",
+              "translation": "宽度："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "label_objects",
+          "body": [
+            {
+              "source": "\n           For these objects:\n         ",
+              "translation": "适用于这些对象："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "physical",
+          "attributes": {
+            "label": {
+              "source": "Physical",
+              "translation": "物理对象"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "scripted",
+          "attributes": {
+            "label": {
+              "source": "Scripted",
+              "translation": "含脚本"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "touch_only",
+          "attributes": {
+            "label": {
+              "source": "Touch only",
+              "translation": "仅可触碰"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "sounds",
+          "attributes": {
+            "label": {
+              "source": "Sound sources",
+              "translation": "声音来源"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "particles",
+          "attributes": {
+            "label": {
+              "source": "Particle sources",
+              "translation": "粒子来源"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "moapbeacon",
+          "attributes": {
+            "label": {
+              "source": "Media sources",
+              "translation": "媒体来源"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "label_direction",
+          "body": [
+            {
+              "source": "\n           Show direction to:\n         ",
+              "translation": "显示方向指向："
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "sun",
+          "attributes": {
+            "label": {
+              "source": "Sun",
+              "translation": "太阳"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "moon",
+          "attributes": {
+            "label": {
+              "source": "Moon",
+              "translation": "月亮"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Sort Outfit",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_favorites_to_top",
+      "attributes": {
+        "label": {
+          "source": "Sort favorites to top",
+          "translation": "收藏置顶"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_images_to_top",
+      "attributes": {
+        "label": {
+          "source": "Sort images to top",
+          "translation": "图片置顶"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort by name",
+          "translation": "按名称排序"
+        }
+      }
+    }
+  ]
+}

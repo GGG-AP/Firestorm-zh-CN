@@ -1,0 +1,351 @@
+{
+  "tag": "floater",
+  "name": "Test Floater",
+  "attributes": {
+    "title": {
+      "source": "LAYOUTSTACK TESTS",
+      "translation": "LAYOUTSTACK 测试"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "test_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "flex",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex2",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex3",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex4",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "test_stack1",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "flex",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex2",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "fixed",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "fixed",
+                  "translation": "固定"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "fixed2",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "fixed",
+                  "translation": "固定"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex3",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex4",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex5",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex6",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "test_stack2",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "flex",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "fixed",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "fixed",
+                  "translation": "固定"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex2",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "test_stack3",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "fixed",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "fixed",
+                  "translation": "固定"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "fixed2",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "fixed",
+                  "translation": "固定"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "fixed3",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "fixed",
+                  "translation": "固定"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex2",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "flex3",
+          "children": [
+            {
+              "tag": "text",
+              "body": [
+                {
+                  "source": "flex",
+                  "translation": "弹性"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

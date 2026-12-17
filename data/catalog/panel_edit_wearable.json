@@ -1,0 +1,484 @@
+{
+  "tag": "panel",
+  "name": "panel_edit_wearable",
+  "attributes": {
+    "label": {
+      "source": "Wearable",
+      "translation": "可穿戴物品"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "edit_shape_title",
+      "body": [
+        {
+          "source": "\n        Editing Shape\n    ",
+          "translation": "编辑身形"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_skin_title",
+      "body": [
+        {
+          "source": "\n        Editing Skin\n    ",
+          "translation": "编辑皮肤"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_hair_title",
+      "body": [
+        {
+          "source": "\n        Editing Hair\n    ",
+          "translation": "编辑头发"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_eyes_title",
+      "body": [
+        {
+          "source": "\n        Editing Eyes\n    ",
+          "translation": "编辑眼睛"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_shirt_title",
+      "body": [
+        {
+          "source": "\n        Editing Shirt\n    ",
+          "translation": "编辑衬衫"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_pants_title",
+      "body": [
+        {
+          "source": "\n        Editing Pants\n    ",
+          "translation": "编辑裤子"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_shoes_title",
+      "body": [
+        {
+          "source": "\n        Editing Shoes\n    ",
+          "translation": "编辑鞋子"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_socks_title",
+      "body": [
+        {
+          "source": "\n        Editing Socks\n    ",
+          "translation": "编辑袜子"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_jacket_title",
+      "body": [
+        {
+          "source": "\n        Editing Jacket\n    ",
+          "translation": "编辑夹克"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_skirt_title",
+      "body": [
+        {
+          "source": "\n        Editing Skirt\n    ",
+          "translation": "编辑裙子"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_gloves_title",
+      "body": [
+        {
+          "source": "\n        Editing Gloves\n    ",
+          "translation": "编辑手套"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_undershirt_title",
+      "body": [
+        {
+          "source": "\n        Editing Undershirt\n    ",
+          "translation": "编辑打底衫"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_underpants_title",
+      "body": [
+        {
+          "source": "\n        Editing Underpants\n    ",
+          "translation": "编辑内裤"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_alpha_title",
+      "body": [
+        {
+          "source": "\n        Editing Alpha Mask\n    ",
+          "translation": "编辑 Alpha 遮罩"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_tattoo_title",
+      "body": [
+        {
+          "source": "\n        Editing Tattoo\n    ",
+          "translation": "编辑纹身"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_universal_title",
+      "body": [
+        {
+          "source": "\n    Editing Universal\n  ",
+          "translation": "编辑通用层"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_physics_title",
+      "body": [
+        {
+          "source": "\n        Editing Physics\n    ",
+          "translation": "编辑身体物理"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "shape_desc_text",
+      "body": [
+        {
+          "source": "\n        Shape:\n    ",
+          "translation": "身形："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "skin_desc_text",
+      "body": [
+        {
+          "source": "\n        Skin:\n    ",
+          "translation": "皮肤："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "hair_desc_text",
+      "body": [
+        {
+          "source": "\n        Hair:\n    ",
+          "translation": "头发："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "eyes_desc_text",
+      "body": [
+        {
+          "source": "\n        Eyes:\n    ",
+          "translation": "眼睛："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "shirt_desc_text",
+      "body": [
+        {
+          "source": "\n        Shirt:\n    ",
+          "translation": "衬衫："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "pants_desc_text",
+      "body": [
+        {
+          "source": "\n        Pants:\n    ",
+          "translation": "裤子："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "shoes_desc_text",
+      "body": [
+        {
+          "source": "\n        Shoes:\n    ",
+          "translation": "鞋子："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "socks_desc_text",
+      "body": [
+        {
+          "source": "\n        Socks:\n    ",
+          "translation": "袜子："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "jacket_desc_text",
+      "body": [
+        {
+          "source": "\n        Jacket:\n    ",
+          "translation": "夹克："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "skirt_desc_text",
+      "body": [
+        {
+          "source": "\n        Skirt:\n    ",
+          "translation": "裙子："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "gloves_desc_text",
+      "body": [
+        {
+          "source": "\n        Gloves:\n    ",
+          "translation": "手套："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "undershirt_desc_text",
+      "body": [
+        {
+          "source": "\n        Undershirt:\n    ",
+          "translation": "内衣："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "underpants_desc_text",
+      "body": [
+        {
+          "source": "\n        Underpants:\n    ",
+          "translation": "内裤："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "alpha_desc_text",
+      "body": [
+        {
+          "source": "\n        Alpha Mask:\n    ",
+          "translation": "Alpha 遮罩："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "tattoo_desc_text",
+      "body": [
+        {
+          "source": "\n        Tattoo:\n    ",
+          "translation": "纹身："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "universal_desc_text",
+      "body": [
+        {
+          "source": "\n    Universal:\n  ",
+          "translation": "通用层："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "physics_desc_text",
+      "body": [
+        {
+          "source": "\n        Physics:\n    ",
+          "translation": "身体物理："
+        }
+      ]
+    },
+    {
+      "tag": "labeled_back_button",
+      "name": "back_btn",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        },
+        "tool_tip": {
+          "source": "Return to Edit Outfit",
+          "translation": "返回编辑装扮"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "wearable_type_panel",
+      "attributes": {
+        "label": {
+          "source": "Shirt",
+          "translation": "衬衫"
+        }
+      },
+      "children": [
+        {
+          "tag": "radio_group",
+          "name": "sex_radio",
+          "children": [
+            {
+              "tag": "radio_item",
+              "name": "sex_male",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Male",
+                  "translation": "男性"
+                }
+              }
+            },
+            {
+              "tag": "radio_item",
+              "name": "sex_female",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Female",
+                  "translation": "女性"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "icon",
+          "name": "male_icon",
+          "attributes": {
+            "tool_tip": {
+              "source": "Male",
+              "translation": "男性"
+            }
+          }
+        },
+        {
+          "tag": "icon",
+          "name": "female_icon",
+          "attributes": {
+            "tool_tip": {
+              "source": "Female",
+              "translation": "女性"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "button_panel",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "button_panel_ls",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "save_as_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "save_as_button",
+                  "attributes": {
+                    "label": {
+                      "source": "Save As",
+                      "translation": "另存为"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "revert_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "revert_button",
+                  "attributes": {
+                    "label": {
+                      "source": "Undo Changes",
+                      "translation": "撤销更改"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "import_btn_lp",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "import_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Import",
+                      "translation": "导入"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

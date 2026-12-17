@@ -1,0 +1,128 @@
+{
+  "tag": "floater",
+  "name": "floater_test_button",
+  "children": [
+    {
+      "tag": "button",
+      "name": "generic_button",
+      "attributes": {
+        "label": {
+          "source": "Generic Button",
+          "translation": "通用按钮"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "bottom_delta_button",
+      "attributes": {
+        "label": {
+          "source": "Bottom delta",
+          "translation": "底部增量"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "sans_serif_small_button",
+      "attributes": {
+        "label": {
+          "source": "SansSerifSmall",
+          "translation": "无衬线小字体"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "auto_resize_button",
+      "attributes": {
+        "label": {
+          "source": "Auto Resize",
+          "translation": "自动调整大小"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "label_selected_button",
+      "attributes": {
+        "label": {
+          "source": "Click Change Label",
+          "translation": "点击更改标签"
+        },
+        "label_selected": {
+          "source": "New Label",
+          "translation": "新标签"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "label_shadow_button",
+      "attributes": {
+        "label": {
+          "source": "No Label Shadow",
+          "translation": "无标签阴影"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "label_color_button",
+      "attributes": {
+        "label": {
+          "source": "EmphasisColor Label",
+          "translation": "强调色标签"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "label_color_selected_button",
+      "attributes": {
+        "label": {
+          "source": "Toggle",
+          "translation": "切换"
+        },
+        "label_selected": {
+          "source": "Toggle on",
+          "translation": "已开启切换"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "label_color_disabled_button",
+      "attributes": {
+        "label": {
+          "source": "Disabled",
+          "translation": "已禁用"
+        },
+        "label_selected": {
+          "source": "Selected",
+          "translation": "已选中"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "highlight_color_button",
+      "attributes": {
+        "label": {
+          "source": "Highlight",
+          "translation": "高亮"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "hover_glow_amount_button",
+      "attributes": {
+        "label": {
+          "source": "No Hover Glow",
+          "translation": "无悬停辉光"
+        }
+      }
+    }
+  ]
+}

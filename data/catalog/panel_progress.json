@@ -1,0 +1,52 @@
+{
+  "tag": "panel",
+  "name": "login_progress_panel",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "horizontal_centering",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "center",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "vertical_centering1",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "panel4",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "vertical_centering2",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "panel_icons",
+                          "children": [
+                            {
+                              "tag": "text",
+                              "name": "logos_lbl",
+                              "body": [
+                                {
+                                  "source": "\n                          [APP_NAME] uses\n                        ",
+                                  "translation": "[APP_NAME] 次使用"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "tag": "panel",
+  "name": "object properties",
+  "attributes": {
+    "title": {
+      "source": "Object Profile",
+      "translation": "对象属性"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "text deed continued",
+      "body": [
+        {
+          "source": "\n\t\tDeed\n\t ",
+          "translation": "转让"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "text deed",
+      "body": [
+        {
+          "source": "\n\t\tDeed\n\t",
+          "translation": "转让"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "text modify info 1",
+      "body": [
+        {
+          "source": "\n                You can modify this object\n            ",
+          "translation": "你可以修改此对象"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "text modify info 2",
+      "body": [
+        {
+          "source": "\n                You can modify these objects\n            ",
+          "translation": "你可以修改这些对象"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "text modify info 3",
+      "body": [
+        {
+          "source": "\n                You can't modify this object\n            ",
+          "translation": "你不能修改此对象"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "text modify info 4",
+      "body": [
+        {
+          "source": "\n                You can't modify these objects\n            ",
+          "translation": "你不能修改这些对象"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "text modify info 5",
+      "body": [
+        {
+          "source": "\n                You can't modify this object across a region boundary\n            ",
+          "translation": "你不能跨区域边界修改此对象"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "text modify info 6",
+      "body": [
+        {
+          "source": "\n                You can't modify these objects across a region boundary\n            ",
+          "translation": "无法跨区域边界修改这些对象"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "text modify warning",
+      "body": [
+        {
+          "source": "\n                This object has linked parts\n            ",
+          "translation": "此对象包含链接部分"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "Cost Default",
+      "body": [
+        {
+          "source": "\n                Price: L$\n            ",
+          "translation": "价格：L$"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "Cost Total",
+      "body": [
+        {
+          "source": "\n                Total Price: L$\n            ",
+          "translation": "总价：L$"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "Cost Per Unit",
+      "body": [
+        {
+          "source": "\n                Price Per: L$\n            ",
+          "translation": "单价：L$"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "Cost Mixed",
+      "body": [
+        {
+          "source": "\n                Mixed Price\n            ",
+          "translation": "混合价格"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "Sale Mixed",
+      "body": [
+        {
+          "source": "\n                Mixed Sale\n            ",
+          "translation": "混合出售"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_container",
+      "name": "item_profile_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "properties_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "Name:",
+              "body": [
+                {
+                  "source": "\n\t        Name:\n\t    ",
+                  "translation": "名称："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "Object Name",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The name is limited to 63 characters. Longer prim names are cut short. Names can only consist of printable characters found in the ASCII-7 (non-extended) character set, with the exception of the vertical bar/pipe '|'.",
+                  "translation": "名称最多 63 个字符。更长的图元名称会被截断。名称只能包含 ASCII-7（非扩展）字符集中的可打印字符，竖线符号“|”除外。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Description:",
+              "body": [
+                {
+                  "source": "\n\t        Description:\n\t    ",
+                  "translation": "描述："
+                }
+              ]
+            },
+            {
+              "tag": "line_editor",
+              "name": "Object Description",
+              "attributes": {
+                "tool_tip": {
+                  "source": "When people have 'Hover Tips on All Objects' selected in the viewer's settings, they'll see the object description pop-up for any object under their mouse pointer. The prim description is limited to 127 bytes any string longer then that will be truncated.",
+                  "translation": "当用户在查看器设置中选择了“在所有对象上显示悬停提示”时，鼠标指针下的对象会弹出显示其描述。图元描述最多 127 个字节，超出部分将被截断。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "CreatorNameLabel",
+              "body": [
+                {
+                  "source": "\n\t        Creator:\n    \t",
+                  "translation": "创建者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Owner:",
+              "body": [
+                {
+                  "source": "\n\t\t\t    Owner:\n\t     ",
+                  "translation": "所有者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "Group_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t    Group:\n\t     ",
+                  "translation": "群组："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "button set group",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Choose a group to share this object's permissions",
+                  "translation": "选择一个群组以共享此对象的权限"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "button deed",
+              "attributes": {
+                "label": {
+                  "source": "Deed",
+                  "translation": "转让"
+                },
+                "label_selected": {
+                  "source": "Deed",
+                  "translation": "转让"
+                },
+                "tool_tip": {
+                  "source": "Deeding gives this item away with next owner permissions. Group shared objects can be deeded by a group officer.",
+                  "translation": "转让会将此物品连同“下一个所有者”权限一并送出。群组共享的对象可由群组管理人员转让。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "label click action",
+              "body": [
+                {
+                  "source": "\n                Click to:\n            ",
+                  "translation": "单击时："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "clickaction",
+              "attributes": {
+                "tool_tip": {
+                  "source": "A click action enables you to interact with an object with a single left click. Each click action has a special cursor indicating what it does. Some click actions have requirements to function. For example Touch and Pay require scripts",
+                  "translation": "单击操作让你只需单击一次鼠标左键即可与对象交互。每种单击操作都有特殊光标指示其作用。部分单击操作需要满足条件才能生效，例如“触摸”和“付款”需要脚本。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Touch/grab(default)",
+                  "attributes": {
+                    "label": {
+                      "source": "Touch  (default)",
+                      "translation": "触摸（默认）"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Sitonobject",
+                  "attributes": {
+                    "label": {
+                      "source": "Sit on object",
+                      "translation": "坐到对象上"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Buyobject",
+                  "attributes": {
+                    "label": {
+                      "source": "Buy object",
+                      "translation": "购买对象"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Payobject",
+                  "attributes": {
+                    "label": {
+                      "source": "Pay object",
+                      "translation": "向对象付款"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Open",
+                  "attributes": {
+                    "label": {
+                      "source": "Open",
+                      "translation": "打开"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Zoom",
+                  "attributes": {
+                    "label": {
+                      "source": "Zoom",
+                      "translation": "缩放"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "None",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Ignoreobject",
+                  "attributes": {
+                    "label": {
+                      "source": "Ignore object",
+                      "translation": "忽略对象"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "perms_inv",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "perm_modify",
+                  "body": [
+                    {
+                      "source": "\n                You can modify this object\n            ",
+                      "translation": "你可以修改此对象"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "Anyone can:",
+                  "body": [
+                    {
+                      "source": "\n\t\t\tAnyone:\n\t    ",
+                      "translation": "任何人："
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox allow everyone copy",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "复制"
+                    },
+                    "tool_tip": {
+                      "source": "Anyone can take a copy of the object. Object and all of its contents must be copy and transfer permissive.",
+                      "translation": "任何人都可取得此对象的副本。该对象及其所有内容都必须允许复制和转让。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox allow everyone move",
+                  "attributes": {
+                    "label": {
+                      "source": "Move",
+                      "translation": "移动"
+                    },
+                    "tool_tip": {
+                      "source": "Anyone can move the object.",
+                      "translation": "任何人都可以移动此对象。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "GroupLabel",
+                  "body": [
+                    {
+                      "source": "\n\t\t\tGroup:\n    \t",
+                      "translation": "群组："
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox share with group",
+                  "attributes": {
+                    "label": {
+                      "source": "Share",
+                      "translation": "共享"
+                    },
+                    "tool_tip": {
+                      "source": "Allow all members of the set group to share your modify permissions for this object. You must Deed to enable role restrictions.",
+                      "translation": "允许此群组的所有成员共享你对此对象的修改权限。必须转让才能启用角色限制。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "NextOwnerLabel",
+                  "body": [
+                    {
+                      "source": "\n\t\t\tNext owner:\n\t    ",
+                      "translation": "下一个所有者："
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox next owner can modify",
+                  "attributes": {
+                    "label": {
+                      "source": "Modify",
+                      "translation": "修改"
+                    },
+                    "tool_tip": {
+                      "source": "Next owner can edit properties like item name or scale of this object.",
+                      "translation": "下一个所有者可以编辑此对象的属性，如物品名称或尺寸。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox next owner can copy",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "复制"
+                    },
+                    "tool_tip": {
+                      "source": "Next owner can make unlimited copies of this object. Copies maintain creator information, and can never be more permissive than the item being copied.",
+                      "translation": "下一个所有者可以无限复制此对象。副本会保留创建者信息，且权限绝不会比被复制的物品更宽松。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "checkbox next owner can transfer",
+                  "attributes": {
+                    "label": {
+                      "source": "Transfer",
+                      "translation": "转让"
+                    },
+                    "tool_tip": {
+                      "source": "Next owner can give away or resell this object",
+                      "translation": "下一个所有者可以赠送或转售此对象"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "checkbox for sale",
+              "attributes": {
+                "label": {
+                  "source": "For Sale",
+                  "translation": "出售"
+                },
+                "tool_tip": {
+                  "source": "Lets people buy this object, its content or it copy inworld for specified price.",
+                  "translation": "允许其他人在虚拟世界中以指定价格购买此对象、其内容或其副本。"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "sale type",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Select whether purchaser will receive a copy, copy of the content or item itself.",
+                  "translation": "选择购买者将获得副本、内容副本还是物品本身。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "Copy",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "副本"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Contents",
+                  "attributes": {
+                    "label": {
+                      "source": "Contents",
+                      "translation": "内容"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Original",
+                  "attributes": {
+                    "label": {
+                      "source": "Original",
+                      "translation": "原件"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "spinner",
+              "name": "Edit Cost",
+              "attributes": {
+                "label": {
+                  "source": "Price: L$",
+                  "translation": "价格：L$"
+                },
+                "tool_tip": {
+                  "source": "Object cost.",
+                  "translation": "对象价格。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "search_check",
+              "attributes": {
+                "label": {
+                  "source": "Show in search",
+                  "translation": "在搜索中显示"
+                },
+                "tool_tip": {
+                  "source": "Let people see this object in search results",
+                  "translation": "让其他人可以在搜索结果中看到此对象"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "pathfinding_attributes_label",
+              "body": [
+                {
+                  "source": "\n      Pathfinding attributes:\n      ",
+                  "translation": "寻路属性："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "B:",
+              "body": [
+                {
+                  "source": "\n                B:\n            ",
+                  "translation": "B:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "O:",
+              "body": [
+                {
+                  "source": "\n                O:\n            ",
+                  "translation": "O:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "G:",
+              "body": [
+                {
+                  "source": "\n                G:\n            ",
+                  "translation": "G:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "E:",
+              "body": [
+                {
+                  "source": "\n                E:\n            ",
+                  "translation": "E:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "N:",
+              "body": [
+                {
+                  "source": "\n                N:\n            ",
+                  "translation": "N:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "F:",
+              "body": [
+                {
+                  "source": "\n                F:\n            ",
+                  "translation": "F:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "buttons_ls",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "open_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "open_btn",
+              "attributes": {
+                "label": {
+                  "source": "Open",
+                  "translation": "打开"
+                },
+                "tool_tip": {
+                  "source": "Open to view the Object Contents.",
+                  "translation": "打开以查看对象内容。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "pay_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "pay_btn",
+              "attributes": {
+                "label": {
+                  "source": "Pay",
+                  "translation": "支付"
+                },
+                "tool_tip": {
+                  "source": "Open Pay Window. Object must have pay script for this to work.",
+                  "translation": "打开支付窗口。对象必须具有支付脚本才能使用。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "buy_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "buy_btn",
+              "attributes": {
+                "label": {
+                  "source": "Buy",
+                  "translation": "购买"
+                },
+                "tool_tip": {
+                  "source": "Open Buy Window. Requires the object to be set for sale.",
+                  "translation": "打开购买窗口。需要将对象设置为待售。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "details_btn_panel",
+          "children": [
+            {
+              "tag": "button",
+              "name": "details_btn",
+              "attributes": {
+                "label": {
+                  "source": "Details",
+                  "translation": "详情"
+                },
+                "tool_tip": {
+                  "source": "Open Inspect Object Window.",
+                  "translation": "打开检查对象窗口。"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

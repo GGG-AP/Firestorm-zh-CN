@@ -1,0 +1,116 @@
+{
+  "tag": "floater",
+  "name": "inspect_group",
+  "children": [
+    {
+      "tag": "string",
+      "name": "PrivateGroup",
+      "body": [
+        {
+          "source": "Private group",
+          "translation": "私密群组"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "FreeToJoin",
+      "body": [
+        {
+          "source": "Free to join",
+          "translation": "免费加入"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "CostToJoin",
+      "body": [
+        {
+          "source": "L$[AMOUNT] to join",
+          "translation": "加入需 [AMOUNT] L$"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "YouAreMember",
+      "body": [
+        {
+          "source": "You are a member",
+          "translation": "你已是成员"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "group_name",
+      "body": [
+        {
+          "source": "\n    TestString PleaseIgnore\n  ",
+          "translation": "TestString PleaseIgnore"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "group_subtitle",
+      "body": [
+        {
+          "source": "\n    123 members\n  ",
+          "translation": "123 名成员"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "group_details",
+      "body": [
+        {
+          "source": "\nA group of folks charged with creating a room with a moose.\nFear the moose!  Fear it!  And the mongoose too!\n  ",
+          "translation": "一群负责布置一个带驼鹿的房间的人。\n敬畏驼鹿！敬畏它！也敬畏猫鼬！"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "group_cost",
+      "body": [
+        {
+          "source": "\nL$123 to join\n  ",
+          "translation": "加入需 L$123"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "join_btn",
+      "attributes": {
+        "label": {
+          "source": "Join",
+          "translation": "加入"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "leave_btn",
+      "attributes": {
+        "label": {
+          "source": "Leave",
+          "translation": "退出"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "view_profile_btn",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看资料"
+        }
+      }
+    }
+  ]
+}

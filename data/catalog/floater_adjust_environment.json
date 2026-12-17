@@ -1,0 +1,358 @@
+{
+  "tag": "floater",
+  "name": "env_adjust_snapshot",
+  "attributes": {
+    "title": {
+      "source": "Personal Lighting",
+      "translation": "个人光照"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "hdr_string",
+      "body": [
+        {
+          "source": "HDR Scale:",
+          "translation": "HDR 比例："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "brightness_string",
+      "body": [
+        {
+          "source": "Brightness:",
+          "translation": "亮度："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "hdr_tooltip",
+      "body": [
+        {
+          "source": "Intensity of lighting effects such as realistically bright skies and dynamic exposure. 1.0 is the default, 0 is off, values between 0 and 1 are mixing Ambient with HDR.",
+          "translation": "光照效果强度，例如逼真明亮的天空和动态曝光。1.0 为默认值，0 为关闭，0 到 1 之间的值为环境光与 HDR 混合。"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "outer_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "env_controls",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "settings_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_1",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "ambient_lbl",
+                      "body": [
+                        {
+                          "source": "Ambient",
+                          "translation": "环境光"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "blue_horizon_lbl",
+                      "body": [
+                        {
+                          "source": "Blue Horizon",
+                          "translation": "蓝色地平线"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "blue_density_lbl",
+                      "body": [
+                        {
+                          "source": "Blue Density",
+                          "translation": "蓝色密度："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "name": "btn_reset",
+                      "attributes": {
+                        "label": {
+                          "source": "Reset",
+                          "translation": "重置"
+                        },
+                        "tool_tip": {
+                          "source": "Close and reset to Shared Environment",
+                          "translation": "关闭并重置为共享环境"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "sun_color_lbl",
+                      "body": [
+                        {
+                          "source": "Sun Color:",
+                          "translation": "太阳颜色："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "cloud_color_lbl",
+                      "body": [
+                        {
+                          "source": "Cloud Color",
+                          "translation": "云层颜色："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "cloud_map_label",
+                      "body": [
+                        {
+                          "source": "Cloud Image",
+                          "translation": "云层图像："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "water_map_label",
+                      "body": [
+                        {
+                          "source": "Water Image",
+                          "translation": "水面图像："
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_2",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "haze_horizon_label",
+                      "body": [
+                        {
+                          "source": "Haze Horizon:",
+                          "translation": "地平线雾高度："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "haze_density_label",
+                      "body": [
+                        {
+                          "source": "Haze Density:",
+                          "translation": "雾密度："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "cloud_coverage_label",
+                      "body": [
+                        {
+                          "source": "Cloud Coverage:",
+                          "translation": "云量："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "cloud_scale_label",
+                      "body": [
+                        {
+                          "source": "Cloud Scale:",
+                          "translation": "云层比例："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "reflection_probe_ambiance_label",
+                      "body": [
+                        {
+                          "source": "Reflection Probe Ambiance:",
+                          "translation": "反射探针环境光："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "slider",
+                      "name": "probe_ambiance",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Intensity of environment based indirect lighting. At zero HDR scale becomes Brightness",
+                          "translation": "基于环境的间接照明强度。设为零时，HDR 比例将变为亮度"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "scene_gamma_label",
+                      "body": [
+                        {
+                          "source": "Brightness:",
+                          "translation": "亮度："
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_3",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "label",
+                      "body": [
+                        {
+                          "source": "Sun:",
+                          "translation": "太阳："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "sun_azimuth_label",
+                      "body": [
+                        {
+                          "source": "Azimuth:",
+                          "translation": "方位角："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "sun_elevation_label",
+                      "body": [
+                        {
+                          "source": "Elevation:",
+                          "translation": "仰角："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "check_box",
+                      "name": "sunbeacon",
+                      "attributes": {
+                        "label": {
+                          "source": "Show Beacon",
+                          "translation": "显示信标"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "scale_label",
+                      "body": [
+                        {
+                          "source": "Scale:",
+                          "translation": "比例："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "glow_focus_label",
+                      "body": [
+                        {
+                          "source": "Glow Focus:",
+                          "translation": "光晕焦点："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "glow_size_label",
+                      "body": [
+                        {
+                          "source": "Glow Size:",
+                          "translation": "光晕大小："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "star_brightness_label",
+                      "body": [
+                        {
+                          "source": "Star Brightness:",
+                          "translation": "星星亮度："
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "lp_4",
+                  "children": [
+                    {
+                      "tag": "text",
+                      "name": "label",
+                      "body": [
+                        {
+                          "source": "Moon:",
+                          "translation": "月亮："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "moon_azimuth_label",
+                      "body": [
+                        {
+                          "source": "Azimuth:",
+                          "translation": "方位角："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "moon_elevation_label",
+                      "body": [
+                        {
+                          "source": "Elevation:",
+                          "translation": "仰角："
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "check_box",
+                      "name": "moonbeacon",
+                      "attributes": {
+                        "label": {
+                          "source": "Show Beacon",
+                          "translation": "显示信标"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

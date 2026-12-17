@@ -1,0 +1,112 @@
+{
+  "tag": "floater",
+  "name": "telehub",
+  "attributes": {
+    "title": {
+      "source": "Telehub",
+      "translation": "传送中心"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "status_text_connected",
+      "body": [
+        {
+          "source": "\n        Telehub connected to object [OBJECT]\n    ",
+          "translation": "传送中心已连接到对象 [OBJECT]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "status_text_not_connected",
+      "body": [
+        {
+          "source": "\n        No telehub connected.\n    ",
+          "translation": "未连接传送中心。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "help_text_connected",
+      "body": [
+        {
+          "source": "\n        To remove, click Disconnect.\n    ",
+          "translation": "点击“断开”即可移除。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "help_text_not_connected",
+      "body": [
+        {
+          "source": "\n        Select object and click Connect Telehub.\n    ",
+          "translation": "选择对象并点击“连接传送中心”。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "connect_btn",
+      "attributes": {
+        "label": {
+          "source": "Connect Telehub",
+          "translation": "连接传送中心"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "disconnect_btn",
+      "attributes": {
+        "label": {
+          "source": "Disconnect",
+          "translation": "断开"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "spawn_points_text",
+      "body": [
+        {
+          "source": "\n        Spawn Points (positions, not objects):\n    ",
+          "translation": "出生点（位置，而非对象）："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "add_spawn_point_btn",
+      "attributes": {
+        "label": {
+          "source": "Add Spawn",
+          "translation": "添加出生点"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_spawn_point_btn",
+      "attributes": {
+        "label": {
+          "source": "Remove Spawn",
+          "translation": "移除出生点"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "spawn_point_help",
+      "body": [
+        {
+          "source": "\n        Select object and click \"Add Spawn\" to specify position.\nYou can then move or delete the object.\nPositions are relative to the telehub center.\nSelect an item in list to highlight it inworld.\n    ",
+          "translation": "选择对象并点击“添加出生点”以指定位置。\n随后可移动或删除该对象。\n位置相对于传送中心。\n在列表中选择一项，可在虚拟世界中高亮显示。"
+        }
+      ]
+    }
+  ]
+}

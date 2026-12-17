@@ -1,0 +1,464 @@
+{
+  "tag": "panel",
+  "name": "popups",
+  "attributes": {
+    "label": {
+      "source": "Popups",
+      "translation": "弹出窗口"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Alerts",
+          "translation": "提醒"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "tab-world",
+          "attributes": {
+            "label": {
+              "source": "World",
+              "translation": "世界"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "notify_money_change_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Notify me when I spend or get L$",
+                  "translation": "在我花费或收到 L$ 时通知我"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSPaymentInfoInChat",
+              "attributes": {
+                "label": {
+                  "source": "Report L$ transactions in nearby chat instead of toasts",
+                  "translation": "在附近聊天中报告 L$ 交易，而不是弹出提示"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowServerVersionChangeNotice",
+              "attributes": {
+                "label": {
+                  "source": "Notify if the simulator version changes while changing the region",
+                  "translation": "在切换区域时，如果模拟器版本发生变化则通知"
+                },
+                "tool_tip": {
+                  "source": "Displays a notice if the simulator version changes during a teleport or while crossing a region.",
+                  "translation": "在传送期间或跨区域时，如果模拟器版本发生变化则显示通知。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "AutoQueryGridStatus",
+              "attributes": {
+                "label": {
+                  "source": "Query status.secondlifegrid.net for latest news at login",
+                  "translation": "登录时查询 status.secondlifegrid.net 获取最新消息"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "notify_growl_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Enable Growl Notifications",
+                  "translation": "启用 Growl 通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "notify_growl_always_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Show Growl Notifications even when Firestorm is active",
+                  "translation": "即使 Firestorm 处于活动状态也显示 Growl 通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFilterGrowlKeywordDuplicateIMs",
+              "attributes": {
+                "label": {
+                  "source": "Filter duplicate IMs if they have already been shown as part of a keyword alert",
+                  "translation": "如果重复的即时消息已作为关键词提醒的一部分显示过，则将其过滤"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-people",
+          "attributes": {
+            "label": {
+              "source": "People",
+              "translation": "人员"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSFlashOnMessage",
+              "attributes": {
+                "label": {
+                  "source": "Flash the app icon when receiving a message and [APP_NAME] is not in focus",
+                  "translation": "收到消息且 [APP_NAME] 不在焦点时闪烁应用图标"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFlashOnObjectIM",
+              "attributes": {
+                "label": {
+                  "source": "Also flash the app icon when receiving an instant message from an object",
+                  "translation": "收到对象的即时消息时也闪烁应用图标"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowDisplayNameUpdateNotification",
+              "attributes": {
+                "label": {
+                  "source": "Notify me when somebody changes their display name",
+                  "translation": "有人更改显示名时通知我"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSReportBlockToNearbyChat",
+              "attributes": {
+                "label": {
+                  "source": "Notify me when I block or unblock somebody",
+                  "translation": "在我屏蔽或取消屏蔽某人时通知我"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "friends_logon_label",
+              "body": [
+                {
+                  "source": "\n        Notify me when my friends log in or out:\n    ",
+                  "translation": "当我的好友登录或退出时通知我："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "friends_online_notify_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "As toasts",
+                  "translation": "以弹出提示"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "OnlineOfflinetoNearbyChat",
+              "attributes": {
+                "label": {
+                  "source": "In nearby chat and console",
+                  "translation": "在附近聊天和控制台中"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "OnlineOfflinetoNearbyChatHistory",
+              "attributes": {
+                "label": {
+                  "source": "In nearby chat only",
+                  "translation": "仅在附近聊天中"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-objects",
+          "attributes": {
+            "label": {
+              "source": "Objects & Scripts",
+              "translation": "对象 & 脚本"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSFlashOnScriptDialog",
+              "attributes": {
+                "label": {
+                  "source": "Flash the app icon when receiving a script dialog and [APP_NAME] is not in focus",
+                  "translation": "收到脚本对话框且 [APP_NAME] 不在焦点时闪烁应用图标"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSCollisionMessagesInChat",
+              "attributes": {
+                "label": {
+                  "source": "Report collision notifications to nearby chat",
+                  "translation": "在附近聊天中报告碰撞通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_script_errors",
+              "attributes": {
+                "label": {
+                  "source": "Report Script Errors in:",
+                  "translation": "报告脚本错误的位置："
+                }
+              }
+            },
+            {
+              "tag": "radio_group",
+              "name": "show_script_errors_location",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "script_0",
+                  "attributes": {
+                    "label": {
+                      "source": "Nearby chat",
+                      "translation": "附近聊天"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "script_1",
+                  "attributes": {
+                    "label": {
+                      "source": "Separate window",
+                      "translation": "单独窗口"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSReportTotalScriptCountChanges",
+              "attributes": {
+                "label": {
+                  "source": "Report region's total script count changes:",
+                  "translation": "报告区域脚本总数变化："
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FSReportTotalScriptCountChangesThreshold",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The threshold for total script count changes before reporting [Default: 100]",
+                  "translation": "报告脚本总数变化前的阈值 [Default: 100]"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSReportCollisionMessages",
+              "attributes": {
+                "label": {
+                  "source": "Report collision notifications to scripts on channel:",
+                  "translation": "将碰撞通知报告到脚本的频道："
+                }
+              }
+            },
+            {
+              "tag": "spinner",
+              "name": "FSReportCollisionMessagesChannel",
+              "attributes": {
+                "tool_tip": {
+                  "source": "The channel used for reporting collision messages to scripts [Default: -25000]",
+                  "translation": "用于向脚本报告碰撞消息的频道 [Default: -25000]"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-inventory",
+          "attributes": {
+            "label": {
+              "source": "Inventory",
+              "translation": "物品栏"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "FSShowUploadPaymentToast",
+              "attributes": {
+                "label": {
+                  "source": "Notify me when I am charged for an upload",
+                  "translation": "上传收费时通知我"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "landmark_created_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Notify me when a landmark has been created",
+                  "translation": "创建地标时通知我"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDisableReturnObjectNotification",
+              "attributes": {
+                "label": {
+                  "source": "Disable 'object has been returned to your inventory' notifications",
+                  "translation": "禁用“物件已退回您的物品栏”通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLogSnapshotsToLocal",
+              "attributes": {
+                "label": {
+                  "source": "Log filename of saved snapshots in to chat history",
+                  "translation": "在聊天记录中记录已保存快照的文件名"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSNotifyIncomingObjectSpam",
+              "attributes": {
+                "label": {
+                  "source": "Notify about items from objects coming in too fast",
+                  "translation": "物件发送物品过快时通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSNotifyIncomingObjectSpamFrom",
+              "attributes": {
+                "label": {
+                  "source": "Notify about items from other residents coming in too fast",
+                  "translation": "其他居民发送物品过快时通知"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSOfferThrottleMaxCount",
+              "attributes": {
+                "label": {
+                  "source": "Incoming object offers throttle threshold:",
+                  "translation": "收到的物件提供限流阈值："
+                },
+                "tool_tip": {
+                  "source": "Sets the threshold of incoming object offers within 10 seconds before they get throttled. Default 5",
+                  "translation": "设置 10 秒内收到的物件提供达到多少后开始限流。默认 5"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-alerts",
+          "attributes": {
+            "label": {
+              "source": "Alerts",
+              "translation": "提醒"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "show_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "List of alerts in the viewer. Check the mark to the left to enable the alert, uncheck it to hide the alert.",
+                  "translation": "查看器中的提醒列表。勾选左侧标记以启用提醒，取消勾选以隐藏提醒。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n       Viewer alerts that can be shown or hidden:\n    ",
+                  "translation": "可显示或隐藏的查看器提醒："
+                }
+              ]
+            },
+            {
+              "tag": "filter_editor",
+              "name": "popup_filter",
+              "attributes": {
+                "label": {
+                  "source": "Filter Alerts",
+                  "translation": "筛选提醒"
+                },
+                "tool_tip": {
+                  "source": "Type the search term you are interested in here. Results will be displayed for partial fulltext matches.",
+                  "translation": "在此输入要搜索的关键词。将显示部分全文匹配的结果。"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list",
+              "name": "all_popups",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "alert_enabled_check",
+                  "attributes": {
+                    "label": {
+                      "source": "Show",
+                      "translation": "显示"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "alert_label",
+                  "attributes": {
+                    "label": {
+                      "source": "Alert",
+                      "translation": "提醒"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "tag": "panel",
+  "name": "Teleport History",
+  "children": [
+    {
+      "tag": "accordion",
+      "name": "history_accordion",
+      "children": [
+        {
+          "tag": "accordion_tab",
+          "name": "today",
+          "attributes": {
+            "title": {
+              "source": "Today",
+              "translation": "今天"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "yesterday",
+          "attributes": {
+            "title": {
+              "source": "Yesterday",
+              "translation": "昨天"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "2_days_ago",
+          "attributes": {
+            "title": {
+              "source": "2 days ago",
+              "translation": "2 天前"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "3_days_ago",
+          "attributes": {
+            "title": {
+              "source": "3 days ago",
+              "translation": "3 天前"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "4_days_ago",
+          "attributes": {
+            "title": {
+              "source": "4 days ago",
+              "translation": "4 天前"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "5_days_ago",
+          "attributes": {
+            "title": {
+              "source": "5 days ago",
+              "translation": "5 天前"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "6_days_and_older",
+          "attributes": {
+            "title": {
+              "source": "6 days and older",
+              "translation": "6 天前及更早"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "1_month_and_older",
+          "attributes": {
+            "title": {
+              "source": "1 month and older",
+              "translation": "1 个月前及更早"
+            }
+          }
+        },
+        {
+          "tag": "accordion_tab",
+          "name": "6_months_and_older",
+          "attributes": {
+            "title": {
+              "source": "6 months and older",
+              "translation": "6 个月前及更早"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

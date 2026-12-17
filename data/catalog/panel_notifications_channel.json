@@ -1,0 +1,96 @@
+{
+  "tag": "panel",
+  "name": "notifications_panel",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "stack1",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "notifications_list_panel",
+          "children": [
+            {
+              "tag": "scroll_list",
+              "name": "notifications_list",
+              "children": [
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "content",
+                  "attributes": {
+                    "label": {
+                      "source": "Content",
+                      "translation": "内容"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "date",
+                  "attributes": {
+                    "label": {
+                      "source": "Date",
+                      "translation": "日期"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "rejects_list_panel",
+          "children": [
+            {
+              "tag": "scroll_list",
+              "name": "notification_rejects_list",
+              "children": [
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "content",
+                  "attributes": {
+                    "label": {
+                      "source": "Content",
+                      "translation": "内容"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "date",
+                  "attributes": {
+                    "label": {
+                      "source": "Date",
+                      "translation": "日期"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

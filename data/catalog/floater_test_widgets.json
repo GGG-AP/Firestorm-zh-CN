@@ -1,0 +1,553 @@
+{
+  "tag": "floater",
+  "name": "floater_test_widgets",
+  "attributes": {
+    "title": {
+      "source": "Test Floater",
+      "translation": "测试浮动窗口"
+    }
+  },
+  "children": [
+    {
+      "tag": "menu_bar",
+      "name": "test_menu_bar",
+      "attributes": {
+        "tool_tip": {
+          "source": "menu",
+          "translation": "菜单"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu",
+          "name": "Menu",
+          "attributes": {
+            "label": {
+              "source": "Menu",
+              "translation": "菜单"
+            }
+          },
+          "children": [
+            {
+              "tag": "menu_item_call",
+              "name": "test_menu_item_1",
+              "attributes": {
+                "label": {
+                  "source": "Menu Item 1",
+                  "translation": "菜单项 1"
+                }
+              }
+            },
+            {
+              "tag": "menu_item_call",
+              "name": "test_menu_item_2",
+              "attributes": {
+                "label": {
+                  "source": "Menu Item 2",
+                  "translation": "菜单项 2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n    For widget list see http://wiki.secondlife.com/wiki/XUI_Reference\n  ",
+          "translation": "控件列表见 http://wiki.secondlife.com/wiki/XUI_Reference"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "test_button",
+      "attributes": {
+        "label": {
+          "source": "Button",
+          "translation": "按钮"
+        },
+        "tool_tip": {
+          "source": "button",
+          "translation": "按钮"
+        }
+      }
+    },
+    {
+      "tag": "flyout_button",
+      "name": "fly_btn",
+      "attributes": {
+        "label": {
+          "source": "Flyout",
+          "translation": "下拉按钮"
+        },
+        "tool_tip": {
+          "source": "flyout button",
+          "translation": "下拉按钮"
+        }
+      },
+      "children": [
+        {
+          "tag": "flyout_button.item",
+          "attributes": {
+            "label": {
+              "source": "Item 1",
+              "translation": "项目 1"
+            }
+          }
+        },
+        {
+          "tag": "flyout_button.item",
+          "attributes": {
+            "label": {
+              "source": "Item 2",
+              "translation": "项目 2"
+            }
+          }
+        },
+        {
+          "tag": "flyout_button.item",
+          "attributes": {
+            "label": {
+              "source": "Item 3",
+              "translation": "项目 3"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "test_checkbox",
+      "attributes": {
+        "label": {
+          "source": "Checkbox",
+          "translation": "复选框"
+        },
+        "tool_tip": {
+          "source": "checkbox",
+          "translation": "复选框"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "test_checkbox_disabled",
+      "attributes": {
+        "label": {
+          "source": "Checkbox Disabled",
+          "translation": "复选框（已禁用）"
+        },
+        "tool_tip": {
+          "source": "checkbox disabled",
+          "translation": "复选框（已禁用）"
+        }
+      }
+    },
+    {
+      "tag": "combo_box",
+      "name": "test_combo_box",
+      "attributes": {
+        "label": {
+          "source": "Combobox",
+          "translation": "下拉框"
+        },
+        "tool_tip": {
+          "source": "combo box",
+          "translation": "下拉框"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "item1",
+          "attributes": {
+            "label": {
+              "source": "Combobox Item 1",
+              "translation": "下拉框选项 1"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item2",
+          "attributes": {
+            "label": {
+              "source": "Combobox Item 2",
+              "translation": "下拉框选项 2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "icon",
+      "name": "test_icon",
+      "attributes": {
+        "tool_tip": {
+          "source": "icon",
+          "translation": "图标"
+        }
+      }
+    },
+    {
+      "tag": "line_editor",
+      "name": "test_line_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "line editor",
+          "translation": "单行输入框"
+        }
+      }
+    },
+    {
+      "tag": "filter_editor",
+      "name": "search editor",
+      "attributes": {
+        "label": {
+          "source": "Type here to search",
+          "translation": "在此输入以搜索"
+        },
+        "tool_tip": {
+          "source": "search editor",
+          "translation": "搜索框"
+        }
+      }
+    },
+    {
+      "tag": "progress_bar",
+      "name": "test_progress_bar",
+      "attributes": {
+        "tool_tip": {
+          "source": "progress bar",
+          "translation": "进度条"
+        }
+      }
+    },
+    {
+      "tag": "stat_view",
+      "name": "axis_view",
+      "attributes": {
+        "label": {
+          "source": "Statistics View",
+          "translation": "统计视图"
+        },
+        "tool_tip": {
+          "source": "stat view",
+          "translation": "统计视图"
+        }
+      },
+      "children": [
+        {
+          "tag": "stat_bar",
+          "name": "test_stat_bar",
+          "attributes": {
+            "label": {
+              "source": "Test Stat",
+              "translation": "测试统计项"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "size_radio_group",
+      "attributes": {
+        "tool_tip": {
+          "source": "radio group",
+          "translation": "单选按钮组"
+        }
+      },
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "small_radio_item",
+          "attributes": {
+            "label": {
+              "source": "Radio 1",
+              "translation": "单选按钮 1"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "large_radio_item",
+          "attributes": {
+            "label": {
+              "source": "Radio 2",
+              "translation": "单选按钮 2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "attributes": {
+        "tool_tip": {
+          "source": "scroll list",
+          "translation": "滚动列表"
+        }
+      },
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "first_column",
+          "attributes": {
+            "label": {
+              "source": "Column A",
+              "translation": "列 A"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "second_column",
+          "attributes": {
+            "label": {
+              "source": "Column B",
+              "translation": "列 B"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "slider",
+      "name": "test_slider",
+      "attributes": {
+        "label": {
+          "source": "Slider",
+          "translation": "滑块"
+        },
+        "tool_tip": {
+          "source": "slider",
+          "translation": "滑块"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "test_spinner",
+      "attributes": {
+        "label": {
+          "source": "Spinner",
+          "translation": "微调框"
+        },
+        "tool_tip": {
+          "source": "spinner",
+          "translation": "微调框"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "test_text",
+      "attributes": {
+        "tool_tip": {
+          "source": "text",
+          "translation": "文本"
+        }
+      },
+      "body": [
+        {
+          "source": "\n    Text (underlined)\n  ",
+          "translation": "文本（带下划线）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "test_text1",
+      "attributes": {
+        "tool_tip": {
+          "source": "text",
+          "translation": "文本"
+        }
+      },
+      "body": [
+        {
+          "source": "\n    Truncated text here\n  ",
+          "translation": "此处文本已截断"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "name": "test_text_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "text editor",
+          "translation": "文本编辑器"
+        }
+      },
+      "body": [
+        {
+          "source": "\n    Text Editor\n  ",
+          "translation": "文本编辑器"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "test_text_box",
+      "attributes": {
+        "tool_tip": {
+          "source": "text box",
+          "translation": "文本框"
+        }
+      },
+      "body": [
+        {
+          "source": "\n      Text box\nwith\nmultiple lines\nand too\nmany\nline to actually fit\n  ",
+          "translation": "文本框\n包含\n多行\n以及过多\n行数\n导致无法显示"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "group_tab_container",
+      "attributes": {
+        "tool_tip": {
+          "source": "tab container",
+          "translation": "标签页容器"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "panel2",
+          "attributes": {
+            "label": {
+              "source": "Tab 1 - Color",
+              "translation": "标签页 1 - 颜色"
+            }
+          },
+          "children": [
+            {
+              "tag": "color_swatch",
+              "name": "swatch1",
+              "attributes": {
+                "label": {
+                  "source": "Color Swatch 1",
+                  "translation": "色块 1"
+                },
+                "tool_tip": {
+                  "source": "Color Swatch: Click to open Color Picker",
+                  "translation": "色块：点击打开取色器"
+                }
+              }
+            },
+            {
+              "tag": "color_swatch",
+              "name": "swatch2",
+              "attributes": {
+                "label": {
+                  "source": "Color Swatch 2",
+                  "translation": "色块 2"
+                },
+                "tool_tip": {
+                  "source": "Color Swatch: Click to open Color Picker",
+                  "translation": "色块：点击打开取色器"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "test_text10",
+              "attributes": {
+                "tool_tip": {
+                  "source": "text",
+                  "translation": "文本"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n        Monospace Button Flyout Checkbox\n      ",
+                  "translation": "等宽 按钮 弹出 复选框"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "test_text101",
+              "attributes": {
+                "tool_tip": {
+                  "source": "text",
+                  "translation": "文本"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n        SansSerifSmall.  Русский 中文 (简体)\n      ",
+                  "translation": "SansSerifSmall.  Русский 中文 (简体)"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "test_text11",
+              "attributes": {
+                "tool_tip": {
+                  "source": "text",
+                  "translation": "文本"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n        SansSerif.  Русский 中文 (简体)\n      ",
+                  "translation": "SansSerif.  Русский 中文 (简体)"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "test_text12",
+              "attributes": {
+                "tool_tip": {
+                  "source": "text",
+                  "translation": "文本"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n        SansSerifLarge.  Русский 中文 (简体)\n      ",
+                  "translation": "SansSerifLarge.  Русский 中文 (简体)"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "test_text13",
+              "attributes": {
+                "tool_tip": {
+                  "source": "text",
+                  "translation": "文本"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n        SansSerifHuge.  Русский 中文 (简体)\n      ",
+                  "translation": "SansSerifHuge.  Русский 中文 (简体)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab2",
+          "attributes": {
+            "label": {
+              "source": "Tab 2 - Checkbox",
+              "translation": "标签页 2 - 复选框"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

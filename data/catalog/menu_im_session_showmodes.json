@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_modes",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "compact_view",
+      "attributes": {
+        "label": {
+          "source": "Compact view",
+          "translation": "精简视图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "expanded_view",
+      "attributes": {
+        "label": {
+          "source": "Expanded view",
+          "translation": "展开视图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "IMShowTime",
+      "attributes": {
+        "label": {
+          "source": "Show time",
+          "translation": "显示时间"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "IMShowNamesForP2PConv",
+      "attributes": {
+        "label": {
+          "source": "Show names in one-to-one conversations",
+          "translation": "一对一对话中显示姓名"
+        }
+      }
+    }
+  ]
+}

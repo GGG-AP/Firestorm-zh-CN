@@ -1,0 +1,536 @@
+{
+  "tag": "context_menu",
+  "name": "Object Pie",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Object Touch",
+      "attributes": {
+        "label": {
+          "source": "Touch",
+          "translation": "触摸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Edit...",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "EditGLTFMaterial",
+      "attributes": {
+        "label": {
+          "source": "Edit PBR Material",
+          "translation": "编辑 PBR 材质"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Build",
+      "attributes": {
+        "label": {
+          "source": "Build",
+          "translation": "建造"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Open",
+      "attributes": {
+        "label": {
+          "source": "Open",
+          "translation": "打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Object Sit",
+      "attributes": {
+        "label": {
+          "source": "Sit here",
+          "translation": "坐在这里"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Object Stand Up",
+      "attributes": {
+        "label": {
+          "source": "Stand up",
+          "translation": "站起来"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Object Features",
+      "attributes": {
+        "label": {
+          "source": "Object",
+          "translation": "物体"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Object Inspect",
+          "attributes": {
+            "label": {
+              "source": "Profile",
+              "translation": "资料"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Object_Inspect_Floater",
+          "attributes": {
+            "label": {
+              "source": "Inspect",
+              "translation": "检查"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "ScriptInfo",
+          "attributes": {
+            "label": {
+              "source": "Script Info",
+              "translation": "脚本信息"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Object Link",
+          "attributes": {
+            "label": {
+              "source": "Link",
+              "translation": "链接"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Object Unlink",
+          "attributes": {
+            "label": {
+              "source": "Unlink",
+              "translation": "取消链接"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "Object Edit Linked Parts",
+          "attributes": {
+            "label": {
+              "source": "Edit Linked Parts",
+              "translation": "编辑链接部件"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Mono",
+          "attributes": {
+            "label": {
+              "source": "Compile (Mono)",
+              "translation": "编译（Mono）"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "LSL",
+          "attributes": {
+            "label": {
+              "source": "Compile (LSL)",
+              "translation": "编译（LSL）"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Object Reset Scripts",
+          "attributes": {
+            "label": {
+              "source": "Reset Scripts",
+              "translation": "重置脚本"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Object Set Scripts to Running",
+          "attributes": {
+            "label": {
+              "source": "Run Scripts",
+              "translation": "运行脚本"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Object Set Scripts to Not Running",
+          "attributes": {
+            "label": {
+              "source": "Stop Scripts",
+              "translation": "停止脚本"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Remove Scripts From Selection",
+          "attributes": {
+            "label": {
+              "source": "Remove Scripts",
+              "translation": "移除脚本"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Zoom In",
+      "attributes": {
+        "label": {
+          "source": "Zoom in",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_in_linksets",
+      "attributes": {
+        "label": {
+          "source": "Show in Region Objects",
+          "translation": "在区域物体中显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_in_characters",
+      "attributes": {
+        "label": {
+          "source": "Show in characters",
+          "translation": "在角色中显示"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Put On",
+      "attributes": {
+        "label": {
+          "source": "Put on",
+          "translation": "穿上"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Wear",
+          "attributes": {
+            "label": {
+              "source": "Wear",
+              "translation": "穿上"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Add",
+          "attributes": {
+            "label": {
+              "source": "Add",
+              "translation": "添加"
+            }
+          }
+        },
+        {
+          "tag": "context_menu",
+          "name": "Object Attach",
+          "attributes": {
+            "label": {
+              "source": "Attach",
+              "translation": "附加"
+            }
+          }
+        },
+        {
+          "tag": "context_menu",
+          "name": "Object Attach HUD",
+          "attributes": {
+            "label": {
+              "source": "Attach HUD",
+              "translation": "附加到 HUD"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "context_menu",
+      "name": "Remove",
+      "attributes": {
+        "label": {
+          "source": "Annoyance",
+          "translation": "骚扰"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Report Abuse...",
+          "attributes": {
+            "label": {
+              "source": "Report Abuse",
+              "translation": "举报违规行为"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Object Mute",
+          "attributes": {
+            "label": {
+              "source": "Block",
+              "translation": "屏蔽"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Object Unmute",
+          "attributes": {
+            "label": {
+              "source": "Unblock",
+              "translation": "取消屏蔽"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Texture Refresh",
+      "attributes": {
+        "label": {
+          "source": "Texture Refresh",
+          "translation": "刷新纹理"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Derender",
+      "attributes": {
+        "label": {
+          "source": "Derender",
+          "translation": "隐藏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "DerenderPermanent",
+      "attributes": {
+        "label": {
+          "source": "Derender + Blacklist",
+          "translation": "隐藏并加入黑名单"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Return...",
+      "attributes": {
+        "label": {
+          "source": "Return",
+          "translation": "退回"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pie Object Take",
+      "attributes": {
+        "label": {
+          "source": "Take",
+          "translation": "拿取"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Take Copy",
+      "attributes": {
+        "label": {
+          "source": "Take copy",
+          "translation": "拿取副本"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Take Multiple",
+      "attributes": {
+        "label": {
+          "source": "Take multiple",
+          "translation": "拿取多个"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Take combined",
+          "attributes": {
+            "label": {
+              "source": "Take as combined item",
+              "translation": "作为合并物品拿取"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Take Copy combined",
+          "attributes": {
+            "label": {
+              "source": "Take copy as combined item",
+              "translation": "作为合并物品拿取副本"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Take Separate",
+          "attributes": {
+            "label": {
+              "source": "Take as separate items",
+              "translation": "作为独立物品拿取"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Take Copy Separate",
+          "attributes": {
+            "label": {
+              "source": "Take copies as separate items",
+              "translation": "作为独立物品拿取副本"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pay...",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Buy...",
+      "attributes": {
+        "label": {
+          "source": "Buy",
+          "translation": "购买"
+        }
+      }
+    },
+    {
+      "tag": "context_menu",
+      "name": "Export Menu",
+      "attributes": {
+        "label": {
+          "source": "Save as",
+          "translation": "另存为"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "Backup",
+          "attributes": {
+            "label": {
+              "source": "Backup",
+              "translation": "备份"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Collada",
+          "attributes": {
+            "label": {
+              "source": "Collada",
+              "translation": "Collada"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Mute Particle",
+      "attributes": {
+        "label": {
+          "source": "Block Particle Owner",
+          "translation": "屏蔽粒子所有者"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Dump XML",
+      "attributes": {
+        "label": {
+          "source": "Dump XML",
+          "translation": "导出 XML"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Reset Skeleton",
+      "attributes": {
+        "label": {
+          "source": "Reset Skeleton",
+          "translation": "重置骨架"
+        }
+      }
+    }
+  ]
+}

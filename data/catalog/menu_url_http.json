@@ -1,0 +1,46 @@
+{
+  "tag": "context_menu",
+  "name": "Url Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "url_open",
+      "attributes": {
+        "label": {
+          "source": "Open Web Page",
+          "translation": "打开网页"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_open_internal",
+      "attributes": {
+        "label": {
+          "source": "Open in Internal Browser",
+          "translation": "在内部浏览器中打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_open_external",
+      "attributes": {
+        "label": {
+          "source": "Open in External Browser",
+          "translation": "在外部浏览器中打开"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy URL to clipboard",
+          "translation": "复制 URL 到剪贴板"
+        }
+      }
+    }
+  ]
+}

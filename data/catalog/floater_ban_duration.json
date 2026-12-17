@@ -1,0 +1,78 @@
+{
+  "tag": "floater",
+  "name": "ban_duration",
+  "attributes": {
+    "title": {
+      "source": "Ban duration",
+      "translation": "封禁时长"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "duration_textbox",
+      "body": [
+        {
+          "source": "\n        Ban duration:\n   ",
+          "translation": "封禁时长："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "ban_duration_radio",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "always_radio",
+          "attributes": {
+            "label": {
+              "source": "Always",
+              "translation": "永久"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "temporary_radio",
+          "attributes": {
+            "label": {
+              "source": "Temporary",
+              "translation": "临时"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "hours_textbox",
+      "body": [
+        {
+          "source": "\n        hours.\n   ",
+          "translation": "小时。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "Ok",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

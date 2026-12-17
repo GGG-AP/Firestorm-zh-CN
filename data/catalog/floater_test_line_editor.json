@@ -1,0 +1,70 @@
+{
+  "tag": "floater",
+  "name": "floater_test_line_editor",
+  "children": [
+    {
+      "tag": "line_editor",
+      "name": "enabled_line_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "enabled line editor",
+          "translation": "已启用的行编辑器"
+        }
+      }
+    },
+    {
+      "tag": "line_editor",
+      "name": "ascii_line_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "ascii line editor",
+          "translation": "ASCII 行编辑器"
+        }
+      }
+    },
+    {
+      "tag": "line_editor",
+      "name": "disabled_line_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "disabled line editor",
+          "translation": "已禁用的行编辑器"
+        }
+      }
+    },
+    {
+      "tag": "line_editor",
+      "name": "enabled_colored_line_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "enabled colored line editor",
+          "translation": "已启用的彩色行编辑器"
+        }
+      }
+    },
+    {
+      "tag": "line_editor",
+      "name": "disabled_colored_line_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "disabled colored line editor",
+          "translation": "已禁用的彩色行编辑器"
+        }
+      }
+    },
+    {
+      "tag": "search_editor",
+      "name": "search editor",
+      "attributes": {
+        "label": {
+          "source": "Type here to search",
+          "translation": "在此输入以搜索"
+        },
+        "tool_tip": {
+          "source": "search editor",
+          "translation": "搜索编辑器"
+        }
+      }
+    }
+  ]
+}

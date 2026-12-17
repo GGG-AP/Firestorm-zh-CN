@@ -1,0 +1,10 @@
+{
+  "tag": "panel",
+  "name": "panel_profile_web",
+  "attributes": {
+    "label": {
+      "source": "Web",
+      "translation": "网页"
+    }
+  }
+}

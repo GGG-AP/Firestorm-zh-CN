@@ -1,0 +1,132 @@
+{
+  "tag": "floater",
+  "name": "floater_test_inspectors",
+  "attributes": {
+    "title": {
+      "source": "Test Inspectors",
+      "translation": "检查器测试"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "test_inspectors",
+      "body": [
+        {
+          "source": "\n    Click to spawn an inspector:\n  ",
+          "translation": "点击生成检查器："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "avatar_2d_btn1",
+      "attributes": {
+        "label": {
+          "source": "Avatar 2D",
+          "translation": "角色 2D"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "avatar_2d_btn5",
+      "attributes": {
+        "label": {
+          "source": "Avatar 2D",
+          "translation": "角色 2D"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "avatar_2d_btn2",
+      "attributes": {
+        "label": {
+          "source": "Avatar 2D",
+          "translation": "角色 2D"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "avatar_2d_btn3",
+      "attributes": {
+        "label": {
+          "source": "Avatar 2D",
+          "translation": "角色 2D"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "avatar_2d_btn4",
+      "attributes": {
+        "label": {
+          "source": "Avatar 2D",
+          "translation": "角色 2D"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "avatar_3d_btn",
+      "attributes": {
+        "label": {
+          "source": "Avatar 3D",
+          "translation": "角色 3D"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "object_2d_btn",
+      "attributes": {
+        "label": {
+          "source": "Object 2D",
+          "translation": "物体 2D"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "object_3d_btn",
+      "attributes": {
+        "label": {
+          "source": "Object 3D",
+          "translation": "物体 3D"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "group_btn",
+      "attributes": {
+        "label": {
+          "source": "Group",
+          "translation": "群组"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "place_btn",
+      "attributes": {
+        "label": {
+          "source": "Place",
+          "translation": "地点"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "event_btn",
+      "attributes": {
+        "label": {
+          "source": "Event",
+          "translation": "事件"
+        }
+      }
+    }
+  ]
+}

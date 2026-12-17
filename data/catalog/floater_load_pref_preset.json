@@ -1,0 +1,62 @@
+{
+  "tag": "floater",
+  "name": "load_pref_preset",
+  "attributes": {
+    "title": {
+      "source": "Load Pref Preset",
+      "translation": "加载首选项预设"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "title_graphic",
+      "body": [
+        {
+          "source": "Load Graphic Preset",
+          "translation": "加载图形预设"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "title_camera",
+      "body": [
+        {
+          "source": "Load Camera Preset",
+          "translation": "加载相机预设"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Preset",
+      "body": [
+        {
+          "source": "\n     Select a preset\n    ",
+          "translation": "选择预设"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "ok",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

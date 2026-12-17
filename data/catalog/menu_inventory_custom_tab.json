@@ -1,0 +1,46 @@
+{
+  "tag": "menu",
+  "name": "menu_inventory_custom_tab",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "rename_tab",
+      "attributes": {
+        "label": {
+          "source": "Rename...",
+          "translation": "重命名..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "clone_tab",
+      "attributes": {
+        "label": {
+          "source": "Clone",
+          "translation": "克隆"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "hide_tab",
+      "attributes": {
+        "label": {
+          "source": "Hide",
+          "translation": "隐藏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "close_tab",
+      "attributes": {
+        "label": {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      }
+    }
+  ]
+}

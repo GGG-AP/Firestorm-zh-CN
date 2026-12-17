@@ -1,0 +1,42 @@
+{
+  "tag": "floater",
+  "name": "create_landmark",
+  "attributes": {
+    "title": {
+      "source": "Create Landmark",
+      "translation": "创建地标"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "favorites_bar",
+      "body": [
+        {
+          "source": "\n    Favorites bar\n  ",
+          "translation": "收藏夹栏"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

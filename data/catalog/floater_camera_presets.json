@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_camera_presets",
+  "attributes": {
+    "title": {
+      "source": "Camera Presets",
+      "translation": "相机预设"
+    }
+  }
+}

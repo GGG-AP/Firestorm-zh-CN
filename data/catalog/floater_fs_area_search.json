@@ -1,0 +1,868 @@
+{
+  "tag": "floater",
+  "name": "area_search",
+  "attributes": {
+    "title": {
+      "source": "Area Search for Objects",
+      "translation": "周边物体搜索"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "area_searchtab",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "area_search_list_panel",
+          "attributes": {
+            "label": {
+              "source": "List",
+              "translation": "列表"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "ListedPendingTotalBlank",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tListed | Pending | Total\n\t\t\t",
+                  "translation": "已列出 | 待处理 | 总计"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "ListedPendingTotalFilled",
+              "body": [
+                {
+                  "source": "\n\t\t\t\t[LISTED] Listed | [PENDING] Pending | [TOTAL] Total\n\t\t\t",
+                  "translation": "[LISTED] 已列出 | [PENDING] 待处理 | [TOTAL] 总计"
+                }
+              ]
+            },
+            {
+              "tag": "fs_scroll_list",
+              "name": "result_list",
+              "children": [
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "distance",
+                  "attributes": {
+                    "label": {
+                      "source": "Dist",
+                      "translation": "距离"
+                    },
+                    "tool_tip": {
+                      "source": "Distance from your avatar to the object.",
+                      "translation": "角色到物体的距离。"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "description",
+                  "attributes": {
+                    "label": {
+                      "source": "Description",
+                      "translation": "描述"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "price",
+                  "attributes": {
+                    "label": {
+                      "source": "Price",
+                      "translation": "价格"
+                    },
+                    "tool_tip": {
+                      "source": "If the object is for sale, what you'd pay to purchase it.",
+                      "translation": "如果该物体正在出售，购买它所需支付的金额。"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "land_impact",
+                  "attributes": {
+                    "label": {
+                      "source": "LI",
+                      "translation": "LI"
+                    },
+                    "tool_tip": {
+                      "source": "The number that is counted against your parcel's maximum.",
+                      "translation": "计入地块最大限制的数值。"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "prim_count",
+                  "attributes": {
+                    "label": {
+                      "source": "Prims",
+                      "translation": "基础体"
+                    },
+                    "tool_tip": {
+                      "source": "Count of prims that make up each object.",
+                      "translation": "组成每个物体的基础体数量。"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "owner",
+                  "attributes": {
+                    "label": {
+                      "source": "Owner",
+                      "translation": "所有者"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "group",
+                  "attributes": {
+                    "label": {
+                      "source": "Group",
+                      "translation": "群组"
+                    },
+                    "tool_tip": {
+                      "source": "What group the object is set to.",
+                      "translation": "该物体所属的群组。"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "creator",
+                  "attributes": {
+                    "label": {
+                      "source": "Creator",
+                      "translation": "创建者"
+                    }
+                  }
+                },
+                {
+                  "tag": "fs_scroll_list.columns",
+                  "name": "last_owner",
+                  "attributes": {
+                    "label": {
+                      "source": "Last Owner",
+                      "translation": "前所有者"
+                    },
+                    "tool_tip": {
+                      "source": "Who owned it last.",
+                      "translation": "上一个所有者。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "Refresh",
+              "attributes": {
+                "label": {
+                  "source": "Refresh",
+                  "translation": "刷新"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "counter",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tListed | Pending | Total\n\t\t\t",
+                  "translation": "已列出 | 待处理 | 总计"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "beacons",
+              "attributes": {
+                "label": {
+                  "source": "Show beacons",
+                  "translation": "显示信标"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "area_search_find_panel",
+          "attributes": {
+            "label": {
+              "source": "Find",
+              "translation": "查找"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "name_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tName:\n\t\t\t",
+                  "translation": "名称："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "desc_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tDescription:\n\t\t\t",
+                  "translation": "描述："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "owner_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tOwner:\n\t\t\t",
+                  "translation": "所有者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "group_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tGroup:\n\t\t\t",
+                  "translation": "群组："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "creator_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tCreator:\n\t\t\t",
+                  "translation": "创建者："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "last_owner_label",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tLast owner:\n\t\t\t",
+                  "translation": "最后所有者："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "regular_expression",
+              "attributes": {
+                "label": {
+                  "source": "Use regular expression",
+                  "translation": "使用正则表达式"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "search",
+              "attributes": {
+                "label": {
+                  "source": "Search",
+                  "translation": "搜索"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "clear",
+              "attributes": {
+                "label": {
+                  "source": "Clear",
+                  "translation": "清除"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "copy_link",
+              "attributes": {
+                "label": {
+                  "source": "Copy as link",
+                  "translation": "复制为链接"
+                },
+                "tool_tip": {
+                  "source": "Copies a secondlife:///app/openfloater/area_search?... link reproducing the current search and filter settings.",
+                  "translation": "复制一个 secondlife:///app/openfloater/area_search?... 链接，用于重现当前搜索和筛选设置。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "area_search_filter_panel",
+          "attributes": {
+            "label": {
+              "source": "Filter",
+              "translation": "筛选"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "only_list",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tOnly list objects that are:\n\t\t\t",
+                  "translation": "仅列出符合以下条件的对象："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_locked",
+              "attributes": {
+                "label": {
+                  "source": "Locked",
+                  "translation": "锁定"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_physical",
+              "attributes": {
+                "label": {
+                  "source": "Physical",
+                  "translation": "物理"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_phantom",
+              "attributes": {
+                "label": {
+                  "source": "Phantom",
+                  "translation": "幽灵"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_temporary",
+              "attributes": {
+                "label": {
+                  "source": "Temporary",
+                  "translation": "临时"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_attachment",
+              "attributes": {
+                "label": {
+                  "source": "Attachment",
+                  "translation": "附件"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_moap",
+              "attributes": {
+                "label": {
+                  "source": "Shared Media",
+                  "translation": "共享媒体"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_perm_copy",
+              "attributes": {
+                "label": {
+                  "source": "Copy",
+                  "translation": "可复制"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_perm_modify",
+              "attributes": {
+                "label": {
+                  "source": "Modify",
+                  "translation": "可修改"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_perm_transfer",
+              "attributes": {
+                "label": {
+                  "source": "Transfer",
+                  "translation": "可转让"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_reflection_probe",
+              "attributes": {
+                "label": {
+                  "source": "Reflection Probes",
+                  "translation": "反射探针"
+                },
+                "tool_tip": {
+                  "source": "Includes manual probes only, not auto-probes. Only includes mirror probes if mirrors are enabled in graphics preferences. If reflection coverage is set to 'none', or the probe is not baked, objects may not be identified.",
+                  "translation": "仅包含手动探针，不包含自动探针。仅在图形首选项中启用镜面时才包含镜像探针。如果反射覆盖范围设置为“无”，或探针尚未烘焙，则可能无法识别对象。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_for_sale",
+              "attributes": {
+                "label": {
+                  "source": "For Sale between",
+                  "translation": "出售价格介于"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "and",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tand\n\t\t\t",
+                  "translation": "和"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "mouse_text",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tMouse click action\n\t\t\t",
+                  "translation": "鼠标点击操作"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "click_action",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Action that is performed when clicking on an object.",
+                  "translation": "点击对象时执行的操作。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_any",
+                  "attributes": {
+                    "label": {
+                      "source": "Any",
+                      "translation": "任意"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_touch",
+                  "attributes": {
+                    "label": {
+                      "source": "Touch",
+                      "translation": "触摸"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_sit",
+                  "attributes": {
+                    "label": {
+                      "source": "Sit",
+                      "translation": "坐下"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_buy",
+                  "attributes": {
+                    "label": {
+                      "source": "Buy",
+                      "translation": "购买"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_pay",
+                  "attributes": {
+                    "label": {
+                      "source": "Pay",
+                      "translation": "支付"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_open",
+                  "attributes": {
+                    "label": {
+                      "source": "Open",
+                      "translation": "打开"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_play",
+                  "attributes": {
+                    "label": {
+                      "source": "Play",
+                      "translation": "播放"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_open_media",
+                  "attributes": {
+                    "label": {
+                      "source": "Open Media",
+                      "translation": "打开媒体"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "click_zoom",
+                  "attributes": {
+                    "label": {
+                      "source": "Zoom",
+                      "translation": "缩放"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_distance",
+              "attributes": {
+                "label": {
+                  "source": "Distance between",
+                  "translation": "距离介于"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "and2",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tand\n\t\t\t",
+                  "translation": "和"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "filter_agent_parcel_only",
+              "attributes": {
+                "label": {
+                  "source": "Current Parcel only",
+                  "translation": "仅限当前地块"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "only_list",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tExclude objects that are:\n\t\t\t",
+                  "translation": "排除以下对象："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "exclude_attachment",
+              "attributes": {
+                "label": {
+                  "source": "Attachment",
+                  "translation": "附件"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "exclude_physical",
+              "attributes": {
+                "label": {
+                  "source": "Physical",
+                  "translation": "物理"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "exclude_temporary",
+              "attributes": {
+                "label": {
+                  "source": "Temporary",
+                  "translation": "临时"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "exclude_reflection_probes",
+              "attributes": {
+                "label": {
+                  "source": "Reflection Probes",
+                  "translation": "反射探针"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "exclude_childprim",
+              "attributes": {
+                "label": {
+                  "source": "Child Prim",
+                  "translation": "子图元"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "exclude_neighbor_region",
+              "attributes": {
+                "label": {
+                  "source": "Neighboring Regions",
+                  "translation": "相邻区域"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "apply",
+              "attributes": {
+                "label": {
+                  "source": "Apply",
+                  "translation": "应用"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "save_as_default",
+              "attributes": {
+                "label": {
+                  "source": "Save as Default",
+                  "translation": "保存为默认"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "area_search_options_panel",
+          "attributes": {
+            "label": {
+              "source": "Options",
+              "translation": "选项"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "display_column",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tDisplay column:\n\t\t\t",
+                  "translation": "显示列："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "show_distance",
+              "attributes": {
+                "label": {
+                  "source": "Distance",
+                  "translation": "距离"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_name",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_description",
+              "attributes": {
+                "label": {
+                  "source": "Description",
+                  "translation": "描述"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_price",
+              "attributes": {
+                "label": {
+                  "source": "Price",
+                  "translation": "价格"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_land_impact",
+              "attributes": {
+                "label": {
+                  "source": "Land Impact",
+                  "translation": "土地影响"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_prim_count",
+              "attributes": {
+                "label": {
+                  "source": "Prim Count",
+                  "translation": "图元数量"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_owner",
+              "attributes": {
+                "label": {
+                  "source": "Owner",
+                  "translation": "所有者"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_group",
+              "attributes": {
+                "label": {
+                  "source": "Group",
+                  "translation": "群组"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_creator",
+              "attributes": {
+                "label": {
+                  "source": "Creator",
+                  "translation": "创建者"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "show_last_owner",
+              "attributes": {
+                "label": {
+                  "source": "Last owner",
+                  "translation": "上一所有者"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "area_search_advanced_panel",
+          "attributes": {
+            "label": {
+              "source": "Advanced",
+              "translation": "高级"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "double_click_touch",
+              "attributes": {
+                "label": {
+                  "source": "Double click touch object",
+                  "translation": "双击触碰物体"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "double_click_buy",
+              "attributes": {
+                "label": {
+                  "source": "Double click buy object",
+                  "translation": "双击购买对象"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "double_click_sit",
+              "attributes": {
+                "label": {
+                  "source": "Double click sit on object",
+                  "translation": "双击坐在对象上"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

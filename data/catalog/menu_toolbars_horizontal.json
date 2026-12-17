@@ -1,0 +1,132 @@
+{
+  "tag": "context_menu",
+  "name": "Toolbars Popup",
+  "attributes": {
+    "label": {
+      "source": "Toolbar",
+      "translation": "工具栏"
+    }
+  },
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Remove button",
+      "attributes": {
+        "label": {
+          "source": "Remove this button",
+          "translation": "移除此按钮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Choose Buttons",
+      "attributes": {
+        "label": {
+          "source": "Toolbar buttons...",
+          "translation": "工具栏按钮..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "left_aligned",
+      "attributes": {
+        "label": {
+          "source": "Left Aligned",
+          "translation": "左对齐"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "center_aligned",
+      "attributes": {
+        "label": {
+          "source": "Center Aligned",
+          "translation": "居中对齐"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "right_aligned",
+      "attributes": {
+        "label": {
+          "source": "Right Aligned",
+          "translation": "右对齐"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "icons_with_text",
+      "attributes": {
+        "label": {
+          "source": "Icons and labels",
+          "translation": "图标和标签"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "icons_only",
+      "attributes": {
+        "label": {
+          "source": "Icons only",
+          "translation": "仅图标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "text_only",
+      "attributes": {
+        "label": {
+          "source": "Labels only",
+          "translation": "仅标签"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "layout_style_none",
+      "attributes": {
+        "label": {
+          "source": "Autosize Buttons",
+          "translation": "按钮自动调整大小"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "layout_style_equalize",
+      "attributes": {
+        "label": {
+          "source": "Fixed Size Buttons",
+          "translation": "按钮固定大小"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "layout_style_fill",
+      "attributes": {
+        "label": {
+          "source": "Buttons Fill Bar",
+          "translation": "按钮填满工具栏"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "toolbars_locked",
+      "attributes": {
+        "label": {
+          "source": "Locked",
+          "translation": "已锁定"
+        }
+      }
+    }
+  ]
+}

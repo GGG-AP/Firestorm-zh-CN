@@ -1,0 +1,22 @@
+{
+  "tag": "floater",
+  "name": "floater_voice_volume",
+  "attributes": {
+    "title": {
+      "source": "Voice Volume",
+      "translation": "音量"
+    }
+  },
+  "children": [
+    {
+      "tag": "slider",
+      "name": "volume_slider",
+      "attributes": {
+        "tool_tip": {
+          "source": "Voice volume",
+          "translation": "语音音量"
+        }
+      }
+    }
+  ]
+}

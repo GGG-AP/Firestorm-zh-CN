@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_big_preview",
+  "attributes": {
+    "title": {
+      "source": "Preview",
+      "translation": "预览"
+    }
+  }
+}

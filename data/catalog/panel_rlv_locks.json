@@ -1,0 +1,74 @@
+{
+  "tag": "panel",
+  "name": "panel_rlvLocks",
+  "attributes": {
+    "label": {
+      "source": "Active RLV Locks",
+      "translation": "启用的 RLV 限制"
+    }
+  },
+  "children": [
+    {
+      "tag": "scroll_list",
+      "name": "lock_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "lock_type",
+          "attributes": {
+            "label": {
+              "source": "Lock Type",
+              "translation": "限制类型"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "lock_addrem",
+          "attributes": {
+            "label": {
+              "source": "Method",
+              "translation": "方式"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "lock_target",
+          "attributes": {
+            "label": {
+              "source": "Target Object / Point",
+              "translation": "目标物体 / 位置"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "lock_origin",
+          "attributes": {
+            "label": {
+              "source": "Lock Origin",
+              "translation": "限制来源"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "refresh_btn",
+          "attributes": {
+            "label": {
+              "source": "Refresh",
+              "translation": "刷新"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

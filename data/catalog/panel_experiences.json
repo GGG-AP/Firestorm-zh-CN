@@ -1,0 +1,10 @@
+{
+  "tag": "panel",
+  "name": "panel_experiences",
+  "attributes": {
+    "label": {
+      "source": "Experiences",
+      "translation": "体验"
+    }
+  }
+}

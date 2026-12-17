@@ -1,0 +1,166 @@
+{
+  "tag": "floater",
+  "name": "floater_fs_export",
+  "attributes": {
+    "title": {
+      "source": "Backup objects...",
+      "translation": "备份对象..."
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "title_floater",
+      "body": [
+        {
+          "source": "\n\t\tBackup [OBJECT] to Hard Disk...\n\t",
+          "translation": "将 [OBJECT] 备份到硬盘..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_working",
+      "body": [
+        {
+          "source": "\n\t\tBackup [OBJECT] working - Gathering information...\n\t",
+          "translation": "正在备份 [OBJECT] - 正在收集信息..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_inventory",
+      "body": [
+        {
+          "source": "\n\t\tBackup [OBJECT] working - Fetching inventory...\n\t",
+          "translation": "正在备份 [OBJECT] - 正在读取物品栏..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_assets",
+      "body": [
+        {
+          "source": "\n\t\tBackup [OBJECT] working - Fetching assets...\n\t",
+          "translation": "正在备份 [OBJECT] - 正在读取资源..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_textures",
+      "body": [
+        {
+          "source": "\n\t\tBackup [OBJECT] working - Fetching textures...\n\t",
+          "translation": "正在备份 [OBJECT] - 正在读取纹理..."
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "resizing_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "control_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "SelectionInfoText",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tSelection Info\n\t\t\t",
+                  "translation": "所选信息"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "exportable_prims",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tExportable prims: [COUNT]/[TOTAL]\n\t\t\t",
+                  "translation": "可导出的物体：[COUNT]/[TOTAL]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "exportable_textures",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tExportable textures: [COUNT]/[TOTAL]\n\t\t\t",
+                  "translation": "可导出的纹理：[COUNT]/[TOTAL]"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "OptionsText",
+              "body": [
+                {
+                  "source": "\n\t\t\t\tOptions:\n\t\t\t",
+                  "translation": "选项："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "contents_check",
+              "attributes": {
+                "label": {
+                  "source": "Backup object contents to disk",
+                  "translation": "将对象内容备份到硬盘"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "export_btn",
+              "attributes": {
+                "label": {
+                  "source": "Save as...",
+                  "translation": "另存为…"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "contents_panel",
+          "children": [
+            {
+              "tag": "tab_container",
+              "name": "ls_tabs",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "prims_panel",
+                  "attributes": {
+                    "label": {
+                      "source": "Objects",
+                      "translation": "物体"
+                    }
+                  }
+                },
+                {
+                  "tag": "panel",
+                  "name": "texture_panel",
+                  "attributes": {
+                    "label": {
+                      "source": "Textures",
+                      "translation": "纹理"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

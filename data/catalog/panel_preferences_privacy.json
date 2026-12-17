@@ -1,0 +1,758 @@
+{
+  "tag": "panel",
+  "name": "im",
+  "attributes": {
+    "label": {
+      "source": "Communication",
+      "translation": "通讯"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "AutoresponseItemNotSet",
+      "body": [
+        {
+          "source": "\n\t\tNo item set\n\t",
+          "translation": "未设置物品"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "AutoresponseItemNotAvailable",
+      "body": [
+        {
+          "source": "\n\t\tItem not available\n\t",
+          "translation": "物品不可用"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "AutoresponseItemNotLoggedIn",
+      "body": [
+        {
+          "source": "\n\t\tNot logged in\n\t",
+          "translation": "未登录"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Privacy",
+          "translation": "隐私"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "tab-general",
+          "attributes": {
+            "label": {
+              "source": "General",
+              "translation": "常规"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "log_in_to_change",
+              "body": [
+                {
+                  "source": "\n   log in to change\n  ",
+                  "translation": "登录后修改"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "clear_webcache",
+              "attributes": {
+                "label": {
+                  "source": "Clear History",
+                  "translation": "清除历史记录"
+                },
+                "tool_tip": {
+                  "source": "Clear search and teleport history, web and texture cache",
+                  "translation": "清除搜索和传送历史记录，以及网页和纹理缓存"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "cache_size_label",
+              "body": [
+                {
+                  "source": "\n    (Locations, images, web, search history)\n   ",
+                  "translation": "（地点、图像、网页、搜索历史）"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "online_searchresults",
+              "attributes": {
+                "label": {
+                  "source": "Show my profile info in Search results",
+                  "translation": "在搜索结果中显示我的个人资料信息"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "online_visibility",
+              "attributes": {
+                "label": {
+                  "source": "Only friends and groups know I'm online",
+                  "translation": "只有好友和群组知道我在线"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "voice_call_friends_only_check",
+              "attributes": {
+                "label": {
+                  "source": "Only friends and groups can call or IM me",
+                  "translation": "只有好友和群组可以呼叫我或向我发送即时消息"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowJoinedGroupInvitations",
+              "attributes": {
+                "label": {
+                  "source": "Show invitations for already joined groups",
+                  "translation": "显示已加入群组的邀请"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "auto_disengage_mic_check",
+              "attributes": {
+                "label": {
+                  "source": "Switch off microphone when ending calls",
+                  "translation": "结束通话时关闭麦克风"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "LanguageIsPublic",
+              "attributes": {
+                "label": {
+                  "source": "Let scripted objects see my current language setting",
+                  "translation": "允许脚本对象查看我的当前语言设置"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "favorites_on_login_check",
+              "attributes": {
+                "label": {
+                  "source": "Show my Favorite Landmarks at Login (via 'Start At' drop-down menu)",
+                  "translation": "登录时显示我的收藏地点（通过“从……开始”下拉菜单）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Auto_Accept_New_Inventory",
+              "attributes": {
+                "label": {
+                  "source": "Automatically accept new inventory items",
+                  "translation": "自动接受新的物品栏项目"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSLogAutoAcceptInventoryToChat",
+              "attributes": {
+                "label": {
+                  "source": "Log automatically accepted inventory items to nearby chat",
+                  "translation": "将自动接受的物品栏项目记录到附近聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowAutoAcceptInventoryInNotifications",
+              "attributes": {
+                "label": {
+                  "source": "Show new inventory notification even if auto accept is enabled",
+                  "translation": "即使启用了自动接受，仍显示新物品栏通知"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseLegacyInventoryAcceptMessages",
+              "attributes": {
+                "label": {
+                  "source": "Use legacy inventory offer accept/decline messages",
+                  "translation": "使用旧版物品栏物品接受/拒绝消息"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the viewer will only send accept and decline messages after pressing the according button. If disabled, the accept response will be sent automatically as soon as the inventory offer has been received. This option has no effect if inventory offers are accepted automatically.",
+                  "translation": "如果启用，查看器只会在按下相应按钮后发送接受和拒绝消息。如果禁用，则在收到物品栏物品接收提议后立即自动发送接受响应。如果物品栏物品接收提议是自动接受的，此选项无效。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Show_In_Inventory",
+              "attributes": {
+                "label": {
+                  "source": "Automatically show newly accepted items in inventory",
+                  "translation": "自动在物品栏中显示新接受的物品"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Show_New_Inventory",
+              "attributes": {
+                "label": {
+                  "source": "Automatically view notecards, textures, landmarks after accepting",
+                  "translation": "接受后自动查看记事卡、纹理、地点"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSOpenInventoryAfterSnapshot",
+              "attributes": {
+                "label": {
+                  "source": "Automatically show snapshots in inventory after upload",
+                  "translation": "上传后自动在物品栏中显示快照"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSCreateGiveInventoryParticleEffect",
+              "attributes": {
+                "label": {
+                  "source": "Create particle effects upon giving inventory objects to other avatars",
+                  "translation": "向其他角色赠送物品栏对象时创建粒子效果"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "block_list",
+              "attributes": {
+                "label": {
+                  "source": "Manage Block / Mute list",
+                  "translation": "管理阻止/屏蔽列表"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-logging",
+          "attributes": {
+            "label": {
+              "source": "Logs & Transcripts",
+              "translation": "日志 & 聊天记录"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "logging_label",
+              "body": [
+                {
+                  "source": "\n\t\tSave:\n\t   ",
+                  "translation": "保存："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "conversation_log_combo",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Log (Conversation Log): The list of chat conversations started by you or another party. Transcript: The actual written text as it appeared on the screen.",
+                  "translation": "日志（对话日志）：由你或对方发起的聊天对话列表。聊天记录：屏幕上显示的实际文字。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "item",
+                  "name": "log_and_transcripts",
+                  "attributes": {
+                    "label": {
+                      "source": "Log and transcripts",
+                      "translation": "日志和聊天记录"
+                    }
+                  }
+                },
+                {
+                  "tag": "item",
+                  "name": "log_only",
+                  "attributes": {
+                    "label": {
+                      "source": "Log only",
+                      "translation": "仅日志"
+                    }
+                  }
+                },
+                {
+                  "tag": "item",
+                  "name": "no_log_or_transcript",
+                  "attributes": {
+                    "label": {
+                      "source": "No log or transcripts",
+                      "translation": "不保存日志或聊天记录"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "clear_log",
+              "attributes": {
+                "label": {
+                  "source": "Clear log...",
+                  "translation": "清除日志..."
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "delete_transcripts",
+              "attributes": {
+                "label": {
+                  "source": "Delete transcripts...",
+                  "translation": "删除聊天记录..."
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "LogNearbyChat",
+              "attributes": {
+                "label": {
+                  "source": "Save nearby chat transcript",
+                  "translation": "保存附近聊天记录"
+                },
+                "tool_tip": {
+                  "source": "Record nearby chat message transcript to your hard drive",
+                  "translation": "将附近聊天消息记录保存到硬盘"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "UseLegacyIMLogNames",
+              "attributes": {
+                "label": {
+                  "source": "Use legacy file name format for transcripts",
+                  "translation": "使用旧版记录文件名格式"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the legacy file name format for transcripts (User Name) will be used instead of new format (user_name).",
+                  "translation": "启用后，将使用旧版记录文件名格式（用户名）而非新格式（user_name）。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "LogFileNamewithDate",
+              "attributes": {
+                "label": {
+                  "source": "Add date stamp to transcript filenames",
+                  "translation": "在记录文件名中添加日期"
+                },
+                "tool_tip": {
+                  "source": "Add date stamp to chat and IM logs with format chat-YYYY-MM-DD and 'IM file name'-YYYY-MM.",
+                  "translation": "在聊天和即时消息记录中添加日期标记，格式为 chat-YYYY-MM-DD 和 'IM 文件名'-YYYY-MM。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSUseBuiltInHistory",
+              "attributes": {
+                "label": {
+                  "source": "Use built-in transcript viewer",
+                  "translation": "使用内置记录查看器"
+                },
+                "tool_tip": {
+                  "source": "Uses the built-in transcript viewer for reading transcripts. If disabled, transcripts will open in your operating system's defined text editor.",
+                  "translation": "使用内置记录查看器读取记录。若禁用，记录将在操作系统默认的文本编辑器中打开。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-lookat",
+          "attributes": {
+            "label": {
+              "source": "LookAt",
+              "translation": "注视"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "showlookat",
+              "attributes": {
+                "label": {
+                  "source": "Show look at targets:",
+                  "translation": "显示注视目标："
+                },
+                "tool_tip": {
+                  "source": "The LookAt point is an animation hint, viewers use it to know which way to turn your eyes, head and torso. It can also be used to determine the anchor point of an avatar's camera.",
+                  "translation": "注视点是动画提示，查看器用它来确定眼睛、头部和躯干的转向。它还可用于确定角色相机的锚点。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "lookatshownames",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Name format to show avatar names on the look at targets",
+                  "translation": "注视目标上显示角色名称的格式"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n            Show names for look at targets:\n        ",
+                  "translation": "显示注视目标的名称："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "lookatshownames_combobox",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "None",
+                  "attributes": {
+                    "label": {
+                      "source": "None",
+                      "translation": "无"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Complete_Name",
+                  "attributes": {
+                    "label": {
+                      "source": "Complete name",
+                      "translation": "全名"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Display_Name",
+                  "attributes": {
+                    "label": {
+                      "source": "Display name",
+                      "translation": "显示名"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Legacy_Name",
+                  "attributes": {
+                    "label": {
+                      "source": "Legacy name",
+                      "translation": "旧版名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "User_Name",
+                  "attributes": {
+                    "label": {
+                      "source": "Username",
+                      "translation": "用户名"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "LookAtHideOwn",
+              "attributes": {
+                "label": {
+                  "source": "Don't show me my own lookat target",
+                  "translation": "不显示自己的注视目标"
+                },
+                "tool_tip": {
+                  "source": "Don't show me my own camera crosshairs",
+                  "translation": "不显示自己的相机准星"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ExodusLookAtLines",
+              "attributes": {
+                "label": {
+                  "source": "Render lines to lookat target",
+                  "translation": "绘制到注视目标的连线"
+                },
+                "tool_tip": {
+                  "source": "Render a line from the avatar to their lookat target crosshair",
+                  "translation": "从角色绘制一条线到其注视目标准星"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "mylookat",
+              "body": [
+                {
+                  "source": "\n        My look at targets:\n      ",
+                  "translation": "我的注视目标："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "privatelookat",
+              "attributes": {
+                "label": {
+                  "source": "Don't send my look at targets to others",
+                  "translation": "不向他人发送我的注视目标"
+                },
+                "tool_tip": {
+                  "source": "Prevents your look at hints from being broadcast to others",
+                  "translation": "阻止将你的注视提示广播给他人"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "privateLocalLookat",
+              "attributes": {
+                "label": {
+                  "source": "Don't send any look at targets at all, not even to myself",
+                  "translation": "完全不发送任何注视目标，连自己也不发送"
+                },
+                "tool_tip": {
+                  "source": "Prevents your avatar's head from moving to face a point your camera is focused on in your own view. This head movement is not necessarily visible to others whether or not this option is enabled",
+                  "translation": "阻止角色头部转动以朝向自己视角中相机聚焦的点。无论是否启用此选项，他人都不一定能看到头部移动。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "privatepointat",
+              "attributes": {
+                "label": {
+                  "source": "Don't send my selection target hints",
+                  "translation": "不发送我的选择目标提示"
+                },
+                "tool_tip": {
+                  "source": "Prevents your selection point from showing to others",
+                  "translation": "阻止向他人显示你的选择点"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "LimitLookAt",
+              "attributes": {
+                "label": {
+                  "source": "Limit distance from head:",
+                  "translation": "限制与头部的距离："
+                },
+                "tool_tip": {
+                  "source": "Clamps your look at target around your head.",
+                  "translation": "将注视目标限制在头部周围。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "LimitLookAtDistanceMeterText",
+              "body": [
+                {
+                  "source": "\n          m\n        ",
+                  "translation": "米"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-autoresponse-1",
+          "attributes": {
+            "label": {
+              "source": "Autoresponse 1",
+              "translation": "自动回复 1"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "autorespond_toggle_location_tip",
+              "body": [
+                {
+                  "source": "\n           Note: To activate the Autoresponse messages please set your online status via Comm Menu > Online Status\n        ",
+                  "translation": "注意：要启用自动回复消息，请通过“通讯”菜单 >“在线状态”设置您的在线状态"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "text_box3",
+              "body": [
+                {
+                  "source": "\n          Automatic response when in UNAVAILABLE (ie, BUSY)  mode:\n        ",
+                  "translation": "处于“请勿打扰”（即“忙碌”）模式时的自动回复："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "autorespond_response_label",
+              "body": [
+                {
+                  "source": "\n           Automatic response to all avatars when in AUTORESPONSE to everyone mode:\n        ",
+                  "translation": "处于“对所有人自动回复”模式时对所有角色的自动回复："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "autorespond_nf_response_label",
+              "body": [
+                {
+                  "source": "\n           Automatic response to non-friends when in AUTORESPONSE TO NON-FRIENDS mode:\n        ",
+                  "translation": "处于“对非好友自动回复”模式时对非好友的自动回复："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "send_away_av_response",
+              "attributes": {
+                "label": {
+                  "source": "Send autoresponse when in AWAY mode:",
+                  "translation": "处于“离开”模式时发送自动回复："
+                },
+                "tool_tip": {
+                  "source": "Send the text below when someone sends you an IM while you're in away mode.",
+                  "translation": "当您处于离开模式且有人向您发送即时消息时，发送以下文字。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "send_muted_av_response",
+              "attributes": {
+                "label": {
+                  "source": "Send autoresponse to BLOCKED avatars:",
+                  "translation": "向已屏蔽的角色发送自动回复："
+                },
+                "tool_tip": {
+                  "source": "Send the text below when someone you've blocked sends you an IM.",
+                  "translation": "当您屏蔽的人向您发送即时消息时，发送以下文字。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "tab-autoresponse-2",
+          "attributes": {
+            "label": {
+              "source": "Autoresponse 2",
+              "translation": "自动回复 2"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "autorespond_rto_response_label",
+              "body": [
+                {
+                  "source": "\n           Automatic response to all avatars when in REJECT TELEPORT OFFERS mode:\n        ",
+                  "translation": "处于“拒绝传送邀请”模式时对所有角色的自动回复："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSDontRejectTeleportOffersFromFriends",
+              "attributes": {
+                "label": {
+                  "source": "Don't reject teleport offers (and send response) from people on friends list",
+                  "translation": "不拒绝好友列表中联系人发来的传送邀请（也不发送回复）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "autorespond_rfr_response_label",
+              "body": [
+                {
+                  "source": "\n           Automatic response to all avatars when in REJECT FRIENDSHIP REQUESTS mode:\n        ",
+                  "translation": "处于“拒绝好友请求”模式时对所有角色的自动回复："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "autoresponse_item_label",
+              "body": [
+                {
+                  "source": "\n          Item sent with all autoresponses:\n        ",
+                  "translation": "随所有自动回复发送的物品："
+                }
+              ]
+            },
+            {
+              "tag": "fs_copytrans_inventory_drop_target",
+              "name": "autoresponse_item",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Drag and drop source inventory item here.",
+                  "translation": "将物品栏中的物品拖放到此处。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "clear_autoresponse_item",
+              "attributes": {
+                "label": {
+                  "source": "Clear",
+                  "translation": "清除"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

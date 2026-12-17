@@ -1,0 +1,104 @@
+{
+  "tag": "floater",
+  "name": "contents",
+  "attributes": {
+    "title": {
+      "source": "Inventory Thumbnails Helper",
+      "translation": "物品栏缩略图助手"
+    }
+  },
+  "children": [
+    {
+      "tag": "scroll_list",
+      "name": "inventory_thumbnails_list",
+      "attributes": {
+        "tool_tip": {
+          "source": "Paste items from your inventory",
+          "translation": "从物品栏粘贴物品"
+        }
+      },
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "item_name",
+          "attributes": {
+            "label": {
+              "source": "Inventory Item",
+              "translation": "物品栏物品"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "existing_texture",
+          "attributes": {
+            "label": {
+              "source": "Existing Texture",
+              "translation": "现有纹理"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "new_texture",
+          "attributes": {
+            "label": {
+              "source": "New Texture",
+              "translation": "新纹理"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "paste_items_btn",
+      "attributes": {
+        "label": {
+          "source": "Paste items from Inventory",
+          "translation": "从物品栏粘贴物品"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "paste_textures_btn",
+      "attributes": {
+        "label": {
+          "source": "Paste textures from Inventory",
+          "translation": "从物品栏粘贴纹理"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "write_thumbnails_btn",
+      "attributes": {
+        "label": {
+          "source": "Write Thumbnails",
+          "translation": "写入缩略图"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "log_missing_thumbnails_btn",
+      "attributes": {
+        "label": {
+          "source": "Log items with no thumbnail",
+          "translation": "记录无缩略图的物品"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "clear_thumbnails_btn",
+      "attributes": {
+        "label": {
+          "source": "Clear thumbnails from pasted items",
+          "translation": "清除已粘贴物品的缩略图"
+        }
+      }
+    }
+  ]
+}

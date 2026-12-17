@@ -1,0 +1,16 @@
+{
+  "tag": "panel",
+  "name": "panel_activeim_row",
+  "children": [
+    {
+      "tag": "text",
+      "name": "contact_name",
+      "body": [
+        {
+          "source": "\n    TestString PleaseIgnore\n  ",
+          "translation": "TestString PleaseIgnore"
+        }
+      ]
+    }
+  ]
+}

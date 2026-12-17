@@ -1,0 +1,56 @@
+{
+  "tag": "panel",
+  "name": "chiclet_bar",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "toolbar_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "im_well_panel",
+          "children": [
+            {
+              "tag": "fs_chiclet_im_well",
+              "name": "im_well",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "Unread IM messages",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Conversations",
+                      "translation": "会话"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "notification_well_panel",
+          "children": [
+            {
+              "tag": "chiclet_notification",
+              "name": "notification_well",
+              "children": [
+                {
+                  "tag": "button",
+                  "name": "Unread",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Notifications",
+                      "translation": "通知"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

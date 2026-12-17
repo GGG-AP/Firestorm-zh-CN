@@ -1,0 +1,72 @@
+{
+  "tag": "floater",
+  "name": "floater_bumps",
+  "attributes": {
+    "title": {
+      "source": "Bumps, Pushes & Hits",
+      "translation": "碰撞、推挤与命中 &"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "none_detected",
+      "body": [
+        {
+          "source": "\n        None detected\n    ",
+          "translation": "未检测到"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "bump",
+      "body": [
+        {
+          "source": "\n        [TIME]  [NAME] bumped you\n    ",
+          "translation": "[TIME]  [NAME] 碰撞了你"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "llpushobject",
+      "body": [
+        {
+          "source": "\n        [TIME]  [NAME] pushed you with a script\n    ",
+          "translation": "[TIME]  [NAME] 用脚本推挤了你"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "selected_object_collide",
+      "body": [
+        {
+          "source": "\n        [TIME]  [NAME] hit you with an object\n    ",
+          "translation": "[TIME]  [NAME] 用物件击中了你"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "scripted_object_collide",
+      "body": [
+        {
+          "source": "\n        [TIME]  [NAME] hit you with a scripted object\n    ",
+          "translation": "[TIME]  [NAME] 用脚本物体撞了你"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "physical_object_collide",
+      "body": [
+        {
+          "source": "\n        [TIME]  [NAME] hit you with a physical object\n    ",
+          "translation": "[TIME]  [NAME] 用物理物体撞了你"
+        }
+      ]
+    }
+  ]
+}

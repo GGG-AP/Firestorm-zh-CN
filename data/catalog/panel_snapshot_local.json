@@ -1,0 +1,256 @@
+{
+  "tag": "panel",
+  "name": "panel_snapshot_local",
+  "children": [
+    {
+      "tag": "text",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n        Disk\n    ",
+          "translation": "磁盘"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "local_size_combo",
+      "attributes": {
+        "label": {
+          "source": "Resolution",
+          "translation": "分辨率"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "CurrentWindow",
+          "attributes": {
+            "label": {
+              "source": "Current Window",
+              "translation": "当前窗口"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "320x240",
+          "attributes": {
+            "label": {
+              "source": "320x240",
+              "translation": "320x240"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "640x480",
+          "attributes": {
+            "label": {
+              "source": "640x480",
+              "translation": "640x480"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "800x600",
+          "attributes": {
+            "label": {
+              "source": "800x600",
+              "translation": "800x600"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1024x768",
+          "attributes": {
+            "label": {
+              "source": "1024x768",
+              "translation": "1024x768"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1280x1024",
+          "attributes": {
+            "label": {
+              "source": "1280x1024",
+              "translation": "1280x1024"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1600x1200",
+          "attributes": {
+            "label": {
+              "source": "1600x1200",
+              "translation": "1600x1200"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Custom",
+          "attributes": {
+            "label": {
+              "source": "Custom",
+              "translation": "自定义"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "local_snapshot_width",
+      "attributes": {
+        "label": {
+          "source": "Width x Height",
+          "translation": "宽度 x 高度"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "local_keep_aspect_check",
+      "attributes": {
+        "label": {
+          "source": "Constrain proportions",
+          "translation": "锁定比例"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "local_format_label",
+      "body": [
+        {
+          "source": "\n         Format:\n     ",
+          "translation": "格式："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "local_format_combo",
+      "attributes": {
+        "label": {
+          "source": "Format",
+          "translation": "格式"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "PNG",
+          "attributes": {
+            "label": {
+              "source": "PNG (Lossless)",
+              "translation": "PNG（无损）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "JPEG",
+          "attributes": {
+            "label": {
+              "source": "JPEG",
+              "translation": "JPEG"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "BMP",
+          "attributes": {
+            "label": {
+              "source": "BMP (Lossless)",
+              "translation": "BMP（无损）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "slider",
+      "name": "image_quality_slider",
+      "attributes": {
+        "label": {
+          "source": "Quality:",
+          "translation": "质量："
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "local_remember_location_sessions",
+      "attributes": {
+        "label": {
+          "source": "Persist location and filename",
+          "translation": "记住位置和文件名"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "local_use_timestamp",
+      "attributes": {
+        "label": {
+          "source": "Include date/time in filename",
+          "translation": "文件名包含日期/时间"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "▶ Selection",
+          "translation": "▶ 选择"
+        }
+      }
+    },
+    {
+      "tag": "flyout_button",
+      "name": "save_btn",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        },
+        "tool_tip": {
+          "source": "Save image to a file",
+          "translation": "将图像保存到文件"
+        }
+      },
+      "children": [
+        {
+          "tag": "flyout_button.item",
+          "name": "save_item",
+          "attributes": {
+            "label": {
+              "source": "Save",
+              "translation": "保存"
+            }
+          }
+        },
+        {
+          "tag": "flyout_button.item",
+          "name": "saveas_item",
+          "attributes": {
+            "label": {
+              "source": "Save As...",
+              "translation": "另存为..."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

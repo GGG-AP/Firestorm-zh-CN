@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "place_overflow_menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl",
+          "translation": "复制 SLurl"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "landmark",
+      "attributes": {
+        "label": {
+          "source": "Make a Landmark",
+          "translation": "创建地标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pick",
+      "attributes": {
+        "label": {
+          "source": "Create Pick",
+          "translation": "创建精选地点"
+        }
+      }
+    }
+  ]
+}

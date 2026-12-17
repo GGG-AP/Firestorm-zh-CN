@@ -1,0 +1,270 @@
+{
+  "tag": "floater",
+  "name": "Proxy Settings Floater",
+  "attributes": {
+    "title": {
+      "source": "Proxy Settings",
+      "translation": "代理设置"
+    }
+  },
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "web_proxy_enabled",
+      "attributes": {
+        "label": {
+          "source": "Use HTTP Proxy for Web pages",
+          "translation": "使用 HTTP 代理访问网页"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "http_proxy_label",
+      "body": [
+        {
+          "source": "\n\t    HTTP Proxy:\n\t",
+          "translation": "HTTP 代理："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "web_proxy_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "The DNS name or IP address of the HTTP proxy you would like to use.",
+          "translation": "要使用的 HTTP 代理的 DNS 名称或 IP 地址。"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "web_proxy_port",
+      "attributes": {
+        "label": {
+          "source": "Port number:",
+          "translation": "端口号："
+        },
+        "tool_tip": {
+          "source": "The port of the HTTP proxy you would like to use.",
+          "translation": "要使用的 HTTP 代理的端口。"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "socks_proxy_enabled",
+      "attributes": {
+        "label": {
+          "source": "Use SOCKS 5 Proxy for UDP traffic",
+          "translation": "对 UDP 流量使用 SOCKS 5 代理"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "socks5_proxy_label",
+      "body": [
+        {
+          "source": "\n\t    SOCKS 5 Proxy:\n\t",
+          "translation": "SOCKS 5 代理："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "socks_proxy_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "The DNS name or IP address of the SOCKS 5 proxy you would like to use.",
+          "translation": "要使用的 SOCKS 5 代理的 DNS 名称或 IP 地址。"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "socks_proxy_port",
+      "attributes": {
+        "label": {
+          "source": "Port number:",
+          "translation": "端口号："
+        },
+        "tool_tip": {
+          "source": "The port of the SOCKS 5 proxy you would like to use.",
+          "translation": "要使用的 SOCKS 5 代理的端口。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "socks_auth_label",
+      "body": [
+        {
+          "source": "\n\t    SOCKS Authentication:\n\t",
+          "translation": "SOCKS 身份验证："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "socks5_auth_type",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "Socks5NoAuth",
+          "attributes": {
+            "label": {
+              "source": "No Authentication",
+              "translation": "无需验证"
+            },
+            "tool_tip": {
+              "source": "Socks5 proxy requires no authentication.",
+              "translation": "Socks5 代理无需验证。"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "Socks5UserPass",
+          "attributes": {
+            "label": {
+              "source": "Username/Password",
+              "translation": "用户名/密码"
+            },
+            "tool_tip": {
+              "source": "Socks5 proxy requires username/password authentication.",
+              "translation": "Socks5 代理需要用户名/密码验证。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "socks5_username_label",
+      "body": [
+        {
+          "source": "\n\t    Username:\n\t",
+          "translation": "用户名："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "socks5_password_label",
+      "body": [
+        {
+          "source": "\n\t    Password:\n\t",
+          "translation": "密码："
+        }
+      ]
+    },
+    {
+      "tag": "line_editor",
+      "name": "socks5_username",
+      "attributes": {
+        "tool_tip": {
+          "source": "The username used to authenticate with your SOCKS 5 server",
+          "translation": "用于通过 SOCKS 5 服务器验证的用户名"
+        }
+      }
+    },
+    {
+      "tag": "line_editor",
+      "name": "socks5_password",
+      "attributes": {
+        "tool_tip": {
+          "source": "The password used to authenticate with your SOCKS 5 server",
+          "translation": "用于通过 SOCKS 5 服务器验证的密码"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "other_proxy_label",
+      "body": [
+        {
+          "source": "\n\t   Other HTTP traffic proxy:\n\t",
+          "translation": "其他 HTTP 流量代理："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "other_http_proxy_type",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "OtherNoProxy",
+          "attributes": {
+            "label": {
+              "source": "Do not proxy",
+              "translation": "不使用代理"
+            },
+            "tool_tip": {
+              "source": "Non-web HTTP traffic will NOT be sent to any proxy.",
+              "translation": "非网页 HTTP 流量不会发送到任何代理。"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "OtherHTTPProxy",
+          "attributes": {
+            "label": {
+              "source": "Use HTTP Proxy",
+              "translation": "使用 HTTP 代理"
+            },
+            "tool_tip": {
+              "source": "Non-web HTTP will be sent through the configured Web proxy.",
+              "translation": "非网页 HTTP 流量将通过已配置的网页代理发送。"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "OtherSocksProxy",
+          "attributes": {
+            "label": {
+              "source": "Use SOCKS 5 Proxy",
+              "translation": "使用 SOCKS 5 代理"
+            },
+            "tool_tip": {
+              "source": "Non-web HTTP traffic will be sent through the configured Socks 5 proxy.",
+              "translation": "非网页 HTTP 流量将通过已配置的 Socks 5 代理发送。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "OK",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "Cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

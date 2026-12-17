@@ -1,0 +1,66 @@
+{
+  "tag": "floater",
+  "name": "Test Floater",
+  "attributes": {
+    "title": {
+      "source": "Test Floater",
+      "translation": "测试浮动窗口"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\ntop\naligned",
+          "translation": "这段\n文本\n已\n设置\n为\n顶部\n对齐\n方式"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\ncenter\naligned",
+          "translation": "这段\n文本\n已\n设置\n为\n居中\n对齐\n方式"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\nbottom\naligned",
+          "translation": "这段\n文本\n已\n设置\n为\n底部\n对齐\n方式"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\ntop\naligned\n  ",
+          "translation": "这段\n文本\n已\n设置\n为\n顶部\n对齐\n方式"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\ncenter\naligned\n  ",
+          "translation": "这段\n文本\n已\n设置\n为\n居中\n对齐\n方式"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "body": [
+        {
+          "source": "\nthis\nis\nsome\ntext\nthat\nis\nbottom\naligned\n  ",
+          "translation": "这段\n文本\n已\n设置\n为\n底部\n对齐\n方式"
+        }
+      ]
+    }
+  ]
+}

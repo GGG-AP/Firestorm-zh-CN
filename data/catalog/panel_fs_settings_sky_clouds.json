@@ -1,0 +1,188 @@
+{
+  "tag": "panel",
+  "name": "panel_fs_settings_sky_clouds",
+  "attributes": {
+    "label": {
+      "source": "Clouds",
+      "translation": "云层"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "P_Atmos_Settings",
+      "children": [
+        {
+          "tag": "text",
+          "name": "cloud_color_label",
+          "body": [
+            {
+              "source": "\n\t\tCloud Color:\n\t\t",
+              "translation": "云层颜色："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Cloud_Density",
+      "children": [
+        {
+          "tag": "text",
+          "name": "cloud_coverage_label",
+          "body": [
+            {
+              "source": "\n\t\tCloud Cover:\n\t\t",
+              "translation": "云层覆盖："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "cloud_scale_label",
+          "body": [
+            {
+              "source": "\n\t\tCloud Scale:\n\t\t",
+              "translation": "云层比例："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "cloud_variance_label",
+          "body": [
+            {
+              "source": "\n\t\tCloud Variance:\n\t\t",
+              "translation": "云层变化："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Cloud_Density",
+      "children": [
+        {
+          "tag": "text",
+          "name": "cloud_density_label",
+          "attributes": {
+            "tool_tip": {
+              "source": "Cloud XY/Density - Use the X and Y sliders to change the horizontal position of all clouds in the sky. The D slider affects the overall density of the individual clouds; at low settings you will see thin, wispy clouds, and at higher settings you will see thicker, more solid clouds.",
+              "translation": "云层 XY/密度 - 使用 X 和 Y 滑块可改变天空中所有云层的水平位置。D 滑块影响单个云层的整体密度；数值较低时云层稀薄、呈丝缕状，数值较高时云层更厚实、更致密。"
+            }
+          },
+          "body": [
+            {
+              "source": "\n\t\tCloud Density:\n\t\t",
+              "translation": "云层密度："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "Cloud_XY_Density_X",
+          "body": [
+            {
+              "source": "\n\t\tX:\n\t\t",
+              "translation": "X："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "Cloud_XY_Density_Y",
+          "body": [
+            {
+              "source": "\n\t\tY:\n\t\t",
+              "translation": "Y："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "Cloud_XY_Density_D",
+          "body": [
+            {
+              "source": "\n\t\tD:\n\t\t",
+              "translation": "D："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Cloud_Detail",
+      "children": [
+        {
+          "tag": "text",
+          "name": "cloud_detail_label",
+          "body": [
+            {
+              "source": "\n\t\tCloud Detail:\n\t\t",
+              "translation": "云层细节："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "Cloud_XY_Detail_X",
+          "body": [
+            {
+              "source": "\n\t\tX:\n\t\t",
+              "translation": "X："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "Cloud_XY_Detail_Y",
+          "body": [
+            {
+              "source": "\n\t\tY:\n\t\t",
+              "translation": "Y："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "Cloud_XY_Detail_D",
+          "body": [
+            {
+              "source": "\n\t\tD:\n\t\t",
+              "translation": "D："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "P_Cloud_Scroll",
+      "children": [
+        {
+          "tag": "text",
+          "name": "cloud_scroll_label",
+          "body": [
+            {
+              "source": "\n\t\tCloud Scroll:\n\t\t",
+              "translation": "云层滚动："
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "cloud_image_label",
+          "body": [
+            {
+              "source": "\n\t\tCloud Image:\n\t\t",
+              "translation": "云层图像："
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

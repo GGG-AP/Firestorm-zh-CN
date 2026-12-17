@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Copy Paste Position Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "psr_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy all",
+          "translation": "全部复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pos_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy position",
+          "translation": "复制位置"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "psr_paste",
+      "attributes": {
+        "label": {
+          "source": "Paste all",
+          "translation": "粘贴全部"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pos_paste",
+      "attributes": {
+        "label": {
+          "source": "Paste position",
+          "translation": "粘贴位置"
+        }
+      }
+    }
+  ]
+}

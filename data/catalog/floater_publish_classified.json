@@ -1,0 +1,56 @@
+{
+  "tag": "floater",
+  "name": "publish_classified",
+  "attributes": {
+    "title": {
+      "source": "Publishing Classified",
+      "translation": "发布分类广告"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "explanation_text",
+      "body": [
+        {
+          "source": "\n     \nYour classified ad will run for one week from the date it is published.\n        \nRemember, Classified fees are non-refundable.\n\n    ",
+          "translation": "你的分类广告将从发布之日起展示一周。\n        \n请注意，分类广告费用不予退还。"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "price_for_listing",
+      "attributes": {
+        "label": {
+          "source": "Price: L$ ",
+          "translation": "价格：L$"
+        },
+        "tool_tip": {
+          "source": "Price for listing.",
+          "translation": "刊登价格。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "publish_btn",
+      "attributes": {
+        "label": {
+          "source": "Publish",
+          "translation": "发布"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

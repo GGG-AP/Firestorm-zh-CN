@@ -1,0 +1,118 @@
+{
+  "tag": "floater",
+  "name": "fast_timers",
+  "children": [
+    {
+      "tag": "string",
+      "name": "pause",
+      "body": [
+        {
+          "source": "Pause",
+          "translation": "暂停"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "run",
+      "body": [
+        {
+          "source": "Run",
+          "translation": "运行"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "time_scale_combo",
+      "children": [
+        {
+          "tag": "item",
+          "name": "2x Average",
+          "attributes": {
+            "label": {
+              "source": "2x Average",
+              "translation": "2 倍平均值"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Max",
+          "attributes": {
+            "label": {
+              "source": "Max",
+              "translation": "最大值"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Recent Max",
+          "attributes": {
+            "label": {
+              "source": "Recent Max",
+              "translation": "最近最大值"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "100ms",
+          "attributes": {
+            "label": {
+              "source": "100ms",
+              "translation": "100ms"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "metric_combo",
+      "children": [
+        {
+          "tag": "item",
+          "name": "Time",
+          "attributes": {
+            "label": {
+              "source": "Time",
+              "translation": "时间"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Number of Calls",
+          "attributes": {
+            "label": {
+              "source": "Number of Calls",
+              "translation": "调用次数"
+            }
+          }
+        },
+        {
+          "tag": "item",
+          "name": "Hz",
+          "attributes": {
+            "label": {
+              "source": "Hz",
+              "translation": "Hz"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "pause_btn",
+      "attributes": {
+        "label": {
+          "source": "Pause",
+          "translation": "暂停"
+        }
+      }
+    }
+  ]
+}

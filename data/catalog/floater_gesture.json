@@ -1,0 +1,196 @@
+{
+  "tag": "floater",
+  "name": "gestures",
+  "attributes": {
+    "title": {
+      "source": "Gestures",
+      "translation": "手势"
+    },
+    "label": {
+      "source": "Places",
+      "translation": "地点"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "loading",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "playing",
+      "body": [
+        {
+          "source": "\n        (Playing)\n    ",
+          "translation": "（播放中）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "copy_name",
+      "body": [
+        {
+          "source": "Copy of [COPY_NAME]",
+          "translation": "[COPY_NAME] 的副本"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "gesture_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "trigger",
+          "attributes": {
+            "label": {
+              "source": "Chat",
+              "translation": "聊天"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "shortcut",
+          "attributes": {
+            "label": {
+              "source": "Key",
+              "translation": "按键"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "menu_button",
+          "name": "gear_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "More options",
+              "translation": "更多选项"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "new_gesture_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Make new gesture",
+              "translation": "新建手势"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "activate_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Activate/Deactivate selected gesture",
+              "translation": "激活/停用选中的手势"
+            }
+          }
+        },
+        {
+          "tag": "filter_editor",
+          "name": "filter_input",
+          "attributes": {
+            "label": {
+              "source": "Filter gestures",
+              "translation": "筛选动作"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "del_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Delete this gesture",
+              "translation": "删除此动作"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSShowOnlyActiveGestures",
+          "attributes": {
+            "label": {
+              "source": "Show active only",
+              "translation": "仅显示已启用的"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "FSGesturesEnabled",
+          "attributes": {
+            "label": {
+              "source": "My gestures are enabled",
+              "translation": "我的动作已启用"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "edit_btn",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        },
+        "tool_tip": {
+          "source": "Open window for editing selected gesture.",
+          "translation": "打开窗口以编辑所选动作。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "play_btn",
+      "attributes": {
+        "label": {
+          "source": "Play",
+          "translation": "播放"
+        },
+        "tool_tip": {
+          "source": "Execute selected gesture in-world.",
+          "translation": "在虚拟世界中执行所选动作。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "stop_btn",
+      "attributes": {
+        "label": {
+          "source": "Stop",
+          "translation": "停止"
+        }
+      }
+    }
+  ]
+}

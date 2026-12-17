@@ -1,0 +1,272 @@
+{
+  "tag": "panel",
+  "name": "panel_performance_preferences",
+  "children": [
+    {
+      "tag": "text",
+      "name": "back_lbl",
+      "body": [
+        {
+          "source": "\n    Back\n  ",
+          "translation": "返回"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "settings_title",
+      "body": [
+        {
+          "source": "\n    Graphics settings\n  ",
+          "translation": "图形设置"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "advanced_btn",
+      "attributes": {
+        "label": {
+          "source": "Open Advanced Settings",
+          "translation": "打开高级设置"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "defaults_btn",
+      "attributes": {
+        "label": {
+          "source": "Reset to recommended settings",
+          "translation": "重置为推荐设置"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "quality_lbl",
+      "body": [
+        {
+          "source": "\n    Quality & Speed\n  ",
+          "translation": "画质 & 速度"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "fastest_lbl",
+      "body": [
+        {
+          "source": "\n    Fastest\n  ",
+          "translation": "最快"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "best_quality_lbl",
+      "body": [
+        {
+          "source": "\n    Best quality\n  ",
+          "translation": "最佳画质"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "quality_desc",
+      "body": [
+        {
+          "source": "\n    Choosing a shortcut will reset all manual changes you have made.\n  ",
+          "translation": "选择快捷设置将重置您所做的所有手动更改。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "distance_lbl",
+      "body": [
+        {
+          "source": "\n    Visibility distance\n  ",
+          "translation": "可见距离"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "faster_lbl",
+      "body": [
+        {
+          "source": "\n    Faster\n  ",
+          "translation": "更近"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "draw_distance_m",
+      "body": [
+        {
+          "source": "\n    m\n  ",
+          "translation": "米"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "farther_lbl",
+      "body": [
+        {
+          "source": "\n    Farther\n  ",
+          "translation": "更远"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "distance_desc1",
+      "body": [
+        {
+          "source": "\n    To see more land when you zoom out, increase the distance.\n  ",
+          "translation": "缩小视图时如需看到更多地形，请增加距离。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "environment_lbl",
+      "body": [
+        {
+          "source": "\n    Shadows\n  ",
+          "translation": "阴影"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "enhancements_desc",
+      "body": [
+        {
+          "source": "\n    Shadows significantly improve visual quality but can reduce speed.\n  ",
+          "translation": "阴影可显著提升视觉效果，但会降低速度。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "RenderShadowDetailText",
+      "body": [
+        {
+          "source": "\n    Shadow Detail:\n  ",
+          "translation": "阴影细节："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "ShadowDetail",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "0",
+          "attributes": {
+            "label": {
+              "source": "None",
+              "translation": "无"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1",
+          "attributes": {
+            "label": {
+              "source": "Sun/Moon",
+              "translation": "太阳/月亮"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "2",
+          "attributes": {
+            "label": {
+              "source": "Sun/Moon + Projectors",
+              "translation": "太阳/月亮 + 投影"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "water_lbl",
+      "body": [
+        {
+          "source": "\n    Water\n  ",
+          "translation": "水面"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "water_desc",
+      "body": [
+        {
+          "source": "\n    Reducing or turning off transparent water may improve frame rate.\n  ",
+          "translation": "降低透明度或关闭透明水面可提升帧率。"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "TransparentWater",
+      "attributes": {
+        "label": {
+          "source": "Transparent Water",
+          "translation": "透明水面"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "photo_lbl",
+      "body": [
+        {
+          "source": "\n    Photography\n  ",
+          "translation": "摄影"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "photo_desc",
+      "body": [
+        {
+          "source": "\n    Maximum detail is good for photos, but can slow frame rate.\n  ",
+          "translation": "最高细节适合拍照，但可能降低帧率。"
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "render_volume_lod",
+      "attributes": {
+        "label": {
+          "source": "Distance detail:",
+          "translation": "距离细节："
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "photo_dist_det_desc",
+      "body": [
+        {
+          "source": "\n      (Enter value between 0.0 and 4.0)\n  ",
+          "translation": "（请输入 0.0 到 4.0 之间的值）"
+        }
+      ]
+    }
+  ]
+}

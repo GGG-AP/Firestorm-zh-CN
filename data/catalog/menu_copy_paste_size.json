@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Copy Paste Size Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "psr_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy all",
+          "translation": "复制全部"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "size_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy size",
+          "translation": "复制尺寸"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "psr_paste",
+      "attributes": {
+        "label": {
+          "source": "Paste all",
+          "translation": "粘贴全部"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "size_paste",
+      "attributes": {
+        "label": {
+          "source": "Paste size",
+          "translation": "粘贴尺寸"
+        }
+      }
+    }
+  ]
+}

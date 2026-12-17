@@ -1,0 +1,32 @@
+{
+  "tag": "floater",
+  "name": "HoverHeight",
+  "attributes": {
+    "title": {
+      "source": "Set Hover Height",
+      "translation": "设置悬浮高度"
+    }
+  },
+  "children": [
+    {
+      "tag": "slider",
+      "name": "HoverHeightSlider",
+      "attributes": {
+        "label": {
+          "source": "Height",
+          "translation": "高度"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "BindCameraCheck",
+      "attributes": {
+        "label": {
+          "source": "Affect Camera view",
+          "translation": "影响相机视角"
+        }
+      }
+    }
+  ]
+}

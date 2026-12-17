@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "floater_how_to",
+  "attributes": {
+    "title": {
+      "source": "Welcome Island Guidebook",
+      "translation": "Welcome Island 指南"
+    }
+  }
+}

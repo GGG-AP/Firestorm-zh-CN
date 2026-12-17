@@ -1,0 +1,76 @@
+{
+  "tag": "floater",
+  "name": "spellcheck_import",
+  "attributes": {
+    "title": {
+      "source": "Import Dictionary",
+      "translation": "导入词典"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "import_dict",
+      "body": [
+        {
+          "source": "\n   Dictionary:\n  ",
+          "translation": "词典："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "dictionary_path_browse",
+      "attributes": {
+        "label": {
+          "source": "Browse",
+          "translation": "浏览"
+        },
+        "label_selected": {
+          "source": "Browse",
+          "translation": "浏览"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "import_name",
+      "body": [
+        {
+          "source": "\n   Name:\n  ",
+          "translation": "名称："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "import_lang",
+      "body": [
+        {
+          "source": "\n   Language:\n  ",
+          "translation": "语言："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "Import",
+          "translation": "导入"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

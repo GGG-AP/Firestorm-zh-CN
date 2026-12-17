@@ -1,0 +1,258 @@
+{
+  "tag": "context_menu",
+  "name": "Friends Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "show_agent",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "send_im",
+      "attributes": {
+        "label": {
+          "source": "Send IM...",
+          "translation": "发送即时消息..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "chat_history",
+      "attributes": {
+        "label": {
+          "source": "View chat transcripts...",
+          "translation": "查看聊天记录..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set...",
+          "translation": "添加到联系人分组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_agent",
+      "attributes": {
+        "label": {
+          "source": "Zoom at Friend",
+          "translation": "聚焦到好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleportto_agent",
+      "attributes": {
+        "label": {
+          "source": "Teleport to Friend",
+          "translation": "传送到好友位置"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "offer_teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "request_teleport",
+      "attributes": {
+        "label": {
+          "source": "Request Teleport",
+          "translation": "请求传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "付款"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "track_agent",
+      "attributes": {
+        "label": {
+          "source": "Track Friend",
+          "translation": "追踪好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friend",
+      "attributes": {
+        "label": {
+          "source": "Remove Friend...",
+          "translation": "移除好友..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Name to clipboard",
+          "translation": "复制名称到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy Url to clipboard",
+          "translation": "复制 URL 到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "mention_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Mention URI to clipboard",
+          "translation": "复制提及 URI 到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "options",
+      "attributes": {
+        "label": {
+          "source": "Options...",
+          "translation": "选项..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_check",
+          "name": "show_username",
+          "attributes": {
+            "label": {
+              "source": "Show username column",
+              "translation": "显示用户名列"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "show_displayname",
+          "attributes": {
+            "label": {
+              "source": "Show display name column",
+              "translation": "显示显示名列"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "show_fullname",
+          "attributes": {
+            "label": {
+              "source": "Show full name column",
+              "translation": "显示全名列"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "show_permissions",
+          "attributes": {
+            "label": {
+              "source": "Show permission columns",
+              "translation": "显示权限列"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "sort_by_username",
+          "attributes": {
+            "label": {
+              "source": "Sort by username",
+              "translation": "按用户名排序"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "sort_by_displayname",
+          "attributes": {
+            "label": {
+              "source": "Sort by display name",
+              "translation": "按显示名排序"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "format_username_displayname",
+          "attributes": {
+            "label": {
+              "source": "Full name format Username (Display name)",
+              "translation": "全名格式：用户名 (显示名)"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "format_displayname_username",
+          "attributes": {
+            "label": {
+              "source": "Full name format Display name (Username)",
+              "translation": "完整名称格式：显示名 (用户名)"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_check",
+          "name": "friend_filter",
+          "attributes": {
+            "label": {
+              "source": "Show search filter",
+              "translation": "显示搜索过滤器"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "GlobalOnlineStatusToggle",
+      "attributes": {
+        "label": {
+          "source": "Online status for friends visible",
+          "translation": "好友可见在线状态"
+        }
+      }
+    }
+  ]
+}

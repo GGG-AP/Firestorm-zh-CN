@@ -1,0 +1,76 @@
+{
+  "tag": "context_menu",
+  "name": "Url Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "show_group",
+      "attributes": {
+        "label": {
+          "source": "Show Group Information",
+          "translation": "显示群组信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "waiting_for_group_data",
+      "attributes": {
+        "label": {
+          "source": "Fetching Group Data, please try again!",
+          "translation": "正在获取群组数据，请重试！"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "activate_group",
+      "attributes": {
+        "label": {
+          "source": "Activate Group",
+          "translation": "启用群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "join_group",
+      "attributes": {
+        "label": {
+          "source": "Join Group",
+          "translation": "加入群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "leave_group",
+      "attributes": {
+        "label": {
+          "source": "Leave Group",
+          "translation": "离开群组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Group to clipboard",
+          "translation": "复制群组到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl to clipboard",
+          "translation": "复制 SLurl 到剪贴板"
+        }
+      }
+    }
+  ]
+}

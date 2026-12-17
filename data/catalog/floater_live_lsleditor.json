@@ -1,0 +1,146 @@
+{
+  "tag": "floater",
+  "name": "script ed float",
+  "attributes": {
+    "title": {
+      "source": "Script: New script",
+      "translation": "脚本：新脚本"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "not_allowed",
+      "body": [
+        {
+          "source": "\n    You can not view or edit this script, since it has been set with restricted permissions. You need full permissions to view or edit a script inside an object.\n  ",
+          "translation": "由于此脚本已设置为受限权限，你无法查看或编辑它。你需要完整权限才能查看或编辑对象内的脚本。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "script_running",
+      "body": [
+        {
+          "source": "\n    Running\n  ",
+          "translation": "运行中"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "Title",
+      "body": [
+        {
+          "source": "\n    Script: [NAME]\n  ",
+          "translation": "脚本：[NAME]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "experience_enabled",
+      "body": [
+        {
+          "source": "\n    Uncheck to remove the current experience\n  ",
+          "translation": "取消勾选以移除当前体验"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "no_experiences",
+      "body": [
+        {
+          "source": "\n    You are not authorized for any experiences\n  ",
+          "translation": "你无权使用任何体验"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "add_experiences",
+      "body": [
+        {
+          "source": "\n    Select to add an experience\n  ",
+          "translation": "选择以添加体验"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "show_experience_profile",
+      "body": [
+        {
+          "source": "\n    Click to view the experience profile\n  ",
+          "translation": "点击查看体验资料"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "loading",
+      "body": [
+        {
+          "source": "\n    Loading...\n  ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "obj_name",
+      "body": [
+        {
+          "source": "\n     Source object: [SOURCE_OBJECT]\n  ",
+          "translation": "源对象：[SOURCE_OBJECT]"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "Reset",
+      "attributes": {
+        "label": {
+          "source": "Reset",
+          "translation": "重置"
+        },
+        "label_selected": {
+          "source": "Reset",
+          "translation": "重置"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "running",
+      "attributes": {
+        "label": {
+          "source": "Running",
+          "translation": "运行中"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "mono",
+      "attributes": {
+        "label": {
+          "source": "Mono",
+          "translation": "Mono"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "enable_xp",
+      "attributes": {
+        "label": {
+          "source": "Use Experience:",
+          "translation": "使用体验："
+        }
+      }
+    }
+  ]
+}

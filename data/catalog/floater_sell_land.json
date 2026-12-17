@@ -1,0 +1,266 @@
+{
+  "tag": "floater",
+  "name": "sell land",
+  "attributes": {
+    "title": {
+      "source": "Sell Land",
+      "translation": "出售土地"
+    }
+  },
+  "children": [
+    {
+      "tag": "scroll_container",
+      "name": "profile_scroll",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "scroll_content_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "info_parcel_label",
+              "body": [
+                {
+                  "source": "\n        Parcel:\n    ",
+                  "translation": "地块："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "info_parcel",
+              "body": [
+                {
+                  "source": "\n        PARCEL NAME\n    ",
+                  "translation": "地块名称"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "info_size_label",
+              "body": [
+                {
+                  "source": "\n        Size:\n    ",
+                  "translation": "大小："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "info_size",
+              "body": [
+                {
+                  "source": "\n        [AREA] m²\n    ",
+                  "translation": "[AREA] 平方米"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "info_action",
+              "body": [
+                {
+                  "source": "\n        To sell this parcel:\n    ",
+                  "translation": "出售此地块："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "price_label",
+              "body": [
+                {
+                  "source": "\n        1. Set a price:\n    ",
+                  "translation": "1. 设置价格："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "price_text",
+              "body": [
+                {
+                  "source": "\n        Choose an appropriate price.\n    ",
+                  "translation": "选择合适的价格。"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "price_ld",
+              "body": [
+                {
+                  "source": "\n        L$\n    ",
+                  "translation": "L$"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "price_per_m",
+              "body": [
+                {
+                  "source": "\n        (L$[PER_METER] per m²)\n    ",
+                  "translation": "（每平方米 L$[PER_METER]）"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "sell_to_label",
+              "body": [
+                {
+                  "source": "\n        2. Sell the land to:\n    ",
+                  "translation": "2. 将土地出售给："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "sell_to_text",
+              "body": [
+                {
+                  "source": "\n        Choose whether to sell to anyone or a particular buyer.\n    ",
+                  "translation": "选择出售给任何人或特定买家。"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "sell_to",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "--selectone--",
+                  "attributes": {
+                    "label": {
+                      "source": "- Select one -",
+                      "translation": "- 请选择 -"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Anyone",
+                  "attributes": {
+                    "label": {
+                      "source": "Anyone",
+                      "translation": "任何人"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "Specificuser:",
+                  "attributes": {
+                    "label": {
+                      "source": "Specific person:",
+                      "translation": "特定人员："
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "sell_to_select_agent",
+              "attributes": {
+                "label": {
+                  "source": "Select",
+                  "translation": "选择"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "sell_objects_label",
+              "body": [
+                {
+                  "source": "\n        3. Sell the objects with the land?\n    ",
+                  "translation": "3. 是否随土地出售物件？"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "sell_objects_text",
+              "body": [
+                {
+                  "source": "\n        Land owner's transferable objects on parcel will change ownership.\n    ",
+                  "translation": "地块上土地所有者的可转让物件将转移所有权。"
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "sell_objects",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "no",
+                  "attributes": {
+                    "label": {
+                      "source": "No, keep ownership of objects",
+                      "translation": "否，保留物件所有权"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "yes",
+                  "attributes": {
+                    "label": {
+                      "source": "Yes, sell objects with land",
+                      "translation": "是，随土地出售物件"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "show_objects",
+              "attributes": {
+                "label": {
+                  "source": "Show Objects",
+                  "translation": "显示物件"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "nag_message_label",
+              "body": [
+                {
+                  "source": "\n        REMEMBER: All sales are final.\n    ",
+                  "translation": "请注意：所有交易均不可撤销。"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "sell_btn",
+              "attributes": {
+                "label": {
+                  "source": "Set Land For Sale",
+                  "translation": "设为待售"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "cancel_btn",
+              "attributes": {
+                "label": {
+                  "source": "Cancel",
+                  "translation": "取消"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

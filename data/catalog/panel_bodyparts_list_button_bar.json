@@ -1,0 +1,16 @@
+{
+  "tag": "panel",
+  "name": "clothing_list_button_bar_panel",
+  "children": [
+    {
+      "tag": "button",
+      "name": "switch_btn",
+      "attributes": {
+        "label": {
+          "source": "Switch",
+          "translation": "切换"
+        }
+      }
+    }
+  ]
+}

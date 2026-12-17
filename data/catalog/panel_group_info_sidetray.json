@@ -1,0 +1,262 @@
+{
+  "tag": "panel",
+  "name": "GroupInfo",
+  "attributes": {
+    "label": {
+      "source": "Group Profile",
+      "translation": "群组资料"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "default_needs_apply_text",
+      "body": [
+        {
+          "source": "\n        There are unsaved changes\n    ",
+          "translation": "有未保存的更改"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "want_apply_text",
+      "body": [
+        {
+          "source": "\n        Do you want to save these changes?\n    ",
+          "translation": "是否保存这些更改？"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "group_join_btn",
+      "body": [
+        {
+          "source": "\n        Join (L$[AMOUNT])\n    ",
+          "translation": "加入（L$[AMOUNT]）"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "group_join_free",
+      "body": [
+        {
+          "source": "Free",
+          "translation": "免费"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "group_member",
+      "body": [
+        {
+          "source": "Member",
+          "translation": "成员"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "join_txt",
+      "body": [
+        {
+          "source": "Join",
+          "translation": "加入"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "leave_txt",
+      "body": [
+        {
+          "source": "Leave",
+          "translation": "退出"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "group_info_sidetray_main",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "header_container",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "group_info_top",
+              "children": [
+                {
+                  "tag": "line_editor",
+                  "name": "group_name_editor",
+                  "attributes": {
+                    "label": {
+                      "source": "Type your new group name here",
+                      "translation": "在此输入新的群组名称"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "group_info_content",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "layout",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "group_accordions",
+                  "children": [
+                    {
+                      "tag": "accordion",
+                      "name": "groups_accordion",
+                      "children": [
+                        {
+                          "tag": "accordion_tab",
+                          "name": "group_general_tab",
+                          "attributes": {
+                            "title": {
+                              "source": "General",
+                              "translation": "常规"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "accordion_tab",
+                          "name": "group_roles_tab",
+                          "attributes": {
+                            "title": {
+                              "source": "Roles & Members",
+                              "translation": "角色 & 成员"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "accordion_tab",
+                          "name": "group_notices_tab",
+                          "attributes": {
+                            "title": {
+                              "source": "Notices",
+                              "translation": "通知"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "accordion_tab",
+                          "name": "group_land_tab",
+                          "attributes": {
+                            "title": {
+                              "source": "Land/Assets",
+                              "translation": "土地/资产"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "accordion_tab",
+                          "name": "group_experiences_tab",
+                          "attributes": {
+                            "title": {
+                              "source": "Experiences",
+                              "translation": "体验"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "layout_stack",
+              "name": "button_row_ls",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "btn_activate_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "btn_activate",
+                      "attributes": {
+                        "label": {
+                          "source": "Activate",
+                          "translation": "激活"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "btn_chat_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "btn_chat",
+                      "attributes": {
+                        "label": {
+                          "source": "Chat",
+                          "translation": "聊天"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "call_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "btn_call",
+                      "attributes": {
+                        "label": {
+                          "source": "Group Call",
+                          "translation": "群组通话"
+                        },
+                        "tool_tip": {
+                          "source": "Call this group",
+                          "translation": "与群组通话"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "btn_apply_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "btn_apply",
+                      "attributes": {
+                        "label": {
+                          "source": "Save",
+                          "translation": "保存"
+                        },
+                        "label_selected": {
+                          "source": "Save",
+                          "translation": "保存"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

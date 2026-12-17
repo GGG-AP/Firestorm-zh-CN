@@ -1,0 +1,180 @@
+{
+  "tag": "panel",
+  "name": "navigation_bar",
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "navigation_favorites_bar_visibility_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "navigation_bar_visibility_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "location_search_layout",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "navigation_buttons_visibility_panel",
+                  "children": [
+                    {
+                      "tag": "pull_button",
+                      "name": "back_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Go back to previous location",
+                          "translation": "返回上一个位置"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "pull_button",
+                      "name": "forward_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Go forward one location",
+                          "translation": "前进到下一个位置"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "home_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Teleport to home location[LOCATION]",
+                          "translation": "传送到主页位置[LOCATION]"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "About_Land",
+                      "attributes": {
+                        "label": {
+                          "source": "Land",
+                          "translation": "土地"
+                        },
+                        "tool_tip": {
+                          "source": "Opens Land Information window",
+                          "translation": "打开土地信息窗口"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "PersonalLighting",
+                      "attributes": {
+                        "label": {
+                          "source": "Lighting",
+                          "translation": "光照"
+                        },
+                        "tool_tip": {
+                          "source": "Opens the Personal Lighting window",
+                          "translation": "打开个人光照窗口"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "location_bar_visibility_panel",
+                  "children": [
+                    {
+                      "tag": "location_input",
+                      "name": "location_combo",
+                      "attributes": {
+                        "label": {
+                          "source": "Location",
+                          "translation": "位置"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "search_bar_visibility_panel",
+                  "children": [
+                    {
+                      "tag": "search_combo_box",
+                      "name": "search_combo_box",
+                      "attributes": {
+                        "label": {
+                          "source": "Search",
+                          "translation": "搜索"
+                        },
+                        "tool_tip": {
+                          "source": "Search",
+                          "translation": "搜索"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "combo_editor",
+                          "name": "search_combo_editor",
+                          "attributes": {
+                            "label": {
+                              "source": "Search Metaverse",
+                              "translation": "搜索虚拟世界"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "favorites_bar_visibility_panel",
+          "children": [
+            {
+              "tag": "favorites_bar",
+              "name": "favorite",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Drag Landmarks here for quick access to your favorite places!",
+                  "translation": "将地标拖放到此处，以便快速访问您最喜爱的地点！"
+                }
+              },
+              "children": [
+                {
+                  "tag": "label",
+                  "name": "favorites_bar_label",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Drag Landmarks here for quick access to your favorite places!",
+                      "translation": "将地标拖放到此处，以便快速访问您最喜爱的地点！"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n          Favorites Bar\n        ",
+                      "translation": "收藏夹栏"
+                    }
+                  ]
+                },
+                {
+                  "tag": "chevron_button",
+                  "name": "more_btn",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Show more of My Favorites",
+                      "translation": "显示更多我的收藏夹"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

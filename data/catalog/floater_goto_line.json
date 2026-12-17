@@ -1,0 +1,36 @@
+{
+  "tag": "floater",
+  "name": "script goto",
+  "attributes": {
+    "title": {
+      "source": "Go to Line",
+      "translation": "转到行"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "goto_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "txt",
+      "body": [
+        {
+          "source": "\n        Go to line\n    ",
+          "translation": "转到行"
+        }
+      ]
+    }
+  ]
+}

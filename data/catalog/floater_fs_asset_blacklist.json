@@ -1,0 +1,266 @@
+{
+  "tag": "floater",
+  "name": "fs_asset_blacklist",
+  "attributes": {
+    "title": {
+      "source": "Asset Blacklist",
+      "translation": "资源黑名单"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "asset_object",
+      "body": [
+        {
+          "source": "\n\t\tObject\n\t",
+          "translation": "物体"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "asset_texture",
+      "body": [
+        {
+          "source": "\n\t\tTexture\n\t",
+          "translation": "纹理"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "asset_sound",
+      "body": [
+        {
+          "source": "\n\t\tSound\n\t",
+          "translation": "声音"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "asset_animation",
+      "body": [
+        {
+          "source": "\n\t\tAnimation\n\t",
+          "translation": "动画"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "asset_resident",
+      "body": [
+        {
+          "source": "\n\t\tResident\n\t",
+          "translation": "居民"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "blacklist_flag_mute_avatar_worn_objects_sounds",
+      "body": [
+        {
+          "source": "\n        Avatar worn objects sounds\n    ",
+          "translation": "角色穿戴对象的声音"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "blacklist_flag_mute_avatar_rezzed_objects_sounds",
+      "body": [
+        {
+          "source": "\n        Avatar rezzed objects sounds\n    ",
+          "translation": "角色放置对象的声音"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "blacklist_flag_mute_avatar_gestures_sounds",
+      "body": [
+        {
+          "source": "\n        Avatar gestures sounds\n    ",
+          "translation": "角色手势声音"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "blacklist_flag_unknown",
+      "body": [
+        {
+          "source": "\n        Unknown flag\n    ",
+          "translation": "未知标记"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "asset_unknown",
+      "body": [
+        {
+          "source": "\n\t\tUnknown\n\t",
+          "translation": "未知"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "unknown_object",
+      "body": [
+        {
+          "source": "\n\t\tUnknown object\n\t",
+          "translation": "未知对象"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "unknown_region",
+      "body": [
+        {
+          "source": "\n\t\tUnknown region\n\t",
+          "translation": "未知区域"
+        }
+      ]
+    },
+    {
+      "tag": "filter_editor",
+      "name": "filter_input",
+      "attributes": {
+        "label": {
+          "source": "Filter Asset Blacklist",
+          "translation": "筛选资源黑名单"
+        }
+      }
+    },
+    {
+      "tag": "fs_scroll_list",
+      "name": "result_list",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "columns",
+          "name": "region",
+          "attributes": {
+            "label": {
+              "source": "Region",
+              "translation": "区域"
+            }
+          }
+        },
+        {
+          "tag": "columns",
+          "name": "type",
+          "attributes": {
+            "label": {
+              "source": "Type",
+              "translation": "类型"
+            }
+          }
+        },
+        {
+          "tag": "columns",
+          "name": "flags",
+          "attributes": {
+            "label": {
+              "source": "Flags",
+              "translation": "标记"
+            }
+          }
+        },
+        {
+          "tag": "columns",
+          "name": "date",
+          "attributes": {
+            "label": {
+              "source": "Date",
+              "translation": "日期"
+            }
+          }
+        },
+        {
+          "tag": "columns",
+          "name": "permanent",
+          "attributes": {
+            "label": {
+              "source": "Permanent",
+              "translation": "永久"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "remove_btn",
+      "attributes": {
+        "label": {
+          "source": "Remove selected",
+          "translation": "移除所选"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "remove_temp_btn",
+      "attributes": {
+        "label": {
+          "source": "Clear temporary",
+          "translation": "清除临时项"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "play_btn",
+      "attributes": {
+        "label": {
+          "source": "Play Sound",
+          "translation": "播放声音"
+        },
+        "tool_tip": {
+          "source": "Play the selected sound; only a single sound entry can be selected at a time for playback.",
+          "translation": "播放所选声音；播放时一次只能选择一个声音条目。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "stop_btn",
+      "attributes": {
+        "label": {
+          "source": "Stop Sound",
+          "translation": "停止声音"
+        },
+        "tool_tip": {
+          "source": "Stop playing the current sound.",
+          "translation": "停止播放当前声音。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "close_btn",
+      "attributes": {
+        "label": {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      }
+    }
+  ]
+}

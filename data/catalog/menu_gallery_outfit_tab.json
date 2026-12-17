@@ -1,0 +1,290 @@
+{
+  "tag": "context_menu",
+  "name": "Outfit",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "wear_replace",
+      "attributes": {
+        "label": {
+          "source": "Replace Current Outfit",
+          "translation": "替换当前装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "wear_add",
+      "attributes": {
+        "label": {
+          "source": "Add to Current Outfit",
+          "translation": "添加到当前装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "take_off",
+      "attributes": {
+        "label": {
+          "source": "Remove from Current Outfit",
+          "translation": "从当前装扮移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "thumbnail",
+      "attributes": {
+        "label": {
+          "source": "Image...",
+          "translation": "图像..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "favorites_add",
+      "attributes": {
+        "label": {
+          "source": "Add to Favorites",
+          "translation": "添加到收藏夹"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "favorites_remove",
+      "attributes": {
+        "label": {
+          "source": "Remove from Favorites",
+          "translation": "从收藏夹移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "edit",
+      "attributes": {
+        "label": {
+          "source": "Edit Outfit",
+          "translation": "编辑装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rename",
+      "attributes": {
+        "label": {
+          "source": "Rename Outfit",
+          "translation": "重命名装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "save",
+      "attributes": {
+        "label": {
+          "source": "Save to this Outfit",
+          "translation": "保存到此装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "delete",
+      "attributes": {
+        "label": {
+          "source": "Delete Outfit",
+          "translation": "删除装扮"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "New Clothes",
+      "attributes": {
+        "label": {
+          "source": "New Clothes",
+          "translation": "新服装"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "New Shirt",
+          "attributes": {
+            "label": {
+              "source": "New Shirt",
+              "translation": "新衬衫"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Pants",
+          "attributes": {
+            "label": {
+              "source": "New Pants",
+              "translation": "新裤子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Shoes",
+          "attributes": {
+            "label": {
+              "source": "New Shoes",
+              "translation": "新鞋子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Socks",
+          "attributes": {
+            "label": {
+              "source": "New Socks",
+              "translation": "新袜子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Jacket",
+          "attributes": {
+            "label": {
+              "source": "New Jacket",
+              "translation": "新夹克"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Skirt",
+          "attributes": {
+            "label": {
+              "source": "New Skirt",
+              "translation": "新裙子"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Gloves",
+          "attributes": {
+            "label": {
+              "source": "New Gloves",
+              "translation": "新手套"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Undershirt",
+          "attributes": {
+            "label": {
+              "source": "New Undershirt",
+              "translation": "新内搭上衣"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Underpants",
+          "attributes": {
+            "label": {
+              "source": "New Underpants",
+              "translation": "新内搭下装"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Alpha",
+          "attributes": {
+            "label": {
+              "source": "New Alpha",
+              "translation": "新 Alpha"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Physics",
+          "attributes": {
+            "label": {
+              "source": "New Physics",
+              "translation": "新物理效果"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Tattoo",
+          "attributes": {
+            "label": {
+              "source": "New Tattoo",
+              "translation": "新纹身"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu",
+      "name": "New Body Parts",
+      "attributes": {
+        "label": {
+          "source": "New Body Parts",
+          "translation": "新身体部位"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "New Shape",
+          "attributes": {
+            "label": {
+              "source": "New Shape",
+              "translation": "新体型"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Skin",
+          "attributes": {
+            "label": {
+              "source": "New Skin",
+              "translation": "新皮肤"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Hair",
+          "attributes": {
+            "label": {
+              "source": "New Hair",
+              "translation": "新头发"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "New Eyes",
+          "attributes": {
+            "label": {
+              "source": "New Eyes",
+              "translation": "新眼睛"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

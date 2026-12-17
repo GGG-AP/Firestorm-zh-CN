@@ -1,0 +1,128 @@
+{
+  "tag": "floater",
+  "name": "animation_explorer",
+  "attributes": {
+    "title": {
+      "source": "Animation Explorer",
+      "translation": "动画资源管理器"
+    }
+  },
+  "children": [
+    {
+      "tag": "scroll_list",
+      "name": "animation_list",
+      "children": [
+        {
+          "tag": "scroll_list.column",
+          "name": "played_by",
+          "attributes": {
+            "label": {
+              "source": "Played by",
+              "translation": "播放者"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.column",
+          "name": "played",
+          "attributes": {
+            "label": {
+              "source": "Played",
+              "translation": "播放状态"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.column",
+          "name": "priority",
+          "attributes": {
+            "label": {
+              "source": "Priority",
+              "translation": "优先级"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.column",
+          "name": "timestamp",
+          "attributes": {
+            "label": {
+              "source": "Timestamp",
+              "translation": "时间戳"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.column",
+          "name": "animation_id",
+          "attributes": {
+            "label": {
+              "source": "Animation ID",
+              "translation": "动画 ID"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.column",
+          "name": "object_id",
+          "attributes": {
+            "label": {
+              "source": "Object ID",
+              "translation": "对象 ID"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "buttons_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "stop_btn",
+          "attributes": {
+            "label": {
+              "source": "Stop",
+              "translation": "停止"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "stop_and_revoke_btn",
+          "attributes": {
+            "label": {
+              "source": "Stop and Revoke",
+              "translation": "停止并撤销"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "blacklist_btn",
+          "attributes": {
+            "label": {
+              "source": "Blacklist",
+              "translation": "黑名单"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "no_owned_animations_check",
+          "attributes": {
+            "label": {
+              "source": "No Owned Animations",
+              "translation": "不显示自有动画"
+            },
+            "tool_tip": {
+              "source": "When checked this will filter out all animations that are owned by your avatar, like AO animations or system default animations.",
+              "translation": "勾选后，会过滤掉你的角色拥有的所有动画，例如 AO 动画或系统默认动画。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

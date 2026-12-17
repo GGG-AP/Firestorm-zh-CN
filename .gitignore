@@ -1,0 +1,22 @@
+# Generated files and local configuration
+/dist/
+/work/
+/.venv/
+/.env*
+**/[Aa][Pp][Ii][Kk][Ee][Yy]*
+*.sqlite*
+*.db
+*.log
+*.dmp
+*.zip
+*.bak
+*.pem
+*.key
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

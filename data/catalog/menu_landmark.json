@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "landmark_overflow_menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl",
+          "translation": "复制 SLurl"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pick",
+      "attributes": {
+        "label": {
+          "source": "Create Pick",
+          "translation": "创建精选地点"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_to_favbar",
+      "attributes": {
+        "label": {
+          "source": "Add to Favorites Bar",
+          "translation": "添加到收藏栏"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "tag": "floater",
+  "name": "floater_test_text_editor",
+  "children": [
+    {
+      "tag": "text_editor",
+      "name": "test_text_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "text editor",
+          "translation": "文本编辑器"
+        }
+      },
+      "body": [
+        {
+          "source": "\n    Text Editor\n  ",
+          "translation": "文本编辑器"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "name": "test_text_editor1",
+      "attributes": {
+        "tool_tip": {
+          "source": "text editor",
+          "translation": "文本编辑器"
+        }
+      },
+      "body": [
+        {
+          "source": "\n    This contains long text and should scroll horizontally to the right\n  ",
+          "translation": "此内容包含长文本，应向右水平滚动"
+        }
+      ]
+    },
+    {
+      "tag": "text_editor",
+      "name": "numeric_text_editor",
+      "attributes": {
+        "tool_tip": {
+          "source": "text editor for numeric text entry only",
+          "translation": "仅用于数字输入的文本编辑器"
+        }
+      },
+      "body": [
+        {
+          "source": "\n    This is text that is NOT a number, so shouldn't appear\n  ",
+          "translation": "这不是数字文本，因此不应显示"
+        }
+      ]
+    }
+  ]
+}

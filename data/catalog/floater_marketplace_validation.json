@@ -1,0 +1,26 @@
+{
+  "tag": "floater",
+  "name": "floater_marketplace_validation",
+  "attributes": {
+    "title": {
+      "source": "Audit Marketplace Listings",
+      "translation": "审核 Marketplace 刊登"
+    }
+  },
+  "children": [
+    {
+      "tag": "button",
+      "name": "OK",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    }
+  ]
+}

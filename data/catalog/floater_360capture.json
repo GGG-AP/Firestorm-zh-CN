@@ -1,0 +1,136 @@
+{
+  "tag": "floater",
+  "name": "360capture",
+  "attributes": {
+    "title": {
+      "source": "360° Snapshot",
+      "translation": "360° 快照"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "ui_panel_left",
+      "children": [
+        {
+          "tag": "text",
+          "name": "quality_level_label",
+          "body": [
+            {
+              "source": "\n      Quality level\n    ",
+              "translation": "质量级别"
+            }
+          ]
+        },
+        {
+          "tag": "radio_group",
+          "name": "360_quality_selection",
+          "children": [
+            {
+              "tag": "radio_item",
+              "name": "preview_quality",
+              "attributes": {
+                "label": {
+                  "source": "Preview (fast)",
+                  "translation": "预览（快速）"
+                },
+                "tool_tip": {
+                  "source": "Preview quality",
+                  "translation": "预览质量"
+                }
+              }
+            },
+            {
+              "tag": "radio_item",
+              "name": "medium_quality",
+              "attributes": {
+                "label": {
+                  "source": "Medium",
+                  "translation": "中等"
+                },
+                "tool_tip": {
+                  "source": "Medium quality",
+                  "translation": "中等质量"
+                }
+              }
+            },
+            {
+              "tag": "radio_item",
+              "name": "high_quality",
+              "attributes": {
+                "label": {
+                  "source": "High",
+                  "translation": "高"
+                },
+                "tool_tip": {
+                  "source": "High quality",
+                  "translation": "高质量"
+                }
+              }
+            },
+            {
+              "tag": "radio_item",
+              "name": "maximum_quality",
+              "attributes": {
+                "label": {
+                  "source": "Maximum",
+                  "translation": "最高"
+                },
+                "tool_tip": {
+                  "source": "Maximum quality",
+                  "translation": "最高质量"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "360_hide_avatar",
+          "attributes": {
+            "label": {
+              "source": "Hide all avatars",
+              "translation": "隐藏所有角色"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "capture_button",
+          "attributes": {
+            "label": {
+              "source": "Create 360 image",
+              "translation": "创建 360 图像"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "save_local_button",
+          "attributes": {
+            "label": {
+              "source": "Save as...",
+              "translation": "另存为…"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "ui_panel_right",
+      "children": [
+        {
+          "tag": "text",
+          "name": "statusbar",
+          "body": [
+            {
+              "source": "\n      Click and drag on the image to pan\n    ",
+              "translation": "在图像上单击并拖动以平移"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

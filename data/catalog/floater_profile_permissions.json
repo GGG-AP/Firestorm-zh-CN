@@ -1,0 +1,56 @@
+{
+  "tag": "floater",
+  "name": "profile_permissions",
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "online_check",
+      "attributes": {
+        "label": {
+          "source": "See when I am online",
+          "translation": "显示我的在线状态"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "map_check",
+      "attributes": {
+        "label": {
+          "source": "Find me on the world map",
+          "translation": "允许在世界地图上找到我"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "objects_check",
+      "attributes": {
+        "label": {
+          "source": "Edit, delete or take my objects",
+          "translation": "编辑、删除或取走我的物件"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "perms_btn_ok",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "perms_btn_cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

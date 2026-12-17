@@ -1,0 +1,126 @@
+{
+  "tag": "floater",
+  "name": "floater_tphistory",
+  "attributes": {
+    "title": {
+      "source": "Teleport History",
+      "translation": "传送历史记录"
+    }
+  },
+  "children": [
+    {
+      "tag": "filter_editor",
+      "name": "Filter",
+      "attributes": {
+        "label": {
+          "source": "Filter Teleport History",
+          "translation": "筛选传送历史记录"
+        }
+      }
+    },
+    {
+      "tag": "menu_button",
+      "name": "options_gear_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Show options",
+          "translation": "显示选项"
+        }
+      }
+    },
+    {
+      "tag": "menu_button",
+      "name": "sorting_menu_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Show sorting options",
+          "translation": "显示排序选项"
+        }
+      }
+    },
+    {
+      "tag": "panel",
+      "name": "button_panel",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "bottom_bar_ls0",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "show_lm_panel",
+              "children": [
+                {
+                  "tag": "layout_stack",
+                  "name": "bottom_bar_ls1",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "teleport_btn_lp",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "teleport_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Teleport",
+                              "translation": "传送"
+                            },
+                            "tool_tip": {
+                              "source": "Teleport to the selected area",
+                              "translation": "传送到所选区域"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "chat_btn_lp",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "map_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Map",
+                              "translation": "地图"
+                            },
+                            "tool_tip": {
+                              "source": "Show the corresponding area on the World Map",
+                              "translation": "在世界地图上显示相应区域"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "profile_btn_lp",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "profile_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Show Profile",
+                              "translation": "显示个人资料"
+                            },
+                            "tool_tip": {
+                              "source": "Show the profile of this location",
+                              "translation": "显示此位置的个人资料"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "tag": "floater",
+  "name": "floater_places",
+  "attributes": {
+    "title": {
+      "source": "Places",
+      "translation": "地点"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "main_panel",
+      "attributes": {
+        "label": {
+          "source": "Places",
+          "translation": "地点"
+        }
+      }
+    }
+  ]
+}

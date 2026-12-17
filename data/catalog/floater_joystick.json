@@ -1,0 +1,670 @@
+{
+  "tag": "floater",
+  "name": "Joystick",
+  "attributes": {
+    "title": {
+      "source": "Joystick Configuration",
+      "translation": "操纵杆配置"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "JoystickDisabled",
+      "body": [
+        {
+          "source": "\n        None\n    ",
+          "translation": "无"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "joystick_lbl",
+      "body": [
+        {
+          "source": "\n      Joystick:\n    ",
+          "translation": "操纵杆："
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "JoystickAxis1",
+      "attributes": {
+        "label": {
+          "source": "X Axis Mapping",
+          "translation": "X 轴映射"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "JoystickAxis2",
+      "attributes": {
+        "label": {
+          "source": "Y Axis Mapping",
+          "translation": "Y 轴映射"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "JoystickAxis0",
+      "attributes": {
+        "label": {
+          "source": "Z Axis Mapping",
+          "translation": "Z 轴映射"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "JoystickAxis4",
+      "attributes": {
+        "label": {
+          "source": "Pitch Mapping",
+          "translation": "俯仰映射"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "JoystickAxis5",
+      "attributes": {
+        "label": {
+          "source": "Yaw Mapping",
+          "translation": "偏航映射"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "JoystickAxis3",
+      "attributes": {
+        "label": {
+          "source": "Roll Mapping",
+          "translation": "翻滚映射"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "JoystickAxis6",
+      "attributes": {
+        "label": {
+          "source": "Zoom Mapping",
+          "translation": "缩放映射"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "ZoomDirect",
+      "attributes": {
+        "label": {
+          "source": "Direct Zoom",
+          "translation": "直接缩放"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "Cursor3D",
+      "attributes": {
+        "label": {
+          "source": "3D Cursor",
+          "translation": "3D 光标"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "AutoLeveling",
+      "attributes": {
+        "label": {
+          "source": "Auto Level",
+          "translation": "自动水平"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "Control Modes:",
+      "body": [
+        {
+          "source": "\n        Control Modes:\n    ",
+          "translation": "控制模式："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "JoystickAvatarEnabled",
+      "attributes": {
+        "label": {
+          "source": "Avatar",
+          "translation": "角色"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "JoystickBuildEnabled",
+      "attributes": {
+        "label": {
+          "source": "Build",
+          "translation": "建造"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "JoystickFlycamEnabled",
+      "attributes": {
+        "label": {
+          "source": "Flycam",
+          "translation": "飞行相机"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "joystick_monitor_label",
+      "body": [
+        {
+          "source": "\n      Joystick Monitor\n    ",
+          "translation": "摇杆监视器"
+        }
+      ]
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_0",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 0",
+          "translation": "摇杆按钮 0"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_1",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 1",
+          "translation": "摇杆按钮 1"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_2",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 2",
+          "translation": "摇杆按钮 2"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_3",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 3",
+          "translation": "摇杆按钮 3"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_4",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 4",
+          "translation": "摇杆按钮 4"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_5",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 5",
+          "translation": "摇杆按钮 5"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_6",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 6",
+          "translation": "摇杆按钮 6"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_7",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 7",
+          "translation": "摇杆按钮 7"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_8",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 8",
+          "translation": "摇杆按钮 8"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_9",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 9",
+          "translation": "摇杆按钮 9"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_10",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 10",
+          "translation": "摇杆按钮 10"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_11",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 11",
+          "translation": "摇杆按钮 11"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_12",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 12",
+          "translation": "摇杆按钮 12"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_13",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 13",
+          "translation": "摇杆按钮 13"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_14",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 14",
+          "translation": "摇杆按钮 14"
+        }
+      }
+    },
+    {
+      "tag": "icon",
+      "name": "button_light_15",
+      "attributes": {
+        "tool_tip": {
+          "source": "Joystick Button 15",
+          "translation": "摇杆按钮 15"
+        }
+      }
+    },
+    {
+      "tag": "scroll_container",
+      "name": "joystick_monitor_axes_scroller",
+      "children": [
+        {
+          "tag": "container_view",
+          "name": "joystick_monitor_axes_container",
+          "children": [
+            {
+              "tag": "stat_view",
+              "name": "axis_view_0",
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "axis0",
+                  "attributes": {
+                    "label": {
+                      "source": "Axis 0",
+                      "translation": "轴 0"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "axis_view_1",
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "axis1",
+                  "attributes": {
+                    "label": {
+                      "source": "Axis 1",
+                      "translation": "轴 1"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "axis_view_2",
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "axis2",
+                  "attributes": {
+                    "label": {
+                      "source": "Axis 2",
+                      "translation": "轴 2"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "axis_view_3",
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "axis3",
+                  "attributes": {
+                    "label": {
+                      "source": "Axis 3",
+                      "translation": "轴 3"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "axis_view_4",
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "axis4",
+                  "attributes": {
+                    "label": {
+                      "source": "Axis 4",
+                      "translation": "轴 4"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "axis_view_5",
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "axis5",
+                  "attributes": {
+                    "label": {
+                      "source": "Axis 5",
+                      "translation": "轴 5"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "axis_view_6",
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "axis6",
+                  "attributes": {
+                    "label": {
+                      "source": "Axis 6",
+                      "translation": "轴 6"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "axis_view_7",
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "axis7",
+                  "attributes": {
+                    "label": {
+                      "source": "Axis 7",
+                      "translation": "轴 7"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "XScale",
+      "body": [
+        {
+          "source": "\n        X Scale\n    ",
+          "translation": "X 比例"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "YScale",
+      "body": [
+        {
+          "source": "\n        Y Scale\n    ",
+          "translation": "Y 比例"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ZScale",
+      "body": [
+        {
+          "source": "\n        Z Scale\n    ",
+          "translation": "Z 比例"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "PitchScale",
+      "body": [
+        {
+          "source": "\n        Pitch Scale\n    ",
+          "translation": "俯仰比例"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "YawScale",
+      "body": [
+        {
+          "source": "\n        Yaw Scale\n    ",
+          "translation": "偏航比例"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "RollScale",
+      "body": [
+        {
+          "source": "\n        Roll Scale\n    ",
+          "translation": "翻滚比例"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "XDeadZone",
+      "body": [
+        {
+          "source": "\n        X Dead Zone\n    ",
+          "translation": "X 死区"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "YDeadZone",
+      "body": [
+        {
+          "source": "\n        Y Dead Zone\n    ",
+          "translation": "Y 死区"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ZDeadZone",
+      "body": [
+        {
+          "source": "\n        Z Dead Zone\n    ",
+          "translation": "Z 死区"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "PitchDeadZone",
+      "body": [
+        {
+          "source": "\n        Pitch Dead Zone\n    ",
+          "translation": "俯仰死区"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "YawDeadZone",
+      "body": [
+        {
+          "source": "\n        Yaw Dead Zone\n    ",
+          "translation": "偏航死区"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "RollDeadZone",
+      "body": [
+        {
+          "source": "\n        Roll Dead Zone\n    ",
+          "translation": "翻滚死区"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "Feathering",
+      "body": [
+        {
+          "source": "\n        Feathering\n    ",
+          "translation": "渐入"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ZoomScale2",
+      "body": [
+        {
+          "source": "\n        Zoom Scale\n    ",
+          "translation": "缩放比例"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "ZoomDeadZone",
+      "body": [
+        {
+          "source": "\n        Zoom Dead Zone\n    ",
+          "translation": "缩放死区"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "SpaceNavigatorDefaults",
+      "attributes": {
+        "label": {
+          "source": "SpaceNavigator Defaults",
+          "translation": "SpaceNavigator 默认值"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "OK",
+          "translation": "确定"
+        },
+        "label_selected": {
+          "source": "OK",
+          "translation": "确定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

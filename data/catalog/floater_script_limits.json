@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "scriptlimits",
+  "attributes": {
+    "title": {
+      "source": "Script Information",
+      "translation": "脚本信息"
+    }
+  }
+}

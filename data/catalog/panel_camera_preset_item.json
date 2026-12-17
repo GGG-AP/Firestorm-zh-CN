@@ -1,0 +1,26 @@
+{
+  "tag": "panel",
+  "name": "camera_preset_item",
+  "children": [
+    {
+      "tag": "button",
+      "name": "delete_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Delete preset",
+          "translation": "删除预设"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "reset_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Reset preset to default",
+          "translation": "将预设恢复为默认设置"
+        }
+      }
+    }
+  ]
+}

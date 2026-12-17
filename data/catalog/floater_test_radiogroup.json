@@ -1,0 +1,94 @@
+{
+  "tag": "floater",
+  "name": "floater_test_radiogroup",
+  "children": [
+    {
+      "tag": "radio_group",
+      "name": "parcel_voice_channel",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "Estate",
+          "attributes": {
+            "label": {
+              "source": "Use the Estate spatial channel",
+              "translation": "使用 Estate 空间频道"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "Private",
+          "attributes": {
+            "label": {
+              "source": "Use a private spatial channel",
+              "translation": "使用私人空间频道"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "Disabled",
+          "attributes": {
+            "label": {
+              "source": "Disable spatial audio on this parcel",
+              "translation": "对此地块禁用空间音频"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "simple_radio_group",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "label_radio_item",
+          "attributes": {
+            "label": {
+              "source": "Label in label attribute",
+              "translation": "label 属性中的标签"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "contents_radio_item",
+          "attributes": {
+            "label": {
+              "source": "Label in text contents",
+              "translation": "文本内容中的标签"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "no_border_radio_group",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "foo_radio_item",
+          "attributes": {
+            "label": {
+              "source": "No Border Foo",
+              "translation": "无边框 Foo"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "bar_item",
+          "attributes": {
+            "label": {
+              "source": "No Border Bar",
+              "translation": "无边框 Bar"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

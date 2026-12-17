@@ -1,0 +1,56 @@
+{
+  "tag": "context_menu",
+  "name": "Classifieds",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "classified_info",
+      "attributes": {
+        "label": {
+          "source": "Info",
+          "translation": "信息"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "classified_edit",
+      "attributes": {
+        "label": {
+          "source": "Edit",
+          "translation": "编辑"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "classified_teleport",
+      "attributes": {
+        "label": {
+          "source": "Teleport",
+          "translation": "传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "classified_map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "classified_delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "tag": "floater",
+  "name": "floater_discord",
+  "attributes": {
+    "title": {
+      "source": "Discord",
+      "translation": "Discord"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "discord_connected",
+      "body": [
+        {
+          "source": "You are connected to Discord as:",
+          "translation": "已连接到 Discord，账户："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "discord_disconnected",
+      "body": [
+        {
+          "source": "Not connected to Discord.",
+          "translation": "未连接到 Discord。"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "SocialDiscordConnecting",
+      "body": [
+        {
+          "source": "Connecting to Discord...",
+          "translation": "正在连接 Discord..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "SocialDiscordErrorConnecting",
+      "body": [
+        {
+          "source": "Problem connecting to Discord",
+          "translation": "连接 Discord 时出现问题"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "SocialDiscordDisconnecting",
+      "body": [
+        {
+          "source": "Disconnecting from Discord...",
+          "translation": "正在断开 Discord 连接..."
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "account_caption_label",
+      "body": [
+        {
+          "source": "\n\t\tNot connected to Discord.\n\t",
+          "translation": "未连接到 Discord。"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "startup_check",
+      "attributes": {
+        "label": {
+          "source": "Automatically connect on login",
+          "translation": "登录时自动连接"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "name_check",
+      "attributes": {
+        "label": {
+          "source": "Share username",
+          "translation": "共享用户名"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "connect_btn",
+      "attributes": {
+        "label": {
+          "source": "Connect...",
+          "translation": "连接..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "disconnect_btn",
+      "attributes": {
+        "label": {
+          "source": "Disconnect",
+          "translation": "断开连接"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "rating_label",
+      "body": [
+        {
+          "source": "\n\t\tShare name of regions with following content rating to Discord:\n\t",
+          "translation": "将以下内容评级的区域名称共享到 Discord："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "maturity_desired_combobox",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "Desired_Adult",
+          "attributes": {
+            "label": {
+              "source": "General, Moderate, Adult",
+              "translation": "普通、中度、成人"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Desired_Mature",
+          "attributes": {
+            "label": {
+              "source": "General and Moderate",
+              "translation": "普通和中度"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Desired_PG",
+          "attributes": {
+            "label": {
+              "source": "General",
+              "translation": "普通"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Desired_None",
+          "attributes": {
+            "label": {
+              "source": "Don't share",
+              "translation": "不共享"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "dont_names_label",
+      "body": [
+        {
+          "source": "\n\t\tDon't share region names to Discord if they are listed below:\n\t",
+          "translation": "以下列出的区域名称不会共享到 Discord："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "connection_status_text",
+      "body": [
+        {
+          "source": "\n\t\tLoading...\n\t",
+          "translation": "正在加载…"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "tag": "panel",
+  "name": "panel_primfeed_photo",
+  "children": [
+    {
+      "tag": "combo_box",
+      "name": "resolution_combobox",
+      "attributes": {
+        "tool_tip": {
+          "source": "Image resolution",
+          "translation": "图像分辨率"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "CurrentWindow",
+          "attributes": {
+            "label": {
+              "source": "Current Window",
+              "translation": "当前窗口"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "320x240",
+          "attributes": {
+            "label": {
+              "source": "320x240",
+              "translation": "320x240"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "640x480",
+          "attributes": {
+            "label": {
+              "source": "640x480",
+              "translation": "640x480"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "800x600",
+          "attributes": {
+            "label": {
+              "source": "800x600",
+              "translation": "800x600"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1024x768",
+          "attributes": {
+            "label": {
+              "source": "1024x768",
+              "translation": "1024x768"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1280x1024",
+          "attributes": {
+            "label": {
+              "source": "1280x1024",
+              "translation": "1280x1024"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1600x1200",
+          "attributes": {
+            "label": {
+              "source": "1600x1200",
+              "translation": "1600x1200"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Custom",
+          "attributes": {
+            "label": {
+              "source": "Custom",
+              "translation": "自定义"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "filters_combobox",
+      "attributes": {
+        "tool_tip": {
+          "source": "Image filters",
+          "translation": "图像滤镜"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "NoFilter",
+          "attributes": {
+            "label": {
+              "source": "No Filter",
+              "translation": "无滤镜"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "spinner_x_lbl",
+      "body": [
+        {
+          "source": "\n    x\n  ",
+          "translation": "x"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "keep_aspect_ratio",
+      "attributes": {
+        "label": {
+          "source": "Keep Aspect ratio",
+          "translation": "保持宽高比"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "working_lbl",
+      "body": [
+        {
+          "source": "\n    Refreshing...\n  ",
+          "translation": "正在刷新..."
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "snapshot_frame_panel",
+      "children": [
+        {
+          "tag": "check_box",
+          "name": "show_frame",
+          "attributes": {
+            "label": {
+              "source": "Show Snapshot Frame",
+              "translation": "显示快照边框"
+            },
+            "tool_tip": {
+              "source": "Show a frame on-screen that surrounds the areas of the snapshot. Parts of the scene that are outside of the snapshot will be de-saturated and slightly blurred.",
+              "translation": "在屏幕上显示一个围绕快照区域的边框。场景中位于快照范围之外的部分将降低饱和度并略微模糊。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "show_guides",
+          "attributes": {
+            "label": {
+              "source": "Show Composition Guide",
+              "translation": "显示构图辅助线"
+            },
+            "tool_tip": {
+              "source": "Show composition helper inside the snapshot frame.",
+              "translation": "在快照边框内显示构图辅助线。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "guide_settings_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Open frame guide settings",
+              "translation": "打开边框辅助线设置"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "new_snapshot_btn",
+      "attributes": {
+        "label": {
+          "source": "Refresh",
+          "translation": "刷新"
+        },
+        "tool_tip": {
+          "source": "Click to refresh",
+          "translation": "点击刷新"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "big_preview_btn",
+      "attributes": {
+        "label": {
+          "source": "Preview",
+          "translation": "预览"
+        },
+        "tool_tip": {
+          "source": "Click to toggle preview",
+          "translation": "点击切换预览"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "store_label",
+      "body": [
+        {
+          "source": "\n    Post as:\n  ",
+          "translation": "发布为："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "stores_combobox",
+      "attributes": {
+        "tool_tip": {
+          "source": "If you have one or more easy blogger stores assigned on Primfeed they will appear here.",
+          "translation": "如果你在 Primfeed 上分配了一个或多个 easy blogger 商店，它们将显示在这里。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "description_label",
+      "body": [
+        {
+          "source": "\n    Description:\n  ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "options_panel",
+      "children": [
+        {
+          "tag": "check_box",
+          "name": "add_location_cb",
+          "attributes": {
+            "label": {
+              "source": "Include location",
+              "translation": "包含位置"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "primfeed_add_to_public_gallery",
+          "attributes": {
+            "label": {
+              "source": "Add to public gallery",
+              "translation": "添加到公开图库"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "primfeed_commercial_content",
+          "attributes": {
+            "label": {
+              "source": "Commercial content",
+              "translation": "商业内容"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "rating_combobox",
+          "attributes": {
+            "tool_tip": {
+              "source": "Primfeed content rating",
+              "translation": "Primfeed 内容评级"
+            }
+          },
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "GeneralRating",
+              "attributes": {
+                "label": {
+                  "source": "General",
+                  "translation": "普通"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "ModerateRating",
+              "attributes": {
+                "label": {
+                  "source": "Moderate",
+                  "translation": "中度"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "AdultRating",
+              "attributes": {
+                "label": {
+                  "source": "Adult",
+                  "translation": "成人"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "AdultPlusRating",
+              "attributes": {
+                "label": {
+                  "source": "Adult+",
+                  "translation": "完全成人+"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "share_options_panel",
+      "children": [
+        {
+          "tag": "check_box",
+          "name": "primfeed_open_url_on_post",
+          "attributes": {
+            "label": {
+              "source": "Open in browser after posting",
+              "translation": "发布后在浏览器中打开"
+            },
+            "tool_tip": {
+              "source": "Automatically open the Primfeed post in your web browser after posting.",
+              "translation": "发布后自动在网页浏览器中打开 Primfeed 帖子。"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "post_photo_btn",
+          "attributes": {
+            "label": {
+              "source": "Share",
+              "translation": "分享"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "cancel_photo_btn",
+          "attributes": {
+            "label": {
+              "source": "Cancel",
+              "translation": "取消"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

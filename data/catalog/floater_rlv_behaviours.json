@@ -1,0 +1,186 @@
+{
+  "tag": "floater",
+  "name": "rlv_behaviours",
+  "attributes": {
+    "title": {
+      "source": "Active RLV Restrictions",
+      "translation": "活动的 RLV 限制"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "behaviour_tab",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "behaviour_panel",
+          "attributes": {
+            "label": {
+              "source": "Restrictions",
+              "translation": "限制"
+            }
+          },
+          "children": [
+            {
+              "tag": "scroll_list",
+              "name": "behaviour_list",
+              "attributes": {
+                "tool_tip": {
+                  "source": "List of current RLVa restrictions.",
+                  "translation": "当前 RLVa 限制列表。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "behaviour",
+                  "attributes": {
+                    "label": {
+                      "source": "Restriction",
+                      "translation": "限制"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "issuer",
+                  "attributes": {
+                    "label": {
+                      "source": "Object Name",
+                      "translation": "对象名称"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "exception_panel",
+          "attributes": {
+            "label": {
+              "source": "Exceptions",
+              "translation": "例外"
+            }
+          },
+          "children": [
+            {
+              "tag": "scroll_list",
+              "name": "exception_list",
+              "attributes": {
+                "tool_tip": {
+                  "source": "List of current RLVa exceptions.",
+                  "translation": "当前 RLVa 例外列表。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "behaviour",
+                  "attributes": {
+                    "label": {
+                      "source": "Exception",
+                      "translation": "例外"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "option",
+                  "attributes": {
+                    "label": {
+                      "source": "Source",
+                      "translation": "来源"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "issuer",
+                  "attributes": {
+                    "label": {
+                      "source": "Object Name",
+                      "translation": "对象名称"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "modifier_panel",
+          "attributes": {
+            "label": {
+              "source": "Modifiers",
+              "translation": "修改器"
+            }
+          },
+          "children": [
+            {
+              "tag": "scroll_list",
+              "name": "modifier_list",
+              "attributes": {
+                "tool_tip": {
+                  "source": "List of current RLVa modifiers.",
+                  "translation": "当前 RLVa 修改器列表。"
+                }
+              },
+              "children": [
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "modifier",
+                  "attributes": {
+                    "label": {
+                      "source": "Modifier",
+                      "translation": "修改器"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "value",
+                  "attributes": {
+                    "label": {
+                      "source": "Value",
+                      "translation": "值"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "primary",
+                  "attributes": {
+                    "label": {
+                      "source": "Primary Object",
+                      "translation": "主对象"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "bottom_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "copy_btn",
+          "attributes": {
+            "label": {
+              "source": "Copy to Clipboard",
+              "translation": "复制到剪贴板"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

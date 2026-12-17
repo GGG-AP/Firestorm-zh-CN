@@ -1,0 +1,192 @@
+{
+  "tag": "panel",
+  "name": "panel_pick_info",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "location_notice",
+      "body": [
+        {
+          "source": "\n        (will update after save)\n    ",
+          "translation": "（保存后更新）"
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "main_pick_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "main_pick_lp",
+          "children": [
+            {
+              "tag": "text",
+              "name": "title_label",
+              "body": [
+                {
+                  "source": "\n        Title:\n      ",
+                  "translation": "标题："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "description_label",
+              "body": [
+                {
+                  "source": "\n        Description:\n      ",
+                  "translation": "描述："
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "btn_preview",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Toggle preview of your pick description",
+                  "translation": "切换精选地点描述的预览"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "location_label",
+              "body": [
+                {
+                  "source": "\n        Location:\n      ",
+                  "translation": "位置："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "util_buttons_lp",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "util_buttons_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "map_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "show_on_map_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Show on Map",
+                          "translation": "在地图上显示"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "tp_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "teleport_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Teleport",
+                          "translation": "传送"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "set_to_curr_location_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "set_to_curr_location_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Set Location",
+                          "translation": "设置位置"
+                        },
+                        "tool_tip": {
+                          "source": "Set to Current Location",
+                          "translation": "设为当前位置"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "save_changes_lp",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "save_changes_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "create_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "create_changes_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Create Pick",
+                          "translation": "创建精选地点"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "save_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "save_changes_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Save Pick",
+                          "translation": "保存精选地点"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "cancel_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "cancel_changes_btn",
+                      "attributes": {
+                        "label": {
+                          "source": "Cancel",
+                          "translation": "取消"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

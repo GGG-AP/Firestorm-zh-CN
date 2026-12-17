@@ -1,0 +1,372 @@
+{
+  "tag": "panel",
+  "name": "general_tab",
+  "attributes": {
+    "label": {
+      "source": "General",
+      "translation": "常规"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "help_text",
+      "body": [
+        {
+          "source": "\n        The General tab contains general information about this group, a list of members, general Group Preferences and member options.\n\nHover your mouse over the options for more help.\n    ",
+          "translation": "“常规”选项卡包含此群组的常规信息、成员列表、群组常规首选项和成员选项。\n\n将鼠标悬停在选项上可查看更多帮助。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "group_info_unchanged",
+      "body": [
+        {
+          "source": "\n        General group information has changed\n    ",
+          "translation": "群组常规信息已变更"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "incomplete_member_data_str",
+      "body": [
+        {
+          "source": "\n        Retrieving member data\n    ",
+          "translation": "正在获取成员数据"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "group_general_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "group_key_label",
+          "body": [
+            {
+              "source": "\n    Group Key:\n    ",
+              "translation": "群组密钥："
+            }
+          ]
+        },
+        {
+          "tag": "text_editor",
+          "name": "group_key",
+          "attributes": {
+            "label": {
+              "source": "Group Key:",
+              "translation": "群组密钥："
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "copy_uri",
+          "attributes": {
+            "label": {
+              "source": "Copy URI",
+              "translation": "复制 URI"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "prepend_founded_by",
+          "body": [
+            {
+              "source": "\n    Founded by:\n    ",
+              "translation": "创建者："
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "copy_name",
+          "attributes": {
+            "label": {
+              "source": "Copy Name",
+              "translation": "复制名称"
+            }
+          }
+        },
+        {
+          "tag": "texture_picker",
+          "name": "insignia",
+          "attributes": {
+            "tool_tip": {
+              "source": "Click to choose a picture",
+              "translation": "点击选择图片"
+            }
+          }
+        },
+        {
+          "tag": "text_editor",
+          "name": "charter",
+          "body": [
+            {
+              "source": "\n    Group Charter\n    ",
+              "translation": "群组章程"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "join_cost_text",
+          "body": [
+            {
+              "source": "\n    Join (L$00000)\n    ",
+              "translation": "加入 (L$00000)"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "btn_join",
+          "attributes": {
+            "label": {
+              "source": "Join now!",
+              "translation": "立即加入！"
+            }
+          }
+        },
+        {
+          "tag": "name_list",
+          "name": "visible_members",
+          "children": [
+            {
+              "tag": "name_list.columns",
+              "name": "name",
+              "attributes": {
+                "label": {
+                  "source": "Member",
+                  "translation": "成员"
+                }
+              }
+            },
+            {
+              "tag": "name_list.columns",
+              "name": "title",
+              "attributes": {
+                "label": {
+                  "source": "Title",
+                  "translation": "头衔"
+                }
+              }
+            },
+            {
+              "tag": "name_list.columns",
+              "name": "status",
+              "attributes": {
+                "label": {
+                  "source": "Status",
+                  "translation": "状态"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_stack",
+          "name": "group_preferences_layout",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "user_preferences_container",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "my_group_settngs_label",
+                  "body": [
+                    {
+                      "source": "\n        My Group Settings\n        ",
+                      "translation": "我的群组设置"
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "list_groups_in_profile",
+                  "attributes": {
+                    "label": {
+                      "source": "Show in my profile",
+                      "translation": "在我的个人资料中显示"
+                    },
+                    "tool_tip": {
+                      "source": "Sets whether you want to show this group in your profile",
+                      "translation": "设置是否在个人资料中显示此群组"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "receive_notices",
+                  "attributes": {
+                    "label": {
+                      "source": "Receive group notices",
+                      "translation": "接收群组通知"
+                    },
+                    "tool_tip": {
+                      "source": "Sets whether you want to receive Notices from this group.  Uncheck this box if this group is spamming you.",
+                      "translation": "设置是否接收此群组的通知。如果此群组频繁打扰你，请取消勾选。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "receive_chat",
+                  "attributes": {
+                    "label": {
+                      "source": "Receive group instant messages",
+                      "translation": "接收群组即时消息"
+                    },
+                    "tool_tip": {
+                      "source": "Sets whether you want to participate in group chat for this group.",
+                      "translation": "设置是否参与此群组的群聊。"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "active_title_label",
+                  "body": [
+                    {
+                      "source": "\n            Current title:\n        ",
+                      "translation": "当前头衔："
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "active_title",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets the title that appears in your avatar's name tag when this group is active.",
+                      "translation": "设置此群组生效时显示在角色名称标签上的头衔。"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "group_preferences_container",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "group_settngs_label",
+                  "body": [
+                    {
+                      "source": "\n         Group Setup\n        ",
+                      "translation": "群组设置"
+                    }
+                  ]
+                },
+                {
+                  "tag": "check_box",
+                  "name": "show_in_group_list",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Let people see this group in search results",
+                      "translation": "让其他人能在搜索结果中看到此群组"
+                    },
+                    "label": {
+                      "source": "Show in search",
+                      "translation": "在搜索中显示"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "open_enrollement",
+                  "attributes": {
+                    "label": {
+                      "source": "Anyone can join",
+                      "translation": "任何人都可以加入"
+                    },
+                    "tool_tip": {
+                      "source": "Sets whether this group allows new members to join without being invited.",
+                      "translation": "设置此群组是否允许新成员无需邀请即可加入。"
+                    }
+                  }
+                },
+                {
+                  "tag": "check_box",
+                  "name": "check_enrollment_fee",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Sets whether to require an enrollment fee to join the group",
+                      "translation": "设置加入群组是否收费"
+                    },
+                    "label": {
+                      "source": "Cost to join",
+                      "translation": "加入费用"
+                    }
+                  }
+                },
+                {
+                  "tag": "spinner",
+                  "name": "spin_enrollment_fee",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "New members must pay this fee to join the group when Enrollment Fee is checked.",
+                      "translation": "勾选加入费用后，新成员必须支付此费用才能加入群组。"
+                    },
+                    "label": {
+                      "source": "L$",
+                      "translation": "L$"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "group_mature_check",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Maturity ratings designate the type of content and behavior allowed in a group",
+                      "translation": "内容分级用于规定群组中允许的内容类型和行为"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "combo_item",
+                      "name": "select_mature",
+                      "body": [
+                        {
+                          "source": "\n            - Select maturity rating -\n            ",
+                          "translation": "- 选择内容分级 -"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "mature",
+                      "attributes": {
+                        "label": {
+                          "source": "Moderate Content",
+                          "translation": "中度内容"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "pg",
+                      "attributes": {
+                        "label": {
+                          "source": "General Content",
+                          "translation": "普通内容"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

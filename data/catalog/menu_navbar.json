@@ -1,0 +1,86 @@
+{
+  "tag": "menu",
+  "name": "Navbar Menu",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "Show Coordinates",
+      "attributes": {
+        "label": {
+          "source": "Show Coordinates",
+          "translation": "显示坐标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Show Parcel Properties",
+      "attributes": {
+        "label": {
+          "source": "Show Parcel Properties",
+          "translation": "显示地块属性"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Landmark",
+      "attributes": {
+        "label": {
+          "source": "Landmark",
+          "translation": "地标"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Cut",
+      "attributes": {
+        "label": {
+          "source": "Cut",
+          "translation": "剪切"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Copy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Paste",
+      "attributes": {
+        "label": {
+          "source": "Paste",
+          "translation": "粘贴"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Delete",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Select All",
+      "attributes": {
+        "label": {
+          "source": "Select All",
+          "translation": "全选"
+        }
+      }
+    }
+  ]
+}

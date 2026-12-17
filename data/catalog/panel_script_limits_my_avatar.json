@@ -1,0 +1,88 @@
+{
+  "tag": "panel",
+  "name": "script_limits_my_avatar_panel",
+  "attributes": {
+    "label": {
+      "source": "Avatar",
+      "translation": "角色"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "script_memory",
+      "body": [
+        {
+          "source": "\n\t\tAvatar Script Usage\n\t",
+          "translation": "角色脚本用量"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "loading_text",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "scripts_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "size",
+          "attributes": {
+            "label": {
+              "source": "Size (kb)",
+              "translation": "大小 (kb)"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "urls",
+          "attributes": {
+            "label": {
+              "source": "URLs",
+              "translation": "URL"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Object Name",
+              "translation": "对象名称"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "location",
+          "attributes": {
+            "label": {
+              "source": "Location",
+              "translation": "位置"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "refresh_list_btn",
+      "attributes": {
+        "label": {
+          "source": "Refresh List",
+          "translation": "刷新列表"
+        }
+      }
+    }
+  ]
+}

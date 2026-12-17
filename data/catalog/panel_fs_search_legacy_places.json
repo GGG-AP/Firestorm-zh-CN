@@ -1,0 +1,80 @@
+{
+  "tag": "panel",
+  "name": "panel_ls_places",
+  "attributes": {
+    "label": {
+      "source": "Places",
+      "translation": "地点"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_ls_input",
+      "children": [
+        {
+          "tag": "text",
+          "name": "search_text",
+          "body": [
+            {
+              "source": "\n\t\tEnter search terms:\n\t\t",
+              "translation": "输入搜索词："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_ls_scrolllist",
+      "children": [
+        {
+          "tag": "scroll_list",
+          "name": "search_results_places",
+          "children": [
+            {
+              "tag": "columns",
+              "name": "place_name",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "dwell",
+              "attributes": {
+                "label": {
+                  "source": "Traffic",
+                  "translation": "人流量"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "places_back",
+          "attributes": {
+            "label": {
+              "source": "Back",
+              "translation": "上一页"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "places_next",
+          "attributes": {
+            "label": {
+              "source": "Next",
+              "translation": "下一页"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

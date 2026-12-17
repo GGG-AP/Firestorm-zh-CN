@@ -1,0 +1,120 @@
+{
+  "tag": "multi_floater",
+  "name": "floater_im_box",
+  "attributes": {
+    "title": {
+      "source": "CONVERSATIONS",
+      "translation": "会话"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "conversations_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "conversations_layout_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "conversations_pane_buttons_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "conversations_pane_buttons_expanded",
+                  "children": [
+                    {
+                      "tag": "menu_button",
+                      "name": "sort_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "View/sort options",
+                          "translation": "查看/排序选项"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "add_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Start a new conversation",
+                          "translation": "开始新会话"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "speak_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Speak with people using your microphone",
+                          "translation": "用麦克风与其他人语音聊天"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "conversations_pane_buttons_collapsed",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "expand_collapse_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Collapse/Expand this list",
+                          "translation": "收起/展开此列表"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "messages_layout_panel",
+          "children": [
+            {
+              "tag": "panel_container",
+              "name": "im_box_tab_container",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "stub_panel",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "stub_collapse_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Collapse this pane",
+                          "translation": "收起此面板"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "stub_textbox",
+                      "body": [
+                        {
+                          "source": "\n                         This conversation is in a separate window.   [secondlife:/// Bring it back.]\n                    ",
+                          "translation": "此会话位于单独的窗口中。   [secondlife:/// Bring it back.]"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

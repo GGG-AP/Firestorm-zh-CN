@@ -1,0 +1,46 @@
+{
+  "tag": "toggleable_menu",
+  "name": "CopyMenu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "copy_display",
+      "attributes": {
+        "label": {
+          "source": "Copy Display Name",
+          "translation": "复制显示名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_name",
+      "attributes": {
+        "label": {
+          "source": "Copy Agent Name",
+          "translation": "复制角色名"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_id",
+      "attributes": {
+        "label": {
+          "source": "Copy UUID / Agent Key",
+          "translation": "复制 UUID / 角色密钥"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "copy_uri",
+      "attributes": {
+        "label": {
+          "source": "Copy URI",
+          "translation": "复制 URI"
+        }
+      }
+    }
+  ]
+}

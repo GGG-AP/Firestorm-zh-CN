@@ -1,0 +1,21 @@
+{
+  "tag": "contents",
+  "children": [
+    {
+      "tag": "rows",
+      "name": "media_actions",
+      "children": [
+        {
+          "tag": "columns",
+          "name": "lst_action",
+          "attributes": {
+            "label": {
+              "source": "Sound and Media",
+              "translation": "声音和媒体"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

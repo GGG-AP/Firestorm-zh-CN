@@ -1,0 +1,106 @@
+{
+  "tag": "toggleable_menu",
+  "name": "participant_manu_view",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "sort_sessions_by_type",
+      "attributes": {
+        "label": {
+          "source": "Sort conversations by type",
+          "translation": "按类型排序会话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_sessions_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort conversations by name",
+          "translation": "按名称排序会话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_sessions_by_recent",
+      "attributes": {
+        "label": {
+          "source": "Sort conversations by recent activity",
+          "translation": "按最近活动排序会话"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_participants_by_name",
+      "attributes": {
+        "label": {
+          "source": "Sort participants by name",
+          "translation": "按名称排序参与者"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "sort_participants_by_recent",
+      "attributes": {
+        "label": {
+          "source": "Sort participants by recent activity",
+          "translation": "按最近活动排序参与者"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "chat_preferences",
+      "attributes": {
+        "label": {
+          "source": "Chat preferences...",
+          "translation": "聊天首选项..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "privacy_preferences",
+      "attributes": {
+        "label": {
+          "source": "Privacy preferences...",
+          "translation": "隐私首选项..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Conversation",
+      "attributes": {
+        "label": {
+          "source": "Conversation log...",
+          "translation": "会话记录..."
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Translate_chat",
+      "attributes": {
+        "label": {
+          "source": "Translate chat",
+          "translation": "翻译聊天"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Translation_settings",
+      "attributes": {
+        "label": {
+          "source": "Translation settings...",
+          "translation": "翻译设置..."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "tag": "context_menu",
+  "name": "Avatar Render Settings Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "av_render_always",
+      "attributes": {
+        "label": {
+          "source": "Always Full Detail",
+          "translation": "始终显示完整细节"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "av_render_never",
+      "attributes": {
+        "label": {
+          "source": "Never Full Detail",
+          "translation": "从不显示完整细节"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "av_render_normal",
+      "attributes": {
+        "label": {
+          "source": "Remove From Exceptions",
+          "translation": "从例外中移除"
+        }
+      }
+    }
+  ]
+}

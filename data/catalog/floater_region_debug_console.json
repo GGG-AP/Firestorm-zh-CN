@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "region_debug_console",
+  "attributes": {
+    "title": {
+      "source": "Region Debug",
+      "translation": "区域调试"
+    }
+  }
+}

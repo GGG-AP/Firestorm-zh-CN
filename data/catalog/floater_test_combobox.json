@@ -1,0 +1,274 @@
+{
+  "tag": "floater",
+  "name": "floater_test_combobox",
+  "children": [
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Real world usage (login location):\n    ",
+          "translation": "实际使用示例（登录位置）："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "start_location_combo",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "MyLastLocation",
+          "attributes": {
+            "label": {
+              "source": "My Last Location",
+              "translation": "上次位置"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "MyHome",
+          "attributes": {
+            "label": {
+              "source": "My Home",
+              "translation": "我的家"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Minimal combobox:\n    ",
+          "translation": "最简下拉框："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "minimal_combo",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "item1",
+          "attributes": {
+            "label": {
+              "source": "First Item",
+              "translation": "第一项"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item2",
+          "attributes": {
+            "label": {
+              "source": "Second Item",
+              "translation": "第二项"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Allow text input:\n    ",
+          "translation": "允许输入文本："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "text_entry_combo",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "item1",
+          "attributes": {
+            "label": {
+              "source": "First Item",
+              "translation": "第一项"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item2",
+          "attributes": {
+            "label": {
+              "source": "Second Item",
+              "translation": "第二项"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Allow text input, default to second item:\n    ",
+          "translation": "允许输入文本，默认选中第二项："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "text_entry_combo2",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "item1",
+          "attributes": {
+            "label": {
+              "source": "First Item",
+              "translation": "第一项"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item2",
+          "attributes": {
+            "label": {
+              "source": "Second Item",
+              "translation": "第二项"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Two character max input:\n    ",
+          "translation": "最多输入两个字符："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "state_combo",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "item1",
+          "attributes": {
+            "label": {
+              "source": "CA",
+              "translation": "CA"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item2",
+          "attributes": {
+            "label": {
+              "source": "NY",
+              "translation": "NY"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item3",
+          "attributes": {
+            "label": {
+              "source": "TX",
+              "translation": "TX"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "body": [
+        {
+          "source": "\n        Multiple columns:\n    ",
+          "translation": "多列："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "multi_column_combo",
+      "children": [
+        {
+          "tag": "combo_item",
+          "name": "combo_item1",
+          "children": [
+            {
+              "tag": "column",
+              "name": "label",
+              "attributes": {
+                "label": {
+                  "source": "|Abc|",
+                  "translation": "|Abc|"
+                }
+              }
+            },
+            {
+              "tag": "column",
+              "name": "longtext",
+              "attributes": {
+                "label": {
+                  "source": "Match full text",
+                  "translation": "匹配完整文本"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "combo_item",
+          "name": "combo_item2",
+          "children": [
+            {
+              "tag": "column",
+              "name": "label",
+              "attributes": {
+                "label": {
+                  "source": "*Abc*",
+                  "translation": "*Abc*"
+                }
+              }
+            },
+            {
+              "tag": "column",
+              "name": "longtext",
+              "attributes": {
+                "label": {
+                  "source": "Match substring",
+                  "translation": "匹配子串"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "combo_item",
+          "name": "combo_item3",
+          "children": [
+            {
+              "tag": "column",
+              "name": "longtext",
+              "attributes": {
+                "label": {
+                  "source": "Match regular expression",
+                  "translation": "匹配正则表达式"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

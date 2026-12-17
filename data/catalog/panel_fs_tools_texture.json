@@ -1,0 +1,1948 @@
+{
+  "tag": "panel",
+  "name": "Texture",
+  "attributes": {
+    "label": {
+      "source": "Texture",
+      "translation": "纹理"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "paste_error_face_selection_mismatch",
+      "body": [
+        {
+          "source": "\n      When multiple faces are copied, the target object must have the same number of faces selected.\n   ",
+          "translation": "复制多个面时，目标对象必须选中相同数量的面。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "paste_error_object_face_count_mismatch",
+      "body": [
+        {
+          "source": "\n      When all faces of an object are copied, the target object must have the same number of faces.\n   ",
+          "translation": "复制对象的全部面时，目标对象必须具有相同数量的面。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "paste_error_inventory_not_found",
+      "body": [
+        {
+          "source": "\n      One or more textures not found in inventory.\n   ",
+          "translation": "物品栏中找不到一个或多个纹理。"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "paste_options",
+      "body": [
+        {
+          "source": "\n      Copy Texture Parameters to Clipboard\n   ",
+          "translation": "复制纹理参数到剪贴板"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "tabs_material_type",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "panel_material_type_pbr",
+          "attributes": {
+            "label": {
+              "source": "PBR",
+              "translation": "PBR"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "panel_material_maps",
+              "children": [
+                {
+                  "tag": "texture_picker",
+                  "name": "pbr_control",
+                  "attributes": {
+                    "label": {
+                      "source": "Material",
+                      "translation": "材质"
+                    },
+                    "tool_tip": {
+                      "source": "Click to choose a pbr material",
+                      "translation": "点击选择 PBR 材质"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "base_color_picker",
+                  "attributes": {
+                    "label": {
+                      "source": "Base Color",
+                      "translation": "基础颜色"
+                    },
+                    "tool_tip": {
+                      "source": "Click to choose the base color map (Albedo)",
+                      "translation": "点击选择基础颜色贴图（Albedo）"
+                    }
+                  }
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "base_color_tint_picker",
+                  "attributes": {
+                    "label": {
+                      "source": "Tint",
+                      "translation": "色调"
+                    },
+                    "tool_tip": {
+                      "source": "Click to choose the base color tint",
+                      "translation": "点击选择基础颜色色调"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "btn_select_same_gltf",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Select all faces with the same GLTF material as this one",
+                      "translation": "选择所有具有相同 GLTF 材质的表面"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "normal_map_picker",
+                  "attributes": {
+                    "label": {
+                      "source": "Normal",
+                      "translation": "法线"
+                    },
+                    "tool_tip": {
+                      "source": "Click to choose the normal map",
+                      "translation": "点击选择法线贴图"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "emissive_map_picker",
+                  "attributes": {
+                    "label": {
+                      "source": "Emissive",
+                      "translation": "自发光"
+                    },
+                    "tool_tip": {
+                      "source": "Click to choose the emission map",
+                      "translation": "点击选择自发光贴图"
+                    }
+                  }
+                },
+                {
+                  "tag": "color_swatch",
+                  "name": "emissive_color_tint_picker",
+                  "attributes": {
+                    "label": {
+                      "source": "Tint",
+                      "translation": "色调"
+                    },
+                    "tool_tip": {
+                      "source": "Click to choose the emissive color tint",
+                      "translation": "点击选择自发光颜色色调"
+                    }
+                  }
+                },
+                {
+                  "tag": "texture_picker",
+                  "name": "metallic_map_picker",
+                  "attributes": {
+                    "label": {
+                      "source": "(O)RM",
+                      "translation": "(O)RM"
+                    },
+                    "tool_tip": {
+                      "source": "Click to choose the metallic-roughness map, which may contain optional occlusion channel",
+                      "translation": "点击选择金属度-粗糙度贴图，其中可包含可选的遮蔽通道"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "panel_material_parameters",
+              "children": [
+                {
+                  "tag": "check_box",
+                  "name": "double sided",
+                  "attributes": {
+                    "label": {
+                      "source": "Double Sided",
+                      "translation": "双面"
+                    }
+                  }
+                },
+                {
+                  "tag": "spinner",
+                  "name": "transparency",
+                  "attributes": {
+                    "label": {
+                      "source": "Alpha",
+                      "translation": "Alpha"
+                    }
+                  }
+                },
+                {
+                  "tag": "text",
+                  "name": "blend mode label",
+                  "body": [
+                    {
+                      "source": "\n   Mode\n",
+                      "translation": "模式"
+                    }
+                  ]
+                },
+                {
+                  "tag": "combo_box",
+                  "name": "alpha mode",
+                  "children": [
+                    {
+                      "tag": "combo_box.item",
+                      "name": "None",
+                      "attributes": {
+                        "label": {
+                          "source": "Opaque",
+                          "translation": "不透明"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Alpha blending",
+                      "attributes": {
+                        "label": {
+                          "source": "Blend",
+                          "translation": "混合"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "combo_box.item",
+                      "name": "Alpha masking",
+                      "attributes": {
+                        "label": {
+                          "source": "Mask",
+                          "translation": "遮罩"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "spinner",
+                  "name": "alpha cutoff",
+                  "attributes": {
+                    "label": {
+                      "source": "Cutoff",
+                      "translation": "阈值"
+                    }
+                  }
+                },
+                {
+                  "tag": "spinner",
+                  "name": "metalness factor",
+                  "attributes": {
+                    "label": {
+                      "source": "Metallic",
+                      "translation": "金属度"
+                    }
+                  }
+                },
+                {
+                  "tag": "spinner",
+                  "name": "roughness factor",
+                  "attributes": {
+                    "label": {
+                      "source": "Roughness",
+                      "translation": "粗糙度"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "save_selected_pbr",
+                  "attributes": {
+                    "label": {
+                      "source": "Save",
+                      "translation": "保存"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "tab_container",
+              "name": "tabs_pbr_transforms",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "panel_pbr_transforms_all",
+                  "attributes": {
+                    "label": {
+                      "source": "All",
+                      "translation": "全部"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_all_scale",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_all_scale_label",
+                          "body": [
+                            {
+                              "source": "\n    Scale\n",
+                              "translation": "缩放"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleU_All",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMU",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleV_All",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMV",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_all_offset",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_all_offset_label",
+                          "body": [
+                            {
+                              "source": "\n    Offset\n",
+                              "translation": "偏移"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetU_All",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetV_All",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_all_rotation",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_all_rotation_label",
+                          "body": [
+                            {
+                              "source": "\n    Rotation\n",
+                              "translation": "旋转"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "panel_pbr_transforms_base_color",
+                  "attributes": {
+                    "label": {
+                      "source": "Base Color",
+                      "translation": "基础颜色"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_base_color_scale",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_base_color_scale_label",
+                          "body": [
+                            {
+                              "source": "\n    Scale\n",
+                              "translation": "缩放"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleU_Base",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMU",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleV_Base",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMV",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_base_color_offset",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_base_color_offset_label",
+                          "body": [
+                            {
+                              "source": "\n    Offset\n",
+                              "translation": "偏移"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetU_Base",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetV_Base",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_base_color_rotation",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_base_color_rotation_label",
+                          "body": [
+                            {
+                              "source": "\n    Rotation\n",
+                              "translation": "旋转"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "panel_pbr_transforms_normal",
+                  "attributes": {
+                    "label": {
+                      "source": "Normal",
+                      "translation": "法线"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_normal_scale",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_normal_scale_label",
+                          "body": [
+                            {
+                              "source": "\n    Scale\n",
+                              "translation": "缩放"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleU_Normal",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMU",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleV_Normal",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMV",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_normal_offset",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_normal_offset_label",
+                          "body": [
+                            {
+                              "source": "\n    Offset\n",
+                              "translation": "偏移"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetU_Normal",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetV_Normal",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_normal_rotation",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_normal_rotation_label",
+                          "body": [
+                            {
+                              "source": "\n    Rotation\n",
+                              "translation": "旋转"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "panel_pbr_transforms_metallic",
+                  "attributes": {
+                    "label": {
+                      "source": "(O)RM",
+                      "translation": "(O)RM"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_orm_scale",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_orm_scale_label",
+                          "body": [
+                            {
+                              "source": "\n    Scale\n",
+                              "translation": "缩放"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleU_Metallic",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMU",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleV_Metallic",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMV",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_orm_offset",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_orm_offset_label",
+                          "body": [
+                            {
+                              "source": "\n    Offset\n",
+                              "translation": "偏移"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetU_Metallic",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetU_Metallic",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_orm_rotation",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_orm_rotation_label",
+                          "body": [
+                            {
+                              "source": "\n    Rotation\n",
+                              "translation": "旋转"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "panel_pbr_transforms_emissive",
+                  "attributes": {
+                    "label": {
+                      "source": "Emissive",
+                      "translation": "自发光"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_emissive_scale",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_emissive_scale_label",
+                          "body": [
+                            {
+                              "source": "\n    Scale\n",
+                              "translation": "缩放"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleU_Emissive",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMU",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureScaleV_Emissive",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleMV",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_emissive_offset",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_emissive_offset_label",
+                          "body": [
+                            {
+                              "source": "\n    Offset\n",
+                              "translation": "偏移"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetU_Emissive",
+                          "body": [
+                            {
+                              "source": "\n    U\n",
+                              "translation": "U"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelGltfTextureOffsetV_Emissive",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "pbr_transforms_emissive_rotation",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "pbr_transforms_emissive_rotation_label",
+                          "body": [
+                            {
+                              "source": "\n    Rotation\n",
+                              "translation": "旋转"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "panel_material_type_blinn_phong",
+          "attributes": {
+            "label": {
+              "source": "Blinn-Phong",
+              "translation": "Blinn-Phong"
+            }
+          },
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "panel_material_type_blinn_phong_layout_stack",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "panel_blinn_phong_maps",
+                  "children": [
+                    {
+                      "tag": "texture_picker",
+                      "name": "texture control",
+                      "attributes": {
+                        "label": {
+                          "source": "Diffuse",
+                          "translation": "漫反射"
+                        },
+                        "tool_tip": {
+                          "source": "Click to choose a picture",
+                          "translation": "点击选择图片"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "color_swatch",
+                      "name": "colorswatch",
+                      "attributes": {
+                        "label": {
+                          "source": "Tint",
+                          "translation": "色调"
+                        },
+                        "tool_tip": {
+                          "source": "Click to open color picker",
+                          "translation": "点击打开颜色选择器"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "btn_select_same_diff",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Select all faces with the same diffuse texture as this one",
+                          "translation": "选择所有与此表面具有相同漫反射贴图的表面"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "texture_picker",
+                      "name": "bumpytexture control",
+                      "attributes": {
+                        "label": {
+                          "source": "Normal",
+                          "translation": "法线"
+                        },
+                        "tool_tip": {
+                          "source": "Click to choose a picture",
+                          "translation": "点击选择图片"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "btn_select_same_norm",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Select all faces with the same normal map as this one",
+                          "translation": "选择所有与此表面具有相同法线贴图的表面"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "texture_picker",
+                      "name": "shinytexture control",
+                      "attributes": {
+                        "label": {
+                          "source": "Specular",
+                          "translation": "高光"
+                        },
+                        "tool_tip": {
+                          "source": "Click to choose a picture",
+                          "translation": "点击选择图片"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "color_swatch",
+                      "name": "shinycolorswatch",
+                      "attributes": {
+                        "label": {
+                          "source": "Color",
+                          "translation": "颜色"
+                        },
+                        "tool_tip": {
+                          "source": "Click to open color picker",
+                          "translation": "点击打开颜色选择器"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "btn_select_same_spec",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Select all faces with the same specular map as this one",
+                          "translation": "选择所有与此表面具有相同高光贴图的表面"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "panel_blinn_phong_options",
+                  "children": [
+                    {
+                      "tag": "check_box",
+                      "name": "checkbox fullbright",
+                      "attributes": {
+                        "label": {
+                          "source": "Full Bright",
+                          "translation": "全亮"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "spinner",
+                      "name": "ColorTrans",
+                      "attributes": {
+                        "label": {
+                          "source": "Transparency",
+                          "translation": "透明度"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "label alphamode",
+                      "body": [
+                        {
+                          "source": "\n   Alpha mode\n",
+                          "translation": "Alpha 模式"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_box",
+                      "name": "combobox alphamode",
+                      "children": [
+                        {
+                          "tag": "combo_box.item",
+                          "name": "None",
+                          "attributes": {
+                            "label": {
+                              "source": "None",
+                              "translation": "无"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "Alpha blending",
+                          "attributes": {
+                            "label": {
+                              "source": "Alpha blending",
+                              "translation": "Alpha 混合"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "Alpha masking",
+                          "attributes": {
+                            "label": {
+                              "source": "Alpha masking",
+                              "translation": "Alpha 遮罩"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "Emissive mask",
+                          "attributes": {
+                            "label": {
+                              "source": "Emissive mask",
+                              "translation": "自发光遮罩"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "spinner",
+                      "name": "maskcutoff",
+                      "attributes": {
+                        "label": {
+                          "source": "Mask cutoff",
+                          "translation": "遮罩阈值"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "text",
+                      "name": "label bumpiness",
+                      "body": [
+                        {
+                          "source": "\n   Bumpiness\n",
+                          "translation": "凹凸度"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_box",
+                      "name": "combobox bumpiness",
+                      "children": [
+                        {
+                          "tag": "combo_box.item",
+                          "name": "None",
+                          "attributes": {
+                            "label": {
+                              "source": "None",
+                              "translation": "无"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "Brightness",
+                          "attributes": {
+                            "label": {
+                              "source": "Brightness",
+                              "translation": "亮度"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "Darkness",
+                          "attributes": {
+                            "label": {
+                              "source": "Darkness",
+                              "translation": "暗度"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "woodgrain",
+                          "attributes": {
+                            "label": {
+                              "source": "woodgrain",
+                              "translation": "木纹"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "bark",
+                          "attributes": {
+                            "label": {
+                              "source": "bark",
+                              "translation": "树皮"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "bricks",
+                          "attributes": {
+                            "label": {
+                              "source": "bricks",
+                              "translation": "砖块"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "checker",
+                          "attributes": {
+                            "label": {
+                              "source": "checker",
+                              "translation": "棋盘格"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "concrete",
+                          "attributes": {
+                            "label": {
+                              "source": "concrete",
+                              "translation": "混凝土"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "crustytile",
+                          "attributes": {
+                            "label": {
+                              "source": "crustytile",
+                              "translation": "粗糙瓷砖"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "cutstone",
+                          "attributes": {
+                            "label": {
+                              "source": "cutstone",
+                              "translation": "切割石材"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "discs",
+                          "attributes": {
+                            "label": {
+                              "source": "discs",
+                              "translation": "圆盘"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "gravel",
+                          "attributes": {
+                            "label": {
+                              "source": "gravel",
+                              "translation": "砾石"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "petridish",
+                          "attributes": {
+                            "label": {
+                              "source": "petridish",
+                              "translation": "培养皿"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "siding",
+                          "attributes": {
+                            "label": {
+                              "source": "siding",
+                              "translation": "墙板"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "stonetile",
+                          "attributes": {
+                            "label": {
+                              "source": "stonetile",
+                              "translation": "石砖"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "stucco",
+                          "attributes": {
+                            "label": {
+                              "source": "stucco",
+                              "translation": "灰泥"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "suction",
+                          "attributes": {
+                            "label": {
+                              "source": "suction",
+                              "translation": "吸盘"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "weave",
+                          "attributes": {
+                            "label": {
+                              "source": "weave",
+                              "translation": "编织"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "name": "label shininess",
+                      "body": [
+                        {
+                          "source": "\n   Shininess\n",
+                          "translation": "光泽"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "combo_box",
+                      "name": "combobox shininess",
+                      "children": [
+                        {
+                          "tag": "combo_box.item",
+                          "name": "None",
+                          "attributes": {
+                            "label": {
+                              "source": "None",
+                              "translation": "无"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "Low",
+                          "attributes": {
+                            "label": {
+                              "source": "Low",
+                              "translation": "低"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "Medium",
+                          "attributes": {
+                            "label": {
+                              "source": "Medium",
+                              "translation": "中"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "combo_box.item",
+                          "name": "High",
+                          "attributes": {
+                            "label": {
+                              "source": "High",
+                              "translation": "高"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "spinner",
+                      "name": "glossiness",
+                      "attributes": {
+                        "label": {
+                          "source": "Glossiness",
+                          "translation": "平滑度"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "spinner",
+                      "name": "environment",
+                      "attributes": {
+                        "label": {
+                          "source": "Environment",
+                          "translation": "环境"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "tab_container",
+              "name": "tabs_blinn_phong_uvs",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "panel_blinn_phong_diffuse",
+                  "attributes": {
+                    "label": {
+                      "source": "Diffuse",
+                      "translation": "漫反射"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "transforms_diffuse_scale",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_diffuse_scale_label",
+                          "body": [
+                            {
+                              "source": "\n    Scale\n",
+                              "translation": "缩放"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelTexScaleU",
+                          "body": [
+                            {
+                              "source": "\n    H\n",
+                              "translation": "H"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleU",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelTexScaleV",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "V"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleV",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "transforms_diffuse_offset",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_diffuse_offset_label",
+                          "body": [
+                            {
+                              "source": "\n    Offset\n",
+                              "translation": "偏移"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelTexOffsetU",
+                          "body": [
+                            {
+                              "source": "\n    H\n",
+                              "translation": "水平"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelTexOffsetV",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "垂直"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "transforms_diffuse_rotation",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_diffuse_rotation_label",
+                          "body": [
+                            {
+                              "source": "\n    Rotation\n",
+                              "translation": "旋转"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "panel_blinn_phong_normal",
+                  "attributes": {
+                    "label": {
+                      "source": "Normal",
+                      "translation": "法线"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "transforms_normal_scale",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_normal_scale_label",
+                          "body": [
+                            {
+                              "source": "\n    Scale\n",
+                              "translation": "缩放"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelBumpyScaleU",
+                          "body": [
+                            {
+                              "source": "\n    H\n",
+                              "translation": "水平"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleNU",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelBumpyScaleV",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "垂直"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleNV",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "transforms_normal_offset",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_normal_offset_label",
+                          "body": [
+                            {
+                              "source": "\n    Offset\n",
+                              "translation": "偏移"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelBumpyOffsetU",
+                          "body": [
+                            {
+                              "source": "\n    H\n",
+                              "translation": "水平"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelBumpyOffsetU",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "垂直"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "transforms_normal_rotation",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_normal_rotation_label",
+                          "body": [
+                            {
+                              "source": "\n    Rotation\n",
+                              "translation": "旋转"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel",
+                  "name": "panel_blinn_phong_specular",
+                  "attributes": {
+                    "label": {
+                      "source": "Specular",
+                      "translation": "高光"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "panel",
+                      "name": "transforms_specular_scale",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_specular_scale_label",
+                          "body": [
+                            {
+                              "source": "\n    Scale\n",
+                              "translation": "缩放"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelShinyScaleU",
+                          "body": [
+                            {
+                              "source": "\n    H\n",
+                              "translation": "水平"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleSU",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelShinyScaleV",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "垂直"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "name": "flipTextureScaleSV",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Flip",
+                              "translation": "翻转"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "transforms_specular_offset",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_specular_offset_label",
+                          "body": [
+                            {
+                              "source": "\n    Offset\n",
+                              "translation": "偏移"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelShinyOffsetU",
+                          "body": [
+                            {
+                              "source": "\n    H\n",
+                              "translation": "水平"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "name": "labelShinyOffsetV",
+                          "body": [
+                            {
+                              "source": "\n    V\n",
+                              "translation": "垂直"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "panel",
+                      "name": "transforms_specular_rotation",
+                      "children": [
+                        {
+                          "tag": "text",
+                          "name": "transforms_specular_rotation_label",
+                          "body": [
+                            {
+                              "source": "\n    Rotation\n",
+                              "translation": "旋转"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "panel_material_type_media",
+          "attributes": {
+            "label": {
+              "source": "Media",
+              "translation": "媒体"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "media_info",
+              "body": [
+                {
+                  "source": "\n   URL of chosen media, if any, goes here\n",
+                  "translation": "此处显示所选媒体的 URL（如有）"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "add_media",
+              "attributes": {
+                "label": {
+                  "source": "Choose...",
+                  "translation": "选择..."
+                },
+                "tool_tip": {
+                  "source": "Add Media",
+                  "translation": "添加媒体"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "delete_media",
+              "attributes": {
+                "label": {
+                  "source": "Remove",
+                  "translation": "移除"
+                },
+                "tool_tip": {
+                  "source": "Delete this media texture",
+                  "translation": "删除此媒体纹理"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "button align",
+              "attributes": {
+                "label": {
+                  "source": "Align",
+                  "translation": "对齐"
+                },
+                "label_selected": {
+                  "source": "Align Media",
+                  "translation": "对齐媒体"
+                },
+                "tool_tip": {
+                  "source": "Align media texture (must load first)",
+                  "translation": "对齐媒体纹理（必须先加载）"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_face_params",
+      "children": [
+        {
+          "tag": "spinner",
+          "name": "rptctrl",
+          "attributes": {
+            "label": {
+              "source": "Repeats per meter",
+              "translation": "每米重复次数"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "checkbox_sync_settings",
+          "attributes": {
+            "label": {
+              "source": "Synchronize materials",
+              "translation": "同步材质"
+            },
+            "tool_tip": {
+              "source": "Synchronize texture map parameters",
+              "translation": "同步纹理贴图参数"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "checkbox planar align",
+          "attributes": {
+            "label": {
+              "source": "Align planar faces",
+              "translation": "对齐平面表面"
+            },
+            "tool_tip": {
+              "source": "Align textures on all selected faces with the last selected face. Requires Planar texture mapping.",
+              "translation": "将所有选定面上的纹理与最后选定的面对齐。需要平面纹理映射。"
+            }
+          }
+        },
+        {
+          "tag": "check_box",
+          "name": "checkbox_hide_water",
+          "attributes": {
+            "label": {
+              "source": "Hide water",
+              "translation": "隐藏水"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "combobox texgen",
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "Default",
+              "attributes": {
+                "label": {
+                  "source": "Default",
+                  "translation": "默认"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Planar",
+              "attributes": {
+                "label": {
+                  "source": "Planar",
+                  "translation": "平面"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "button align textures",
+          "attributes": {
+            "label": {
+              "source": "Align",
+              "translation": "对齐"
+            },
+            "tool_tip": {
+              "source": "Align current texture layers",
+              "translation": "对齐当前纹理层"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "copy_face_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Copy Texture Parameters to Clipboard",
+          "translation": "将纹理参数复制到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "paste_face_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Paste Texture Parameters from Clipboard",
+          "translation": "从剪贴板粘贴纹理参数"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "glow",
+      "attributes": {
+        "label": {
+          "source": "Glow",
+          "translation": "光晕"
+        }
+      }
+    }
+  ]
+}

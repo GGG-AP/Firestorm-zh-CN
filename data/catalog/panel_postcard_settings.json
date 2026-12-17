@@ -1,0 +1,98 @@
+{
+  "tag": "panel",
+  "name": "panel_postcard_settings",
+  "children": [
+    {
+      "tag": "combo_box",
+      "name": "postcard_size_combo",
+      "attributes": {
+        "label": {
+          "source": "Resolution",
+          "translation": "分辨率"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "CurrentWindow",
+          "attributes": {
+            "label": {
+              "source": "Current Window",
+              "translation": "当前窗口"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "640x480",
+          "attributes": {
+            "label": {
+              "source": "640x480",
+              "translation": "640x480"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "800x600",
+          "attributes": {
+            "label": {
+              "source": "800x600",
+              "translation": "800x600"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "1024x768",
+          "attributes": {
+            "label": {
+              "source": "1024x768",
+              "translation": "1024x768"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Custom",
+          "attributes": {
+            "label": {
+              "source": "Custom",
+              "translation": "自定义"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "postcard_snapshot_width",
+      "attributes": {
+        "label": {
+          "source": "Width x Height",
+          "translation": "宽 x 高"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "postcard_keep_aspect_check",
+      "attributes": {
+        "label": {
+          "source": "Constrain proportions",
+          "translation": "锁定比例"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "image_quality_slider",
+      "attributes": {
+        "label": {
+          "source": "Quality:",
+          "translation": "质量："
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "tag": "contents",
+  "children": [
+    {
+      "tag": "columns",
+      "name": "lst_action",
+      "attributes": {
+        "label": {
+          "source": "Action",
+          "translation": "操作"
+        }
+      }
+    },
+    {
+      "tag": "columns",
+      "name": "lst_ctrl1",
+      "attributes": {
+        "label": {
+          "source": "Primary Control",
+          "translation": "主按键"
+        }
+      }
+    },
+    {
+      "tag": "columns",
+      "name": "lst_ctrl2",
+      "attributes": {
+        "label": {
+          "source": "Alternate 1",
+          "translation": "备用按键 1"
+        }
+      }
+    },
+    {
+      "tag": "columns",
+      "name": "lst_ctrl3",
+      "attributes": {
+        "label": {
+          "source": "Alternate 2",
+          "translation": "备用按键 2"
+        }
+      }
+    }
+  ]
+}

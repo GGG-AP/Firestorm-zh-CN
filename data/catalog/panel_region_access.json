@@ -1,0 +1,454 @@
+{
+  "tag": "panel",
+  "name": "Access",
+  "attributes": {
+    "label": {
+      "source": "Access",
+      "translation": "访问权限"
+    }
+  },
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "estate_managers_panel",
+          "attributes": {
+            "label": {
+              "source": "Estate Managers",
+              "translation": "领地管理员"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "estate_manager_label",
+              "body": [
+                {
+                  "source": "\n        Estate Managers:\n    ",
+                  "translation": "领地管理员："
+                }
+              ]
+            },
+            {
+              "tag": "name_list",
+              "name": "estate_manager_name_list",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "add_estate_manager_btn",
+              "attributes": {
+                "label": {
+                  "source": "Add...",
+                  "translation": "添加…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "remove_estate_manager_btn",
+              "attributes": {
+                "label": {
+                  "source": "Remove...",
+                  "translation": "移除…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "export_estate_manager_btn",
+              "attributes": {
+                "label": {
+                  "source": "Export...",
+                  "translation": "导出..."
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "import_estate_manager_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Import a CSV file containing only valid UUIDs - one per line, no extra characters or formatting.",
+                  "translation": "导入 CSV 文件，其中仅包含有效的 UUID，每行一个，不含多余字符或格式。"
+                },
+                "label": {
+                  "source": "Import...",
+                  "translation": "导入..."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "allowed_panel",
+          "attributes": {
+            "label": {
+              "source": "Allowed",
+              "translation": "允许"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "allowed_search_panel",
+              "children": [
+                {
+                  "tag": "filter_editor",
+                  "name": "allowed_search_input",
+                  "attributes": {
+                    "label": {
+                      "source": "Search allowed agents",
+                      "translation": "搜索允许的居民"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "copy_allowed_list_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "复制"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "allow_resident_label",
+              "body": [
+                {
+                  "source": "\n        Always allowed:\n    ",
+                  "translation": "始终允许："
+                }
+              ]
+            },
+            {
+              "tag": "name_list",
+              "name": "allowed_avatar_name_list",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "add_allowed_avatar_btn",
+              "attributes": {
+                "label": {
+                  "source": "Add...",
+                  "translation": "添加…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "remove_allowed_avatar_btn",
+              "attributes": {
+                "label": {
+                  "source": "Remove...",
+                  "translation": "移除…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "export_allowed_list_btn",
+              "attributes": {
+                "label": {
+                  "source": "Export...",
+                  "translation": "导出…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "import_allowed_list_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Import a CSV file containing only valid UUIDs - one per line, no extra characters or formatting.",
+                  "translation": "导入仅包含有效 UUID 的 CSV 文件——每行一个，不得包含多余字符或格式。"
+                },
+                "label": {
+                  "source": "Import...",
+                  "translation": "导入…"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "allowed_groups_panel",
+          "attributes": {
+            "label": {
+              "source": "Allowed Groups",
+              "translation": "允许的群组"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "allowed_group_search_panel",
+              "children": [
+                {
+                  "tag": "filter_editor",
+                  "name": "allowed_group_search_input",
+                  "attributes": {
+                    "label": {
+                      "source": "Search allowed groups",
+                      "translation": "搜索允许的群组"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "copy_allowed_group_list_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "复制"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "allow_group_label",
+              "body": [
+                {
+                  "source": "\n        Groups always allowed:\n    ",
+                  "translation": "始终允许的群组："
+                }
+              ]
+            },
+            {
+              "tag": "name_list",
+              "name": "allowed_group_name_list",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "add_allowed_group_btn",
+              "attributes": {
+                "label": {
+                  "source": "Add...",
+                  "translation": "添加…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "remove_allowed_group_btn",
+              "attributes": {
+                "label": {
+                  "source": "Remove...",
+                  "translation": "移除…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "export_allowed_group_btn",
+              "attributes": {
+                "label": {
+                  "source": "Export...",
+                  "translation": "导出…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "import_allowed_group_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Import a CSV file containing only valid UUIDs - one per line, no extra characters or formatting.",
+                  "translation": "导入仅包含有效 UUID 的 CSV 文件——每行一个，不得包含多余字符或格式。"
+                },
+                "label": {
+                  "source": "Import...",
+                  "translation": "导入…"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "banned_panel",
+          "attributes": {
+            "label": {
+              "source": "Banned",
+              "translation": "禁止"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel",
+              "name": "banned_search_panel",
+              "children": [
+                {
+                  "tag": "filter_editor",
+                  "name": "banned_search_input",
+                  "attributes": {
+                    "label": {
+                      "source": "Search banned agents",
+                      "translation": "搜索禁止的居民"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "copy_banned_list_btn",
+                  "attributes": {
+                    "label": {
+                      "source": "Copy",
+                      "translation": "复制"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "ban_resident_label",
+              "body": [
+                {
+                  "source": "\n        Always banned:\n    ",
+                  "translation": "始终禁止："
+                }
+              ]
+            },
+            {
+              "tag": "name_list",
+              "name": "banned_avatar_name_list",
+              "children": [
+                {
+                  "tag": "columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Name",
+                      "translation": "名称"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "last_login_date",
+                  "attributes": {
+                    "label": {
+                      "source": "Last login date",
+                      "translation": "上次登录日期"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "ban_date",
+                  "attributes": {
+                    "label": {
+                      "source": "Date banned",
+                      "translation": "禁止日期"
+                    }
+                  }
+                },
+                {
+                  "tag": "columns",
+                  "name": "bannedby",
+                  "attributes": {
+                    "label": {
+                      "source": "Banned by",
+                      "translation": "禁止者"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "add_banned_avatar_btn",
+              "attributes": {
+                "label": {
+                  "source": "Add...",
+                  "translation": "添加…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "remove_banned_avatar_btn",
+              "attributes": {
+                "label": {
+                  "source": "Remove...",
+                  "translation": "移除…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "export_banned_avatar_btn",
+              "attributes": {
+                "label": {
+                  "source": "Export...",
+                  "translation": "导出…"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "import_banned_avatar_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Import a CSV file containing only valid UUIDs - one per line, no extra characters or formatting.",
+                  "translation": "导入仅包含有效 UUID 的 CSV 文件——每行一个，不得包含多余字符或格式。"
+                },
+                "label": {
+                  "source": "Import...",
+                  "translation": "导入…"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

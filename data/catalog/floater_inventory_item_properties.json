@@ -1,0 +1,418 @@
+{
+  "tag": "floater",
+  "name": "item properties",
+  "attributes": {
+    "title": {
+      "source": "Inventory Item Properties",
+      "translation": "物品属性"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "loading_experience",
+      "body": [
+        {
+          "source": "\n        (loading)\n    ",
+          "translation": "（正在加载）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "unknown",
+      "body": [
+        {
+          "source": "\n        (unknown)\n    ",
+          "translation": "（未知）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "public",
+      "body": [
+        {
+          "source": "\n        (public)\n    ",
+          "translation": "（公开）"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "you_can",
+      "body": [
+        {
+          "source": "\n        You can:\n    ",
+          "translation": "你可以："
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "owner_can",
+      "body": [
+        {
+          "source": "\n        Owner can:\n    ",
+          "translation": "所有者可以："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "LabelItemNameTitle",
+      "body": [
+        {
+          "source": "\n        Name:\n    ",
+          "translation": "名称："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "LabelItemDescTitle",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "LabelCreatorTitle",
+      "body": [
+        {
+          "source": "\n        Creator:\n    ",
+          "translation": "创建者："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "LabelCreatorName",
+      "body": [
+        {
+          "source": "\n        TestString PleaseIgnore\n    ",
+          "translation": "测试字符串请忽略"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "BtnCreator",
+      "attributes": {
+        "label": {
+          "source": "Profile...",
+          "translation": "个人资料…"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "LabelOwnerTitle",
+      "body": [
+        {
+          "source": "\n        Owner:\n    ",
+          "translation": "所有者："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "LabelOwnerName",
+      "body": [
+        {
+          "source": "\n      TestString PleaseIgnore\n    ",
+          "translation": "测试字符串请忽略"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "BtnOwner",
+      "attributes": {
+        "label": {
+          "source": "Profile...",
+          "translation": "个人资料…"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "LabelAcquiredTitle",
+      "body": [
+        {
+          "source": "\n        Acquired:\n    ",
+          "translation": "获得时间："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "LabelAcquiredDate",
+      "body": [
+        {
+          "source": "\n        Wed May 24 12:50:46 2006\n    ",
+          "translation": "2006年5月24日 星期三 12:50:46"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "LabelItemExperienceTitle",
+      "body": [
+        {
+          "source": "\n        Experience:\n    ",
+          "translation": "体验："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "OwnerLabel",
+      "body": [
+        {
+          "source": "\n        You:\n    ",
+          "translation": "你："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckOwnerModify",
+      "attributes": {
+        "label": {
+          "source": "Modify",
+          "translation": "修改"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckOwnerCopy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckOwnerTransfer",
+      "attributes": {
+        "label": {
+          "source": "Transfer",
+          "translation": "转让"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckOwnerExport",
+      "attributes": {
+        "label": {
+          "source": "Export",
+          "translation": "导出"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "AnyoneLabel",
+      "body": [
+        {
+          "source": "\n        Anyone:\n    ",
+          "translation": "任何人："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckEveryoneCopy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "GroupLabel",
+      "body": [
+        {
+          "source": "\n        Group:\n    ",
+          "translation": "群组："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckShareWithGroup",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "共享"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "NextOwnerLabel",
+      "body": [
+        {
+          "source": "\n        Next owner:\n    ",
+          "translation": "下一所有者："
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckNextOwnerModify",
+      "attributes": {
+        "label": {
+          "source": "Modify",
+          "translation": "修改"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckNextOwnerCopy",
+      "attributes": {
+        "label": {
+          "source": "Copy",
+          "translation": "复制"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckNextOwnerTransfer",
+      "attributes": {
+        "label": {
+          "source": "Transfer",
+          "translation": "可转让"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "CheckPurchase",
+      "attributes": {
+        "label": {
+          "source": "For Sale",
+          "translation": "待售"
+        }
+      }
+    },
+    {
+      "tag": "combo_box",
+      "name": "ComboBoxSaleType",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "Copy",
+          "attributes": {
+            "label": {
+              "source": "Copy",
+              "translation": "复制"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Contents",
+          "attributes": {
+            "label": {
+              "source": "Contents",
+              "translation": "内容"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "Original",
+          "attributes": {
+            "label": {
+              "source": "Original",
+              "translation": "原件"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "Edit Cost",
+      "attributes": {
+        "label": {
+          "source": "Price:",
+          "translation": "价格："
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "CurrencySymbol",
+      "body": [
+        {
+          "source": "\n      L$\n    ",
+          "translation": "L$"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "BaseMaskDebug",
+      "body": [
+        {
+          "source": "\n        B:\n    ",
+          "translation": "基础:"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "OwnerMaskDebug",
+      "body": [
+        {
+          "source": "\n        O:\n    ",
+          "translation": "拥有者:"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "GroupMaskDebug",
+      "body": [
+        {
+          "source": "\n        G:\n    ",
+          "translation": "群组:"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "EveryoneMaskDebug",
+      "body": [
+        {
+          "source": "\n        E:\n    ",
+          "translation": "所有人:"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "NextMaskDebug",
+      "body": [
+        {
+          "source": "\n        N:\n    ",
+          "translation": "下一个拥有者:"
+        }
+      ]
+    }
+  ]
+}

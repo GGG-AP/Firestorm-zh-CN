@@ -1,0 +1,282 @@
+{
+  "tag": "panel",
+  "name": "places panel",
+  "attributes": {
+    "label": {
+      "source": "Places",
+      "translation": "地点"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "places_layout_panel",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "main_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "top_menu_panel",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "filter_panel",
+                  "children": [
+                    {
+                      "tag": "filter_editor",
+                      "name": "Filter",
+                      "attributes": {
+                        "label": {
+                          "source": "Filter My Places",
+                          "translation": "筛选我的地点"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "options_gear_btn_panel",
+                  "children": [
+                    {
+                      "tag": "menu_button",
+                      "name": "options_gear_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Show options",
+                          "translation": "显示选项"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "options_sort_btn_panel",
+                  "children": [
+                    {
+                      "tag": "menu_button",
+                      "name": "sorting_menu_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Show sorting options",
+                          "translation": "显示排序选项"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "add_btn_panel",
+                  "children": [
+                    {
+                      "tag": "menu_button",
+                      "name": "add_menu_btn",
+                      "attributes": {
+                        "tool_tip": {
+                          "source": "Add new landmark or folder",
+                          "translation": "添加新地标或文件夹"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_panel",
+                  "name": "trash_btn_panel",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Remove selected landmark or folder",
+                      "translation": "移除所选的地标或文件夹"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "button_layout_panel",
+          "children": [
+            {
+              "tag": "panel",
+              "name": "button_panel",
+              "children": [
+                {
+                  "tag": "layout_stack",
+                  "name": "bottom_bar_ls0",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp1",
+                      "children": [
+                        {
+                          "tag": "layout_stack",
+                          "name": "bottom_bar_ls1",
+                          "children": [
+                            {
+                              "tag": "layout_panel",
+                              "name": "teleport_btn_lp",
+                              "children": [
+                                {
+                                  "tag": "button",
+                                  "name": "teleport_btn",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Teleport",
+                                      "translation": "传送"
+                                    },
+                                    "tool_tip": {
+                                      "source": "Teleport to the selected area",
+                                      "translation": "传送到所选区域"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "layout_panel",
+                              "name": "chat_btn_lp",
+                              "children": [
+                                {
+                                  "tag": "button",
+                                  "name": "map_btn",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Map",
+                                      "translation": "地图"
+                                    },
+                                    "tool_tip": {
+                                      "source": "Show the corresponding area on the World Map",
+                                      "translation": "在世界地图上显示对应区域"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp_options",
+                      "children": [
+                        {
+                          "tag": "menu_button",
+                          "name": "overflow_btn",
+                          "attributes": {
+                            "tool_tip": {
+                              "source": "Show additional options",
+                              "translation": "显示更多选项"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "lp2",
+                      "children": [
+                        {
+                          "tag": "layout_stack",
+                          "name": "bottom_bar_profile_ls",
+                          "children": [
+                            {
+                              "tag": "layout_panel",
+                              "name": "profile_btn_lp",
+                              "children": [
+                                {
+                                  "tag": "button",
+                                  "name": "profile_btn",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Profile",
+                                      "translation": "资料"
+                                    },
+                                    "tool_tip": {
+                                      "source": "Show place profile",
+                                      "translation": "显示地点资料"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_stack",
+                          "name": "bottom_bar_close_ls3",
+                          "children": [
+                            {
+                              "tag": "layout_panel",
+                              "name": "close_btn_lp",
+                              "children": [
+                                {
+                                  "tag": "button",
+                                  "name": "close_btn",
+                                  "attributes": {
+                                    "label": {
+                                      "source": "Close",
+                                      "translation": "关闭"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "layout_stack",
+                  "name": "bottom_bar_ls2",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "save_btn_lp",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "save_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Save",
+                              "translation": "保存"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "layout_panel",
+                      "name": "cancel_btn_lp",
+                      "children": [
+                        {
+                          "tag": "button",
+                          "name": "cancel_btn",
+                          "attributes": {
+                            "label": {
+                              "source": "Cancel",
+                              "translation": "取消"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "tag": "floater",
+  "name": "window_size",
+  "attributes": {
+    "title": {
+      "source": "Window Size",
+      "translation": "窗口大小"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "resolution_format",
+      "body": [
+        {
+          "source": "[RES_X] x [RES_Y]",
+          "translation": "[RES_X] x [RES_Y]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "windowsize_text",
+      "body": [
+        {
+          "source": "\n     Set window size:\n    ",
+          "translation": "设置窗口大小："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "window_size_combo",
+      "attributes": {
+        "tool_tip": {
+          "source": "width x height",
+          "translation": "宽度 x 高度"
+        }
+      },
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "item1",
+          "attributes": {
+            "label": {
+              "source": "1000 x 700 (default)",
+              "translation": "1000 x 700（默认）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item2",
+          "attributes": {
+            "label": {
+              "source": "1024 x 768 (4:3 XGA)",
+              "translation": "1024 x 768（4:3 XGA）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item3",
+          "attributes": {
+            "label": {
+              "source": "1280 x 720 (16:9 HD)",
+              "translation": "1280 x 720（16:9 HD）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item4",
+          "attributes": {
+            "label": {
+              "source": "1280 x 800 (16:10 WXGA)",
+              "translation": "1280 x 800（16:10 WXGA）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item5",
+          "attributes": {
+            "label": {
+              "source": "1360 x 768 (16:9 WXGA)",
+              "translation": "1360 x 768（16:9 WXGA）"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item7",
+          "attributes": {
+            "label": {
+              "source": "1366 x 768 (16:9 WXGA)",
+              "translation": "1366 x 768 (16:9 WXGA)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item8",
+          "attributes": {
+            "label": {
+              "source": "1440 x 900 (16:10 WXGA+)",
+              "translation": "1440 x 900 (16:10 WXGA+)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item9",
+          "attributes": {
+            "label": {
+              "source": "1536 x 864 (16:9)",
+              "translation": "1536 x 864 (16:9)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item10",
+          "attributes": {
+            "label": {
+              "source": "1600 x 900 (16:9 HD+)",
+              "translation": "1600 x 900 (16:9 HD+)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item11",
+          "attributes": {
+            "label": {
+              "source": "1680 x 1050 (16:10 WSXGA+)",
+              "translation": "1680 x 1050 (16:10 WSXGA+)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item12",
+          "attributes": {
+            "label": {
+              "source": "1920 x 1080 (16:9 FHD)",
+              "translation": "1920 x 1080 (16:9 FHD)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item13",
+          "attributes": {
+            "label": {
+              "source": "1920 x 1200 (16:10 WUXGA)",
+              "translation": "1920 x 1200 (16:10 WUXGA)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item14",
+          "attributes": {
+            "label": {
+              "source": "2560 x 1440 (16:9 QHD)",
+              "translation": "2560 x 1440 (16:9 QHD)"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "item15",
+          "attributes": {
+            "label": {
+              "source": "3840 x 2160 (16:9 4K UHD)",
+              "translation": "3840 x 2160 (16:9 4K UHD)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "set_btn",
+      "attributes": {
+        "label": {
+          "source": "Set",
+          "translation": "设置"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

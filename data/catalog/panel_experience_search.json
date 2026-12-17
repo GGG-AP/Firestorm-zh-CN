@@ -1,0 +1,220 @@
+{
+  "tag": "panel",
+  "name": "panel_experience_search",
+  "attributes": {
+    "label": {
+      "source": "Search",
+      "translation": "搜索"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "not_found",
+      "body": [
+        {
+          "source": "\n    '[TEXT]' not found\n  ",
+          "translation": "未找到“[TEXT]”"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "no_results",
+      "body": [
+        {
+          "source": "\n    No results\n  ",
+          "translation": "无结果"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "searching",
+      "body": [
+        {
+          "source": "\n    Searching...\n  ",
+          "translation": "正在搜索..."
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "loading",
+      "body": [
+        {
+          "source": "\n    Loading...\n  ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "maturity_icon_general",
+      "body": [
+        {
+          "source": "\n    \"Parcel_PG_Light\"\n  ",
+          "translation": "\"Parcel_PG_Light\""
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "maturity_icon_moderate",
+      "body": [
+        {
+          "source": "\n    \"Parcel_M_Light\"\n  ",
+          "translation": "\"Parcel_M_Light\""
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "maturity_icon_adult",
+      "body": [
+        {
+          "source": "\n    \"Parcel_R_Light\"\n  ",
+          "translation": "\"Parcel_R_Light\""
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "search_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "lbl name part",
+          "body": [
+            {
+              "source": "\n      Enter part of the name:\n    ",
+              "translation": "输入名称的一部分："
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "find",
+          "attributes": {
+            "label": {
+              "source": "Go",
+              "translation": "搜索"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "lbl max content rating",
+          "body": [
+            {
+              "source": "\n      Max Content Rating:\n    ",
+              "translation": "最高内容等级："
+            }
+          ]
+        },
+        {
+          "tag": "icons_combo_box",
+          "name": "maturity",
+          "attributes": {
+            "label": {
+              "source": "Moderate",
+              "translation": "中度"
+            }
+          },
+          "children": [
+            {
+              "tag": "icons_combo_box.item",
+              "name": "Adult",
+              "attributes": {
+                "label": {
+                  "source": "Adult",
+                  "translation": "成人"
+                }
+              }
+            },
+            {
+              "tag": "icons_combo_box.item",
+              "name": "Mature",
+              "attributes": {
+                "label": {
+                  "source": "Moderate",
+                  "translation": "中度"
+                }
+              }
+            },
+            {
+              "tag": "icons_combo_box.item",
+              "name": "PG",
+              "attributes": {
+                "label": {
+                  "source": "General",
+                  "translation": "普通"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "scroll_list",
+          "name": "search_results",
+          "children": [
+            {
+              "tag": "columns",
+              "name": "experience_name",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "owner",
+              "attributes": {
+                "label": {
+                  "source": "Owner",
+                  "translation": "所有者"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "ok_btn",
+          "attributes": {
+            "label": {
+              "source": "OK",
+              "translation": "确定"
+            },
+            "label_selected": {
+              "source": "OK",
+              "translation": "确定"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "cancel_btn",
+          "attributes": {
+            "label": {
+              "source": "Cancel",
+              "translation": "取消"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "profile_btn",
+          "attributes": {
+            "label": {
+              "source": "View Profile",
+              "translation": "查看个人资料"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

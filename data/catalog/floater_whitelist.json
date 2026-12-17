@@ -1,0 +1,42 @@
+{
+  "tag": "floater",
+  "name": "whitelist_floater",
+  "attributes": {
+    "title": {
+      "source": "Whitelist Folders and Binaries",
+      "translation": "白名单文件夹和二进制文件"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "whitelist_intro",
+      "body": [
+        {
+          "source": "\nAnti-virus and Anti-malware are an essential part of safe Internet use, but they can cause a variety of issues for the viewer.\nTo reduce interference and improve stability and performance, we strongly advise that all users ensure that there are exclusions (known as Whitelisting) for important folders and programs that the viewer uses. \n\nFor more detailed information, visit\nhttps://wiki.firestormviewer.org/antivirus_whitelisting\n     \n     ",
+          "translation": "防病毒软件和反恶意软件软件是安全上网的重要组成，但它们可能给查看器带来各种问题。\n为减少干扰并提高稳定性和性能，我们强烈建议所有用户为查看器使用的重要文件夹和程序设置排除项（即白名单）。\n\n有关详细信息，请访问\nhttps://wiki.firestormviewer.org/antivirus_whitelisting"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "whitelist_folder_instruction",
+      "body": [
+        {
+          "source": "\nTo help simplify the task the box below shows the folders the viewer is using. \nPlease add these to your AV folder exclusions as shown on the above wiki page.\n     ",
+          "translation": "为简化操作，下方框内列出了查看器正在使用的文件夹。\n请按照上方 wiki 页面的说明，将这些文件夹添加到防病毒软件的文件夹排除项中。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "whitelist_exe_instruction",
+      "body": [
+        {
+          "source": "\nThe following box shows the names and full paths of the viewer executables.\nAdd the full paths to your AV executable exclusions as shown in the above wiki.\n     ",
+          "translation": "下方框内列出了查看器可执行文件的名称和完整路径。\n请按照上方 wiki 页面的说明，将这些完整路径添加到防病毒软件的可执行文件排除项中。"
+        }
+      ]
+    }
+  ]
+}

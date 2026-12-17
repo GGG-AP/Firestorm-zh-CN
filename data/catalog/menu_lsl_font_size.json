@@ -1,0 +1,56 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_font_size",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "font_small",
+      "attributes": {
+        "label": {
+          "source": "Small",
+          "translation": "小"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "font_monospace",
+      "attributes": {
+        "label": {
+          "source": "Default",
+          "translation": "默认"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "font_medium",
+      "attributes": {
+        "label": {
+          "source": "Medium",
+          "translation": "中"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "font_large",
+      "attributes": {
+        "label": {
+          "source": "Large",
+          "translation": "大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "font_huge",
+      "attributes": {
+        "label": {
+          "source": "Huge",
+          "translation": "超大"
+        }
+      }
+    }
+  ]
+}

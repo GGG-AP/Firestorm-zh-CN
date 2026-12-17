@@ -1,0 +1,16 @@
+{
+  "tag": "panel",
+  "name": "teleport_history_item",
+  "children": [
+    {
+      "tag": "button",
+      "name": "profile_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "Show item info",
+          "translation": "显示项目信息"
+        }
+      }
+    }
+  ]
+}

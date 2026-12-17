@@ -1,0 +1,22 @@
+{
+  "tag": "floater",
+  "name": "floater_my_appearance",
+  "attributes": {
+    "title": {
+      "source": "Appearance",
+      "translation": "外观"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "main_panel",
+      "attributes": {
+        "label": {
+          "source": "Edit Appearance",
+          "translation": "编辑外观"
+        }
+      }
+    }
+  ]
+}

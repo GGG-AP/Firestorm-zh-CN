@@ -1,0 +1,410 @@
+{
+  "tag": "floater",
+  "name": "quickprefs",
+  "attributes": {
+    "title": {
+      "source": "Quick Preferences",
+      "translation": "快速首选项"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "quickprefs",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "wl_options_stack",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "wl_options_panel",
+              "children": [
+                {
+                  "tag": "text",
+                  "name": "HoverHeightLabel",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Set the hover height of your avatar",
+                      "translation": "设置角色的悬浮高度"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n            Hover Height:\n        ",
+                      "translation": "悬浮高度："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "Maximum bandwidth",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Set your Network bandwidth in Kbps (kilobits per second)",
+                      "translation": "设置网络带宽，单位为 Kbps（千比特/秒）"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n            Max Bandwidth:\n        ",
+                      "translation": "最大带宽："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "Maximum complexity",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Controls at what point a visually complex avatar is drawn as a jelly doll",
+                      "translation": "控制在视觉复杂度达到何种程度时，将角色绘制为果冻娃娃"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n            Max Complexity:\n        ",
+                      "translation": "最大复杂度："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "IndirectMaxComplexityText",
+                  "body": [
+                    {
+                      "source": "\n            No Limit\n        ",
+                      "translation": "无限制"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "WL Sky",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Presets for your sky",
+                      "translation": "天空预设"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n            Sky:\n        ",
+                      "translation": "天空："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "WL Water",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Presets for your water",
+                      "translation": "水面预设"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n            Water:\n        ",
+                      "translation": "水面："
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "Day Cycle",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Presets for your day cycle",
+                      "translation": "昼夜循环预设"
+                    }
+                  },
+                  "body": [
+                    {
+                      "source": "\n            Day Cycle:\n        ",
+                      "translation": "昼夜循环："
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "name": "btn_personal_lighting",
+                  "attributes": {
+                    "label": {
+                      "source": "Personal Lighting...",
+                      "translation": "个人光照..."
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "ResetToRegionDefault",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Reset the environment options to shared environment.",
+                      "translation": "将环境选项重置为共享环境。"
+                    }
+                  }
+                },
+                {
+                  "tag": "button",
+                  "name": "button_edit",
+                  "attributes": {
+                    "tool_tip": {
+                      "source": "Click here to configure your Quick Preferences controls",
+                      "translation": "点击此处配置快速首选项控件"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "edit_overlay_panel",
+      "children": [
+        {
+          "tag": "button",
+          "name": "move_up_button",
+          "attributes": {
+            "tool_tip": {
+              "source": "Move selected control one slot up",
+              "translation": "将所选控件上移一位"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "add_new_button",
+          "attributes": {
+            "tool_tip": {
+              "source": "Add a new quick preferences control",
+              "translation": "添加新的快速首选项控件"
+            }
+          }
+        },
+        {
+          "tag": "line_editor",
+          "name": "label_edit",
+          "attributes": {
+            "tool_tip": {
+              "source": "Type the label for the control here",
+              "translation": "在此输入控件的标签"
+            },
+            "label": {
+              "source": "Control label:",
+              "translation": "控件标签："
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "move_down_button",
+          "attributes": {
+            "tool_tip": {
+              "source": "Move selected control one slot down",
+              "translation": "将所选控件下移一位"
+            }
+          }
+        },
+        {
+          "tag": "combo_box",
+          "name": "control_name_combo",
+          "attributes": {
+            "tool_tip": {
+              "source": "Select control from the list of debug settings",
+              "translation": "从调试设置列表中选择控件"
+            }
+          },
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "control_name_list_header",
+              "attributes": {
+                "label": {
+                  "source": "=== Choose ===",
+                  "translation": "=== 请选择 ==="
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "control_type_label",
+          "body": [
+            {
+              "source": "\nType:\n",
+              "translation": "类型："
+            }
+          ]
+        },
+        {
+          "tag": "combo_box",
+          "name": "control_type_combo_box",
+          "attributes": {
+            "tool_tip": {
+              "source": "Select the type of user interface control you want to use for this setting",
+              "translation": "选择用于此设置的用户界面控件类型"
+            }
+          },
+          "children": [
+            {
+              "tag": "combo_box.item",
+              "name": "Checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Checkbox",
+                  "translation": "复选框"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Text",
+              "attributes": {
+                "label": {
+                  "source": "Text",
+                  "translation": "文本"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Spinner",
+              "attributes": {
+                "label": {
+                  "source": "Spinner",
+                  "translation": "调节器"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Slider",
+              "attributes": {
+                "label": {
+                  "source": "Slider",
+                  "translation": "滑块"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Radio",
+              "attributes": {
+                "label": {
+                  "source": "Radio",
+                  "translation": "单选按钮"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Color 3",
+              "attributes": {
+                "label": {
+                  "source": "Color 3",
+                  "translation": "颜色 3"
+                }
+              }
+            },
+            {
+              "tag": "combo_box.item",
+              "name": "Color 4",
+              "attributes": {
+                "label": {
+                  "source": "Color 4",
+                  "translation": "颜色 4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "control_integer_checkbox",
+          "attributes": {
+            "tool_tip": {
+              "source": "Activate this checkbox if your setting is an integer value, i.e. it has only whole numbers",
+              "translation": "如果设置值是整数，即只包含整数，请勾选此复选框"
+            },
+            "label": {
+              "source": "Integer",
+              "translation": "整数"
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "control_min_edit",
+          "attributes": {
+            "tool_tip": {
+              "source": "The lowest value you will be allowed to select",
+              "translation": "允许选择的最小值"
+            },
+            "label": {
+              "source": "Min:",
+              "translation": "最小值："
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "control_max_edit",
+          "attributes": {
+            "tool_tip": {
+              "source": "The highest value you will be allowed to select",
+              "translation": "允许选择的最大值"
+            },
+            "label": {
+              "source": "Max:",
+              "translation": "最大值："
+            }
+          }
+        },
+        {
+          "tag": "spinner",
+          "name": "control_increment_edit",
+          "attributes": {
+            "tool_tip": {
+              "source": "The increment for your value when you click the up/down arrow on a spinner or use the cursor keys on a slider",
+              "translation": "单击微调按钮的上下箭头或使用滑块的方向键时，数值的增减步长"
+            },
+            "label": {
+              "source": "Incr:",
+              "translation": "步长："
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "Restore_Btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Restore the default settings",
+              "translation": "恢复默认设置"
+            },
+            "label": {
+              "source": "Reset",
+              "translation": "重置"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "button_close",
+          "attributes": {
+            "tool_tip": {
+              "source": "Close the edit overlay panel",
+              "translation": "关闭编辑面板"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

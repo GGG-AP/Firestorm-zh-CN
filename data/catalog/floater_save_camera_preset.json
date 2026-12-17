@@ -1,0 +1,78 @@
+{
+  "tag": "floater",
+  "name": "save_camera_preset",
+  "attributes": {
+    "title": {
+      "source": "Save Camera Preset",
+      "translation": "保存相机预设"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "btn_label_save",
+      "body": [
+        {
+          "source": "Save",
+          "translation": "保存"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "btn_label_replace",
+      "body": [
+        {
+          "source": "Replace",
+          "translation": "替换"
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "radio_save_preset",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "new_preset",
+          "attributes": {
+            "label": {
+              "source": "Save as a new preset",
+              "translation": "另存为新预设"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "replace_preset",
+          "attributes": {
+            "label": {
+              "source": "Replace a preset",
+              "translation": "替换预设"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "save",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

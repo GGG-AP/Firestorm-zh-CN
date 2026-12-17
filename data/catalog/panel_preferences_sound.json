@@ -1,0 +1,1806 @@
+{
+  "tag": "panel",
+  "name": "Preference Media panel",
+  "attributes": {
+    "label": {
+      "source": "Sounds",
+      "translation": "声音"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "middle_mouse",
+      "body": [
+        {
+          "source": "\n     Middle Mouse\n    ",
+          "translation": "鼠标中键"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "button4_mouse",
+      "body": [
+        {
+          "source": "\n     Mouse Button 4\n    ",
+          "translation": "鼠标按键 4"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "button5_mouse",
+      "body": [
+        {
+          "source": "\n     Mouse Button 5\n    ",
+          "translation": "鼠标按键 5"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ui_sound_copy_uuid",
+      "body": [
+        {
+          "source": "\n     Copy sound UUID\n    ",
+          "translation": "复制音效 UUID"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ui_sound_select_prompt",
+      "body": [
+        {
+          "source": "\n     Select a UI sound\n    ",
+          "translation": "选择界面音效"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ui_sound_play_this",
+      "body": [
+        {
+          "source": "\n     Play this sound\n    ",
+          "translation": "播放此音效"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ui_sound_playmode_new_session",
+      "body": [
+        {
+          "source": "\n     Play only on new session\n    ",
+          "translation": "仅在新会话时播放"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ui_sound_playmode_every_message",
+      "body": [
+        {
+          "source": "\n     Play on every message\n    ",
+          "translation": "每条消息都播放"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ui_sound_playmode_not_focus",
+      "body": [
+        {
+          "source": "\n     Play only if not in focus\n    ",
+          "translation": "仅在非聚焦时播放"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "ui_sound_playmode_mute",
+      "body": [
+        {
+          "source": "\n     Mute this sound\n    ",
+          "translation": "静音此音效"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSChatMention",
+      "body": [
+        {
+          "source": "\n     Chat mentions:\n    ",
+          "translation": "聊天提及："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSBadKeystroke",
+      "body": [
+        {
+          "source": "\n     Invalid keystroke:\n    ",
+          "translation": "无效按键："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSClick",
+      "body": [
+        {
+          "source": "\n     Mouse button click:\n    ",
+          "translation": "鼠标按下："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSClickRelease",
+      "body": [
+        {
+          "source": "\n     Mouse button release:\n    ",
+          "translation": "鼠标释放："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSFootsteps",
+      "body": [
+        {
+          "source": "\n     Default footsteps:\n    ",
+          "translation": "默认脚步声："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSFriendOffline",
+      "body": [
+        {
+          "source": "\n     Friend goes offline:\n    ",
+          "translation": "好友离线："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSFriendOnline",
+      "body": [
+        {
+          "source": "\n     Friend comes online:\n    ",
+          "translation": "好友上线："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSFriendshipOffer",
+      "body": [
+        {
+          "source": "\n     Friendship offer:\n    ",
+          "translation": "好友请求："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSGroupInvitation",
+      "body": [
+        {
+          "source": "\n     Group invitation:\n    ",
+          "translation": "群组邀请："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSGroupNotice",
+      "body": [
+        {
+          "source": "\n     Group notice:\n    ",
+          "translation": "群组通知："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSHealthReductionF",
+      "body": [
+        {
+          "source": "\n     Female avatar hurt:\n    ",
+          "translation": "女性角色受伤："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSHealthReductionM",
+      "body": [
+        {
+          "source": "\n     Male avatar hurt:\n    ",
+          "translation": "男性角色受伤："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSIncomingVoiceCall",
+      "body": [
+        {
+          "source": "\n     Voice call:\n    ",
+          "translation": "语音通话："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSInvalidOp",
+      "body": [
+        {
+          "source": "\n     Invalid operation:\n    ",
+          "translation": "无效操作："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSInventoryOffer",
+      "body": [
+        {
+          "source": "\n     Inventory offer:\n    ",
+          "translation": "物品栏提供："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSMicToggle",
+      "body": [
+        {
+          "source": "\n     Microphone toggle:\n    ",
+          "translation": "麦克风切换："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSMoneyChangeDown",
+      "body": [
+        {
+          "source": "\n     Money balance decrease:\n    ",
+          "translation": "货币余额减少："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSMoneyChangeUp",
+      "body": [
+        {
+          "source": "\n     Money balance increase:\n    ",
+          "translation": "货币余额增加："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSMovelockToggle",
+      "body": [
+        {
+          "source": "\n     Toggling movelock:\n    ",
+          "translation": "切换移动锁定："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSNearbyChat",
+      "body": [
+        {
+          "source": "\n     New Nearby Chat Message:\n    ",
+          "translation": "收到新的附近聊天消息："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSNewIncomingConfIMSession",
+      "body": [
+        {
+          "source": "\n     Ad-hoc Instant Message:\n    ",
+          "translation": "临时即时消息："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSNewIncomingGroupIMSession",
+      "body": [
+        {
+          "source": "\n     Group Instant Message:\n    ",
+          "translation": "群组即时消息："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSNewIncomingIMSession",
+      "body": [
+        {
+          "source": "\n     Incoming Instant Message:\n    ",
+          "translation": "收到即时消息："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSObjectCreate",
+      "body": [
+        {
+          "source": "\n     Object creation:\n    ",
+          "translation": "创建物体："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSObjectDelete",
+      "body": [
+        {
+          "source": "\n     Object deletion:\n    ",
+          "translation": "删除物体："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSObjectRezIn",
+      "body": [
+        {
+          "source": "\n     Object rezzing:\n    ",
+          "translation": "放置物体："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSObjectRezOut",
+      "body": [
+        {
+          "source": "\n     Object derezzing:\n    ",
+          "translation": "拾取物体："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuAppear",
+      "body": [
+        {
+          "source": "\n     Pie Menu appear:\n    ",
+          "translation": "环形菜单出现："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuHide",
+      "body": [
+        {
+          "source": "\n     Pie Menu disappear:\n    ",
+          "translation": "环形菜单消失："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuSliceHighlight0",
+      "body": [
+        {
+          "source": "\n     Pie Menu option 1:\n    ",
+          "translation": "环形菜单选项 1："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuSliceHighlight1",
+      "body": [
+        {
+          "source": "\n     Pie Menu option 2:\n    ",
+          "translation": "环形菜单选项 2："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuSliceHighlight2",
+      "body": [
+        {
+          "source": "\n     Pie Menu option 3:\n    ",
+          "translation": "环形菜单选项 3："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuSliceHighlight3",
+      "body": [
+        {
+          "source": "\n     Pie Menu option 4:\n    ",
+          "translation": "环形菜单选项 4："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuSliceHighlight4",
+      "body": [
+        {
+          "source": "\n     Pie Menu option 5:\n    ",
+          "translation": "环形菜单选项 5："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuSliceHighlight5",
+      "body": [
+        {
+          "source": "\n     Pie Menu option 6:\n    ",
+          "translation": "环形菜单选项 6："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuSliceHighlight6",
+      "body": [
+        {
+          "source": "\n     Pie Menu option 7:\n    ",
+          "translation": "环形菜单选项 7："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSPieMenuSliceHighlight7",
+      "body": [
+        {
+          "source": "\n     Pie Menu option 8:\n    ",
+          "translation": "环形菜单选项 8："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSQuestionExperience",
+      "body": [
+        {
+          "source": "\n     New Experience:\n    ",
+          "translation": "新体验："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSRestart",
+      "body": [
+        {
+          "source": "\n     Region restart:\n    ",
+          "translation": "区域重启："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSRestartOpenSim",
+      "body": [
+        {
+          "source": "\n     Region restart (OpenSim):\n    ",
+          "translation": "区域重启（OpenSim）："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSScriptFloaterClose",
+      "body": [
+        {
+          "source": "\n     Script dialog closes:\n    ",
+          "translation": "脚本对话框关闭："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSScriptFloaterOpen",
+      "body": [
+        {
+          "source": "\n     Script dialog opens:\n    ",
+          "translation": "脚本对话框打开："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSSnapshot",
+      "body": [
+        {
+          "source": "\n     Taking snapshot:\n    ",
+          "translation": "拍摄快照："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSAlert",
+      "body": [
+        {
+          "source": "\n     Default alert:\n    ",
+          "translation": "默认警报："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSStartIM",
+      "body": [
+        {
+          "source": "\n     Starting IM session:\n    ",
+          "translation": "开始即时消息会话："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSTeleportOffer",
+      "body": [
+        {
+          "source": "\n     Teleport offer:\n    ",
+          "translation": "传送邀请："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSTeleportOut",
+      "body": [
+        {
+          "source": "\n     Teleportation:\n    ",
+          "translation": "传送："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSTrackerBeacon",
+      "body": [
+        {
+          "source": "\n     Tracker beacon:\n    ",
+          "translation": "追踪标记："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSTyping",
+      "body": [
+        {
+          "source": "\n     Typing a message:\n    ",
+          "translation": "输入消息："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSWindowClose",
+      "body": [
+        {
+          "source": "\n     Closing a window:\n    ",
+          "translation": "关闭窗口："
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "textFSWindowOpen",
+      "body": [
+        {
+          "source": "\n     Opening a window:\n    ",
+          "translation": "打开窗口："
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "tabs",
+      "attributes": {
+        "label": {
+          "source": "Firestorm Prefs",
+          "translation": "Firestorm 首选项"
+        }
+      },
+      "children": [
+        {
+          "tag": "panel",
+          "name": "Media Sounds Panel",
+          "attributes": {
+            "label": {
+              "source": "Sounds",
+              "translation": "声音"
+            }
+          },
+          "children": [
+            {
+              "tag": "slider",
+              "name": "System Volume",
+              "attributes": {
+                "label": {
+                  "source": "Master volume",
+                  "translation": "主音量"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "mute_when_minimized",
+              "attributes": {
+                "label": {
+                  "source": "Mute when minimized",
+                  "translation": "最小化时静音"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "UI Volume",
+              "attributes": {
+                "label": {
+                  "source": "Interface",
+                  "translation": "界面"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "Wind Volume",
+              "attributes": {
+                "label": {
+                  "source": "Ambient",
+                  "translation": "环境音"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "collisions_audio_play_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Check this to hear default sounds from collisions",
+                  "translation": "勾选后播放碰撞产生的默认声音"
+                },
+                "label": {
+                  "source": "Play sounds from collisions",
+                  "translation": "播放碰撞声音"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "SFX Volume",
+              "attributes": {
+                "label": {
+                  "source": "Sound Effects",
+                  "translation": "音效"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "gesture_audio_play_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Check this to hear sounds from gestures",
+                  "translation": "勾选后播放动作产生的默认声音"
+                },
+                "label": {
+                  "source": "Play sounds from gestures",
+                  "translation": "播放动作声音"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "Music Volume",
+              "attributes": {
+                "label": {
+                  "source": "Streaming music",
+                  "translation": "流媒体音乐"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "enable_music",
+              "attributes": {
+                "label": {
+                  "source": "Enabled",
+                  "translation": "启用"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "Media Volume",
+              "attributes": {
+                "label": {
+                  "source": "Media",
+                  "translation": "媒体"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "enable_media",
+              "attributes": {
+                "label": {
+                  "source": "Enabled",
+                  "translation": "启用"
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "Voice Volume",
+              "attributes": {
+                "label": {
+                  "source": "Voice Chat",
+                  "translation": "语音聊天"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "enable_voice_check_volume",
+              "attributes": {
+                "label": {
+                  "source": "Enabled",
+                  "translation": "启用"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Listen media from",
+              "body": [
+                {
+                  "source": "\n          Hear media and sounds from:\n        ",
+                  "translation": "收听以下媒体和声音来源："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "media_ear_location",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Camera position",
+                      "translation": "相机位置"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Avatar position",
+                      "translation": "虚拟形象位置"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "auto_unmute_label",
+              "body": [
+                {
+                  "source": "\n            Automatically unmute after teleport:\n        ",
+                  "translation": "传送后自动取消静音："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAutoUnmuteAmbient",
+              "attributes": {
+                "label": {
+                  "source": "Ambient",
+                  "translation": "环境音"
+                },
+                "tool_tip": {
+                  "source": "Automatically unmute Ambient after teleporting, if muted (default: off)",
+                  "translation": "传送后若环境音已静音，则自动取消静音（默认：关闭）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSAutoUnmuteSounds",
+              "attributes": {
+                "label": {
+                  "source": "Sound Effects",
+                  "translation": "音效"
+                },
+                "tool_tip": {
+                  "source": "Automatically unmute Sound Effects after teleporting, if muted (default: off)",
+                  "translation": "传送后自动取消音效静音（默认：关闭）"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "friends_logon_sounds_label",
+              "body": [
+                {
+                  "source": "\n            Play a sound when my friends:\n        ",
+                  "translation": "当我的好友："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "friends_notify_online_sound",
+              "attributes": {
+                "label": {
+                  "source": "Log in",
+                  "translation": "登录时"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "friends_notify_offline_sound",
+              "attributes": {
+                "label": {
+                  "source": "Log out",
+                  "translation": "注销时"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "money_change_threshold_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Plays a sound when money is spent or received higher then the amount set here.",
+                  "translation": "当支出或收到的 L$ 超过此处设定的金额时播放声音。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n            L$ change threshold:\n        ",
+                  "translation": "L$ 变动阈值："
+                }
+              ]
+            },
+            {
+              "tag": "panel",
+              "name": "output_device_settings_panel",
+              "children": [
+                {
+                  "tag": "panel.string",
+                  "name": "output_default_text",
+                  "body": [
+                    {
+                      "source": "\n             Default\n            ",
+                      "translation": "默认"
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel.string",
+                  "name": "output_no_device",
+                  "body": [
+                    {
+                      "source": "\n             No device available\n            ",
+                      "translation": "无可用设备"
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel.string",
+                  "name": "output_name_no_device",
+                  "body": [
+                    {
+                      "source": "\n             Unnamed device\n            ",
+                      "translation": "未命名设备"
+                    }
+                  ]
+                },
+                {
+                  "tag": "panel.string",
+                  "name": "output_device_unavailable",
+                  "body": [
+                    {
+                      "source": "\n             Unavailable device\n            ",
+                      "translation": "设备不可用"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "name": "output_label",
+                  "body": [
+                    {
+                      "source": "\n                Output device:\n            ",
+                      "translation": "输出设备："
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Media Media Panel",
+          "attributes": {
+            "label": {
+              "source": "Media",
+              "translation": "媒体"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "media_autoplay_label",
+              "body": [
+                {
+                  "source": "\n        Media auto-play\n      ",
+                  "translation": "媒体自动播放"
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "media_auto_play_combo",
+              "children": [
+                {
+                  "tag": "item",
+                  "name": "autoplay_disabled",
+                  "attributes": {
+                    "label": {
+                      "source": "Disabled",
+                      "translation": "禁用"
+                    }
+                  }
+                },
+                {
+                  "tag": "item",
+                  "name": "autoplay_enabled",
+                  "attributes": {
+                    "label": {
+                      "source": "Enabled",
+                      "translation": "启用"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "media_allowscript_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "This settings allows / disallows scripted prims from controlling your media connections",
+                  "translation": "此设置允许或禁止脚本化图元控制您的媒体连接"
+                },
+                "label": {
+                  "source": "Allow inworld scripts to play media",
+                  "translation": "允许世界内脚本播放媒体"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_show_on_others_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Uncheck this to hide media attached to other avatars nearby",
+                  "translation": "取消勾选可隐藏附近其他角色所附着的媒体"
+                },
+                "label": {
+                  "source": "Play media attached to other avatars",
+                  "translation": "播放其他角色附着的媒体"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_huds_autoplay",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Uncheck this to make HUDs follow the standard media auto-play setting",
+                  "translation": "取消勾选后，HUD 将遵循标准的媒体自动播放设置"
+                },
+                "label": {
+                  "source": "Auto-play media attached to your HUD",
+                  "translation": "自动播放附着在 HUD 上的媒体"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_filter",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Check this to enable the filter that allows you to choose whether to play media from a specific host",
+                  "translation": "勾选后可启用过滤器，由您选择是否播放来自特定主机的媒体"
+                },
+                "label": {
+                  "source": "Enable media filter (increased security)",
+                  "translation": "启用媒体过滤器（提高安全性）"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "edit_media_lists_button",
+              "attributes": {
+                "label": {
+                  "source": "Manage Media Sites",
+                  "translation": "管理媒体站点"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "media_firstinteract_label",
+              "attributes": {
+                "tool_tip": {
+                  "source": "This setting controls which media (once loaded) does not require a first click to focus before interaction can begin. This allows clicks to be passed directly to media bypassing the focus click requirement.",
+                  "translation": "此设置控制哪些媒体在加载后无需先单击获取焦点即可交互。这样单击可直接传递给媒体，跳过获取焦点的单击要求。"
+                }
+              },
+              "body": [
+                {
+                  "source": "\n            Media first-interact:\n        ",
+                  "translation": "媒体首次交互："
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "media_first_click_all",
+              "attributes": {
+                "label": {
+                  "source": "All MOAP",
+                  "translation": "所有 MOAP"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_first_click_any",
+              "attributes": {
+                "label": {
+                  "source": "Anyone's objects",
+                  "translation": "任何人的对象"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_first_click_hud",
+              "attributes": {
+                "label": {
+                  "source": "Worn HUDs only",
+                  "translation": "仅已穿戴的 HUD"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_first_click_own",
+              "attributes": {
+                "label": {
+                  "source": "Owned objects",
+                  "translation": "自己的对象"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_first_click_group",
+              "attributes": {
+                "label": {
+                  "source": "Group objects",
+                  "translation": "群组物件"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_first_click_friend",
+              "attributes": {
+                "label": {
+                  "source": "Friend objects",
+                  "translation": "好友物件"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "media_first_click_land",
+              "attributes": {
+                "label": {
+                  "source": "Landowner objects",
+                  "translation": "地主物件"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "Media Rolloff",
+              "body": [
+                {
+                  "source": "\n            Media source volume rolloff distance:\n        ",
+                  "translation": "媒体源音量衰减距离："
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "MediaRollOffMin",
+              "attributes": {
+                "label": {
+                  "source": "Starts getting quieter at:",
+                  "translation": "开始衰减距离："
+                },
+                "tool_tip": {
+                  "source": "Minimum distance from the source for rolloff to begin taking effect.",
+                  "translation": "声音开始衰减时距媒体源的最小距离。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "MinMeters",
+              "body": [
+                {
+                  "source": "\n            meters\n        ",
+                  "translation": "米"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "MediaRollOffMax",
+              "attributes": {
+                "label": {
+                  "source": "Completely disappears at:",
+                  "translation": "完全静音距离："
+                },
+                "tool_tip": {
+                  "source": "Maximum distance from the source for rolloff to completely mute the sound.",
+                  "translation": "声音完全静音时距媒体源的最大距离。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "MaxMeters",
+              "body": [
+                {
+                  "source": "\n            meters\n        ",
+                  "translation": "米"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Media Music Panel",
+          "attributes": {
+            "label": {
+              "source": "Music",
+              "translation": "音乐"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "audio_auto_play_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Check this to automatically start audio streams.",
+                  "translation": "勾选后将自动播放音频流。"
+                },
+                "label": {
+                  "source": "Allow audio streams to auto-play",
+                  "translation": "允许音频流自动播放"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSFadeAudioStream",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Check this if fading should be used when the parcel audio stream changes",
+                  "translation": "勾选后，在地块音频流切换时启用淡入淡出效果"
+                },
+                "label": {
+                  "source": "Enable Parcel Audio Fading:",
+                  "translation": "启用音频淡入淡出："
+                }
+              }
+            },
+            {
+              "tag": "slider",
+              "name": "FSAudioMusicFadeIn",
+              "attributes": {
+                "label": {
+                  "source": "Fade in:",
+                  "translation": "淡入："
+                },
+                "tool_tip": {
+                  "source": "Audio fade in time for parcel audio.",
+                  "translation": "地块音频的淡入时间。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSAudioMusicFadeInSeconds",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "slider",
+              "name": "FSAudioMusicFadeOut",
+              "attributes": {
+                "label": {
+                  "source": "Fade out:",
+                  "translation": "淡出："
+                },
+                "tool_tip": {
+                  "source": "Audio fade out time for parcel audio.",
+                  "translation": "地块音频的淡出时间。"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "FSAudioMusicFadeOutSeconds",
+              "body": [
+                {
+                  "source": "\n            seconds\n        ",
+                  "translation": "秒"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "show_stream_metadata_text",
+              "body": [
+                {
+                  "source": "\n            Show stream title notifications:\n        ",
+                  "translation": "显示流标题通知："
+                }
+              ]
+            },
+            {
+              "tag": "radio_group",
+              "name": "show_stream_metadata",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "radio_off",
+                  "attributes": {
+                    "label": {
+                      "source": "Off",
+                      "translation": "关闭"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio_toasts",
+                  "attributes": {
+                    "label": {
+                      "source": "Toasts",
+                      "translation": "弹出提示"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "radio_chat",
+                  "attributes": {
+                    "label": {
+                      "source": "Nearby Chat",
+                      "translation": "附近聊天"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "StreamMetadataAnnounceToChat",
+              "attributes": {
+                "label": {
+                  "source": "Send stream title to channel:",
+                  "translation": "将流标题发送至频道："
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "Media Voice tab",
+          "attributes": {
+            "label": {
+              "source": "Voice",
+              "translation": "语音"
+            }
+          },
+          "children": [
+            {
+              "tag": "check_box",
+              "name": "enable_voice_check",
+              "attributes": {
+                "label": {
+                  "source": "Enable Voice",
+                  "translation": "启用语音"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "reset_voice_button",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Reset Voice",
+                  "translation": "重置语音"
+                }
+              }
+            },
+            {
+              "tag": "radio_group",
+              "name": "ear_location",
+              "children": [
+                {
+                  "tag": "radio_item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Hear Voice from Camera position",
+                      "translation": "从相机位置收听语音"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Hear Voice from Avatar position",
+                      "translation": "从角色位置听取语音"
+                    }
+                  }
+                },
+                {
+                  "tag": "radio_item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Hear Nearby Voices at full volume (Open Sim Only)",
+                      "translation": "以全音量收听附近语音（仅限 Open Sim）"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "enable_lip_sync",
+              "attributes": {
+                "label": {
+                  "source": "Move avatar lips when speaking",
+                  "translation": "说话时播放角色嘴部动画"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowVoiceVisualizer",
+              "attributes": {
+                "label": {
+                  "source": "Show voice visualizers over avatars",
+                  "translation": "在角色上方显示语音指示器"
+                },
+                "tool_tip": {
+                  "source": "Shows Voice Indicator (white dot) over avatars",
+                  "translation": "在角色上方显示语音指示器（白点）"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowMyOwnVoiceVisualizer",
+              "attributes": {
+                "label": {
+                  "source": "Show voice visualizer over my own avatar",
+                  "translation": "在我自己的角色上方显示语音指示器"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowVoiceVisualizerWithDot",
+              "attributes": {
+                "label": {
+                  "source": "Show the dot as part of the voice visualizer",
+                  "translation": "语音指示器中显示白点"
+                },
+                "tool_tip": {
+                  "source": "If enabled, the dot is shown as part of the voice visualizer. If disabled, it only shows voice waves.",
+                  "translation": "启用后，语音指示器中会显示白点；禁用后，仅显示语音波形。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "Show_Voice_Visualizers_In_Calls",
+              "attributes": {
+                "label": {
+                  "source": "Show voice visualizers in calls",
+                  "translation": "在通话中显示语音指示器"
+                },
+                "tool_tip": {
+                  "source": "Shows Voice Indicator and move lips in world while being in private and group calls",
+                  "translation": "在私人通话和群组通话中，在场景中显示语音指示器并播放嘴部动画"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "FSShowConversationVoiceStateIndicator",
+              "attributes": {
+                "label": {
+                  "source": "Show voice channel state in conversation tabs",
+                  "translation": "在会话标签页中显示语音频道状态"
+                },
+                "tool_tip": {
+                  "source": "Shows the current voice channel state in the tabs in the conversations window",
+                  "translation": "在会话窗口的标签页中显示当前语音频道状态"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "VoiceCallsRejectGroup",
+              "attributes": {
+                "label": {
+                  "source": "Automatically reject all incoming group voice calls",
+                  "translation": "自动拒绝所有收到的群组语音通话"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "VoiceCallsRejectAdHoc",
+              "attributes": {
+                "label": {
+                  "source": "Automatically reject all incoming conference (ad-hoc) voice calls",
+                  "translation": "自动拒绝所有收到的会议（临时）语音通话"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "VoiceCallsRejectP2P",
+              "attributes": {
+                "label": {
+                  "source": "Automatically reject all incoming P2P (avatar with avatar) voice calls",
+                  "translation": "自动拒绝所有收到的点对点（角色对角色）语音通话"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "push_to_talk_toggle_check",
+              "attributes": {
+                "label": {
+                  "source": "Toggle speak on/off with toolbar button",
+                  "translation": "使用工具栏按钮切换说话开/关"
+                },
+                "tool_tip": {
+                  "source": "When in toggle mode, press and release the trigger key ONCE to switch your microphone on or off. When not in toggle mode, the microphone broadcasts your voice only while the trigger is being held down.",
+                  "translation": "切换模式下，按一次触发键并松开即可打开或关闭麦克风。非切换模式下，仅在按住触发键时广播语音。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "voice_automatic_gain_control",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Check to enable automatic gain control",
+                  "translation": "勾选以启用自动增益控制"
+                },
+                "label": {
+                  "source": "Automatic Gain Control",
+                  "translation": "自动增益控制"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "enable_echo_cancellation",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Check to enable voice echo cancellation",
+                  "translation": "勾选以启用语音回声消除"
+                },
+                "label": {
+                  "source": "Echo Cancellation",
+                  "translation": "回声消除"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "noise_suppression_label",
+              "body": [
+                {
+                  "source": "\n          Noise Suppression:\n        ",
+                  "translation": "噪声抑制："
+                }
+              ]
+            },
+            {
+              "tag": "combo_box",
+              "name": "noise_suppression_combo",
+              "children": [
+                {
+                  "tag": "item",
+                  "name": "noise_suppression_none",
+                  "attributes": {
+                    "label": {
+                      "source": "Off",
+                      "translation": "关"
+                    }
+                  }
+                },
+                {
+                  "tag": "item",
+                  "name": "noise_suppression_low",
+                  "attributes": {
+                    "label": {
+                      "source": "Low",
+                      "translation": "低"
+                    }
+                  }
+                },
+                {
+                  "tag": "item",
+                  "name": "noise_suppression_moderate",
+                  "attributes": {
+                    "label": {
+                      "source": "Moderate",
+                      "translation": "中"
+                    }
+                  }
+                },
+                {
+                  "tag": "item",
+                  "name": "noise_suppression_high",
+                  "attributes": {
+                    "label": {
+                      "source": "High",
+                      "translation": "高"
+                    }
+                  }
+                },
+                {
+                  "tag": "item",
+                  "name": "noise_suppression_max",
+                  "attributes": {
+                    "label": {
+                      "source": "Max",
+                      "translation": "最大"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "device_settings_btn",
+              "attributes": {
+                "label": {
+                  "source": "Audio Device Settings",
+                  "translation": "音频设备设置"
+                }
+              }
+            },
+            {
+              "tag": "panel",
+              "name": "device_settings_panel",
+              "attributes": {
+                "label": {
+                  "source": "Device Settings",
+                  "translation": "设备设置"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "UI Sounds tab",
+          "attributes": {
+            "label": {
+              "source": "UI Sounds",
+              "translation": "界面音效"
+            }
+          },
+          "children": [
+            {
+              "tag": "text",
+              "name": "textFSExplanation_tab1",
+              "body": [
+                {
+                  "source": "\n            Here you can change (by providing sound UUIDs), enable or disable default interface sounds.\nHover your mouse cursor over UUID field to show its default value.\n        ",
+                  "translation": "可在此处更改（通过提供声音 UUID）、启用或禁用默认界面声音。\n将鼠标光标悬停在 UUID 字段上可显示其默认值。"
+                }
+              ]
+            },
+            {
+              "tag": "filter_editor",
+              "name": "ui_sound_filter",
+              "attributes": {
+                "label": {
+                  "source": "Filter UI sounds",
+                  "translation": "筛选界面声音"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list",
+              "name": "ui_sounds_list",
+              "children": [
+                {
+                  "tag": "column",
+                  "name": "ui_sound_label",
+                  "attributes": {
+                    "label": {
+                      "source": "Sound",
+                      "translation": "声音"
+                    }
+                  }
+                },
+                {
+                  "tag": "column",
+                  "name": "ui_sound_status",
+                  "attributes": {
+                    "label": {
+                      "source": "Status",
+                      "translation": "状态"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "ui_sound_preview",
+              "attributes": {
+                "label": {
+                  "source": "P",
+                  "translation": "P"
+                },
+                "tool_tip": {
+                  "source": "Preview this sound.",
+                  "translation": "试听此声音。"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ui_sound_default",
+              "attributes": {
+                "label": {
+                  "source": "D",
+                  "translation": "D"
+                },
+                "tool_tip": {
+                  "source": "Reset to the default UUID.",
+                  "translation": "重置为默认 UUID。"
+                }
+              }
+            },
+            {
+              "tag": "check_box",
+              "name": "ui_sound_play_checkbox",
+              "attributes": {
+                "label": {
+                  "source": "Play this sound",
+                  "translation": "播放此声音"
+                }
+              }
+            },
+            {
+              "tag": "combo_box",
+              "name": "ui_sound_play_combo",
+              "children": [
+                {
+                  "tag": "combo_box.item",
+                  "name": "1",
+                  "attributes": {
+                    "label": {
+                      "source": "Play only on new session",
+                      "translation": "仅在开启新会话时播放"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "2",
+                  "attributes": {
+                    "label": {
+                      "source": "Play on every message",
+                      "translation": "每条消息都播放"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "3",
+                  "attributes": {
+                    "label": {
+                      "source": "Play only if not in focus",
+                      "translation": "仅在窗口未处于焦点时播放"
+                    }
+                  }
+                },
+                {
+                  "tag": "combo_box.item",
+                  "name": "0",
+                  "attributes": {
+                    "label": {
+                      "source": "Mute this sound",
+                      "translation": "静音此声音"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

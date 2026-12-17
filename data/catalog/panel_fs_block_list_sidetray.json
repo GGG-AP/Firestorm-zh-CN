@@ -1,0 +1,98 @@
+{
+  "tag": "panel",
+  "name": "block_list_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "blocked_buttons_panel",
+      "children": [
+        {
+          "tag": "filter_editor",
+          "name": "blocked_filter_input",
+          "attributes": {
+            "label": {
+              "source": "Filter",
+              "translation": "筛选"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "blocked_gear_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Actions on selected person or object",
+              "translation": "对所选人物或对象执行操作"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "view_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Sort options",
+              "translation": "排序方式"
+            }
+          }
+        },
+        {
+          "tag": "menu_button",
+          "name": "plus_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Pick a Resident or an object to block",
+              "translation": "选择要屏蔽的居民或对象"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "unblock_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Remove Resident or object from blocked list",
+              "translation": "从屏蔽列表中移除居民或对象"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "block_limit",
+      "body": [
+        {
+          "source": "\n          Blocked entries: [COUNT] ([LIMIT] max.)\n      ",
+          "translation": "已屏蔽条目：[COUNT]（最多 [LIMIT]）"
+        }
+      ]
+    },
+    {
+      "tag": "fs_scroll_list",
+      "name": "block_list",
+      "children": [
+        {
+          "tag": "fs_scroll_list.columns",
+          "name": "item_name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "fs_scroll_list.columns",
+          "name": "item_type",
+          "attributes": {
+            "label": {
+              "source": "Type",
+              "translation": "类型"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

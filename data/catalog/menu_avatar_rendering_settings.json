@@ -1,0 +1,36 @@
+{
+  "tag": "context_menu",
+  "name": "Settings",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "always_render",
+      "attributes": {
+        "label": {
+          "source": "Always full detail",
+          "translation": "始终显示完整细节"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "never_render",
+      "attributes": {
+        "label": {
+          "source": "Never full detail",
+          "translation": "从不显示完整细节"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "default",
+      "attributes": {
+        "label": {
+          "source": "Remove from exceptions",
+          "translation": "从例外中移除"
+        }
+      }
+    }
+  ]
+}

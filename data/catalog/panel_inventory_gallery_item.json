@@ -1,0 +1,22 @@
+{
+  "tag": "panel",
+  "name": "gallery_item_panel",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "text_bg_panel",
+      "children": [
+        {
+          "tag": "text",
+          "name": "item_name",
+          "body": [
+            {
+              "source": "\n      Item name, folder name.\n    ",
+              "translation": "物品名称、文件夹名称。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

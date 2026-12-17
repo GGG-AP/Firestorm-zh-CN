@@ -1,0 +1,62 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Settings",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "load_selective",
+      "attributes": {
+        "label": {
+          "source": "Load Selective",
+          "translation": "选择性加载"
+        },
+        "tool_tip": {
+          "source": "Loads only the joints that are off, and turns them on",
+          "translation": "仅加载已关闭的关节，并将其启用"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rotations_positions",
+      "attributes": {
+        "label": {
+          "source": "Load Selective - Rotations Only",
+          "translation": "选择性加载 - 仅旋转"
+        },
+        "tool_tip": {
+          "source": "Loads only rotations, only to the joints that are off, and turns them on",
+          "translation": "仅向已关闭的关节加载旋转数据，并将其启用"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "rotations",
+      "attributes": {
+        "label": {
+          "source": "Load - Rotations Only",
+          "translation": "加载 - 仅旋转"
+        },
+        "tool_tip": {
+          "source": "Loads just the rotations. Good for poses made for other avatars/shapes",
+          "translation": "仅加载旋转数据，适合用于为其他角色或体型制作的姿势"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "load_all",
+      "attributes": {
+        "label": {
+          "source": "Load",
+          "translation": "加载"
+        },
+        "tool_tip": {
+          "source": "Loads rotations, positions and scales",
+          "translation": "加载旋转、位置和缩放"
+        }
+      }
+    }
+  ]
+}

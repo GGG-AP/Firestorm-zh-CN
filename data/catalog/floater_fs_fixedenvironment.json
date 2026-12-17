@@ -1,0 +1,124 @@
+{
+  "tag": "floater",
+  "name": "Fixed Environment",
+  "attributes": {
+    "title": {
+      "source": "Fixed Environment",
+      "translation": "固定环境"
+    }
+  },
+  "children": [
+    {
+      "tag": "string",
+      "name": "edit_sky",
+      "body": [
+        {
+          "source": "Edit Sky:",
+          "translation": "编辑天空："
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "edit_water",
+      "body": [
+        {
+          "source": "Edit Water:",
+          "translation": "编辑水面："
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "floater_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "info_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "info_panel_label",
+              "body": [
+                {
+                  "source": "\n                Name:\n            ",
+                  "translation": "名称："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "button_panel",
+          "children": [
+            {
+              "tag": "layout_stack",
+              "name": "button_bar_ls",
+              "children": [
+                {
+                  "tag": "layout_panel",
+                  "name": "load_btn_lp",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "name": "btn_load",
+                      "attributes": {
+                        "label": {
+                          "source": "Load",
+                          "translation": "加载"
+                        },
+                        "tool_tip": {
+                          "source": "Load a settings from inventory",
+                          "translation": "从物品栏加载设置"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "btn_import",
+                      "attributes": {
+                        "label": {
+                          "source": "Import",
+                          "translation": "导入"
+                        },
+                        "tool_tip": {
+                          "source": "Import legacy settings from disk.",
+                          "translation": "从硬盘导入旧版设置。"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "btn_commit",
+                      "attributes": {
+                        "label": {
+                          "source": "Save",
+                          "translation": "保存"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "name": "btn_cancel",
+                      "attributes": {
+                        "label": {
+                          "source": "Cancel",
+                          "translation": "取消"
+                        },
+                        "tool_tip": {
+                          "source": "Revert to last saved version",
+                          "translation": "恢复到上次保存的版本"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

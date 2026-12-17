@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "Avatar",
+  "attributes": {
+    "title": {
+      "source": "Choose an Avatar",
+      "translation": "选择角色"
+    }
+  }
+}

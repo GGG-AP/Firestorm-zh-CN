@@ -1,0 +1,36 @@
+{
+  "tag": "toggleable_menu",
+  "name": "menu_settings_add",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "New Sky",
+      "attributes": {
+        "label": {
+          "source": "New Sky",
+          "translation": "新建天空"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Water",
+      "attributes": {
+        "label": {
+          "source": "New Water",
+          "translation": "新建水体"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "New Day Cycle",
+      "attributes": {
+        "label": {
+          "source": "New Day Cycle",
+          "translation": "新建昼夜循环"
+        }
+      }
+    }
+  ]
+}

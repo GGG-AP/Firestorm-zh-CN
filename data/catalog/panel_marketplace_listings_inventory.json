@@ -1,0 +1,14 @@
+{
+  "tag": "inventory_panel",
+  "name": "All Items",
+  "attributes": {
+    "label": {
+      "source": "All",
+      "translation": "全部"
+    },
+    "tool_tip": {
+      "source": "Drag and drop items here to list them",
+      "translation": "将物品拖放到此处即可刊登"
+    }
+  }
+}

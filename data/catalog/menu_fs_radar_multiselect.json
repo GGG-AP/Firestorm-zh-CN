@@ -1,0 +1,280 @@
+{
+  "tag": "context_menu",
+  "name": "Multi-Selected People Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "Add Friends",
+      "attributes": {
+        "label": {
+          "source": "Add Friends",
+          "translation": "加为好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set",
+          "translation": "添加到联系人分组"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Remove Friend",
+      "attributes": {
+        "label": {
+          "source": "Remove Friends",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "IM",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "私聊"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Call",
+      "attributes": {
+        "label": {
+          "source": "Call",
+          "translation": "呼叫"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "MarkAvatar",
+      "attributes": {
+        "label": {
+          "source": "Mark...",
+          "translation": "标记..."
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "MarkRed",
+          "attributes": {
+            "label": {
+              "source": "Red",
+              "translation": "红色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkGreen",
+          "attributes": {
+            "label": {
+              "source": "Green",
+              "translation": "绿色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkBlue",
+          "attributes": {
+            "label": {
+              "source": "Blue",
+              "translation": "蓝色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkPurple",
+          "attributes": {
+            "label": {
+              "source": "Purple",
+              "translation": "紫色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "MarkYellow",
+          "attributes": {
+            "label": {
+              "source": "Yellow",
+              "translation": "黄色"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Clear Mark",
+          "attributes": {
+            "label": {
+              "source": "Clear Mark(s)",
+              "translation": "清除标记"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "Clear Marks",
+          "attributes": {
+            "label": {
+              "source": "Clear all Marks",
+              "translation": "清除所有标记"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "freeze",
+      "attributes": {
+        "label": {
+          "source": "Freeze",
+          "translation": "冻结"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "eject",
+      "attributes": {
+        "label": {
+          "source": "Parcel Eject",
+          "translation": "从地块驱逐"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "kick",
+      "attributes": {
+        "label": {
+          "source": "Estate Kick",
+          "translation": "从地产驱逐"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport_home",
+      "attributes": {
+        "label": {
+          "source": "Estate Teleport Home",
+          "translation": "从地产传送回家"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "estate_ban",
+      "attributes": {
+        "label": {
+          "source": "Estate Ban",
+          "translation": "禁止进入地产"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "derender",
+      "attributes": {
+        "label": {
+          "source": "Derender",
+          "translation": "取消渲染"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "derender_permanent",
+      "attributes": {
+        "label": {
+          "source": "Derender & Blacklist",
+          "translation": "取消渲染并加入黑名单 &"
+        }
+      }
+    },
+    {
+      "tag": "menu",
+      "name": "render_settings",
+      "attributes": {
+        "label": {
+          "source": "Render Settings",
+          "translation": "渲染设置"
+        }
+      },
+      "children": [
+        {
+          "tag": "menu_item_call",
+          "name": "av_render_normal",
+          "attributes": {
+            "label": {
+              "source": "Render Normally",
+              "translation": "正常渲染"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "av_render_never",
+          "attributes": {
+            "label": {
+              "source": "Do Not Render",
+              "translation": "不渲染"
+            }
+          }
+        },
+        {
+          "tag": "menu_item_call",
+          "name": "av_render_always",
+          "attributes": {
+            "label": {
+              "source": "Render Fully",
+              "translation": "完整渲染"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

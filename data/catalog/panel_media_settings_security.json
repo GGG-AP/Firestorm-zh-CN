@@ -1,0 +1,62 @@
+{
+  "tag": "panel",
+  "name": "Media Settings Security",
+  "attributes": {
+    "label": {
+      "source": "Security",
+      "translation": "安全"
+    }
+  },
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "whitelist_enable",
+      "attributes": {
+        "label": {
+          "source": "Only Allow Access to Specified URL patterns",
+          "translation": "仅允许访问指定的 URL 模式"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "home_url_fails_some_items_in_whitelist",
+      "body": [
+        {
+          "source": "\n    Entries that the home page fails against are marked:\n  ",
+          "translation": "首页无法匹配的条目已标记："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "whitelist_add",
+      "attributes": {
+        "label": {
+          "source": "Add",
+          "translation": "添加"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "whitelist_del",
+      "attributes": {
+        "label": {
+          "source": "Delete",
+          "translation": "删除"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "home_url_fails_whitelist",
+      "body": [
+        {
+          "source": "\nWarning: the home page specified in the General tab fails to pass this whitelist. It has been disabled until a valid entry has been added.\n  ",
+          "translation": "警告：在“常规”选项卡中指定的首页未通过此白名单。在添加有效条目之前，该首页已被禁用。"
+        }
+      ]
+    }
+  ]
+}

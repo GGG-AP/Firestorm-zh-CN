@@ -1,0 +1,22 @@
+{
+  "tag": "floater",
+  "name": "floater_help_browser",
+  "attributes": {
+    "title": {
+      "source": "Help Browser",
+      "translation": "帮助浏览器"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "loading_text",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    }
+  ]
+}

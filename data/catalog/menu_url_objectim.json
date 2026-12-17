@@ -1,0 +1,86 @@
+{
+  "tag": "context_menu",
+  "name": "Url Popup",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "show_object",
+      "attributes": {
+        "label": {
+          "source": "Object Profile...",
+          "translation": "对象资料…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "block_object",
+      "attributes": {
+        "label": {
+          "source": "Block...",
+          "translation": "屏蔽…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "unblock_object",
+      "attributes": {
+        "label": {
+          "source": "Unblock",
+          "translation": "取消屏蔽"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom_in",
+      "attributes": {
+        "label": {
+          "source": "Zoom in",
+          "translation": "放大"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "show_on_map",
+      "attributes": {
+        "label": {
+          "source": "Show on Map",
+          "translation": "在地图上显示"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport_to_object",
+      "attributes": {
+        "label": {
+          "source": "Teleport to Object Location",
+          "translation": "传送到对象位置"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy_label",
+      "attributes": {
+        "label": {
+          "source": "Copy Object Name to clipboard",
+          "translation": "复制对象名称到剪贴板"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "url_copy",
+      "attributes": {
+        "label": {
+          "source": "Copy SLurl to clipboard",
+          "translation": "复制 SLurl 到剪贴板"
+        }
+      }
+    }
+  ]
+}

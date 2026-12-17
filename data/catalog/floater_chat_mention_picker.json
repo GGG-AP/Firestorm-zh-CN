@@ -1,0 +1,10 @@
+{
+  "tag": "floater",
+  "name": "chat_mention_picker",
+  "attributes": {
+    "title": {
+      "source": "Choose Resident",
+      "translation": "选择居民"
+    }
+  }
+}

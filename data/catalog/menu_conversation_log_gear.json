@@ -1,0 +1,146 @@
+{
+  "tag": "toggleable_menu",
+  "name": "Conversation Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "IM",
+      "attributes": {
+        "label": {
+          "source": "IM...",
+          "translation": "发送即时消息…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Call",
+      "attributes": {
+        "label": {
+          "source": "Voice call...",
+          "translation": "语音通话…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Chat history",
+      "attributes": {
+        "label": {
+          "source": "Open chat transcript...",
+          "translation": "打开聊天记录…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Chat history External",
+      "attributes": {
+        "label": {
+          "source": "Open chat transcript externally...",
+          "translation": "在外部程序中打开聊天记录…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "View Profile",
+      "attributes": {
+        "label": {
+          "source": "View Profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "request_teleport",
+      "attributes": {
+        "label": {
+          "source": "Request Teleport",
+          "translation": "请求传送"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "add_friend",
+      "attributes": {
+        "label": {
+          "source": "Add Friend",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friend",
+      "attributes": {
+        "label": {
+          "source": "Remove Friend",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Invite",
+      "attributes": {
+        "label": {
+          "source": "Invite to group...",
+          "translation": "邀请加入群组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Map",
+      "attributes": {
+        "label": {
+          "source": "Map",
+          "translation": "地图"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "分享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "Block/Unblock",
+      "attributes": {
+        "label": {
+          "source": "Block/Unblock",
+          "translation": "屏蔽/取消屏蔽"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "tag": "context_menu",
+  "name": "Multi-Selected People Context Menu",
+  "children": [
+    {
+      "tag": "menu_item_call",
+      "name": "add_friends",
+      "attributes": {
+        "label": {
+          "source": "Add Friends",
+          "translation": "添加好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "Add to Set",
+      "attributes": {
+        "label": {
+          "source": "Add to Set...",
+          "translation": "添加到联系人分组…"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "remove_friends",
+      "attributes": {
+        "label": {
+          "source": "Remove Friends",
+          "translation": "移除好友"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "im",
+      "attributes": {
+        "label": {
+          "source": "IM",
+          "translation": "私聊"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "call",
+      "attributes": {
+        "label": {
+          "source": "Call",
+          "translation": "呼叫"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "share",
+      "attributes": {
+        "label": {
+          "source": "Share",
+          "translation": "共享"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "pay",
+      "attributes": {
+        "label": {
+          "source": "Pay",
+          "translation": "支付"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "offer_teleport",
+      "attributes": {
+        "label": {
+          "source": "Offer Teleport",
+          "translation": "发送传送邀请"
+        }
+      }
+    }
+  ]
+}

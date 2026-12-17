@@ -1,0 +1,598 @@
+{
+  "tag": "panel",
+  "name": "roles_tab",
+  "attributes": {
+    "label": {
+      "source": "Members & Roles",
+      "translation": "成员&角色"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "default_needs_apply_text",
+      "body": [
+        {
+          "source": "\n        There are unsaved changes\n    ",
+          "translation": "有未保存的更改"
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "want_apply_text",
+      "body": [
+        {
+          "source": "\n        Do you want to save your changes?\n    ",
+          "translation": "要保存更改吗？"
+        }
+      ]
+    },
+    {
+      "tag": "tab_container",
+      "name": "roles_tab_container",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "members_sub_tab",
+          "attributes": {
+            "label": {
+              "source": "Members",
+              "translation": "成员"
+            },
+            "tool_tip": {
+              "source": "Members",
+              "translation": "成员"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "help_text",
+              "body": [
+                {
+                  "source": "\n                You can add or remove Roles assigned to Members.\nSelect multiple Members by holding the Ctrl key and\nclicking on their names.\n            ",
+                  "translation": "你可以为成员添加或移除角色。\n按住 Ctrl 键并点击成员姓名，\n可选择多名成员。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "donation_area",
+              "body": [
+                {
+                  "source": "\n                [AREA] m²\n            ",
+                  "translation": "[AREA] 平方米"
+                }
+              ]
+            },
+            {
+              "tag": "filter_editor",
+              "name": "filter_input",
+              "attributes": {
+                "label": {
+                  "source": "Filter Members",
+                  "translation": "筛选成员"
+                }
+              }
+            },
+            {
+              "tag": "name_list",
+              "name": "member_list",
+              "children": [
+                {
+                  "tag": "name_list.columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Member",
+                      "translation": "成员"
+                    }
+                  }
+                },
+                {
+                  "tag": "name_list.columns",
+                  "name": "donated",
+                  "attributes": {
+                    "label": {
+                      "source": "Donation",
+                      "translation": "捐赠"
+                    }
+                  }
+                },
+                {
+                  "tag": "name_list.columns",
+                  "name": "online",
+                  "attributes": {
+                    "label": {
+                      "source": "Status",
+                      "translation": "状态"
+                    }
+                  }
+                },
+                {
+                  "tag": "name_list.columns",
+                  "name": "title",
+                  "attributes": {
+                    "label": {
+                      "source": "Title",
+                      "translation": "头衔"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "member_invite",
+              "attributes": {
+                "label": {
+                  "source": "Invite",
+                  "translation": "邀请"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "member_eject",
+              "attributes": {
+                "label": {
+                  "source": "Eject",
+                  "translation": "移除"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "member_ban",
+              "attributes": {
+                "label": {
+                  "source": "Ban Member(s)",
+                  "translation": "封禁成员"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "export_list",
+              "attributes": {
+                "label": {
+                  "source": "Export List",
+                  "translation": "导出列表"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "roles_sub_tab",
+          "attributes": {
+            "label": {
+              "source": "Roles",
+              "translation": "角色"
+            },
+            "tool_tip": {
+              "source": "Roles",
+              "translation": "角色"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "help_text",
+              "body": [
+                {
+                  "source": "\n            Roles have a title and an allowed list of Abilities\nthat Members can perform. Members can belong to\none or more Roles. A group can have up to 10 Roles,\nincluding the Everyone and Owner Roles.\n            ",
+                  "translation": "角色包含一个头衔和一组允许成员执行的权限\n成员可以属于\n一个或多个角色。一个群组最多可有 10 个角色，\n包括 Everyone 和 Owners 角色。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "cant_delete_role",
+              "body": [
+                {
+                  "source": "\n            The 'Everyone' and 'Owners' Roles are special and can't be deleted.\n            ",
+                  "translation": "“Everyone”和“Owners”角色是特殊角色，不能删除。"
+                }
+              ]
+            },
+            {
+              "tag": "filter_editor",
+              "name": "filter_input",
+              "attributes": {
+                "label": {
+                  "source": "Filter Roles",
+                  "translation": "筛选角色"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list",
+              "name": "role_list",
+              "children": [
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Role",
+                      "translation": "角色"
+                    }
+                  }
+                },
+                {
+                  "tag": "scroll_list.columns",
+                  "name": "title",
+                  "attributes": {
+                    "label": {
+                      "source": "Title",
+                      "translation": "头衔"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "role_create",
+              "attributes": {
+                "label": {
+                  "source": "New Role",
+                  "translation": "新建角色"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "role_copy",
+              "attributes": {
+                "label": {
+                  "source": "Copy Role",
+                  "translation": "复制角色"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "role_delete",
+              "attributes": {
+                "label": {
+                  "source": "Delete Role",
+                  "translation": "删除角色"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "actions_sub_tab",
+          "attributes": {
+            "label": {
+              "source": "Abilities",
+              "translation": "权限"
+            },
+            "tool_tip": {
+              "source": "You can view an Ability's Description and which Roles and Members can execute the Ability.",
+              "translation": "可以查看权限的说明，以及哪些角色和成员可以执行该权限。"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "help_text",
+              "body": [
+                {
+                  "source": "\n                Abilities allow Members in Roles to do specific\nthings in this group. There's a broad variety of Abilities.\n            ",
+                  "translation": "权限允许角色中的成员在此群组中执行特定操作。\n权限种类繁多。"
+                }
+              ]
+            },
+            {
+              "tag": "filter_editor",
+              "name": "filter_input",
+              "attributes": {
+                "label": {
+                  "source": "Filter Abilities",
+                  "translation": "筛选权限"
+                }
+              }
+            },
+            {
+              "tag": "scroll_list",
+              "name": "action_list",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Select an Ability to view more details",
+                  "translation": "选择一个权限以查看详情"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "banlist_sub_tab",
+          "attributes": {
+            "label": {
+              "source": "Banned Residents",
+              "translation": "已封禁居民"
+            },
+            "tool_tip": {
+              "source": "View the banned residents from this group.",
+              "translation": "查看此群组中已封禁的居民。"
+            }
+          },
+          "children": [
+            {
+              "tag": "panel.string",
+              "name": "help_text",
+              "body": [
+                {
+                  "source": "\n        Any resident on the ban list will be unable to join the group.\n      ",
+                  "translation": "封禁列表中的任何居民都将无法加入群组。"
+                }
+              ]
+            },
+            {
+              "tag": "panel.string",
+              "name": "ban_count_template",
+              "body": [
+                {
+                  "source": "\n        Ban count: [COUNT]/[LIMIT]\n      ",
+                  "translation": "封禁数：[COUNT]/[LIMIT]"
+                }
+              ]
+            },
+            {
+              "tag": "filter_editor",
+              "name": "filter_input",
+              "attributes": {
+                "label": {
+                  "source": "Filter Ban List",
+                  "translation": "筛选封禁列表"
+                }
+              }
+            },
+            {
+              "tag": "name_list",
+              "name": "ban_list",
+              "children": [
+                {
+                  "tag": "name_list.columns",
+                  "name": "name",
+                  "attributes": {
+                    "label": {
+                      "source": "Resident",
+                      "translation": "居民"
+                    }
+                  }
+                },
+                {
+                  "tag": "name_list.columns",
+                  "name": "ban_date",
+                  "attributes": {
+                    "label": {
+                      "source": "Date Banned",
+                      "translation": "封禁日期"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "name": "ban_create",
+              "attributes": {
+                "label": {
+                  "source": "Ban Resident(s)",
+                  "translation": "封禁居民"
+                },
+                "tool_tip": {
+                  "source": "Ban residents from your group",
+                  "translation": "封禁居民，使其无法加入你的群组"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ban_delete",
+              "attributes": {
+                "label": {
+                  "source": "Remove Ban(s)",
+                  "translation": "解除封禁"
+                },
+                "tool_tip": {
+                  "source": "Unban selected residents from your group",
+                  "translation": "对所选居民解除封禁"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "ban_refresh",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Refresh the ban list",
+                  "translation": "刷新封禁列表"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "members_footer",
+      "children": [
+        {
+          "tag": "text",
+          "name": "assigned_roles_label",
+          "body": [
+            {
+              "source": "\n        Assigned Roles\n        ",
+              "translation": "已分配的角色"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "static2",
+          "body": [
+            {
+              "source": "\n        Allowed Abilities\n        ",
+              "translation": "允许的权限"
+            }
+          ]
+        },
+        {
+          "tag": "scroll_list",
+          "name": "member_allowed_actions",
+          "attributes": {
+            "tool_tip": {
+              "source": "For details of each allowed ability see the abilities tab",
+              "translation": "各权限的详细信息请参见“权限”标签页"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "roles_footer",
+      "children": [
+        {
+          "tag": "text",
+          "name": "role_name_label",
+          "body": [
+            {
+              "source": "\n        Role Name\n        ",
+              "translation": "角色名称"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "role_title_label",
+          "body": [
+            {
+              "source": "\n        Role Title\n        ",
+              "translation": "角色头衔"
+            }
+          ]
+        },
+        {
+          "tag": "check_box",
+          "name": "role_visible_in_list",
+          "attributes": {
+            "label": {
+              "source": "Reveal members",
+              "translation": "公开成员"
+            },
+            "tool_tip": {
+              "source": "Sets whether members of this role are visible in the General tab to people outside of the group.",
+              "translation": "设置此角色的成员是否在“常规”标签页中对群组外的人员可见。"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "description_label",
+          "body": [
+            {
+              "source": "\n        Description\n        ",
+              "translation": "描述"
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "group_roles_layout_panel",
+          "children": [
+            {
+              "tag": "text",
+              "name": "assigned_members_label",
+              "body": [
+                {
+                  "source": "\n        Assigned Members\n        ",
+                  "translation": "已分配成员"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "panel",
+          "name": "group_roles_layout_panel2",
+          "children": [
+            {
+              "tag": "text",
+              "name": "allowed_abilities_label",
+              "body": [
+                {
+                  "source": "\n        Allowed Abilities\n        ",
+                  "translation": "允许的权限"
+                }
+              ]
+            },
+            {
+              "tag": "scroll_list",
+              "name": "role_allowed_actions",
+              "attributes": {
+                "tool_tip": {
+                  "source": "For details of each allowed ability see the abilities tab",
+                  "translation": "各权限的详细信息请参见“权限”标签页"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "actions_footer",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "action_description_panel",
+          "children": [
+            {
+              "tag": "text_editor",
+              "name": "action_description",
+              "body": [
+                {
+                  "source": "\n        This Ability is 'Eject Members from this Group'. Only an Owner can eject another Owner.\n        ",
+                  "translation": "此权限为“将成员从本群组中移除”。只有所有者才能移除其他所有者。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "action_roles_label",
+          "body": [
+            {
+              "source": "\n        Roles with this ability\n        ",
+              "translation": "拥有此权限的角色"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "action_members_label",
+          "body": [
+            {
+              "source": "\n        Members with this ability\n        ",
+              "translation": "拥有此权限的成员"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

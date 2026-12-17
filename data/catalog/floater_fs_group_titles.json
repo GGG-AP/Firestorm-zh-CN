@@ -1,0 +1,180 @@
+{
+  "tag": "floater",
+  "name": "group_titles",
+  "attributes": {
+    "title": {
+      "source": "Group Titles",
+      "translation": "群组头衔"
+    }
+  },
+  "children": [
+    {
+      "tag": "filter_editor",
+      "name": "filter_input",
+      "attributes": {
+        "label": {
+          "source": "Filter Group Titles",
+          "translation": "筛选群组头衔"
+        }
+      }
+    },
+    {
+      "tag": "scroll_list",
+      "name": "title_list",
+      "children": [
+        {
+          "tag": "column",
+          "name": "default_marker",
+          "attributes": {
+            "label": {
+              "source": "D",
+              "translation": "默认"
+            },
+            "tool_tip": {
+              "source": "Default title worn in regions without an assignment",
+              "translation": "未指派区域时使用的默认头衔"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "grouptitle",
+          "attributes": {
+            "label": {
+              "source": "Title",
+              "translation": "头衔"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "groupname",
+          "attributes": {
+            "label": {
+              "source": "Group",
+              "translation": "群组"
+            }
+          }
+        },
+        {
+          "tag": "column",
+          "name": "regionname",
+          "attributes": {
+            "label": {
+              "source": "Auto Region",
+              "translation": "自动区域"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "btnSetRegion",
+      "attributes": {
+        "label": {
+          "source": "This Region",
+          "translation": "当前区域"
+        },
+        "tool_tip": {
+          "source": "Assign the region you are currently in",
+          "translation": "将当前区域指派给所选头衔"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btnSetRegionManual",
+      "attributes": {
+        "label": {
+          "source": "Type Region",
+          "translation": "输入区域"
+        },
+        "tool_tip": {
+          "source": "Manually enter a region name to assign",
+          "translation": "手动输入区域名称进行指派"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btnClearRegion",
+      "attributes": {
+        "label": {
+          "source": "Clear Region",
+          "translation": "清除区域"
+        },
+        "tool_tip": {
+          "source": "Remove region assignment from the selected title",
+          "translation": "移除所选头衔的区域指派"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btnInfo",
+      "attributes": {
+        "label": {
+          "source": "Info",
+          "translation": "信息"
+        },
+        "tool_tip": {
+          "source": "Show info about group of selected title",
+          "translation": "显示所选头衔所属群组的信息"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btnActivate",
+      "attributes": {
+        "label": {
+          "source": "Activate",
+          "translation": "启用"
+        },
+        "tool_tip": {
+          "source": "Activate selected group title",
+          "translation": "启用所选群组头衔"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btnRefresh",
+      "attributes": {
+        "tool_tip": {
+          "source": "Refresh list of available group titles",
+          "translation": "刷新可用群组头衔列表"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "use_default_title",
+      "attributes": {
+        "label": {
+          "source": "Use default title in regions without assignment",
+          "translation": "在未指派区域中使用默认头衔"
+        },
+        "tool_tip": {
+          "source": "When you enter a region with no title assignment, switch to the title marked as default. A default of <No group title> wears no tag.",
+          "translation": "进入未指派头衔的区域时，切换到标记为默认的头衔。默认值设为 <No group title> 时不佩戴任何头衔。"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "btnSetDefault",
+      "attributes": {
+        "label": {
+          "source": "Set as default",
+          "translation": "设为默认"
+        },
+        "tool_tip": {
+          "source": "Mark the selected title as the default for regions without an assignment",
+          "translation": "将所选头衔设为未指派区域的默认头衔"
+        }
+      }
+    }
+  ]
+}

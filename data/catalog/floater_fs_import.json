@@ -1,0 +1,232 @@
+{
+  "tag": "floater",
+  "name": "fs_import",
+  "attributes": {
+    "title": {
+      "source": "Object Import",
+      "translation": "物件导入"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "floater_title",
+      "body": [
+        {
+          "source": "\n\t\tImport [FILENAME]\n\t",
+          "translation": "导入 [FILENAME]"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "file_status",
+      "body": [
+        {
+          "source": "\n        [LINKSETS] linksets. [PRIMS] prims. [TEXTURES] textures.\n        [SOUNDS] sounds. [ANIMATIONS] animations.\n    ",
+          "translation": "[LINKSETS] 个联结。[PRIMS] 个图元。[TEXTURES] 个纹理。\n        [SOUNDS] 个声音。[ANIMATIONS] 个动画。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "file_status_error",
+      "body": [
+        {
+          "source": "\n        Error reading file. Select another file.\n    ",
+          "translation": "读取文件出错，请选择其他文件。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "file_version_error",
+      "body": [
+        {
+          "source": "\n        Error parsing file, wrong format or version.\n    ",
+          "translation": "解析文件出错：格式或版本不正确。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "file_status_running",
+      "body": [
+        {
+          "source": "\n        Linkset [LINKSET] of [LINKSETS], prim [PRIM] of [PRIMS]\n    ",
+          "translation": "第 [LINKSET]/[LINKSETS] 个联结，第 [PRIM]/[PRIMS] 个图元"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "file_status_done",
+      "body": [
+        {
+          "source": "\n        Finished importing.\n    ",
+          "translation": "导入完成。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "texture_uploading",
+      "body": [
+        {
+          "source": "\n        Uploading texture [TEXTURE] of [TEXTURETOTAL].\n    ",
+          "translation": "正在上传纹理 [TEXTURE]/[TEXTURETOTAL]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "sound_uploading",
+      "body": [
+        {
+          "source": "\n        Uploading sound [SOUND] of [SOUNDTOTAL].\n    ",
+          "translation": "正在上传声音 [SOUND]/[SOUNDTOTAL]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "animation_uploading",
+      "body": [
+        {
+          "source": "\n        Uploading animation [ANIMATION] of [ANIMATIONTOTAL].\n    ",
+          "translation": "正在上传动画 [ANIMATION]/[ANIMATIONTOTAL]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "asset_uploading",
+      "body": [
+        {
+          "source": "\n        Uploading asset [ASSET] of [ASSETTOTAL].\n    ",
+          "translation": "正在上传资源 [ASSET]/[ASSETTOTAL]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "upload_cost",
+      "body": [
+        {
+          "source": "\n        Total cost of uploads: L$ [COST].\n    ",
+          "translation": "上传总费用：L$ [COST]。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "object",
+      "body": [
+        {
+          "source": "\n        object\n    ",
+          "translation": "物件"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "objects",
+      "body": [
+        {
+          "source": "\n        objects\n    ",
+          "translation": "物件"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "creation_date_text",
+      "body": [
+        {
+          "source": "\n\t\tCreated on [DATE_STRING]\n    ",
+          "translation": "创建于 [DATE_STRING]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "author_text",
+      "body": [
+        {
+          "source": "\n\t\tby [AUTHOR] [GRID]\n    ",
+          "translation": "作者：[AUTHOR]（[GRID]）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "client_text",
+      "body": [
+        {
+          "source": "\n\t\tClient: [CLIENT] v.[VERSION]\n    ",
+          "translation": "客户端：[CLIENT] v.[VERSION]"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "file_status_text",
+      "body": [
+        {
+          "source": "\n        Select a file.\n    ",
+          "translation": "请选择文件。"
+        }
+      ]
+    },
+    {
+      "tag": "check_box",
+      "name": "do_not_attach",
+      "attributes": {
+        "label": {
+          "source": "Do not attach object",
+          "translation": "不附加物体"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "region_position",
+      "attributes": {
+        "label": {
+          "source": "Restore Region Position",
+          "translation": "恢复区域位置"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "upload_asset",
+      "attributes": {
+        "label": {
+          "source": "Upload Content",
+          "translation": "上传内容"
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "temp_asset",
+      "attributes": {
+        "label": {
+          "source": "Temp",
+          "translation": "临时"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "import_btn",
+      "attributes": {
+        "label": {
+          "source": "Import",
+          "translation": "导入"
+        }
+      }
+    }
+  ]
+}

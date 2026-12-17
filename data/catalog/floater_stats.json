@@ -1,0 +1,1144 @@
+{
+  "tag": "floater",
+  "name": "Statistics",
+  "attributes": {
+    "title": {
+      "source": "Statistics",
+      "translation": "统计"
+    }
+  },
+  "children": [
+    {
+      "tag": "scroll_container",
+      "name": "statistics_scroll",
+      "children": [
+        {
+          "tag": "container_view",
+          "name": "statistics_view",
+          "children": [
+            {
+              "tag": "stat_view",
+              "name": "basic",
+              "attributes": {
+                "label": {
+                  "source": "Basic",
+                  "translation": "基本"
+                }
+              },
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "fps",
+                  "attributes": {
+                    "label": {
+                      "source": "FPS",
+                      "translation": "FPS"
+                    },
+                    "unit_label": {
+                      "source": "fps",
+                      "translation": "fps"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "frame_mean",
+                  "attributes": {
+                    "label": {
+                      "source": "frame (mean)",
+                      "translation": "帧（平均值）"
+                    },
+                    "unit_label": {
+                      "source": "ms",
+                      "translation": "ms"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "frame_median",
+                  "attributes": {
+                    "label": {
+                      "source": "frame (median)",
+                      "translation": "帧（中位数）"
+                    },
+                    "unit_label": {
+                      "source": "ms",
+                      "translation": "ms"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "framet_jitter",
+                  "attributes": {
+                    "label": {
+                      "source": "jitter",
+                      "translation": "抖动"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "normalized_cumulative_frametime",
+                  "attributes": {
+                    "label": {
+                      "source": "normalized sess. jitter",
+                      "translation": "标准化会话抖动"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "normalized_period_jitter",
+                  "attributes": {
+                    "label": {
+                      "source": "normalized period jitter",
+                      "translation": "标准化周期抖动"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "normalized_frametime_variation",
+                  "attributes": {
+                    "label": {
+                      "source": "normalized frametime variation",
+                      "translation": "标准化帧时间波动"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "frame_events_per_minute",
+                  "attributes": {
+                    "label": {
+                      "source": "frame events/minute",
+                      "translation": "帧事件/分钟"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "frame_events_last_minute",
+                  "attributes": {
+                    "label": {
+                      "source": "frame events last min.",
+                      "translation": "最近1分钟帧事件数"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "bandwidth",
+                  "attributes": {
+                    "label": {
+                      "source": "UDP Data Received",
+                      "translation": "已接收 UDP 数据"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "packet_loss",
+                  "attributes": {
+                    "label": {
+                      "source": "Packet Loss",
+                      "translation": "丢包率"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "ping",
+                  "attributes": {
+                    "label": {
+                      "source": "Ping Sim",
+                      "translation": "模拟器延迟"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "advanced",
+              "attributes": {
+                "label": {
+                  "source": "Advanced",
+                  "translation": "高级"
+                }
+              },
+              "children": [
+                {
+                  "tag": "stat_view",
+                  "name": "render",
+                  "attributes": {
+                    "label": {
+                      "source": "Render",
+                      "translation": "渲染"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "framet_cumulative",
+                      "attributes": {
+                        "label": {
+                          "source": "jitter cumulative",
+                          "translation": "累计抖动"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "framet_jitter_99th",
+                      "attributes": {
+                        "label": {
+                          "source": "jitter 99th percentile",
+                          "translation": "抖动第 99 百分位"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "framet_jitter_95th",
+                      "attributes": {
+                        "label": {
+                          "source": "jitter 95th percentile",
+                          "translation": "抖动第 95 百分位"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "framet_jitter_stddev",
+                      "attributes": {
+                        "label": {
+                          "source": "jitter std dev",
+                          "translation": "抖动标准差"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "framet_99th",
+                      "attributes": {
+                        "label": {
+                          "source": "frametime 99th percentile",
+                          "translation": "帧时间第 99 百分位"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "framet_95th",
+                      "attributes": {
+                        "label": {
+                          "source": "frametime 95th percentile",
+                          "translation": "帧时间第 95 百分位"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "framet_stddev",
+                      "attributes": {
+                        "label": {
+                          "source": "frametime std dev",
+                          "translation": "帧时间标准差"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "framet_events",
+                      "attributes": {
+                        "label": {
+                          "source": "frametime events",
+                          "translation": "帧时间事件数"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "ktrisframe",
+                      "attributes": {
+                        "label": {
+                          "source": "KTris per Frame",
+                          "translation": "每帧千三角面数"
+                        },
+                        "unit_label": {
+                          "source": "ktris/fr",
+                          "translation": "千三角面/帧"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "ktrissec",
+                      "attributes": {
+                        "label": {
+                          "source": "KTris per Sec",
+                          "translation": "每秒千三角面数"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "objs",
+                      "attributes": {
+                        "label": {
+                          "source": "Total Objects",
+                          "translation": "对象总数"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "cachedobjs",
+                      "attributes": {
+                        "label": {
+                          "source": "Cached Objects",
+                          "translation": "已缓存对象"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "newobjs",
+                      "attributes": {
+                        "label": {
+                          "source": "New Objects",
+                          "translation": "新对象"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "object_cache_hits",
+                      "attributes": {
+                        "label": {
+                          "source": "Object Cache Hit Rate",
+                          "translation": "对象缓存命中率"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "occlusion_queries",
+                      "attributes": {
+                        "label": {
+                          "source": "Occlusion Queries Performed",
+                          "translation": "已执行遮挡查询数"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "occluded",
+                      "attributes": {
+                        "label": {
+                          "source": "Objects Occluded",
+                          "translation": "被遮挡对象"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "unoccluded",
+                      "attributes": {
+                        "label": {
+                          "source": "Object Unoccluded",
+                          "translation": "未被遮挡对象"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "stat_view",
+                  "name": "texture",
+                  "attributes": {
+                    "label": {
+                      "source": "Texture",
+                      "translation": "纹理"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "texture_cache_hits",
+                      "attributes": {
+                        "label": {
+                          "source": "Cache Hit Rate",
+                          "translation": "缓存命中率"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "texture_cache_read_latency",
+                      "attributes": {
+                        "label": {
+                          "source": "Cache Read Latency",
+                          "translation": "缓存读取延迟"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "numimagesstat",
+                      "attributes": {
+                        "label": {
+                          "source": "Count",
+                          "translation": "计数"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "numrawimagesstat",
+                      "attributes": {
+                        "label": {
+                          "source": "Raw Count",
+                          "translation": "原始计数"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "gltexmemstat",
+                      "attributes": {
+                        "label": {
+                          "source": "GL Mem",
+                          "translation": "GL 内存"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "formattedmemstat",
+                      "attributes": {
+                        "label": {
+                          "source": "Formatted Mem",
+                          "translation": "格式化内存"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "rawmemstat",
+                      "attributes": {
+                        "label": {
+                          "source": "Raw Mem",
+                          "translation": "原始内存"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "glboundmemstat",
+                      "attributes": {
+                        "label": {
+                          "source": "Bound Mem",
+                          "translation": "已绑定内存"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "stat_view",
+                  "name": "material",
+                  "attributes": {
+                    "label": {
+                      "source": "Material",
+                      "translation": "材质"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "nummaterials",
+                      "attributes": {
+                        "label": {
+                          "source": "Count",
+                          "translation": "数量"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "stat_view",
+                  "name": "network",
+                  "attributes": {
+                    "label": {
+                      "source": "Network",
+                      "translation": "网络"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "packetsinstat",
+                      "attributes": {
+                        "label": {
+                          "source": "Packets In",
+                          "translation": "接收数据包"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "packetsoutstat",
+                      "attributes": {
+                        "label": {
+                          "source": "Packets Out",
+                          "translation": "发送数据包"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "objectdatareceived",
+                      "attributes": {
+                        "label": {
+                          "source": "Objects",
+                          "translation": "物体"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "texturedatareceived",
+                      "attributes": {
+                        "label": {
+                          "source": "Texture",
+                          "translation": "纹理"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "assetudpdatareceived",
+                      "attributes": {
+                        "label": {
+                          "source": "Asset",
+                          "translation": "资源"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "layersdatareceived",
+                      "attributes": {
+                        "label": {
+                          "source": "Layers",
+                          "translation": "层"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "messagedatain",
+                      "attributes": {
+                        "label": {
+                          "source": "Actual In",
+                          "translation": "实际输入"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "messagedataout",
+                      "attributes": {
+                        "label": {
+                          "source": "Actual Out",
+                          "translation": "实际输出"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "sim",
+              "attributes": {
+                "label": {
+                  "source": "Simulator",
+                  "translation": "模拟器"
+                }
+              },
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "simtimedilation",
+                  "attributes": {
+                    "label": {
+                      "source": "Time Dilation",
+                      "translation": "时间膨胀"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simfps",
+                  "attributes": {
+                    "label": {
+                      "source": "Sim FPS",
+                      "translation": "模拟器 FPS"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simphysicsfps",
+                  "attributes": {
+                    "label": {
+                      "source": "Physics FPS",
+                      "translation": "物理 FPS"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_view",
+                  "name": "physicsdetail",
+                  "attributes": {
+                    "label": {
+                      "source": "Physics Details",
+                      "translation": "物理详情"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "physicspinnedtasks",
+                      "attributes": {
+                        "label": {
+                          "source": "Pinned Objects",
+                          "translation": "固定对象"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "physicslodtasks",
+                      "attributes": {
+                        "label": {
+                          "source": "Low LOD Objects",
+                          "translation": "低 LOD 对象"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "physicsmemoryallocated",
+                      "attributes": {
+                        "label": {
+                          "source": "Memory Allocated",
+                          "translation": "已分配内存"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simagentups",
+                  "attributes": {
+                    "label": {
+                      "source": "Agent Updates/Sec",
+                      "translation": "角色更新/秒"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simmainagents",
+                  "attributes": {
+                    "label": {
+                      "source": "Main Agents",
+                      "translation": "主虚拟形象"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simchildagents",
+                  "attributes": {
+                    "label": {
+                      "source": "Child Agents",
+                      "translation": "子虚拟形象"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simobjects",
+                  "attributes": {
+                    "label": {
+                      "source": "Objects",
+                      "translation": "物体"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simactiveobjects",
+                  "attributes": {
+                    "label": {
+                      "source": "Active Objects",
+                      "translation": "活动物体"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simactivescripts",
+                  "attributes": {
+                    "label": {
+                      "source": "Active Scripts",
+                      "translation": "活动脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simpctscriptsrun",
+                  "attributes": {
+                    "label": {
+                      "source": "Scripts Run",
+                      "translation": "已运行脚本"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simscripteps",
+                  "attributes": {
+                    "label": {
+                      "source": "Script Events",
+                      "translation": "脚本事件"
+                    },
+                    "unit_label": {
+                      "source": "eps",
+                      "translation": "次/秒"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_view",
+                  "name": "simpathfinding",
+                  "attributes": {
+                    "label": {
+                      "source": "Pathfinding",
+                      "translation": "寻路"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "simsimaistepmsec",
+                      "attributes": {
+                        "label": {
+                          "source": "AI Step Time",
+                          "translation": "AI 步进时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simsimskippedsilhouettesteps",
+                      "attributes": {
+                        "label": {
+                          "source": "Skipped Silhouette Steps",
+                          "translation": "已跳过的剪影步进"
+                        },
+                        "unit_label": {
+                          "source": "/sec",
+                          "translation": "/秒"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simsimpctsteppedcharacters",
+                      "attributes": {
+                        "label": {
+                          "source": " Characters Updated",
+                          "translation": "已更新角色"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "siminpps",
+                  "attributes": {
+                    "label": {
+                      "source": "Packets In",
+                      "translation": "接收数据包"
+                    },
+                    "unit_label": {
+                      "source": "pkt/sec",
+                      "translation": "包/秒"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simoutpps",
+                  "attributes": {
+                    "label": {
+                      "source": "Packets Out",
+                      "translation": "发送数据包"
+                    },
+                    "unit_label": {
+                      "source": "pkt/sec",
+                      "translation": "包/秒"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simpendingdownloads",
+                  "attributes": {
+                    "label": {
+                      "source": "Pending Downloads",
+                      "translation": "待下载"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simpendinguploads",
+                  "attributes": {
+                    "label": {
+                      "source": "Pending Uploads",
+                      "translation": "待上传"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "simtotalunackedbytes",
+                  "attributes": {
+                    "label": {
+                      "source": "Total Unacked Data",
+                      "translation": "未确认数据总量"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_view",
+                  "name": "simperf",
+                  "attributes": {
+                    "label": {
+                      "source": "Time",
+                      "translation": "时间"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "simframemsec",
+                      "attributes": {
+                        "label": {
+                          "source": "Total Frame Time",
+                          "translation": "总帧时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simnetmsec",
+                      "attributes": {
+                        "label": {
+                          "source": "Net Time",
+                          "translation": "网络时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simsimphysicsmsec",
+                      "attributes": {
+                        "label": {
+                          "source": "Physics Time",
+                          "translation": "物理时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simsimothermsec",
+                      "attributes": {
+                        "label": {
+                          "source": "Simulation Time",
+                          "translation": "模拟时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simagentmsec",
+                      "attributes": {
+                        "label": {
+                          "source": "Agent Time",
+                          "translation": "角色时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simimagesmsec",
+                      "attributes": {
+                        "label": {
+                          "source": "Images Time",
+                          "translation": "图像时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simscriptmsec",
+                      "attributes": {
+                        "label": {
+                          "source": "Script Time",
+                          "translation": "脚本时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "simsparemsec",
+                      "attributes": {
+                        "label": {
+                          "source": "Spare Time",
+                          "translation": "剩余时间"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_view",
+                      "name": "timedetails",
+                      "attributes": {
+                        "label": {
+                          "source": "Time Details",
+                          "translation": "时间详情"
+                        }
+                      },
+                      "children": [
+                        {
+                          "tag": "stat_bar",
+                          "name": "simsimphysicsstepmsec",
+                          "attributes": {
+                            "label": {
+                              "source": "Physics Step",
+                              "translation": "物理步进"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "simsimphysicsshapeupdatemsec",
+                          "attributes": {
+                            "label": {
+                              "source": "Update Phys Shapes",
+                              "translation": "更新物理形状"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "simsimphysicsothermsec",
+                          "attributes": {
+                            "label": {
+                              "source": "Physics Other",
+                              "translation": "其他物理"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "simsleepmsec",
+                          "attributes": {
+                            "label": {
+                              "source": "Sleep Time",
+                              "translation": "睡眠时间"
+                            }
+                          }
+                        },
+                        {
+                          "tag": "stat_bar",
+                          "name": "simpumpiomsec",
+                          "attributes": {
+                            "label": {
+                              "source": "Pump IO",
+                              "translation": "泵 IO"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "stat_view",
+              "name": "voice",
+              "attributes": {
+                "label": {
+                  "source": "Voice",
+                  "translation": "语音"
+                }
+              },
+              "children": [
+                {
+                  "tag": "stat_bar",
+                  "name": "webrtc_latency",
+                  "attributes": {
+                    "label": {
+                      "source": "Latency",
+                      "translation": "延迟"
+                    },
+                    "unit_label": {
+                      "source": "ms",
+                      "translation": "毫秒"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_bar",
+                  "name": "webrtc_upload_bandwidth",
+                  "attributes": {
+                    "label": {
+                      "source": "Upload bandwidth",
+                      "translation": "上传带宽"
+                    },
+                    "unit_label": {
+                      "source": "kbps",
+                      "translation": "kbps"
+                    }
+                  }
+                },
+                {
+                  "tag": "stat_view",
+                  "name": "incoming_audio",
+                  "attributes": {
+                    "label": {
+                      "source": "Incoming audio",
+                      "translation": "传入音频"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "incoming_packet_recv",
+                      "attributes": {
+                        "label": {
+                          "source": "Packets received",
+                          "translation": "已接收数据包"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "packets_in_lost",
+                      "attributes": {
+                        "label": {
+                          "source": "Packets lost",
+                          "translation": "丢失的数据包"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "jitter_in",
+                      "attributes": {
+                        "label": {
+                          "source": "Jitter",
+                          "translation": "抖动"
+                        },
+                        "unit_label": {
+                          "source": "ms",
+                          "translation": "毫秒"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "jitter_buffer",
+                      "attributes": {
+                        "label": {
+                          "source": "Jitter buffer",
+                          "translation": "抖动缓冲区"
+                        },
+                        "unit_label": {
+                          "source": "ms",
+                          "translation": "毫秒"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "stat_view",
+                  "name": "outgoing_audio",
+                  "attributes": {
+                    "label": {
+                      "source": "Outgoing audio",
+                      "translation": "传出音频"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "stat_bar",
+                      "name": "packets_out_sent",
+                      "attributes": {
+                        "label": {
+                          "source": "Packets sent",
+                          "translation": "已发送数据包"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "packets_out_lost",
+                      "attributes": {
+                        "label": {
+                          "source": "Packets lost",
+                          "translation": "丢失的数据包"
+                        }
+                      }
+                    },
+                    {
+                      "tag": "stat_bar",
+                      "name": "jitter_out",
+                      "attributes": {
+                        "label": {
+                          "source": "Jitter",
+                          "translation": "抖动"
+                        },
+                        "unit_label": {
+                          "source": "ms",
+                          "translation": "毫秒"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

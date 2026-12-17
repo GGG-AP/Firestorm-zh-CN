@@ -1,0 +1,156 @@
+{
+  "tag": "panel",
+  "name": "avatar_list_item",
+  "children": [
+    {
+      "tag": "string",
+      "name": "FormatSeconds",
+      "body": [
+        {
+          "source": "[COUNT]s",
+          "translation": "[COUNT]秒"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "FormatMinutes",
+      "body": [
+        {
+          "source": "[COUNT]m",
+          "translation": "[COUNT]分"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "FormatHours",
+      "body": [
+        {
+          "source": "[COUNT]h",
+          "translation": "[COUNT]小时"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "FormatDays",
+      "body": [
+        {
+          "source": "[COUNT]d",
+          "translation": "[COUNT]天"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "FormatWeeks",
+      "body": [
+        {
+          "source": "[COUNT]w",
+          "translation": "[COUNT]周"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "FormatMonths",
+      "body": [
+        {
+          "source": "[COUNT]mon",
+          "translation": "[COUNT]个月"
+        }
+      ]
+    },
+    {
+      "tag": "string",
+      "name": "FormatYears",
+      "body": [
+        {
+          "source": "[COUNT]y",
+          "translation": "[COUNT]年"
+        }
+      ]
+    },
+    {
+      "tag": "icon",
+      "name": "permission_edit_theirs_icon",
+      "attributes": {
+        "tool_tip": {
+          "source": "You can edit this friend's objects",
+          "translation": "你可以编辑这位好友的物件"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "permission_edit_mine_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "This friend can edit, delete or take your objects",
+          "translation": "这位好友可以编辑、删除或取走你的物件"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "permission_map_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "This friend can locate you on the map",
+          "translation": "这位好友可以在地图上定位你"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "permission_online_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "This friend can see when you're online",
+          "translation": "这位好友可以查看你是否在线"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "volume_slider",
+      "attributes": {
+        "tool_tip": {
+          "source": "Voice volume",
+          "translation": "语音音量"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "info_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "More info",
+          "translation": "更多信息"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "profile_btn",
+      "attributes": {
+        "tool_tip": {
+          "source": "View profile",
+          "translation": "查看个人资料"
+        }
+      }
+    },
+    {
+      "tag": "output_monitor",
+      "name": "speaking_indicator",
+      "attributes": {
+        "tool_tip": {
+          "source": "Voice volume",
+          "translation": "语音音量"
+        }
+      }
+    }
+  ]
+}

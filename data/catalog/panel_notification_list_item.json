@@ -1,0 +1,326 @@
+{
+  "tag": "panel",
+  "name": "main_panel",
+  "children": [
+    {
+      "tag": "panel.string",
+      "name": "sender_resident_text",
+      "body": [
+        {
+          "source": "\n    Sender: \"[SENDER_RESIDENT]\"\n  ",
+          "translation": "发送者：\"[SENDER_RESIDENT]\""
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "group_name_text",
+      "body": [
+        {
+          "source": "\n    Group: \"[GROUP_NAME]\"\n  ",
+          "translation": "群组：\"[GROUP_NAME]\""
+        }
+      ]
+    },
+    {
+      "tag": "panel.string",
+      "name": "group_fee_text",
+      "body": [
+        {
+          "source": "\n    Fee: [GROUP_FEE]\n  ",
+          "translation": "费用：[GROUP_FEE]"
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_total_view",
+      "children": [
+        {
+          "tag": "layout_stack",
+          "name": "item_vertical_stack",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "layout_panel_condensed_view",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "panel_condensed_view",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "horizontal_stack",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "layout_panel_right",
+                          "children": [
+                            {
+                              "tag": "group_icon",
+                              "name": "group_icon",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Group",
+                                  "translation": "群组"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "avatar_icon",
+                              "name": "avatar_icon",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Avatar",
+                                  "translation": "角色"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "icon",
+                              "name": "system_notification_icon",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Icon",
+                                  "translation": "图标"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "layout_panel_middle",
+                          "children": [
+                            {
+                              "tag": "panel",
+                              "name": "main_info_panel",
+                              "children": [
+                                {
+                                  "tag": "panel",
+                                  "name": "notification_title_panel",
+                                  "children": [
+                                    {
+                                      "tag": "text",
+                                      "name": "notification_title",
+                                      "body": [
+                                        {
+                                          "source": "\n                    Group Name:Notice Title N o t i c e T i t l e N o t i c e T i t l e N o t i c e T i t l e N oticeTitle\n                  ",
+                                          "translation": "群组名称：通知标题 N o t i c e T i t l e N o t i c e T i t l e N o t i c e T i t l e N oticeTitle"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "icon",
+                                      "name": "attachment_icon",
+                                      "attributes": {
+                                        "tool_tip": {
+                                          "source": "Attachment",
+                                          "translation": "附件"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "panel",
+                                  "name": "sender_time_panel",
+                                  "children": [
+                                    {
+                                      "tag": "text",
+                                      "name": "sender_or_fee_box",
+                                      "body": [
+                                        {
+                                          "source": "\n                    Sender: \"Resident R e s i d e n t R e s i d e n t\"\n                  ",
+                                          "translation": "发送者：“Resident R e s i d e n t R e s i d e n t”"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "layout_panel_expanded_view",
+              "children": [
+                {
+                  "tag": "panel",
+                  "name": "panel_expanded_view",
+                  "children": [
+                    {
+                      "tag": "layout_stack",
+                      "name": "horizontal_stack",
+                      "children": [
+                        {
+                          "tag": "layout_panel",
+                          "name": "layout_panel_right_exp",
+                          "children": [
+                            {
+                              "tag": "group_icon",
+                              "name": "group_icon_exp",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Group",
+                                  "translation": "群组"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "avatar_icon",
+                              "name": "avatar_icon_exp",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Avatar",
+                                  "translation": "角色"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "icon",
+                              "name": "system_notification_icon_exp",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Icon",
+                                  "translation": "图标"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "icon",
+                              "name": "attachment_icon_exp",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Attachment",
+                                  "translation": "附件"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "layout_panel",
+                          "name": "layout_panel_middle_exp",
+                          "children": [
+                            {
+                              "tag": "panel",
+                              "name": "main_info_panel_expanded",
+                              "children": [
+                                {
+                                  "tag": "panel",
+                                  "name": "notification_title_panel_exp",
+                                  "children": [
+                                    {
+                                      "tag": "text",
+                                      "name": "notification_title_exp",
+                                      "body": [
+                                        {
+                                          "source": "\n                        Notice Title Notice Title N o t i c e T i t l e N o t i c e T i t l e\n                      ",
+                                          "translation": "通知标题 Notice Title N o t i c e T i t l e N o t i c e T i t l e"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "text",
+                                      "name": "group_name_exp",
+                                      "body": [
+                                        {
+                                          "source": "\n                        Group Name Group Name Group Na m e e\n                      ",
+                                          "translation": "群组名称 Group Name Group Na m e e"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "panel",
+                                  "name": "sender_time_panel_exp",
+                                  "children": [
+                                    {
+                                      "tag": "text",
+                                      "name": "sender_or_fee_box_exp",
+                                      "body": [
+                                        {
+                                          "source": "\n                        Sender: \"Resident R e s i d e n t R e s i d e n t\"\n                      ",
+                                          "translation": "发送者：“Resident R e s i d e n t R e s i d e n t”"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "panel",
+                                  "name": "attachment_panel",
+                                  "children": [
+                                    {
+                                      "tag": "text",
+                                      "name": "attachment_text",
+                                      "body": [
+                                        {
+                                          "source": "\n                        Attachment goes here b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla. bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla .\n                      ",
+                                          "translation": "附件显示在此处 b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a b l a bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla. bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla ."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "panel",
+                                  "name": "button_panel",
+                                  "children": [
+                                    {
+                                      "tag": "button",
+                                      "name": "join_btn",
+                                      "attributes": {
+                                        "label": {
+                                          "source": "Join",
+                                          "translation": "加入"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "tag": "button",
+                                      "name": "decline_btn",
+                                      "attributes": {
+                                        "label": {
+                                          "source": "Decline",
+                                          "translation": "拒绝"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "tag": "button",
+                                      "name": "info_btn",
+                                      "attributes": {
+                                        "label": {
+                                          "source": "Info",
+                                          "translation": "信息"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

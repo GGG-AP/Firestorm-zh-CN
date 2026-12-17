@@ -1,0 +1,16 @@
+{
+  "tag": "panel",
+  "name": "panel_activeim_row",
+  "children": [
+    {
+      "tag": "text",
+      "name": "object_name",
+      "body": [
+        {
+          "source": "\n    Unnamed Object\n  ",
+          "translation": "未命名物件"
+        }
+      ]
+    }
+  ]
+}

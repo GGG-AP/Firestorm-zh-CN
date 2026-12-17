@@ -1,0 +1,60 @@
+{
+  "tag": "context_menu",
+  "name": "Settings",
+  "children": [
+    {
+      "tag": "menu_item_check",
+      "name": "always_render",
+      "attributes": {
+        "label": {
+          "source": "Always full detail",
+          "translation": "始终显示完整细节"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "never_render",
+      "attributes": {
+        "label": {
+          "source": "Never full detail",
+          "translation": "永不显示完整细节"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_check",
+      "name": "default",
+      "attributes": {
+        "label": {
+          "source": "Remove from exceptions",
+          "translation": "从例外中移除"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "inspect",
+      "attributes": {
+        "label": {
+          "source": "Inspect Avatar",
+          "translation": "检查角色"
+        }
+      }
+    },
+    {
+      "tag": "menu_item_call",
+      "name": "zoom",
+      "attributes": {
+        "label": {
+          "source": "Zoom to Avatar",
+          "translation": "缩放到角色"
+        },
+        "tool_tip": {
+          "source": "Move camera to view this avatar.",
+          "translation": "移动相机以查看此角色。"
+        }
+      }
+    }
+  ]
+}

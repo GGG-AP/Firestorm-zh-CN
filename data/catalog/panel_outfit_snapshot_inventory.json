@@ -1,0 +1,46 @@
+{
+  "tag": "panel",
+  "name": "panel_outfit_snapshot_inventory",
+  "children": [
+    {
+      "tag": "text",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n        Inventory\n    ",
+          "translation": "物品栏"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "hint_lbl",
+      "body": [
+        {
+          "source": "\nUploading an image to your inventory costs L$[UPLOAD_COST].\n\nFee is based on your subscription level. Higher levels are charged lower fees.\n    ",
+          "translation": "将图像上传到物品栏需花费 L$[UPLOAD_COST]。\n\n费用取决于订阅级别，级别越高费用越低。"
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "save_btn",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    }
+  ]
+}

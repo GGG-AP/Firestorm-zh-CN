@@ -1,0 +1,16 @@
+{
+  "tag": "panel",
+  "name": "mini_progress_panel",
+  "children": [
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "tag": "floater",
+  "name": "Sound Preview",
+  "attributes": {
+    "title": {
+      "source": "Sound.Wav",
+      "translation": "Sound.Wav"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "name_label",
+      "body": [
+        {
+          "source": "\n        Name:\n    ",
+          "translation": "名称："
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "description_label",
+      "body": [
+        {
+          "source": "\n        Description:\n    ",
+          "translation": "描述："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "ok_btn",
+      "attributes": {
+        "label": {
+          "source": "Upload (L$[AMOUNT])",
+          "translation": "上传（L$[AMOUNT]）"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel_btn",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        },
+        "label_selected": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

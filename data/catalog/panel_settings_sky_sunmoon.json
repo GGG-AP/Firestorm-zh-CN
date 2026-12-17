@@ -1,0 +1,200 @@
+{
+  "tag": "panel",
+  "name": "panel_settings_sky_hbodies",
+  "attributes": {
+    "label": {
+      "source": "Sun & Moon",
+      "translation": "太阳&月亮"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "main_ls",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "sun_layout",
+          "children": [
+            {
+              "tag": "text",
+              "name": "sun_stars_label",
+              "body": [
+                {
+                  "source": "\n                Sun & Stars\n            ",
+                  "translation": "太阳&星星"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "sunbeacon",
+              "attributes": {
+                "label": {
+                  "source": "Show Beacon",
+                  "translation": "显示信标"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "position_label",
+              "body": [
+                {
+                  "source": "\n                Position:\n            ",
+                  "translation": "位置："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "image_label",
+              "body": [
+                {
+                  "source": "\n                Image and scale:\n            ",
+                  "translation": "图像和缩放："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "color_label",
+              "body": [
+                {
+                  "source": "\n                Color:\n            ",
+                  "translation": "颜色："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "sun_azimuth_label",
+              "body": [
+                {
+                  "source": "\n            Azimuth:\n          ",
+                  "translation": "方位角："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "sun_elevation_label",
+              "body": [
+                {
+                  "source": "\n            Elevation:\n          ",
+                  "translation": "高度角："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "glow_focus_label",
+              "body": [
+                {
+                  "source": "\n                Glow Focus:\n            ",
+                  "translation": "光晕焦点："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "glow_size_label",
+              "body": [
+                {
+                  "source": "\n                Glow Size:\n            ",
+                  "translation": "光晕大小："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "star_brightness_label",
+              "body": [
+                {
+                  "source": "\n                Star Brightness:\n            ",
+                  "translation": "星星亮度："
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "moon_layout",
+          "children": [
+            {
+              "tag": "text",
+              "name": "moon_label",
+              "body": [
+                {
+                  "source": "\n                Moon\n                ",
+                  "translation": "月亮"
+                }
+              ]
+            },
+            {
+              "tag": "check_box",
+              "name": "moonbeacon",
+              "attributes": {
+                "label": {
+                  "source": "Show Beacon",
+                  "translation": "显示月信标"
+                }
+              }
+            },
+            {
+              "tag": "text",
+              "name": "position_label",
+              "body": [
+                {
+                  "source": "\n                Position:\n                ",
+                  "translation": "位置："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "moon_image_label",
+              "body": [
+                {
+                  "source": "\n                        Image and scale:\n                    ",
+                  "translation": "图像和缩放："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "moon_azimuth_label",
+              "body": [
+                {
+                  "source": "\n                    Azimuth:\n                  ",
+                  "translation": "方位角："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "moon_elevation_label",
+              "body": [
+                {
+                  "source": "\n                    Elevation:\n                  ",
+                  "translation": "高度角："
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "name": "brightness_label",
+              "body": [
+                {
+                  "source": "\n                    Brightness:\n                  ",
+                  "translation": "亮度："
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

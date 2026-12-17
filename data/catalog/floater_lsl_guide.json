@@ -1,0 +1,52 @@
+{
+  "tag": "floater",
+  "name": "script ed float",
+  "attributes": {
+    "title": {
+      "source": "LSL Reference",
+      "translation": "LSL 参考"
+    }
+  },
+  "children": [
+    {
+      "tag": "check_box",
+      "name": "lock_check",
+      "attributes": {
+        "label": {
+          "source": "Follow cursor",
+          "translation": "跟随光标"
+        }
+      }
+    },
+    {
+      "tag": "combo_box",
+      "name": "history_combo",
+      "attributes": {
+        "label": {
+          "source": "Lock",
+          "translation": "锁定"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "back_btn",
+      "attributes": {
+        "label": {
+          "source": "Back",
+          "translation": "后退"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "fwd_btn",
+      "attributes": {
+        "label": {
+          "source": "Forward",
+          "translation": "前进"
+        }
+      }
+    }
+  ]
+}

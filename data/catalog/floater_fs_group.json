@@ -1,0 +1,36 @@
+{
+  "tag": "floater",
+  "name": "group_info",
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "title_create_group",
+      "body": [
+        {
+          "source": "\n\t\tCreate new group...\n\t",
+          "translation": "创建新群组..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title_loading",
+      "body": [
+        {
+          "source": "\n\t\tGroup Profile - Loading...\n\t",
+          "translation": "群组资料 - 正在加载..."
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n\t\tGroup Profile - [NAME]\n\t",
+          "translation": "群组资料 - [NAME]"
+        }
+      ]
+    }
+  ]
+}

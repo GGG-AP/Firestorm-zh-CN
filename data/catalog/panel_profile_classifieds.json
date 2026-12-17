@@ -1,0 +1,68 @@
+{
+  "tag": "panel",
+  "name": "panel_profile_classifieds",
+  "attributes": {
+    "label": {
+      "source": "Classified",
+      "translation": "分类广告"
+    }
+  },
+  "children": [
+    {
+      "tag": "layout_stack",
+      "name": "main_stack",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "buttons_header",
+          "children": [
+            {
+              "tag": "button",
+              "name": "new_btn",
+              "attributes": {
+                "label": {
+                  "source": "New...",
+                  "translation": "新建..."
+                },
+                "tool_tip": {
+                  "source": "Create a new classified at the current location",
+                  "translation": "在当前位置新建分类广告"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "delete_btn",
+              "attributes": {
+                "label": {
+                  "source": "Delete...",
+                  "translation": "删除..."
+                },
+                "tool_tip": {
+                  "source": "Delete currently selected classified",
+                  "translation": "删除当前选中的分类广告"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "main_body",
+          "children": [
+            {
+              "tag": "text",
+              "name": "classifieds_panel_text",
+              "body": [
+                {
+                  "source": "\n          Loading...\n      ",
+                  "translation": "正在加载…"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

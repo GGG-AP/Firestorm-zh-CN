@@ -1,0 +1,82 @@
+{
+  "tag": "panel",
+  "name": "uploads",
+  "attributes": {
+    "label": {
+      "source": "Uploads",
+      "translation": "上传内容"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "title",
+      "body": [
+        {
+          "source": "\n    Current destination folders for uploads\n  ",
+          "translation": "当前的上传目标文件夹"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_models",
+      "body": [
+        {
+          "source": "\n    Images\n  ",
+          "translation": "图像"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_sounds",
+      "body": [
+        {
+          "source": "\n    Sounds\n  ",
+          "translation": "声音"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_animation",
+      "body": [
+        {
+          "source": "\n    Animations\n  ",
+          "translation": "动画"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_model",
+      "body": [
+        {
+          "source": "\n    Models\n  ",
+          "translation": "模型"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_pbr",
+      "body": [
+        {
+          "source": "\n    PBR Materials\n  ",
+          "translation": "PBR 材质"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "upload_help",
+      "body": [
+        {
+          "source": "\n    To change a destination folder, right click on it in inventory and\n choose \"Use as default for\"\n  ",
+          "translation": "要更改目标文件夹，请在物品栏中右键单击该文件夹，然后\n选择“用作默认上传目标”"
+        }
+      ]
+    }
+  ]
+}

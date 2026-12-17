@@ -1,0 +1,308 @@
+{
+  "tag": "panel",
+  "name": "panel_performance_nearby",
+  "children": [
+    {
+      "tag": "text",
+      "name": "back_lbl",
+      "body": [
+        {
+          "source": "\n    Back\n  ",
+          "translation": "返回"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "av_nearby_title",
+      "body": [
+        {
+          "source": "\n    Avatars nearby",
+          "translation": "附近的角色"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "tot_av_count",
+      "body": [
+        {
+          "source": "\n   Total: 50 (120000.10μs)\n  ",
+          "translation": "总计：50（120000.10 μs）"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "av_nearby_desc",
+      "body": [
+        {
+          "source": "\n    Hide the most complex avatars to boost speed.\n  ",
+          "translation": "隐藏最复杂的角色以提升速度。"
+        }
+      ]
+    },
+    {
+      "tag": "slider",
+      "name": "IndirectMaxComplexity",
+      "attributes": {
+        "tool_tip": {
+          "source": "Controls at what point a visually complex avatar is drawn as a Impostor",
+          "translation": "控制复杂度达到何种程度的角色显示为简化模型（Impostor）"
+        },
+        "label": {
+          "source": "Maximum complexity (K)",
+          "translation": "最大复杂度（K）"
+        }
+      }
+    },
+    {
+      "tag": "slider",
+      "name": "FSRenderAvatarMaxART",
+      "attributes": {
+        "tool_tip": {
+          "source": "Controls when a visually complex avatar is considered to be taking too long to render (unit: microseconds)",
+          "translation": "控制复杂度达到何种程度的角色被视为渲染耗时过长（单位：微秒）"
+        },
+        "label": {
+          "source": "Maximum render time (μs)",
+          "translation": "最大渲染时间（μs）"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "FSRenderAvatarMaxARTText",
+      "body": [
+        {
+          "source": "\n    no limit\n  ",
+          "translation": "无限制"
+        }
+      ]
+    },
+    {
+      "tag": "name_list",
+      "name": "nearby_list",
+      "children": [
+        {
+          "tag": "name_list.columns",
+          "name": "art_visual",
+          "attributes": {
+            "tool_tip": {
+              "source": "Bar graph showing current render time (includes auto-tuning) as % of slowest.",
+              "translation": "柱状图显示当前渲染时间（含自动调整），以最慢者为 % of。"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "art_value",
+          "attributes": {
+            "label": {
+              "source": "Time (μs)",
+              "translation": "时间（μs）"
+            },
+            "tool_tip": {
+              "source": "Avatar Render Time. Actual time taken to render this avatar before any auto-tuning (in microseconds).",
+              "translation": "角色渲染时间。自动调整前渲染此角色的实际耗时（微秒）。"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "adj_art_value",
+          "attributes": {
+            "label": {
+              "source": "Adj. Time (μs)",
+              "translation": "调整后时间（μs）"
+            },
+            "tool_tip": {
+              "source": "Avatar Render Time. Actual time taken to render this avatar after adjustments (in microseconds).",
+              "translation": "角色渲染时间。调整后渲染此角色的实际耗时（微秒）。"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "complex_value",
+          "attributes": {
+            "label": {
+              "source": "ARC",
+              "translation": "ARC"
+            },
+            "tool_tip": {
+              "source": "Complexity (ARC) based on standard rules.",
+              "translation": "按标准规则计算的复杂度（ARC）。"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "state",
+          "attributes": {
+            "tool_tip": {
+              "source": "Shows any tuning. I=Impostor, S=no shadow.",
+              "translation": "显示任何调整：I = 简化模型，S = 无阴影。"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "name_list.columns",
+          "name": "breakdown",
+          "attributes": {
+            "label": {
+              "source": "Breakdown",
+              "translation": "细分"
+            },
+            "tool_tip": {
+              "source": "Where the rendering time is spent (Geom/Shad/Other)",
+              "translation": "渲染时间的分布（几何/着色器/其他）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "av_nearby_desc2",
+      "body": [
+        {
+          "source": "\n     You can also right-click on an avatar in-world to control display.\n  ",
+          "translation": "也可以在世界中右键点击角色来控制显示。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "av_nearby_desc3",
+      "body": [
+        {
+          "source": "\n     Note: Your own avatar includes viewer overheads. Use the attachment tab to see how you affect others.\n  ",
+          "translation": "注意：自己的角色包含查看器自身开销。要查看你对他人造成的影响，请使用附件选项卡。"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "AvatarComplexityMode_Label",
+      "body": [
+        {
+          "source": "\n     Avatar Display:\n   ",
+          "translation": "角色显示："
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "AvatarComplexityMode",
+      "children": [
+        {
+          "tag": "combo_box.item",
+          "name": "complexity_limit_everone",
+          "attributes": {
+            "label": {
+              "source": "Limit by Complexity",
+              "translation": "按复杂度限制"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "complexity_always_show_friends",
+          "attributes": {
+            "label": {
+              "source": "Always show Friends",
+              "translation": "始终显示好友"
+            }
+          }
+        },
+        {
+          "tag": "combo_box.item",
+          "name": "complexity_only_show_friends",
+          "attributes": {
+            "label": {
+              "source": "Only show Friends",
+              "translation": "仅显示好友"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "exceptions_btn",
+      "attributes": {
+        "label": {
+          "source": "Exceptions...",
+          "translation": "例外..."
+        }
+      }
+    },
+    {
+      "tag": "check_box",
+      "name": "hide_avatars",
+      "attributes": {
+        "label": {
+          "source": "Hide avatars completely.",
+          "translation": "完全隐藏角色。"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "name_tags_textbox",
+      "body": [
+        {
+          "source": "\n    Name tags:\n  ",
+          "translation": "名称标签："
+        }
+      ]
+    },
+    {
+      "tag": "radio_group",
+      "name": "name_tag_mode",
+      "children": [
+        {
+          "tag": "radio_item",
+          "name": "radio",
+          "attributes": {
+            "label": {
+              "source": "Off",
+              "translation": "关闭"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio2",
+          "attributes": {
+            "label": {
+              "source": "On",
+              "translation": "开启"
+            }
+          }
+        },
+        {
+          "tag": "radio_item",
+          "name": "radio3",
+          "attributes": {
+            "label": {
+              "source": "Show briefly",
+              "translation": "短暂显示"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

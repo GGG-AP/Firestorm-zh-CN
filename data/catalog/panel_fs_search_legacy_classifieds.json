@@ -1,0 +1,80 @@
+{
+  "tag": "panel",
+  "name": "panel_ls_classifieds",
+  "attributes": {
+    "label": {
+      "source": "Classifieds",
+      "translation": "分类广告"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_ls_input",
+      "children": [
+        {
+          "tag": "text",
+          "name": "search_text",
+          "body": [
+            {
+              "source": "\n\t\tEnter search terms:\n\t\t",
+              "translation": "输入搜索词："
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "panel",
+      "name": "panel_ls_scrolllist",
+      "children": [
+        {
+          "tag": "scroll_list",
+          "name": "search_results_classifieds",
+          "children": [
+            {
+              "tag": "columns",
+              "name": "classified_name",
+              "attributes": {
+                "label": {
+                  "source": "Name",
+                  "translation": "名称"
+                }
+              }
+            },
+            {
+              "tag": "columns",
+              "name": "price",
+              "attributes": {
+                "label": {
+                  "source": "Listing Price",
+                  "translation": "标价"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "classifieds_back",
+          "attributes": {
+            "label": {
+              "source": "Back",
+              "translation": "上一步"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "classifieds_next",
+          "attributes": {
+            "label": {
+              "source": "Next",
+              "translation": "下一步"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

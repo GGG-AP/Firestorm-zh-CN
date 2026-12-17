@@ -1,0 +1,348 @@
+{
+  "tag": "floater",
+  "name": "top_objects",
+  "attributes": {
+    "title": {
+      "source": "Top Objects",
+      "translation": "占用最高的对象"
+    }
+  },
+  "children": [
+    {
+      "tag": "floater.string",
+      "name": "top_scripts_title",
+      "body": [
+        {
+          "source": "\n        Top Scripts\n    ",
+          "translation": "占用最高的脚本"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "top_scripts_text",
+      "body": [
+        {
+          "source": "\n        [COUNT] scripts taking a total of [TIME] ms and using [MEMORY] KB\n    ",
+          "translation": "[COUNT] 个脚本共耗时 [TIME] 毫秒，占用 [MEMORY] KB"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "scripts_score_label",
+      "body": [
+        {
+          "source": "\n        Time\n    ",
+          "translation": "时间"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "top_colliders_title",
+      "body": [
+        {
+          "source": "\n        Top Colliders\n    ",
+          "translation": "碰撞最多的对象"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "top_colliders_text",
+      "body": [
+        {
+          "source": "\n        Top [COUNT] objects experiencing many potential collisions\n    ",
+          "translation": "碰撞最频繁的前 [COUNT] 个对象"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "colliders_score_label",
+      "body": [
+        {
+          "source": "\n        Score\n    ",
+          "translation": "分数"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "none_descriptor",
+      "body": [
+        {
+          "source": "\n        None found.\n    ",
+          "translation": "未找到。"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "URLs",
+      "body": [
+        {
+          "source": "\n        URLs\n    ",
+          "translation": "URL"
+        }
+      ]
+    },
+    {
+      "tag": "floater.string",
+      "name": "memory",
+      "body": [
+        {
+          "source": "\n        Memory (KB)\n    ",
+          "translation": "内存 (KB)"
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "title_text",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "scroll_list",
+      "name": "objects_list",
+      "children": [
+        {
+          "tag": "scroll_list.columns",
+          "name": "score",
+          "attributes": {
+            "label": {
+              "source": "Score",
+              "translation": "分数"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "name",
+          "attributes": {
+            "label": {
+              "source": "Name",
+              "translation": "名称"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "owner",
+          "attributes": {
+            "label": {
+              "source": "Owner",
+              "translation": "所有者"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "location",
+          "attributes": {
+            "label": {
+              "source": "Location",
+              "translation": "位置"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "parcel",
+          "attributes": {
+            "label": {
+              "source": "Parcel",
+              "translation": "地块"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "time",
+          "attributes": {
+            "label": {
+              "source": "Date",
+              "translation": "日期"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "URLs",
+          "attributes": {
+            "label": {
+              "source": "URLs",
+              "translation": "URL"
+            }
+          }
+        },
+        {
+          "tag": "scroll_list.columns",
+          "name": "memory",
+          "attributes": {
+            "label": {
+              "source": "Memory (KB)",
+              "translation": "内存 (KB)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "text",
+      "name": "id_text",
+      "body": [
+        {
+          "source": "\n        Object ID:\n    ",
+          "translation": "对象 ID："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "show_beacon_btn",
+      "attributes": {
+        "label": {
+          "source": "Show Beacon",
+          "translation": "显示信标"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "obj_name_text",
+      "body": [
+        {
+          "source": "\n        Object name:\n    ",
+          "translation": "对象名称："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "filter_object_btn",
+      "attributes": {
+        "label": {
+          "source": "Filter",
+          "translation": "筛选"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "owner_name_text",
+      "body": [
+        {
+          "source": "\n        Owner:\n    ",
+          "translation": "所有者："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "filter_owner_btn",
+      "attributes": {
+        "label": {
+          "source": "Filter",
+          "translation": "筛选"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "parcel_name_text",
+      "body": [
+        {
+          "source": "\n        Parcel:\n    ",
+          "translation": "地块："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "filter_parcel_btn",
+      "attributes": {
+        "label": {
+          "source": "Filter",
+          "translation": "筛选"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "refresh_btn",
+      "attributes": {
+        "label": {
+          "source": "Refresh",
+          "translation": "刷新"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "return_selected_btn",
+      "attributes": {
+        "label": {
+          "source": "Return Selected",
+          "translation": "退回所选"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "return_all_btn",
+      "attributes": {
+        "label": {
+          "source": "Return All",
+          "translation": "全部退回"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "teleport_to_btn",
+      "attributes": {
+        "label": {
+          "source": "Teleport to",
+          "translation": "传送到"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "profile_btn",
+      "attributes": {
+        "label": {
+          "source": "Profile",
+          "translation": "个人资料"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "script_info_btn",
+      "attributes": {
+        "label": {
+          "source": "Script Info",
+          "translation": "脚本信息"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "estate_kick_btn",
+      "attributes": {
+        "label": {
+          "source": "Estate Kick",
+          "translation": "封禁出区域"
+        }
+      }
+    }
+  ]
+}

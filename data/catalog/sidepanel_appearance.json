@@ -1,0 +1,138 @@
+{
+  "tag": "panel",
+  "name": "appearance panel",
+  "attributes": {
+    "label": {
+      "source": "Outfits",
+      "translation": "服装"
+    }
+  },
+  "children": [
+    {
+      "tag": "panel",
+      "name": "panel_currentlook",
+      "children": [
+        {
+          "tag": "button",
+          "name": "editappearance_btn",
+          "attributes": {
+            "label": {
+              "source": "E",
+              "translation": "E"
+            }
+          }
+        },
+        {
+          "tag": "button",
+          "name": "openoutfit_btn",
+          "attributes": {
+            "label": {
+              "source": "O",
+              "translation": "O"
+            }
+          }
+        },
+        {
+          "tag": "text",
+          "name": "currentlook_status",
+          "body": [
+            {
+              "source": "\n      (Status)\n      ",
+              "translation": "（状态）"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "name": "currentlook_name",
+          "body": [
+            {
+              "source": "\n      MyOutfit With a really Long Name like MOOSE\n      ",
+              "translation": "MyOutfit With a really Long Name like MOOSE"
+            }
+          ]
+        },
+        {
+          "tag": "button",
+          "name": "edit_outfit_btn",
+          "attributes": {
+            "tool_tip": {
+              "source": "Edit this outfit",
+              "translation": "编辑此服装"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "layout_stack",
+      "name": "top_menu_panel",
+      "children": [
+        {
+          "tag": "layout_panel",
+          "name": "filter_panel",
+          "children": [
+            {
+              "tag": "filter_editor",
+              "name": "Filter",
+              "attributes": {
+                "label": {
+                  "source": "Filter Outfits",
+                  "translation": "筛选服装"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "options_gear_btn_panel",
+          "children": [
+            {
+              "tag": "menu_button",
+              "name": "options_gear_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show additional options",
+                  "translation": "显示更多选项"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "options_sort_btn_panel",
+          "children": [
+            {
+              "tag": "menu_button",
+              "name": "sorting_menu_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Show sorting options",
+                  "translation": "显示排序选项"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_panel",
+          "name": "trash_btn_panel",
+          "children": [
+            {
+              "tag": "dnd_button",
+              "name": "trash_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Delete selected outfit",
+                  "translation": "删除选中的服装"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

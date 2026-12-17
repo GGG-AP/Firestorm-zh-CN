@@ -1,0 +1,32 @@
+{
+  "tag": "floater",
+  "name": "notification",
+  "attributes": {
+    "title": {
+      "source": "Notifications Console",
+      "translation": "通知控制台"
+    }
+  },
+  "children": [
+    {
+      "tag": "text_editor",
+      "name": "payload",
+      "body": [
+        {
+          "source": "\n        Loading...\n    ",
+          "translation": "正在加载…"
+        }
+      ]
+    },
+    {
+      "tag": "combo_box",
+      "name": "response",
+      "attributes": {
+        "label": {
+          "source": "Response",
+          "translation": "响应"
+        }
+      }
+    }
+  ]
+}

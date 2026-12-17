@@ -1,0 +1,42 @@
+{
+  "tag": "panel",
+  "name": "cof_wearables",
+  "children": [
+    {
+      "tag": "tab_container",
+      "name": "wearable_accordion",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "tab_clothing",
+          "attributes": {
+            "title": {
+              "source": "Clothing",
+              "translation": "服装"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "tab_attachments",
+          "attributes": {
+            "title": {
+              "source": "Attachments",
+              "translation": "附件"
+            }
+          }
+        },
+        {
+          "tag": "panel",
+          "name": "tab_body_parts",
+          "attributes": {
+            "title": {
+              "source": "Body Parts",
+              "translation": "身体部位"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

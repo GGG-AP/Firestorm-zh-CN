@@ -1,0 +1,76 @@
+{
+  "tag": "floater",
+  "name": "BeamCreator",
+  "attributes": {
+    "title": {
+      "source": "Beam Shape Creator",
+      "translation": "光束形状创建器"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "beamcreator_text",
+      "body": [
+        {
+          "source": "\n\t\tTo create a new beam, left click the panel below to\ndefine a beam ray of the selected color, or right click to\nremove a ray. Press the Save button when done.\n\t",
+          "translation": "要创建新的光束，左键单击下方区域以\n定义所选颜色的光束射线，或右键单击以\n移除射线。完成后按“保存”按钮。"
+        }
+      ]
+    },
+    {
+      "tag": "color_swatch",
+      "name": "beam_color_swatch",
+      "attributes": {
+        "label": {
+          "source": "Beam Color",
+          "translation": "光束颜色"
+        },
+        "tool_tip": {
+          "source": "Click to open Color Picker to change dot color",
+          "translation": "点击打开颜色选择器以更改点颜色"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "beamshape_save",
+      "attributes": {
+        "label": {
+          "source": "Save",
+          "translation": "保存"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "beamshape_load",
+      "attributes": {
+        "label": {
+          "source": "Load",
+          "translation": "加载"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "beamshape_clear",
+      "attributes": {
+        "label": {
+          "source": "Clear",
+          "translation": "清除"
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "cancel",
+      "attributes": {
+        "label": {
+          "source": "Cancel",
+          "translation": "取消"
+        }
+      }
+    }
+  ]
+}

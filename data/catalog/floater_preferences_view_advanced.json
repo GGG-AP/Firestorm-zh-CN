@@ -1,0 +1,122 @@
+{
+  "tag": "floater",
+  "name": "floaterpreferencesviewadvanced",
+  "attributes": {
+    "title": {
+      "source": "Camera Position",
+      "translation": "相机位置"
+    }
+  },
+  "children": [
+    {
+      "tag": "text",
+      "name": "camera_offset_lbl",
+      "body": [
+        {
+          "source": "\n      Camera offset:\n  ",
+          "translation": "相机偏移："
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "camera_x",
+      "attributes": {
+        "label": {
+          "source": "X",
+          "translation": "X"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "camera_y",
+      "attributes": {
+        "label": {
+          "source": "Y",
+          "translation": "Y"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "camera_z",
+      "attributes": {
+        "label": {
+          "source": "Z",
+          "translation": "Z"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "focus_offset_lbl",
+      "body": [
+        {
+          "source": "\n      Focus offset:\n  ",
+          "translation": "焦点偏移："
+        }
+      ]
+    },
+    {
+      "tag": "spinner",
+      "name": "focus_x",
+      "attributes": {
+        "label": {
+          "source": "X",
+          "translation": "X"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "focus_y",
+      "attributes": {
+        "label": {
+          "source": "Y",
+          "translation": "Y"
+        }
+      }
+    },
+    {
+      "tag": "spinner",
+      "name": "focus_z",
+      "attributes": {
+        "label": {
+          "source": "Z",
+          "translation": "Z"
+        }
+      }
+    },
+    {
+      "tag": "text",
+      "name": "offset_scale_lbl",
+      "body": [
+        {
+          "source": "\n      Camera offset scale:\n  ",
+          "translation": "相机偏移比例："
+        }
+      ]
+    },
+    {
+      "tag": "button",
+      "name": "save_preset_btn",
+      "attributes": {
+        "label": {
+          "source": "Save as preset...",
+          "translation": "另存为预设..."
+        }
+      }
+    },
+    {
+      "tag": "button",
+      "name": "close_btn",
+      "attributes": {
+        "label": {
+          "source": "Close",
+          "translation": "关闭"
+        }
+      }
+    }
+  ]
+}

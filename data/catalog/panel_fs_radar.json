@@ -1,0 +1,208 @@
+{
+  "tag": "panel",
+  "name": "panel_radar",
+  "children": [
+    {
+      "tag": "panel",
+      "name": "nearby_panel",
+      "children": [
+        {
+          "tag": "panel",
+          "name": "nearby_buttons_panel",
+          "children": [
+            {
+              "tag": "filter_editor",
+              "name": "nearby_filter_input",
+              "attributes": {
+                "label": {
+                  "source": "Filter People",
+                  "translation": "筛选人员"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "gear_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Actions on selected person",
+                  "translation": "对选中的人员执行操作"
+                }
+              }
+            },
+            {
+              "tag": "menu_button",
+              "name": "options_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Radar options",
+                  "translation": "雷达选项"
+                }
+              }
+            },
+            {
+              "tag": "button",
+              "name": "add_friend_btn",
+              "attributes": {
+                "tool_tip": {
+                  "source": "Offer friendship to a resident",
+                  "translation": "向居民发送好友请求"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "layout_stack",
+          "name": "radar_outer_ls",
+          "children": [
+            {
+              "tag": "layout_panel",
+              "name": "radar_upper_layout",
+              "children": [
+                {
+                  "tag": "layout_stack",
+                  "name": "radar_ls",
+                  "children": [
+                    {
+                      "tag": "layout_panel",
+                      "name": "radarlayout",
+                      "children": [
+                        {
+                          "tag": "radar_list",
+                          "name": "radar_list",
+                          "children": [
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "name",
+                              "attributes": {
+                                "label": {
+                                  "source": "Name",
+                                  "translation": "姓名"
+                                },
+                                "tool_tip": {
+                                  "source": "[TOTAL] avatars, [IN_REGION] in the same region, [IN_CHAT_RANGE] in chat range",
+                                  "translation": "[TOTAL] 个角色，[IN_REGION] 个位于同一区域，[IN_CHAT_RANGE] 个在聊天范围内"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "voice_level",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Is talking on voice",
+                                  "translation": "正在语音通话"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "in_region",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Is in the same region (green) or on the same parcel (green/yellow)",
+                                  "translation": "位于同一区域（绿色）或同一地块（绿黄色）"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "typing_status",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Is typing",
+                                  "translation": "正在输入"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "sitting_status",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Is sitting",
+                                  "translation": "正在坐下"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "flags",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Payment info status",
+                                  "translation": "支付信息状态"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "has_notes",
+                              "attributes": {
+                                "tool_tip": {
+                                  "source": "Avatar has notes",
+                                  "translation": "角色有备注"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "age",
+                              "attributes": {
+                                "label": {
+                                  "source": "Age",
+                                  "translation": "年龄"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "seen",
+                              "attributes": {
+                                "label": {
+                                  "source": "Seen",
+                                  "translation": "最近见到"
+                                }
+                              }
+                            },
+                            {
+                              "tag": "radar_list.columns",
+                              "name": "range",
+                              "attributes": {
+                                "label": {
+                                  "source": "Range",
+                                  "translation": "范围"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "layout_panel",
+              "name": "radar_lower_layout",
+              "children": [
+                {
+                  "tag": "slider",
+                  "name": "NearMeRange",
+                  "attributes": {
+                    "label": {
+                      "source": "Range (m):",
+                      "translation": "范围（米）："
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
