@@ -1,8 +1,8 @@
 # Firestorm 简体中文
 
-为 Second Life 的 Firestorm Viewer 增加 **简体中文 (Simplified Chinese)**。安装一次，之后仍用原来的快捷方式启动。英文、繁体中文和其他语言仍可选。
+为 Second Life 的 Firestorm Viewer 增加 **简体中文**。安装一次，之后仍用原来的快捷方式启动。英文、繁体中文和其他语言仍可选。
 
-**Windows Release x64**　·　参考版本 **7.2.5.81788**　·　**r2-beta.1 本地候选版**
+**Windows Release x64**　·　参考版本 **7.2.5.81788**　·　**r2-beta.3 本地候选版**
 
 [安装与排错](docs/install.md)　·　[提交改译](CONTRIBUTING.md)　·　[维护手册](docs/maintenance.md)　·　[资源加载原理](docs/native.md)　·　[English](docs/en.md)
 
@@ -43,6 +43,6 @@ python -m fszh update --viewer "D:\Games\Firestorm"
 
 ## 验证与范围
 
-社区非官方项目。初译由 DeepSeek 辅助生成，参考随客户端提供的繁体中文。当前基线有 18,267 处文本。早期试用版通过基础操作测试。此候选版验证了 7.2.5.81788 资源副本和一组 7.1.13 资源样本，仍待游戏内回归。其他平台及 OpenSim 构建未验证。
+社区非官方项目。初译由 DeepSeek 辅助生成，参考随客户端提供的繁体中文。当前基线有 18,267 处文本。已在 Windows 版 7.2.5.81788 实测安装、语言切换、修复、重启保存和卸载，并验证了部分 7.1.13 资源样本。登录页上方的网页内容仍可能出现繁体和英文。群组邀请等在线交互仍待复核。其他平台及 OpenSim 构建未验证。
 
 [变更记录](CHANGELOG.md)　·　[来源与发布状态](NOTICE.md)　·　[公开发布前检查](docs/release.md)

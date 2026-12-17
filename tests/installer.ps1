@@ -24,6 +24,38 @@ $settings='<llsd><map><key>Other</key><array><string>zh</string></array><key>FSE
 Require ($null -eq [Registration]::Edit('settings',[Text.Encoding]::UTF8.GetBytes('<llsd><map/></llsd>'),$false,$false)) 'Unexpected new setting'
 Write-Text $menu $original
 Write-Text $config $settings
+
+# Run both entry points in fresh Windows PowerShell processes. Dot sourcing
+# only the packaged script missed encoding errors in the repository copy.
+Write-Text (Join-Path $base 'Firestorm-Releasex64.exe') ''
+foreach ($entry in @((Join-Path $PSScriptRoot '../installer/Setup.ps1'), (Join-Path $packageRoot 'Setup.ps1'))) {
+    $bytes = [IO.File]::ReadAllBytes($entry)
+    Require ([BitConverter]::ToString($bytes,0,3) -eq 'EF-BB-BF') 'Missing UTF-8 BOM for Windows PowerShell'
+    $status = & powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File $entry -Root $base -Action Status
+    Require ($LASTEXITCODE -eq 0 -and ($status -match 'Firestorm')) "Failed to start $entry"
+    Require (!(Test-Path -LiteralPath $player)) 'Status unexpectedly changed the client'
+}
+# Simulate a clean checkout. The source menu should explain missing data
+# and should discover an extracted translation pack without executing its code.
+$checkout=Join-Path $fixture 'checkout'
+$codeDir=Join-Path $checkout 'installer'
+[void][IO.Directory]::CreateDirectory($codeDir)
+[void][IO.Directory]::CreateDirectory((Join-Path $checkout 'fszh'))
+Write-Text (Join-Path $checkout 'fszh/package.py') ''
+foreach ($filename in 'Setup.ps1','Xui.cs') {
+    Copy-Item -LiteralPath (Join-Path $PSScriptRoot "../installer/$filename") -Destination $codeDir
+}
+$sourceEntry=Join-Path $codeDir 'Setup.ps1'
+$emptyMenu='0','' | & powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File $sourceEntry -Root $base
+Require ($LASTEXITCODE -eq 0 -and ($emptyMenu -match 'ZIP') -and !($emptyMenu -match '^  1 ')) 'Empty checkout offered installation'
+$built=Join-Path $checkout 'dist/Firestorm-zh-CN-test'
+[void][IO.Directory]::CreateDirectory((Join-Path $built 'zh-CN'))
+Write-Text (Join-Path $built 'manifest.json') '{"format":2,"revision":"fixture-revision","viewer":"1.0.0.0"}'
+Write-Text (Join-Path $built 'sources.xml') '<sources/>'
+$readyMenu='0','' | & powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File $sourceEntry -Root $base
+Require ($LASTEXITCODE -eq 0 -and ($readyMenu -match 'fixture-revision') -and ($readyMenu -match '^  1 ')) 'Source menu did not find dist'
+Require (!(Test-Path -LiteralPath $player)) 'Exiting menu installed files'
+
 $english='<panel name="test"><text name="a" tool_tip="About"> Hello [NAME] </text><button name="b" label="Old"/><button name="c" label="Stay"/><text name="d">[MESSAGE]</text><combo_box.item value="pick" label="Pick"/></panel>'
 $incoming='<panel name="test"><text name="a" tool_tip="Details"> HelloLocal [NAME] </text><button name="b" label="OldLocal"/><button name="c" label="StayLocal"/><text name="d">missing</text><combo_box.item value="pick" label="PickLocal"/></panel>'
 Write-Text $payload $incoming
@@ -38,6 +70,11 @@ Require ((Read-Text $local).Contains('PickLocal')) 'Value lookup failed'
 Require (!(Read-Text $local).Contains('OldLocal')) 'Stale translation used'
 Require (!(Read-Text $local).Contains('missing')) 'Missing variable not rejected'
 Require ((Read-Text $menu).Contains('value="zh-CN"')) 'Menu not registered'
+$compactMenu=Read-Text $menu
+$oldMenu=$compactMenu.Replace('" name="Simplified Chinese"', ' (Simplified Chinese)" name="Simplified Chinese"')
+Require ($oldMenu -cne $compactMenu) 'Missing language name'
+$upgraded=[Registration]::Edit('menu',[Text.Encoding]::UTF8.GetBytes($oldMenu),$false,$false)
+Require ([Text.Encoding]::UTF8.GetString($upgraded) -ceq $compactMenu) 'Legacy label upgrade failed'
 Require ((Read-Text $config).Contains('<string>zh-CN</string>')) 'Allowlist not registered'
 # Modify one field, change a different one in the update, and emulate upstream replacing settings.
 Write-Text $local (Read-Text $local).Replace('HelloLocal','MyLocal')

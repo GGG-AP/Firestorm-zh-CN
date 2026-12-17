@@ -1,4 +1,4 @@
-# Windows PowerShell 5.1. The release builder supplies a UTF-8 BOM.
+﻿# Windows PowerShell 5.1. Keep the UTF-8 BOM in both the source tree and the release ZIP.
 [CmdletBinding()]
 param(
     [string]$Root,
@@ -264,6 +264,29 @@ function Invoke-Change($Plan, [bool]$Restore, $Package, [switch]$TakeOver) {
     else { Write-Host '安装完成。请在首选项 > 常规 > 语言中选择简体中文并重启。' }
 }
 
+# In a checkout the installer code and the built translations live separately.
+# Only use data from dist. Never run another copy of the installer from there.
+function Get-PackageRoot {
+    $repo = Split-Path -Parent $PSScriptRoot
+    if ((Test-Path -LiteralPath (Join-Path $PSScriptRoot 'manifest.json')) -or
+        !(Test-Path -LiteralPath (Join-Path $repo 'fszh/package.py')) -or
+        (Split-Path -Leaf $PSScriptRoot) -ne 'installer') { return $PSScriptRoot }
+    $dist = Join-Path $repo 'dist'
+    if (Test-Path -LiteralPath $dist) {
+        $folders = Get-ChildItem -LiteralPath $dist -Directory -Filter 'Firestorm-zh-CN-*' |
+            Sort-Object CreationTimeUtc -Descending
+        foreach ($dir in $folders) {
+            if ((Test-Path -LiteralPath (Join-Path $dir.FullName 'manifest.json')) -and
+                (Test-Path -LiteralPath (Join-Path $dir.FullName 'sources.xml')) -and
+                (Test-Path -LiteralPath (Join-Path $dir.FullName 'zh-CN') -PathType Container)) {
+                Write-Host "  使用最近解压的资源包 $($dir.FullName)"
+                return $dir.FullName
+            }
+        }
+    }
+    return $PSScriptRoot
+}
+
 function Start-Setup([string]$Base, [string]$Mode) {
     if (!$Base) { $Base = Find-Viewer }
     if (!$Base -and $Mode -eq 'Menu') {
@@ -286,20 +309,26 @@ function Start-Setup([string]$Base, [string]$Mode) {
             Write-Host "  $($label[$plan.State])"
             if ($plan.Stamp) {
                 try {
-                    if (@(Get-ConfigChanges $plan $false).Count) { Write-Warning '语言注册项缺失，选择 1 可尝试修复。' }
+                    if (@(Get-ConfigChanges $plan $false).Count) { Write-Warning '语言注册项可更新，选择 1 可更新或修复。' }
                 } catch { Write-Warning $_.Exception.Message }
             }
-            $manifestPath = Join-Path $PSScriptRoot 'manifest.json'
+            $package = Get-PackageRoot
+            $manifestPath = Join-Path $package 'manifest.json'
+            $ready = (Test-Path -LiteralPath $manifestPath -PathType Leaf) -and
+                (Test-Path -LiteralPath (Join-Path $package 'sources.xml') -PathType Leaf) -and
+                (Test-Path -LiteralPath (Join-Path $package 'zh-CN') -PathType Container)
+            $missing = '缺少语言资源。请完整解压玩家 ZIP 后运行包内的 Firestorm-zh-CN.cmd。源码用户请先构建并解压到 dist。'
             if (Test-Path -LiteralPath $manifestPath) {
                 try {
                     $info = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
                     Write-Host "  语言包 $($info.revision)   参考版本 $($info.viewer)"
                     if ($version -ne $info.viewer) { Write-Warning '版本不同，将按实际英文资源匹配。' }
-                } catch { Write-Warning '清单损坏，仍可尝试还原。' }
+                } catch { $ready=$false; $missing='清单损坏，请重新解压完整的语言包。' }
             }
             if ($Mode -eq 'Menu') {
                 Write-Host ""
-                Write-Host '  1   安装、更新或修复（保留兼容的本地改译）'
+                if ($ready) { Write-Host '  1   安装、更新或修复（保留兼容的本地改译）' }
+                else { Write-Warning $missing }
                 Write-Host '  2   卸载（建议先在客户端切回英文或系统默认）'
                 Write-Host '  0   退出'
                 Write-Host ""
@@ -307,13 +336,14 @@ function Start-Setup([string]$Base, [string]$Mode) {
                 if ($choice -eq '1') { $Mode='Install' }
                 elseif ($choice -eq '2') { $Mode='Restore' }
                 else { return }
-                if ($plan.State -eq 'unknown' -and !$Adopt) {
+                if ($plan.State -eq 'unknown' -and !$Adopt -and ($ready -or $Mode -eq 'Restore')) {
                     Write-Warning '此目录可能属于其他语言包。接管会备份并移走原目录。请勿接管官方语言包。'
                     if ((Read-Host '确认接管请输入 ADOPT，回车退出') -cne 'ADOPT') { return }
                     $Adopt = $true
                 }
             }
-            if ($Mode -ne 'Status') { Invoke-Change $plan ($Mode -eq 'Restore') $PSScriptRoot -TakeOver:$Adopt }
+            if ($Mode -eq 'Install' -and !$ready) { throw $missing }
+            if ($Mode -ne 'Status') { Invoke-Change $plan ($Mode -eq 'Restore') $package -TakeOver:$Adopt }
         } finally { $mutex.ReleaseMutex() }
     } finally { $mutex.Dispose() }
 }

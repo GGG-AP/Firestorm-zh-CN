@@ -13,7 +13,7 @@ python -m fszh check
 python -m fszh build
 ```
 
-`dist/` 中有 ZIP、SHA-256 和包外的 `.issues.json`。同名成品内容不同会停止写入，请换用 `--revision r2-beta.2` 或新的 `--out`。只改译文时无需客户端，直接编辑、检查并构建即可。
+`dist/` 中有 ZIP、SHA-256 和包外的 `.issues.json`。同名成品内容不同会停止写入，请换用 `--revision r2-beta.4` 或新的 `--out`。只改译文时无需客户端，直接编辑、检查并构建即可。
 
 ## 适配新版本
 
@@ -58,7 +58,7 @@ python -m fszh --data work/next audit --out work/next-report
 python -m fszh --data work/next check --report work/next-check.json
 ```
 
-用浏览器打开 `work/next-report/index.html`，先看“待复核”，再按需查看“空缺”和“同文异译”。修改候选后，用 `python -m fszh --data work/next build --revision r2-beta.2` 重新打包。默认检查把局部问题记入报告，`check --strict` 可用于要求零提示的场合。没有可用覆盖层、输入无法可靠迁移或输出目录冲突仍会停止操作。
+用浏览器打开 `work/next-report/index.html`，先看“待复核”，再按需查看“空缺”和“同文异译”。修改候选后，用 `python -m fszh --data work/next build --revision r2-beta.4` 重新打包。默认检查把局部问题记入报告，`check --strict` 可用于要求零提示的场合。没有可用覆盖层、输入无法可靠迁移或输出目录冲突仍会停止操作。
 
 确认候选可用后，在 Git 工作区干净的情况下，将候选的 `catalog/`、`baseline.json`、`language_settings.xml` 和存在的 `retired.json` 同步到 `data/`，包括已确认的文件删除。检查 Git 差异，尤其是人工改译和已移除文件。再从正式数据运行 check、测试与 build。不要提交 work、dist、缓存和迁移报告。工具不会自动覆盖正式译库或发布版本。
 

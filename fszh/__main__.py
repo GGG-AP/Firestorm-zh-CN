@@ -12,6 +12,9 @@ from .package import package
 from .update import upgrade
 
 
+REVISION = 'r2-beta.3'
+
+
 def main():
     parser = argparse.ArgumentParser(prog='python -m fszh', description='Firestorm 简体中文维护工具')
     parser.add_argument('--data', type=Path, default=ROOT / 'data', help='指定另一套基线和译文')
@@ -20,13 +23,13 @@ def main():
     check.add_argument('--strict', action='store_true', help='提醒也返回非零状态')
     check.add_argument('--report', type=Path, default=ROOT / 'work' / 'issues.json')
     build = commands.add_parser('build', help='离线构建 Windows 安装包')
-    build.add_argument('--revision', default='r2-beta.1')
+    build.add_argument('--revision', default=REVISION)
     build.add_argument('--out', type=Path, default=ROOT / 'dist')
     update = commands.add_parser('update', help='从客户端提取增量、复用译文并构建候选包')
     update.add_argument('--viewer', required=True, type=Path)
     update.add_argument('--version', help='可选，Windows 默认读取主程序版本')
     update.add_argument('--cache', type=Path, default=ROOT / 'work' / 'suggestions.sqlite')
-    update.add_argument('--revision', default='r2-beta.1')
+    update.add_argument('--revision', default=REVISION)
     update.add_argument('--out', type=Path,
                         default=ROOT / 'work' / datetime.now().strftime('update-%Y%m%d-%H%M%S'),
                         help='新建候选目录，默认 work/update-时间')

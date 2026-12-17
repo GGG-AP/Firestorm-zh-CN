@@ -106,6 +106,19 @@ public static class Registration
             }
             output = raw.Remove(start, end-start);
         }
+        else if (kind == "menu" && existing != null &&
+                 (string)existing.Attribute("name") == "Simplified Chinese" &&
+                 (string)existing.Attribute("label") == "简体中文 (Simplified Chinese)" &&
+                 (legacy || (existing.PreviousNode is XComment && ((XComment)existing.PreviousNode).Value == "Firestorm-zh-CN")))
+        {
+            // The former bilingual label gets clipped in the collapsed selector.
+            // Update only our literal label, leaving any customized label untouched.
+            int start = Offset(raw, existing);
+            const string label = "label=\"简体中文 (Simplified Chinese)\"";
+            int pos = raw.IndexOf(label, start, raw.IndexOf('>', start) - start, StringComparison.Ordinal);
+            if (pos < 0) return bytes;
+            output = raw.Remove(pos, label.Length).Insert(pos, "label=\"简体中文\"");
+        }
         else
         {
             if (existing != null || kind == "labels") return bytes;
@@ -115,7 +128,7 @@ public static class Registration
             if (kind == "menu" && anchor.Name != "combo_box.item")
                 throw new InvalidDataException("语言菜单类型不符");
             string item = kind == "menu"
-                ? "<combo_box.item enabled=\"true\" label=\"简体中文 (Simplified Chinese)\" name=\"Simplified Chinese\" value=\"zh-CN\" />"
+                ? "<combo_box.item enabled=\"true\" label=\"简体中文\" name=\"Simplified Chinese\" value=\"zh-CN\" />"
                 : "<string>zh-CN</string>";
             output = raw.Insert(Offset(raw, anchor), Marker + item);
         }
