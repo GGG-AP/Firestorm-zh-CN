@@ -69,39 +69,11 @@ function Get-Plan($Base) {
     $stamp = Get-TreeHash $dest
     $prior = Join-Path $dest '.fszh-base'
     $priorStamp = Get-TreeHash $prior
-    $state = 'clean'
-    $legacy = $false
-    if ($stamp) {
-        if ($priorStamp) {
-            $state = 'managed'
-            $legacy = [IO.File]::Exists((Join-Path $prior 'legacy'))
-        } elseif ($stamp -in @(
-            '62379dc1f0d5c1fb928cdcb97780a2dcb6be682e1edab6d724fc756c53fc0ea5',
-            '2538f0490ba721e287a3f3fa98c7a85b742a4db8619cd7285818984db7cd0a91'
-        )) {
-            # Fingerprints only identify two early installers without ownership records.
-            $legacy = $true
-            $state = 'legacy'
-        } else { $state = 'unknown' }
-    }
+    $state = if (!$stamp) { 'clean' } elseif ($priorStamp) { 'managed' } else { 'unknown' }
     return [pscustomobject]@{
         Base=$Base; Dest=$dest; English=(Join-Path $xui 'en'); Backup=$backup
-        State=$state; Legacy=$legacy; Stamp=$stamp; Prior=$prior; PriorStamp=$priorStamp
+        State=$state; Stamp=$stamp; Prior=$prior; PriorStamp=$priorStamp
     }
-}
-
-# The two unmarked trial packs used the same three insertions. Only undo them
-# on the exact known files. All later installs rely solely on XML comments.
-function Remove-TrialPatch([byte[]]$Bytes) {
-    if ((Get-Digest $Bytes) -notin @(
-        'bd2bd407765d66e1bfca7cff804f78b3ec7ef06a391ed967f184ca9c496af9a7', # menu
-        'caeb6a952b55899586177322ed8f12d7aae7f25a5ceb8288cabc8c07df668ebd', # short menu
-        '5aad51ce3455aeb82f61c6eb318d4bde0370674200c3669fcfa05c987c155f3c', # settings
-        'd07bc76f6df4e71b3c2a078ec5c1706992a75d91f670e6d6af8c14adfdd40c66'  # default_languages
-    )) { return ,$Bytes }
-    # Each known file contains exactly one inserted line with zh-CN.
-    $text = [Text.Encoding]::UTF8.GetString($Bytes) -creplace '(?m)^.*zh-CN.*\n',''
-    return ,([Text.Encoding]::UTF8.GetBytes($text))
 }
 
 function Get-ConfigChanges($Plan, [bool]$Restore) {
@@ -109,15 +81,12 @@ function Get-ConfigChanges($Plan, [bool]$Restore) {
         menu='skins/default/xui/en/panel_preferences_general.xml'
         settings='app_settings/settings.xml'
     }
-    if ($Plan.Legacy) { $paths.labels='skins/default/default_languages.xml' }
     foreach ($key in $paths.Keys) {
         $path = Join-Path $Plan.Base $paths[$key]
         $original = Get-FileBytes $path
-        if (!$original -and ($Restore -or $key -eq 'labels')) { continue }
+        if (!$original -and $Restore) { continue }
         if (!$original) { throw "缺少客户端配置 $path" }
-        $next = $original
-        if ($Plan.Legacy) { $next = Remove-TrialPatch $original }
-        if ($key -ne 'labels') { $next = [Registration]::Edit($key,$next,$Restore) }
+        $next = [Registration]::Edit($key,$original,$Restore)
         if ($null -eq $next) {
             Write-Warning '未找到 FSEnabledLanguages。保留原配置，若无法保存语言选择，请检查客户端是否仍限制语言。'
             continue
@@ -153,8 +122,7 @@ function New-Overlay($Plan, $Package, $Stage) {
         $files[$property.Name] = $property.Value
     }
     $count = 0
-    $preserve = $Plan.State -in 'managed','unknown'
-    if ($preserve) {
+    if ($Plan.Stamp) {
         foreach ($path in [IO.Directory]::GetFiles($Plan.Dest)) {
             $name = [IO.Path]::GetFileName($path)
             if ($name -notmatch '\.xml$') {
@@ -170,7 +138,7 @@ function New-Overlay($Plan, $Package, $Stage) {
                 $engine.Warnings.Add("$name 包内文件缺失或改动，按实际内容检查")
             }
         }
-        if ($preserve) {
+        if ($Plan.Stamp) {
             $old = Read-Layer (Join-Path $Plan.Prior $name) $engine.Warnings
             $local = Read-Layer (Join-Path $Plan.Dest $name) $engine.Warnings
             if ($local -and $old -and (Get-Digest $local) -eq (Get-Digest $old) -and $pack) {
@@ -203,8 +171,14 @@ function New-Overlay($Plan, $Package, $Stage) {
 
 function Set-ConfigFile($Path, [byte[]]$Content) {
     $temp = "$Path.$([guid]::NewGuid().ToString('N')).tmp"
-    [IO.File]::WriteAllBytes($temp,$Content)
-    [IO.File]::Replace($temp,$Path,[System.Management.Automation.Language.NullString]::Value)
+    try {
+        [IO.File]::WriteAllBytes($temp,$Content)
+        [IO.File]::Replace($temp,$Path,[System.Management.Automation.Language.NullString]::Value)
+    } finally {
+        if ([IO.File]::Exists($temp)) {
+            Remove-Item -LiteralPath $temp -ErrorAction Continue
+        }
+    }
     if ((Get-Digest ([IO.File]::ReadAllBytes($Path))) -ne (Get-Digest $Content)) {
         throw "写入校验失败 $Path"
     }
@@ -325,7 +299,7 @@ function Start-Setup([string]$Base, [string]$Mode) {
         if (!$mutex.WaitOne(0)) { throw '另一个安装程序正在运行。' }
         try {
             $plan = Get-Plan $Base
-            $label = @{ clean='未发现语言包'; managed='已安装，可更新或修复'; legacy='旧试用版'; unknown='未识别的语言目录' }
+            $label = @{ clean='未发现语言包'; managed='已安装，可更新或修复'; unknown='未识别的语言目录' }
             Write-Host "  $($label[$plan.State])"
             if ($plan.Stamp -and $Mode -in 'Status','Menu') {
                 try {

@@ -2,7 +2,7 @@
 
 为 Second Life 的 Firestorm Viewer 增加 **简体中文**。安装一次，之后仍用原来的快捷方式启动。英文、繁体中文和其他语言仍可选。
 
-**Windows Release x64**　·　参考版本 **7.2.5.81788**　·　**r2-beta.4 本地候选版**
+**Windows Release x64**　·　参考版本 **7.2.5.81788**　·　**r2-beta.5 本地候选版**
 
 [安装与排错](docs/install.md)　·　[提交改译](CONTRIBUTING.md)　·　[维护手册](docs/maintenance.md)　·　[资源加载原理](docs/native.md)　·　[English](docs/en.md)
 

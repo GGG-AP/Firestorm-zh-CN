@@ -23,7 +23,8 @@ foreach ($attr in ($rules.fields + @('width','enabled','font','shortcut'))) {
     Require ((Test-Overlay $src $src.Replace('Hello','HelloLocal')) -eq ($attr -in $rules.fields)) "Field mismatch for $attr"
 }
 
-$fixture=Join-Path $PSScriptRoot ("../work/installer-test-"+[guid]::NewGuid().ToString('N'))
+$work=Join-Path (Split-Path -Parent $PSScriptRoot) 'work'
+$fixture=Join-Path $work ("installer-test-"+[guid]::NewGuid().ToString('N'))
 $base=Join-Path $fixture 'Viewer [test]'
 $pkg=Join-Path $fixture 'candidate'
 $en=Join-Path $base 'skins/default/xui/en'
@@ -94,10 +95,7 @@ Require (!(Read-Text $local).Contains('OldLocal')) 'Stale translation used'
 Require (!(Read-Text $local).Contains('missing')) 'Missing variable not rejected'
 Require ((Read-Text $menu).Contains('value="zh-CN"')) 'Menu not registered'
 $standard=Read-Text $menu
-$compact=$standard.Replace(' (Simplified Chinese)','')
-Require ($standard -cne $compact) 'Missing bilingual label'
-$upgraded=[Registration]::Edit('menu',[Text.Encoding]::UTF8.GetBytes($compact),$false)
-Require ([Text.Encoding]::UTF8.GetString($upgraded) -ceq $standard) 'Short label not restored'
+Require ($standard.Contains(' (Simplified Chinese)')) 'Missing bilingual label'
 $custom=$standard.Replace(' (Simplified Chinese)',' (My label)')
 $kept=[Registration]::Edit('menu',[Text.Encoding]::UTF8.GetBytes($custom),$false)
 Require ([Text.Encoding]::UTF8.GetString($kept) -ceq $custom) 'Custom label overwritten'
@@ -135,13 +133,11 @@ $backups = Get-ChildItem -LiteralPath (Join-Path $base '.fszh-backups') -Recurse
 Require (@($backups | Where-Object { (Read-Text $_.FullName) -eq '<corrupt' }).Count -gt 0) 'Damaged original not backed up'
 # The base snapshot is input to the merge. A stale plan cannot replace it.
 $plan=Get-Plan $base
-$marker=Join-Path $plan.Prior 'legacy'
-Write-Text $marker '1'
+$snapshot=Join-Path $plan.Prior 'sample.xml'
+Write-Text $snapshot (Read-Text $snapshot).Replace('HelloLocal','Changed')
 $blocked=$false
 try { Invoke-Change $plan $true $null } catch { $blocked=$true }
-Require ($blocked -and (Test-Path -LiteralPath $marker)) 'Base changed without aborting the old plan'
-Apply-TestPack
-Require (!(Test-Path -LiteralPath $marker)) 'Legacy flag propagated'
+Require ($blocked -and (Read-Text $snapshot).Contains('Changed')) 'Stale plan replaced the changed base'
 [IO.File]::Move($payload,"$payload.saved")
 Uninstall-TestPack
 Require ((Read-Text $menu) -ceq $original.Replace('General','Custom')) 'Other menu changes lost'
@@ -150,33 +146,28 @@ Require (!(Test-Path -LiteralPath $player)) 'Not removed'
 Uninstall-TestPack
 [IO.File]::Move("$payload.saved",$payload)
 
-# An old flag is never sufficient proof that unmarked registrations belong to us.
+# Pre-existing menu and settings entries belong to the viewer.
 $nativeMenu=$standard.Replace('<!--Firestorm-zh-CN-->','')
 $nativeSettings=$settings.Replace('<string>zh</string>','<string>zh</string><string>zh-CN</string>')
 Write-Text $menu $nativeMenu
 Write-Text $config $nativeSettings
 Apply-TestPack
-Write-Text $marker '1'
 Uninstall-TestPack
 Require ((Read-Text $menu) -ceq $nativeMenu) 'Unmarked menu removed'
 Require ((Read-Text $config) -ceq $nativeSettings) 'Unmarked language removed'
 Write-Text $menu $original.Replace('General','Custom')
 Write-Text $config $settings.Replace('Other','UserEdit')
 
-# Fault after the first successful configuration replacement.
-$realWriter=${function:Set-ConfigFile}
-$script:writes=0
-function Set-ConfigFile($Path,[byte[]]$Content) {
-    $script:writes++
-    if ($script:writes -eq 2) { throw 'fixture fault' }
-    & $realWriter $Path $Content
-}
+# Allow reads but deny replacement of the second config, after the menu was written.
+$lock=[IO.File]::Open($config,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::Read)
 $failed=$false
 try { Apply-TestPack } catch {
-    if ($_.Exception.Message -notmatch 'fixture fault') { throw }
+    if ($_.Exception.Message -notmatch 'Replace') { throw }
     $failed=$true
-}
-Require ($failed -and $script:writes -ge 3) 'Rollback did not run'
+} finally { $lock.Dispose() }
+Require $failed 'Expected the locked config to reject replacement'
+Require ((Read-Text $config) -ceq $settings.Replace('Other','UserEdit')) 'Locked config changed'
+Require (![IO.Directory]::GetFiles((Split-Path -Parent $config),'settings.xml.*.tmp').Length) 'Temporary config left behind'
 Require ((Read-Text $menu) -ceq $original.Replace('General','Custom')) 'Rollback failed'
 Require (!(Test-Path -LiteralPath $player)) 'Language directory not rolled back'
 [void][IO.Directory]::CreateDirectory($player)
@@ -193,4 +184,8 @@ foreach ($prop in $info.hashes.PSObject.Properties) {
     Require ((Get-Digest $xml) -eq $prop.Value) 'Damaged release'
     [void][Registration]::Read($xml)
 }
+# Leave the fixture available for diagnosis if any check failed.
+$target=(Resolve-Path -LiteralPath $fixture).ProviderPath
+Require ((Split-Path -Parent $target) -eq $work -and $target -eq $fixture) 'Unexpected fixture path'
+Remove-Item -LiteralPath $target -Recurse -Force
 Write-Host 'PASS install, native fallback, user edits, repair, uninstall, rollback, package'

@@ -13,7 +13,7 @@ python -m fszh check
 python -m fszh build
 ```
 
-`dist/` 中有 ZIP、SHA-256 和包外的 `.issues.json`。同名成品内容不同会停止写入，请换用 `--revision r2-beta.5` 或新的 `--out`。只改译文时无需客户端，直接编辑、检查并构建即可。
+`dist/` 中有 ZIP、SHA-256 和包外的 `.issues.json`。同名成品内容不同会停止写入，请换用 `--revision r2-beta.6` 或新的 `--out`。只改译文时无需客户端，直接编辑、检查并构建即可。
 
 ## 适配新版本
 
@@ -23,7 +23,7 @@ python -m fszh build
 python -m fszh update --viewer "D:\Games\Firestorm"
 ```
 
-这条命令会提取、迁移、应用本地缓存、校验、合并并打包。默认在 `work/update-日期-时间/` 新建候选目录。Windows 自动读取主程序文件版本，可用 `--version 7.2.5.81788` 指定。没有版本信息时使用 local。需要稳定路径可加 `--out work/next`，目录必须尚不存在。
+这条命令会提取、迁移、应用本地缓存、校验、合并并打包。默认在 `work/update-日期-时间/` 新建候选目录。Windows 自动读取主程序文件版本，可用 `--version 7.2.5.81788` 指定。版本检测超时（5 秒）、失败或未读到版本号时，以 local 继续构建。需要稳定路径可加 `--out work/next`，目录必须尚不存在。
 
 ### 有意使用 DeepSeek 时
 
@@ -60,7 +60,7 @@ python -m fszh --data work/next audit --out work/next-report
 python -m fszh --data work/next check --report work/next-check.json
 ```
 
-用浏览器打开 `work/next-report/index.html`，先看“待复核”，再按需查看“空缺”和“同文异译”。修改候选后，用 `python -m fszh --data work/next build --revision r2-beta.5` 重新打包。默认检查把局部问题记入报告，`check --strict` 可用于要求零提示的场合。没有可用覆盖层、输入无法可靠迁移或输出目录冲突仍会停止操作。
+用浏览器打开 `work/next-report/index.html`，先看“待复核”，再按需查看“空缺”和“同文异译”。修改候选后，用 `python -m fszh --data work/next build --revision r2-beta.6` 重新打包。默认检查把局部问题记入报告，`check --strict` 可用于要求零提示的场合。没有可用覆盖层、输入无法可靠迁移或输出目录冲突仍会停止操作。
 
 确认候选可用后，在 Git 工作区干净的情况下，将候选的 `catalog/`、`baseline.json`、`language_settings.xml` 和存在的 `retired.json` 同步到 `data/`，包括已确认的文件删除。检查 Git 差异，尤其是人工改译和已移除文件。再从正式数据运行 check、测试与 build。不要提交 work、dist、缓存和迁移报告。工具不会自动覆盖正式译库或发布版本。
 

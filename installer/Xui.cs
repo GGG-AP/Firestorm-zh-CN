@@ -74,39 +74,29 @@ public static class Registration
         }
         string raw = Utf8.GetString(bytes);
         var existing = group.Elements().SingleOrDefault(e => Code(kind,e) == "zh-CN");
-        const string menu = "<combo_box.item enabled=\"true\" label=\"简体中文 (Simplified Chinese)\" name=\"Simplified Chinese\" value=\"zh-CN\" />";
         string output;
-        if (existing != null)
+        if (remove)
         {
-            if (!Marked(existing)) return bytes;
+            if (existing == null || !Marked(existing)) return bytes;
+            if (existing.HasElements) throw new InvalidDataException("语言项含未知子节点");
             int start = Offset(raw, existing);
-            if (remove)
-            {
-                if (existing.HasElements) throw new InvalidDataException("语言项含未知子节点");
-                int end = raw.IndexOf('>', start) + 1;
-                if (!existing.IsEmpty) end = raw.IndexOf('>', raw.IndexOf("</", end)) + 1;
-                start = raw.LastIndexOf(Marker, start, StringComparison.Ordinal);
-                if (start < 0) throw new InvalidDataException("无法识别安装标记");
-                output = raw.Remove(start, end-start);
-            }
-            else
-            {
-                // Upgrade only the exact item written by beta.3. Keep custom labels.
-                string compact = menu.Replace(" (Simplified Chinese)", "");
-                if (kind != "menu" || String.CompareOrdinal(raw, start, compact, 0, compact.Length) != 0)
-                    return bytes;
-                output = raw.Remove(start, compact.Length).Insert(start, menu);
-            }
+            int end = raw.IndexOf('>', start) + 1;
+            if (!existing.IsEmpty) end = raw.IndexOf('>', raw.IndexOf("</", end)) + 1;
+            start = raw.LastIndexOf(Marker, start, StringComparison.Ordinal);
+            if (start < 0) throw new InvalidDataException("无法识别安装标记");
+            output = raw.Remove(start, end-start);
         }
         else
         {
-            if (remove) return bytes;
+            if (existing != null) return bytes;
             var anchor = group.Elements().FirstOrDefault(e => Code(kind,e) == "zh")
                       ?? group.Elements().FirstOrDefault(e => Code(kind,e) == "en");
             if (anchor == null) throw new InvalidDataException("无法识别语言选项结构");
             if (kind == "menu" && anchor.Name != "combo_box.item")
                 throw new InvalidDataException("语言菜单类型不符");
-            string item = kind == "menu" ? menu : "<string>zh-CN</string>";
+            string item = kind == "menu"
+                ? "<combo_box.item enabled=\"true\" label=\"简体中文 (Simplified Chinese)\" name=\"Simplified Chinese\" value=\"zh-CN\" />"
+                : "<string>zh-CN</string>";
             output = raw.Insert(Offset(raw, anchor), Marker + item);
         }
         byte[] result = Utf8.GetBytes(output);

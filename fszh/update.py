@@ -10,16 +10,19 @@ from .core import (FIELDS, TEXT_TAGS, TOKEN, encode, entries, load_catalog,
 
 
 def detect_version(viewer):
-    if os.name == 'nt':
-        exe = viewer / 'Firestorm-Releasex64.exe'
-        if exe.is_file():
-            proc = subprocess.run(
-                ['powershell.exe', '-NoProfile', '-NonInteractive', '-Command',
-                 '(Get-Item -LiteralPath $env:FSZH_VIEWER).VersionInfo.FileVersion'],
-                env=dict(os.environ, FSZH_VIEWER=str(exe)), text=True, capture_output=True)
-            if re.fullmatch(r'\d+(?:\.\d+){3}', proc.stdout.strip()):
-                return proc.stdout.strip()
-    return 'local'
+    exe = viewer / 'Firestorm-Releasex64.exe'
+    try:
+        if os.name != 'nt' or not exe.is_file():
+            return 'local'
+        proc = subprocess.run(
+            ['powershell.exe', '-NoProfile', '-NonInteractive', '-Command',
+             '(Get-Item -LiteralPath $env:FSZH_VIEWER).VersionInfo.FileVersion'],
+            env=dict(os.environ, FSZH_VIEWER=str(exe)), text=True, capture_output=True,
+            timeout=5, check=True)
+    except (OSError, subprocess.SubprocessError, UnicodeError):
+        return 'local'
+    version = proc.stdout.strip()
+    return version if re.fullmatch(r'\d+(?:\.\d+){3}', version) else 'local'
 
 
 def eligible(raw):
