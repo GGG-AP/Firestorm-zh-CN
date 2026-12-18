@@ -1,10 +1,12 @@
 # 维护手册
 
-## 第一次接手
+本手册供维护译文、适配新版客户端和打包发布时查阅。只安装和使用请看[安装、改译与卸载](install.md)。
 
-正式数据在 `data/`。每个 `catalog/*.json` 对应一份 XUI，保留控件层级、可译字段、英文和译文。`baseline.json` 只记录格式、参考版本和条目数。`language_settings.xml` 提供区域格式。若有 `retired.json`，其中保存上游删除的人工成果。旧版原型、私人缓存和 API 密钥均非构建依赖。
+## 数据与日常检查
 
-使用 Python 3.12，在仓库根目录安装依赖并检查。
+`data/` 是正式译库：`catalog/` 下每个 JSON 对应一份 XUI，保存控件层级、可译字段、英文和译文；`baseline.json` 记录格式、参考版本和条目数；`language_settings.xml` 保存区域格式；`retired.json` 若存在，保存上游已删除条目的人工成果。
+
+使用 Python 3.12，在仓库根目录运行：
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -13,82 +15,106 @@ python -m fszh check
 python -m fszh build
 ```
 
-`dist/` 中有 ZIP、SHA-256 和包外的 `.issues.json`。同名成品内容不同会停止写入，请换用 `--revision r2-beta.6` 或新的 `--out`。只改译文时无需客户端，直接编辑、检查并构建即可。
+`dist/` 下会生成 ZIP、`.zip.sha256` 和 `.issues.json`；ZIP 同时包含 `LICENSE` 和 `LICENSES/`。省略 `--revision` 时，`build` 按包内文件生成本地修订号；发布时再用 `--revision` 指定正式号。同名 ZIP 内容不同会报错。
 
-## 适配新版本
+## 适配新版客户端
 
-用已安装的 Windows Release x64 客户端即可。脚本只读客户端，不读取已装的简中，也不提取语言下拉菜单。若改过英文原文，请改用上游原件。
+工具只读已安装客户端的英文资源；英文资源若被改过，请改用上游原件。
 
 ```powershell
 python -m fszh update --viewer "D:\Games\Firestorm"
 ```
 
-这条命令会提取、迁移、应用本地缓存、校验、合并并打包。默认在 `work/update-日期-时间/` 新建候选目录。Windows 自动读取主程序文件版本，可用 `--version 7.2.5.81788` 指定。版本检测超时（5 秒）、失败或未读到版本号时，以 local 继续构建。需要稳定路径可加 `--out work/next`，目录必须尚不存在。
+这条命令会提取、迁移、复用缓存、检查并打包。默认新建 `work/update-日期-时间/`；`--out work/next` 可指定位置，目录必须不存在。Windows 上会读取主程序版本，超时或失败时记为 `local`；也可用 `--version` 指定。
 
-### 有意使用 DeepSeek 时
+### 可选：用 DeepSeek 补空缺
 
-把密钥放在当前进程的 `DEEPSEEK_API_KEY` 环境变量中，不要写入仓库、命令历史、截图或 CI。下面的示例会产生费用，最多请求五次。
+先在当前进程设置 `DEEPSEEK_API_KEY`。以下示例会产生费用：
 
 ```powershell
 python -m fszh update --viewer "D:\Games\Firestorm" --send --limit 5 --out work/next
 ```
 
-只发未受保护、能在原生界面定位的空缺。每批最多 30 条，独立请求，携带[简短提示词](../translation/prompt.txt)、[术语参考](../translation/glossary.json)、文件、控件路径、字段、带掩码的英文和可选繁中参考。繁中只在同路径字段唯一匹配时使用。默认模型为 deepseek-flash，调用官方 chat/completions。未加 `--send` 时不会访问模型。单独加 `--send` 最多请求一次。
+`--limit` 是请求次数（默认 1）。不加 `--send` 不会联网，只读已有缓存，没有缓存也能构建。默认模型为 `deepseek-flash`。
 
-每批成功结果写入 `work/suggestions.sqlite`。按文件、路径、字段和原文复用，术语或模型变化不会触发整库重译。回复缺项、重复 ID、变量不符时只丢弃问题项。下次优先处理尝试次数较少的项。HTTP、鉴权或连接异常会停止继续请求，保留进度并构建可用部分。工具不会自动重发请求。先核实服务用量再续跑。
+只发送译文为空、未受复核保护且能在原生界面定位的空缺。每批最多 30 条，携带[提示词](../translation/prompt.txt)、[术语表](../translation/glossary.json)、文件、控件路径、字段、带掩码的英文和可选的繁体中文参考；繁体中文仅在相同路径和字段唯一匹配时提供。
 
-离线运行只读缓存，缺少缓存也可以构建。缓存损坏或无法写入时，工具停止付费请求并保留原文件。`update` 和带 `--export` 的 `suggest` 会把已经通过校验的译文留在候选目录中。下次以这份候选作为输入，修好缓存或用 `--cache` 指定新路径。仅写缓存的 `suggest` 遇到缓存错误会报错退出。
+结果存入 `work/suggestions.sqlite`，按文件、路径、字段和原文复用。回复缺项、重复 ID、变量或格式不符时，只作废对应条目。
 
-- **未手改候选**　再次执行 update，换一个输出目录或省略 `--out`。之前通过校验的结果会复用。
-- **已手改候选**　把 `--data work/next` 放在 update 前，以候选为输入，保持同一个 viewer，输出到新目录。
-- **只处理已有空缺**　使用 `python -m fszh --data work/next suggest --export work/merged`，默认从缓存离线导出。需要时添加 `--reference "D:\Games\Firestorm\skins\default\xui\zh"` 和付费参数。它不会重新读取英文或打包。
-- **想重新翻译指定条目**　只清空需要重译的未保护译文，改用独立缓存 `update --cache work/retry.sqlite`，其余参数照常。已人工确认的译文应优先直接改译。
+请求出错会停止本轮，保留已通过校验的结果。缓存损坏或无法写入时会停止付费请求，已得到的结果仍会进入候选；不带 `--export` 的 `suggest` 此时会直接报错。
 
-## 查看结果与合并
+### 续跑与局部重做
 
-假设候选目录为 `work/next`。
+`--data` 是全局参数，要写在子命令前面。
 
-| 文件 | 如何使用 |
+- **未手改候选**：再次运行 `update` 即可，缓存中已通过校验的结果会自动复用。
+- **已手改候选**：`python -m fszh --data work/next update --viewer "D:\Games\Firestorm" --out work/next2`
+- **只处理已有空缺**：`python -m fszh --data work/next suggest --export work/merged`。默认离线导出；需要时再加 `--reference "D:\Games\Firestorm\skins\default\xui\zh"` 或付费参数。它不会重新读取英文，也不打包。
+- **只重译指定条目**：清空需要重译的未保护译文，再改用独立缓存（例如 `--cache work/retry.sqlite`）运行 `update`。
+
+## 审阅候选并合入正式数据
+
+假设候选目录是 `work/next`。
+
+| 文件 | 用途 |
 | --- | --- |
-| `migration.json` | 查看 new、changed、ambiguous、removed、unreadable。若大面积删除，先核对上游是否改变资源布局。 |
-| `translation-issues.json` | 本轮模型或缓存异常。达到请求上限后剩余的空缺可在构建检查中查看。 |
-| `dist/*.issues.json` | 具体缺译、格式异常、待复核和跳过文件的位置。 |
-| `dist/*.zip` | 可直接在隔离副本上试装的候选包。 |
+| `migration.json` | 未直接复用条目的原因：`new`、`changed`、`ambiguous`、`removed`、`unreadable`。出现大面积 `removed` 时，先确认上游目录结构是否变了。 |
+| `translation-issues.json` | 本轮模型或缓存异常。请求额度用完后的剩余空缺，可在构建检查中查看。 |
+| `dist/*.issues.json` | 缺译、格式异常、待复核及整份跳过的文件和位置。 |
+| `dist/*.zip` | 可在隔离的客户端副本上试装的语言包。 |
 
 ```powershell
 python -m fszh --data work/next audit --out work/next-report
 python -m fszh --data work/next check --report work/next-check.json
 ```
 
-用浏览器打开 `work/next-report/index.html`，先看“待复核”，再按需查看“空缺”和“同文异译”。修改候选后，用 `python -m fszh --data work/next build --revision r2-beta.6` 重新打包。默认检查把局部问题记入报告，`check --strict` 可用于要求零提示的场合。没有可用覆盖层、输入无法可靠迁移或输出目录冲突仍会停止操作。
+用浏览器打开 `work/next-report/index.html`，先看“待复核”，再按需查看“空缺”和“同文异译”。修改候选后，用 `python -m fszh --data work/next build` 重新打包；`check --strict` 在有提示时返回非零。
 
-确认候选可用后，在 Git 工作区干净的情况下，将候选的 `catalog/`、`baseline.json`、`language_settings.xml` 和存在的 `retired.json` 同步到 `data/`，包括已确认的文件删除。检查 Git 差异，尤其是人工改译和已移除文件。再从正式数据运行 check、测试与 build。不要提交 work、dist、缓存和迁移报告。工具不会自动覆盖正式译库或发布版本。
+确认后，将候选的 `catalog/`、`baseline.json`、`language_settings.xml` 和存在时的 `retired.json` 复制回 `data/`，包括已确认的文件删除。查看 Git 差异，再从正式数据运行测试、`check` 和 `build`。工具不会自动改正式译库，也不要提交 `work/`、`dist/`、缓存或报告。
 
 ## 复用与人工保护
 
 | 情况 | 处理 |
 | --- | --- |
-| 来源结构与英文完全相同 | 整份复用，包括复核标记。 |
-| 同文件发生变化 | 按完整标签、name 或 value 路径、字段及英文匹配。仅复用能唯一确定的译文。 |
-| 新增、变化或歧义，未受保护 | 旧译留在迁移报告。空缺可以交给模型，未完成时沿用英文。 |
-| 已标记 `"reviewed": true`，英文变化 | 旧原文和人工译文进入 `previous`。跳过模型并沿用英文，等待复核。 |
-| 已标记的控件消失 | 保存在 `retired.json`，不再写入该界面。 |
-| 上游单份英文 XML 读不出来 | 候选保留旧目录文件，记录 unreadable。安装器会再次按实际英文核验。 |
+| 来源结构与英文完全相同 | 整份复用，复核标记一并保留。 |
+| 同一文件有变化 | 按完整标签与 name/value 路径、字段和英文匹配，仅复用唯一确定的译文。 |
+| 新增、变化或歧义，且未受保护 | 旧译留在迁移报告；空缺可交给模型，否则沿用英文。 |
+| 已标 `"reviewed": true`，但英文有变化 | 旧原文和人工译文进入 `previous`；跳过模型并显示英文，等待复核。 |
+| 已复核的控件被上游删除 | 收进 `retired.json`，不再写入界面。 |
+| 上游某份英文 XML 无法读取 | 候选保留原文件并记为 `unreadable`；安装器仍会按实际英文再核验。 |
 
-只有 JSON 布尔值 `true` 表示已复核。`false` 或省略表示未标记。其他写法在报告中显示为“标记异常”，自动翻译会跳过。迁移时仍保留已有的人工历史，不把异常标记的译文认作已复核。
+只有 JSON 布尔值 `true` 才算已复核；`false` 或省略表示未标记。其他写法会显示“标记异常”，模型会跳过。
 
-复核时填入适合新原文的 `translation` 并设置 `"reviewed": true`。确认后可清理该项的 `previous`。若要主动交回模型，需明确移除保护标记及历史并清空译文。已有非空译文即使校验失败也不会被模型直接替换。诊断和回退只作用于构建副本。
+复核时，把新译文写进 `translation` 并设 `"reviewed": true`；确认后可删除 `previous`。
+
+## 手动指定目录与从源码运行
+
+### 直接运行 Setup.ps1
+
+自动找不到客户端或需要通过脚本调用时才使用。解压语言包后，在解压目录打开 Windows PowerShell：
+
+```powershell
+.\Setup.ps1 -Action Status -Root "D:\Games\Firestorm"
+```
+
+`Action` 可为 `Status`（只查看）、`Install`（安装、更新或修复）、`Restore`（卸载）或 `Menu`（默认交互菜单）。`Install` 和 `Restore` 会直接修改文件。
+
+### 从源码目录运行安装器
+
+仓库里的 `installer/` 只有安装工具。按上文构建，把 `dist/` 中的 ZIP 解压到 `dist/` 并保留解压出的文件夹，再运行仓库里的 `installer\Firestorm-zh-CN.cmd`。只有一份语言包时直接使用；有多份时，选 `1` 后按编号选择。查看状态和卸载无需选包。
+
+以 `-Action Install` 直接安装而仓库中有多份包时，脚本会拒绝执行；请运行选定解压目录里的 `Setup.ps1`。`Setup.ps1` 要保留 UTF-8 BOM，Windows PowerShell 5.1 需要它正确读取中文。
 
 ## 代码导航
 
 | 文件 | 职责 |
 | --- | --- |
-| [update.py](../fszh/update.py) | 从 xui/en 顶层提取，识别增量与人工历史。排除 LLSD、语言选择器、署名与许可等字段。 |
-| [suggest.py](../fszh/suggest.py) | 唯一的模型调用入口、分批、验证、缓存与续跑。 |
-| [core.py](../fszh/core.py) | 标记、正文和可见属性校验，生成最小覆盖层及对应英文。 |
+| [update.py](../fszh/update.py) | 从 `xui/en` 顶层提取，识别增量与人工历史；排除 LLSD、语言选择器和署名等字段。 |
+| [suggest.py](../fszh/suggest.py) | 唯一的模型调用入口，负责分批、验证、缓存与续跑。 |
+| [core.py](../fszh/core.py) | 校验保护标记、正文和可见属性，生成最小覆盖层及英文对照。 |
 | [audit.py](../fszh/audit.py) | 生成离线审阅报告。 |
-| [package.py](../fszh/package.py) | 只打包指定文件，固定条目顺序与时间。 |
+| [package.py](../fszh/package.py) | 生成确定性 ZIP、修订号和哈希，并打包许可文件。 |
 | [Xui.cs](../installer/Xui.cs) | 内存中的 XML 匹配、注册项编辑和本地改译合并。 |
 | [Setup.ps1](../installer/Setup.ps1) | 状态、备份、磁盘写入与回滚。 |
 
-若新增可译属性或保护标记，请在 [共享样例](../tests/validation_cases.json) 中补充用例，Python 和 C# 各运行一次。安装工具使用 Windows 自带的 .NET。先阅读[原生加载机制](native.md)，再改动匹配方式。
+新增可译属性或保护标记时，先在[共享样例](../tests/validation_cases.json)中补用例，让 Python 和 C# 各跑一次。改动匹配逻辑前，先读[原生加载机制](native.md)；安装器使用 Windows 自带的 .NET。
