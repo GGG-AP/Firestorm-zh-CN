@@ -189,3 +189,4 @@ $target=(Resolve-Path -LiteralPath $fixture).ProviderPath
 Require ((Split-Path -Parent $target) -eq $work -and $target -eq $fixture) 'Unexpected fixture path'
 Remove-Item -LiteralPath $target -Recurse -Force
 Write-Host 'PASS install, native fallback, user edits, repair, uninstall, rollback, package'
+exit 0
