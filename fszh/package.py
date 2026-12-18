@@ -13,8 +13,8 @@ def windows_text(path, bom=False):
     return text.encode('utf-8-sig' if bom else 'utf-8')
 
 
-def package(data, out, revision):
-    if not re.fullmatch(r'[a-z0-9][a-z0-9.-]{0,31}', revision):
+def package(data, out, revision=None):
+    if revision is not None and not re.fullmatch(r'[a-z0-9][a-z0-9.-]{0,31}', revision):
         raise ValueError('修订号只能使用小写字母、数字、短横线和点')
     baseline = read_json(data / 'baseline.json')
     version = baseline['version']
@@ -24,17 +24,22 @@ def package(data, out, revision):
     references = ET.Element('sources')
     result, stats = compile_catalog(data, checks, references)
     checks.display()
-    manifest = {
-        'format': 2, 'viewer': version, 'revision': revision,
-        'files': len(result),
-        'hashes': {name: digest(body) for name, body in sorted(result.items())},
-    }
     parts = {'zh-CN/' + name: body for name, body in result.items()}
     parts['sources.xml'] = ET.tostring(references, encoding='utf-8')
-    parts['manifest.json'] = encode(manifest)
     for name in ['Firestorm-zh-CN.cmd', 'Setup.ps1', 'Xui.cs', '使用说明.txt']:
         parts[name] = windows_text(ROOT / 'installer' / name, name.endswith('.ps1'))
-    parts['NOTICE.md'] = windows_text(ROOT / 'NOTICE.md')
+    for name in ['LICENSE', 'LICENSES/MIT.txt', 'LICENSES/LGPL-2.1.txt']:
+        parts[name] = (ROOT / name).read_bytes()
+
+    # Rebuilding a changed draft should never require a release number or overwrite a ZIP.
+    hashes = {name: digest(body) for name, body in sorted(parts.items())}
+    if revision is None:
+        revision = 'local-' + digest(encode(hashes))[:10]
+    parts['manifest.json'] = encode({
+        'format': 2, 'viewer': version, 'revision': revision,
+        'files': len(result),
+        'hashes': {name: hashes['zh-CN/' + name] for name in sorted(result)},
+    })
     # The zip does not include the repository, local state, or any viewer executables.
     stream = BytesIO()
     stem = f'Firestorm-zh-CN-{version}-{revision}'

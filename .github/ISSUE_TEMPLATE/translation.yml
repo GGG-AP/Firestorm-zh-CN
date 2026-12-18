@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: 客户端和汉化包版本
-      placeholder: 7.2.5.81788 / r1-beta.1
+      placeholder: 请填写客户端版本和语言包 ZIP 文件名
     validations:
       required: true
   - type: input

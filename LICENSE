@@ -1,0 +1,23 @@
+Firestorm 简体中文 · 许可与来源
+
+界面资源和译文 · GNU LGPL 2.1
+
+data/ 中的界面资源、英文原文和简体中文译文，以及安装包内的 sources.xml 和
+zh-CN/，沿用 Firestorm 的 GNU Lesser General Public License 2.1。
+许可全文见 LICENSES/LGPL-2.1.txt。上游另有声明的材料仍适用其原有条款。
+
+界面文字、控件结构和区域格式来自 Firestorm Viewer 的 skins/default/xui/。
+原作权利归 Linden Research, Inc.、Firestorm 项目及各自贡献者所有。
+本项目于 2026-12-17 建立简中译库，提取英文界面文本，参考繁体中文，
+通过 DeepSeek 辅助翻译及人工修订，生成简中覆盖层和英文对照数据。
+后续修改及日期见源码仓库的 Git 历史。对应客户端版本见源码中的
+data/baseline.json 或安装包中的 manifest.json。
+上游源码 https://github.com/FirestormViewer/phoenix-firestorm
+
+项目原创内容 · MIT
+
+本项目独立编写的翻译流水线、安装器、测试、提示词、文档及其他原创内容
+采用 MIT 许可证，全文见 LICENSES/MIT.txt。引用的上游材料及其译文除外。
+
+本项目为非官方社区项目，与 Firestorm Project 及 Linden Lab 没有隶属关系。
+Firestorm、Second Life 等名称和商标归各自权利人所有。
